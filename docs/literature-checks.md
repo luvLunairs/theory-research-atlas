@@ -4,11 +4,11 @@
 
 Each check records what was read, which formulation was compared, and what remains uncertain. A statement-only check does not establish present-day open status. A reported resolution is attributed to its source; it does not mean this project has independently verified the proof. Human review remains separate.
 
-**403 distinct questions · 490 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
+**404 distinct questions · 491 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
 
 | Latest check coverage | Questions |
 | --- | --- |
-| Statement and later literature | 171 |
+| Statement and later literature | 172 |
 | Statement only | 230 |
 | Access limited | 2 |
 
@@ -16,7 +16,7 @@ Each check records what was read, which formulation was compared, and what remai
 | --- | --- |
 | Conflicting evidence | 1 |
 | Disproved | 1 |
-| Open after scoped check | 8 |
+| Open after scoped check | 9 |
 | Reported resolved | 9 |
 | Source reports open | 160 |
 | Unverified | 224 |
@@ -103,6 +103,7 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-203 · The exact ten-point Heilbronn number in the unit square](candidates/Q-MATH-203.md#literature-checks) | 2026-10-17 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-207 · Two points on each side in every optimal ten-point Heilbronn configuration](candidates/Q-MATH-207.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-LAND-305 · Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
+| [Q-LAND-306 · Strong Goldbach conjecture (even or binary Goldbach)](candidates/Q-LAND-306.md#literature-checks) | 2026-11-29 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-426 · Extremal product-free subsets across finite groups](candidates/Q-MATH-426.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-427 · Asymptotic density of sum-free subsets of integer grids](candidates/Q-MATH-427.md#literature-checks) | 2026-10-14 | Statement only | Corrected | Source reports open |
 | [Q-MATH-428 · Positive density of the classical Ulam sequence](candidates/Q-MATH-428.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Unverified |

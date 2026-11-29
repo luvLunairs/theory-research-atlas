@@ -2,13 +2,13 @@
 
 Choose a subject, then open a question to read its statement, sources and evidence limits. A **full card** also gives assumptions, possible methods, resource needs and a checking plan. You can browse and contribute through GitHub without installing anything.
 
-**16 main domains · 113 subjects and subfields · 538 source records · 552 candidate records · 45 full cards.** The cards are included in the 552 candidates.
+**16 main domains · 113 subjects and subfields · 553 source records · 552 candidate records · 46 full cards.** The cards are included in the 552 candidates.
 
 ## Choose a domain
 
 | Domain | Research sources | Questions | Full cards |
 | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 140 | 158 | 9 |
+| [Mathematics](domains/math.md) | 155 | 158 | 10 |
 | [Logic and foundations](domains/logic.md) | 24 | 24 | 1 |
 | [Theoretical computer science](domains/cs.md) | 173 | 112 | 6 |
 | [Probability theory](domains/prob.md) | 44 | 15 | 1 |

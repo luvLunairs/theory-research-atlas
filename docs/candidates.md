@@ -2,7 +2,7 @@
 
 [Browse](README.md) · [Results](results.md) · [Contribute](../CONTRIBUTING.md)
 
-Use this index to compare targets and their evidence status. **552 records include 45 with full cards.** Every candidate has a brief research profile; a candidate without a card still needs a detailed methods and verification assessment. [Browse by domain](README.md) or [compare the full cards](cards/README.md).
+Use this index to compare targets and their evidence status. **552 records include 46 with full cards.** Every candidate has a brief research profile; a candidate without a card still needs a detailed methods and verification assessment. [Browse by domain](README.md) or [compare the full cards](cards/README.md).
 
 **Origin and current status are separate.** A literature-origin question may since have been resolved. A known result is established in the literature; this project has not reproduced it. Read the status basis before treating any record as open.
 
@@ -68,7 +68,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Rational Hodge conjecture](#q-land-303) | [Algebraic geometry](domains/math.md#math-geom-alg) | Frontier | Source reports open | Outline |
 | [P versus NP](#q-land-304) | [Computational complexity](domains/cs.md#cs-complex) | Frontier | Source reports open | Outline |
 | [Three-dimensional Navier–Stokes global regularity without forcing](#q-land-305) | [Differential equations and variational analysis](domains/math.md#math-anal-pde) | Frontier | Unverified | Outline |
-| [Even Goldbach conjecture](#q-land-306) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | Outline |
+| [Strong Goldbach conjecture (even or binary Goldbach)](#q-land-306) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Open after scoped check | [Full card](cards/Q-LAND-306.md) |
 | [Twin prime conjecture](#q-land-307) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | Outline |
 | [Resolvent degree of the general sextic polynomial](#q-land-308) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
 | [Resolvent degree of the general septic polynomial](#q-land-309) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
@@ -947,7 +947,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-land-306"></a>
 
-[Q-LAND-306 · Even Goldbach conjecture](candidates/Q-LAND-306.md) — Source reports open.
+[Q-LAND-306 · Strong Goldbach conjecture (even or binary Goldbach)](candidates/Q-LAND-306.md) — Open after scoped check.
 
 <a id="q-land-307"></a>
 

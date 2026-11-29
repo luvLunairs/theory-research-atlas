@@ -6,7 +6,7 @@ Abstract structures, spaces, quantities and transformations.
 
 **Boundary:** Formal questions; applications cross-link to their model domain.
 
-**Research sources: 140 · Primary tasks: 158 · Full cards: 9 · Cross-linked tasks: 66.**
+**Research sources: 155 · Primary tasks: 158 · Full cards: 10 · Cross-linked tasks: 66.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -44,7 +44,7 @@ Abstract structures, spaces, quantities and transformations.
 | [Birch and Swinnerton-Dyer rank conjecture over Q](../candidates/Q-LAND-302.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-302 |
 | [Rational Hodge conjecture](../candidates/Q-LAND-303.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-303 |
 | [Three-dimensional Navier–Stokes global regularity without forcing](../candidates/Q-LAND-305.md) | Frontier | Literature-origin question | Unverified | Outline · Q-LAND-305 |
-| [Even Goldbach conjecture](../candidates/Q-LAND-306.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-306 |
+| [Strong Goldbach conjecture (even or binary Goldbach)](../cards/Q-LAND-306.md) | Frontier | Literature-origin question | Open after scoped check | Full card · Q-LAND-306 |
 | [Twin prime conjecture](../candidates/Q-LAND-307.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-307 |
 | [Resolvent degree of the general sextic polynomial](../candidates/Q-LAND-308.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-308 |
 | [Resolvent degree of the general septic polynomial](../candidates/Q-LAND-309.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-309 |
@@ -328,6 +328,21 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [A sharp Fourier certificate for planar circle packing](../sources.md#src-math-926) | Research entry | 2026 |
 | [Computational progress on the unfair 0-1 polynomial Conjecture](../sources.md#src-model-929) | Research entry | 2023 |
 | [Structural Results on the Unfair 0-1 Polynomial Conjecture](../sources.md#src-model-930) | Research entry | 2026 |
+| [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930) | Research entry | 2014 |
+| [Goldbach Verification Network: public verification board](../sources.md#src-land-931) | Research entry | 2026 |
+| [The ternary Goldbach conjecture is true](../sources.md#src-land-932) | Research entry | 2013 |
+| [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933) | Research entry | 2022 |
+| [The exceptional set of the Goldbach problem](../sources.md#src-land-934) | Research entry | 2026 |
+| [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935) | Research entry | 2025 |
+| [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936) | Research entry | 2026 |
+| [On Goldbach numbers in short intervals](../sources.md#src-land-937) | Research entry | 2026 |
+| [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938) | Research entry | 2026 |
+| [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939) | Research entry | 2026 |
+| [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940) | Research entry | 2026 |
+| [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941) | Research entry | 2026 |
+| [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942) | Research entry | 2026 |
+| [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943) | Research entry | 2026 |
+| [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -335,12 +350,12 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 
 | Branch | Primary tasks | Full cards | Next step |
 | --- | --- | --- | --- |
-| [Mathematics](#math) | 158 | 9 | Extend coverage and review these cards |
+| [Mathematics](#math) | 158 | 10 | Extend coverage and review these cards |
 | [Algebra](#math-alg) | 46 | 1 | Extend coverage and review these cards |
 | [Commutative and homological algebra](#math-alg-comm) | 2 | 1 | Extend coverage and review these cards |
 | [Groups and representation theory](#math-alg-rep) | 6 | 0 | Develop detailed problem cards |
-| [Number theory and arithmetic geometry](#math-num) | 17 | 0 | Develop detailed problem cards |
-| [Analytic number theory](#math-num-analytic) | 4 | 0 | Develop detailed problem cards |
+| [Number theory and arithmetic geometry](#math-num) | 17 | 1 | Extend coverage and review these cards |
+| [Analytic number theory](#math-num-analytic) | 4 | 1 | Extend coverage and review these cards |
 | [Geometry](#math-geom) | 18 | 2 | Extend coverage and review these cards |
 | [Algebraic geometry](#math-geom-alg) | 4 | 0 | Develop detailed problem cards |
 | [Differential and symplectic geometry](#math-geom-diff) | 5 | 0 | Develop detailed problem cards |
@@ -603,7 +618,7 @@ Arithmetic of integers, fields and arithmetic varieties.
 - [A rational curve through a prescribed rational point on a K3 surface](../candidates/Q-MATH-008.md)
 - [Riemann hypothesis](../candidates/Q-LAND-301.md)
 - [Birch and Swinnerton-Dyer rank conjecture over Q](../candidates/Q-LAND-302.md)
-- [Even Goldbach conjecture](../candidates/Q-LAND-306.md)
+- [Strong Goldbach conjecture (even or binary Goldbach)](../cards/Q-LAND-306.md)
 - [Twin prime conjecture](../candidates/Q-LAND-307.md)
 - [Partition numbers dividing factorials beyond 39](../candidates/Q-MATH-304.md)
 - [Polynomial growth of sumsets of squares](../candidates/Q-MATH-309.md)
@@ -658,12 +673,12 @@ Analytic methods for arithmetic quantities.
 
 **Representative objects:** L-functions, prime counts, exponential sums.
 
-**Direct source entries:** [Riemann Hypothesis: official problem description](../sources.md#src-land-302), [254A announcement: Analytic prime number theory](../sources.md#src-land-310), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306).
+**Direct source entries:** [Riemann Hypothesis: official problem description](../sources.md#src-land-302), [254A announcement: Analytic prime number theory](../sources.md#src-land-310), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306), [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930), [Goldbach Verification Network: public verification board](../sources.md#src-land-931), [The ternary Goldbach conjecture is true](../sources.md#src-land-932), [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933), [The exceptional set of the Goldbach problem](../sources.md#src-land-934), [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935), [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936), [On Goldbach numbers in short intervals](../sources.md#src-land-937), [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938), [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939), [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940), [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941), [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942), [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943), [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944).
 
 **Primary tasks in this branch and its descendants**
 
 - [Riemann hypothesis](../candidates/Q-LAND-301.md)
-- [Even Goldbach conjecture](../candidates/Q-LAND-306.md)
+- [Strong Goldbach conjecture (even or binary Goldbach)](../cards/Q-LAND-306.md)
 - [Twin prime conjecture](../candidates/Q-LAND-307.md)
 - [Littlewood's simultaneous Diophantine approximation conjecture](../candidates/Q-MATH-323.md)
 

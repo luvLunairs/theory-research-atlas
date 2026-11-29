@@ -2,7 +2,7 @@
 
 [Browse](README.md) · [Results](results.md) · [Contribute](../CONTRIBUTING.md)
 
-**Collection updated: 2026-11-28.** 16 domains, 113 nodes, 538 source records, 552 candidates and 45 full cards. These counts do not estimate the fraction of science covered.
+**Collection updated: 2026-11-29.** 16 domains, 113 nodes, 553 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
 
 Research sources are directly mapped to the selected node or its descendants; ancestor mappings are not inherited. Cards are included in candidate counts. Cross-linked tasks keep one primary record. Source counts include separately cited versions and cannot be summed across domains. Each source and question retains its own inspection date.
 
@@ -10,7 +10,7 @@ Research sources are directly mapped to the selected node or its descendants; an
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 140 | 158 | 9 | Extend coverage and review these cards |
+| [Mathematics](domains/math.md) | 155 | 158 | 10 | Extend coverage and review these cards |
 | [Logic and foundations](domains/logic.md) | 24 | 24 | 1 | Extend coverage and review these cards |
 | [Theoretical computer science](domains/cs.md) | 173 | 112 | 6 | Extend coverage and review these cards |
 | [Probability theory](domains/prob.md) | 44 | 15 | 1 | Extend coverage and review these cards |
@@ -62,8 +62,8 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | [Algebra](domains/math.md#math-alg) | 20 | 46 | 1 | Extend coverage and review these cards |
 | [Commutative and homological algebra](domains/math.md#math-alg-comm) | 3 | 2 | 1 | Extend coverage and review these cards |
 | [Groups and representation theory](domains/math.md#math-alg-rep) | 1 | 6 | 0 | Develop detailed problem cards |
-| [Number theory and arithmetic geometry](domains/math.md#math-num) | 15 | 17 | 0 | Develop detailed problem cards |
-| [Analytic number theory](domains/math.md#math-num-analytic) | 4 | 4 | 0 | Develop detailed problem cards |
+| [Number theory and arithmetic geometry](domains/math.md#math-num) | 30 | 17 | 1 | Extend coverage and review these cards |
+| [Analytic number theory](domains/math.md#math-num-analytic) | 19 | 4 | 1 | Extend coverage and review these cards |
 | [Geometry](domains/math.md#math-geom) | 27 | 18 | 2 | Extend coverage and review these cards |
 | [Algebraic geometry](domains/math.md#math-geom-alg) | 8 | 4 | 0 | Develop detailed problem cards |
 | [Differential and symplectic geometry](domains/math.md#math-geom-diff) | 6 | 5 | 0 | Develop detailed problem cards |

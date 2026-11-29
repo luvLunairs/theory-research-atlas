@@ -1,0 +1,230 @@
+{
+  "id": "Q-LAND-306",
+  "title": "Strong Goldbach conjecture (even or binary Goldbach)",
+  "domain": "Analytic number theory",
+  "cross_domains": [],
+  "kind": "literature_open",
+  "statement": "Is every even integer N>2 expressible as p+q for primes p and q, with equality p=q permitted?",
+  "source_ids": [
+    "SRC-LAND-310",
+    "SRC-LAND-307",
+    "SRC-LAND-930",
+    "SRC-LAND-931",
+    "SRC-LAND-932",
+    "SRC-LAND-933",
+    "SRC-LAND-934",
+    "SRC-LAND-935",
+    "SRC-LAND-936",
+    "SRC-LAND-937",
+    "SRC-LAND-938",
+    "SRC-LAND-939",
+    "SRC-LAND-940",
+    "SRC-LAND-941",
+    "SRC-LAND-942",
+    "SRC-LAND-943",
+    "SRC-LAND-944"
+  ],
+  "source_locator": "Tao, Landau problem 1. Oliveira e Silva, Herzog and Pardi, §2 and Table 5. Bhowmik and Grimmelt, introduction. See the dated literature check for the recent claims and their versions.",
+  "status": "open_after_scoped_check",
+  "status_basis": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
+  "last_checked": "2026-11-29",
+  "curator_origin": false,
+  "duplicate_key": "even-goldbach-conjecture",
+  "proposed_card": true,
+  "primary_domain_id": "MATH.NUM.ANALYTIC",
+  "cross_domain_ids": [],
+  "curation_level": "C",
+  "human_review_status": "pending",
+  "plain_summary": "Can every even number from 4 onward be split into two primes? For example, 4 = 2 + 2 and 28 = 5 + 23. Every even number from 4 through 4 × 10^18 has a published computational verification. Beyond any finite range, a proof must explain why a prime partner always exists.",
+  "assumptions": [
+    "Primes are positive integers greater than 1. Repetition is allowed. For N > 4 both summands must be odd.",
+    "The conjecture makes no assumption about zeros of L-functions, the distribution of prime pairs or the accuracy of probabilistic models."
+  ],
+  "scope": "Write p_min(N) for the least prime p ≤ N/2 with N − p prime when a partition exists. Write E(X) for the number of even integers from 4 through X without a partition. The main question asks whether E(X) = 0 for every X ≥ 4. The four tasks below can be taken up separately. Each follows a question, computation or call for review in a cited source. The selection and suggested scope are curator-proposed, pending review.",
+  "target": "Prove the statement for every even N ≥ 4, or exhibit one even N ≥ 4 with a rigorous exclusion of every prime pair. A smaller contribution can settle one of the following finite questions or isolate a precise gap in a published argument.",
+  "success_criteria": [
+    "Reproduce one reported minimum (calibration). The verification board lists p_min(4116913566435093404) = 8731. Prove primality of 8731 and its complementary summand, then supply a compositeness witness for N − p for every smaller prime p. A second reader should be able to check the certificates without running the original search.",
+    "Look for a first occurrence (finite research). Table 5 of Oliveira e Silva, Herzog and Pardi found no N ≤ 4 × 10^18 with p_min(N) = 8423. Check later first-occurrence tables before choosing a block. Declare even endpoints L and U above that bound and a capacity limit, then determine whether the block contains such an N. A certified hit bounds the first occurrence from above. A complete miss rules out exactly that block. Claim a first occurrence only with gap-free coverage of all earlier eligible N.",
+    "Audit an exceptional-set estimate (analytic research). Schiavone flags Proposition 5 and Theorem 9 for independent review. Start with Proposition 5: trace whether a single perturbation tolerance works for every allowed height H before the conductor bound C is fixed. Identify the supporting estimates in Zhao, or the first unsupported implication. A rigorous argument or a precisely located missing estimate can be checked separately from the finite certificate.",
+    "Check a short-interval lemma (analytic research). In Vynohradov v2, Lemma 6 uses a first-moment estimate on symmetric level sets to bound the effect of an interval without a Goldbach number. Trace that estimate, including its endpoints and error term, into the lower bound used in §8. Supply a derivation with its hypotheses or identify a failing case. This tests one step of a recent claim at a sharper constant than the published Chirre–Hagen theorem."
+  ],
+  "known_results": [
+    "Finite verification. Oliveira e Silva, Herzog and Pardi verified all even N with 4 ≤ N ≤ 4 × 10^18. Their paper appeared online in 2013 and in Mathematics of Computation in 2014.",
+    "Two neighbouring theorems. Helfgott proved that every odd integer greater than 5 is a sum of three primes. Chen’s theorem gives a prime plus an integer with at most two prime factors for every sufficiently large even N. Bordignon, Johnston and Starichkova give the explicit threshold exp(exp(32.7)) and a square-free second summand. Helfgott allows a third prime, and Chen allows a composite summand.",
+    "Almost all even integers. Bhowmik and Grimmelt survey the unconditional bound E(X) ≪ X^(1−δ) for some δ > 0. Exceptions have density zero, but the bound can grow with X. Zhao’s revised preprint reports E(X) ≪ X^(7/10) with an ineffective constant.",
+    "Intervals. Chirre and Hagen proved, on the Riemann hypothesis (RH), that for every real x ≥ 2 the interval (x, x + 123(log x)^2] contains a sum of two odd primes. This gives one representable number per interval. The positions of other even numbers in the same interval remain unrestricted.",
+    "Status of the zero hypotheses. On 27 November Andrew Sutherland reported independent formal checks of RH and the corresponding zero statements for Dirichlet L-functions. This supplies separate evidence for the RH inputs in the cited papers. Each downstream argument, and any additional spectral hypothesis, still needs to be assessed on its own terms."
+  ],
+  "prerequisites": [
+    "For finite tasks: prime sieves, primality certificates and exact integer arithmetic.",
+    "For analytic tasks: Dirichlet characters and L-functions, the circle method, uniform estimates or explicit formulas for primes in short intervals."
+  ],
+  "significance": "Goldbach asks whether the primes form an additive basis of order two for the even integers from 4 onward. Its force lies in the word “every”: estimates on average and very long runs of examples leave room for a single exception.",
+  "relations": [
+    {
+      "type": "related_to",
+      "target": "Q-MATH-459",
+      "explanation": "Both questions concern additive representations of order two. Goldbach fixes the summands to be primes and the targets to be even integers. The other entry asks whether the number of representations for a general asymptotic basis must be unbounded."
+    }
+  ],
+  "requirements": {
+    "experiment": "No physical experiment.",
+    "data": "For search, retain the exact bounds, results and certificates. The papers and the dated board entry provide public comparison data. The analytic tasks require the cited versions and their hypotheses.",
+    "compute": "One proposed partition takes two primality checks; proving its minimality also requires checking each smaller prime. For a block of even endpoints L and U there are (U−L)/2 + 1 inputs. Choose the block to fit available time and storage. Full-range replay is a different undertaking. No project cost or runtime was measured.",
+    "theoretical_assumptions": "Unconditional integer arithmetic for the binary target. The interval papers invoke RH; several exceptional-set papers invoke statements about Dirichlet zeros. Jiamin Li and Jianya Liu additionally assume one of two spectral hypotheses."
+  },
+  "methods": [
+    "Use deterministic primality testing with a justified input range, or certificates verifiable with exact arithmetic. Enumerate the smaller prime candidates completely for minimum claims.",
+    "In an analytic audit, write each quantified estimate beside the source lemma that supplies it. Track constants, parameter order, endpoints and any uniform error before drawing a conclusion."
+  ],
+  "method_tags": [
+    "proof",
+    "bounds",
+    "finite_search",
+    "exact_computation",
+    "certificate_checking"
+  ],
+  "validation_tags": [
+    "pure_proof",
+    "exact_computation",
+    "public_data"
+  ],
+  "obstacles": [
+    "A failed search with a cap on p can miss a legitimate partition with a larger prime summand.",
+    "Sieve estimates that admit a product of two primes do not separate all prime summands from composite ones. An upper bound on exceptions cannot rule out a single exceptional even integer.",
+    "Finite certificate replay can succeed even if the analytic reduction omitted cases or used a nonuniform estimate."
+  ],
+  "validation": {
+    "steps": [
+      "For a positive instance, check N = p + q, 2 ≤ p ≤ q and the primality of both summands.",
+      "For a proposed counterexample, check evenness, N ≥ 4 and every prime p ≤ N/2, including equality. Establish that every complementary summand is composite with an exact independently reproducible test.",
+      "For an interval, verify both endpoints, all even inputs, the candidate-prime range and any uncovered cases. Reproduce independently from the retained data.",
+      "For a universal proof, check uniformity in N, all hypotheses and every exceptional case. A sufficiently-large-N theorem needs an effective threshold and verified coverage up to it, or a separate argument for all smaller inputs."
+    ],
+    "human_review_difficulty": "Low for the arithmetic of one partition; higher for completeness of a minimum or block. General analytic claims require specialist review.",
+    "statement_alignment": "Count the number of summands, check primality and read the quantifier over N. Results about three primes, almost primes, most inputs or a single number per interval have different conclusions."
+  },
+  "known_attempts": [
+    "Live computation. The Goldbach Verification Network board at 17:40 UTC on 28 November reported a forward search from 4 × 10^18 to about 4.156250 × 10^18 and a reverse search from 5 × 10^18 down to about 4.998141 × 10^18. The two reported ranges leave a gap. Its reported minimum for the calibration task was transcribed from that snapshot.",
+    "Exceptional-set preprints. Schiavone reports exponent 23/33 + ε and identifies the analytic step connecting Zhao’s estimates to a finite check as requiring independent review. Pintz and Althöfer give 7/12 + ε under a common fixed zero-free half-plane. Under Dirichlet GRH, Goldston’s older estimate already gives E(X) ≪ X^(1/2)(log X)^3. Huixi Li and Zhixin Liu report E(X) ≪Θ X^(1/2)(log X)^100 under a common bound Θ < 11/12 on the real parts of nontrivial Dirichlet zeros, with 1/2 ≤ Θ. These estimates address how many exceptions could remain.",
+    "Recent refinements. Xinjun Wang reports a cutoff of exp(exp(29.28)) for a prime plus an almost prime. Anton Vynohradov’s v2, crediting an independent refinement by He Li, claims under RH that (x, x + (log x)^2] contains a Goldbach number for x ≥ r, where r + (log r)^2 = 6 and r > 4. The change in starting point matters. Both are preprint claims.",
+    "Conditional binary result. On 13 November Jiamin Li and Jianya Liu reported a route for sufficiently large even N, assuming Dirichlet GRH and one of two additional spectral hypotheses. Their extra condition and the finite range remain separate obligations.",
+    "Withdrawn claim. Qazaqzeh and Rawashdeh submitted an elementary proof claim on 6 November. Their 21 November withdrawal cites flaws. Read the version notice alongside the retained abstract."
+  ],
+  "unresolved_checks": [
+    "Refresh the live first-occurrence records before any search; absence from a top-30 list does not establish that a minimum has never been observed.",
+    "Obtain independent specialist review of the recent analytic claims and their constants, including the additional spectral assumptions."
+  ],
+  "attribution": {
+    "original_authors": [
+      "Christian Goldbach",
+      "Leonhard Euler"
+    ],
+    "citation": "Credit the 1742 Goldbach–Euler correspondence for the origin. Cite Oliveira e Silva, Herzog and Pardi (2014) for finite coverage, and the relevant named authors and versions below for analytic bounds, conjectural refinements or verification data.",
+    "curator_credit": "Theory Research Atlas. AI assistance with literature search and editorial comparison."
+  },
+  "status_search": {
+    "queries": [
+      "binary Goldbach conjecture proof November 2026 withdrawn conditional spectral hypotheses",
+      "Goldbach exceptional set 2026 exponent Zhao 23/33 Dirichlet zeros",
+      "Goldbach verification November 2026 4 × 10^18 minimal Goldbach partition 8423",
+      "Goldbach numbers in short intervals 123 November 2026 under RH",
+      "explicit Chen threshold 32.7 29.28 2026 Wang",
+      "November 2026 Dirichlet GRH Andrew Sutherland verification"
+    ],
+    "checked_sources": [
+      "SRC-LAND-310",
+      "SRC-LAND-307",
+      "SRC-LAND-930",
+      "SRC-LAND-931",
+      "SRC-LAND-932",
+      "SRC-LAND-933",
+      "SRC-LAND-934",
+      "SRC-LAND-935",
+      "SRC-LAND-936",
+      "SRC-LAND-937",
+      "SRC-LAND-938",
+      "SRC-LAND-939",
+      "SRC-LAND-940",
+      "SRC-LAND-941",
+      "SRC-LAND-942",
+      "SRC-LAND-943",
+      "SRC-LAND-944"
+    ],
+    "result": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
+    "limitations": "Search of selected journal articles, preprints, author records and computing projects. No independent replay of large computations or adjudication of the new analytic arguments."
+  },
+  "experimental_dependency": "none_for_formal_task",
+  "epistemic_layers": {
+    "formal_validity": "A proof covers all even N under the stated hypotheses. A certified exception would refute the conjecture.",
+    "empirical_support": "Exact finite verification establishes its specified integer range. Statistical predictions and live project reports have their own evidential limits."
+  },
+  "revision_history": [
+    {
+      "date": "2026-11-29",
+      "change": "Expanded the existing candidate into a full card with a dated literature check, verification criteria and four tasks for independent work."
+    }
+  ],
+  "ai_assessment": {
+    "priority": "preparation_required",
+    "rationale": "The reported minimum is a ready calibration. The first-occurrence table offers a bounded search with a clear stopping point. The two analytic audits address explicit steps whose hypotheses a specialist can inspect.",
+    "dimensions": {
+      "clarity": {
+        "rating": "high",
+        "reason": "A prime pair or an exhaustive exclusion answers a single input exactly."
+      },
+      "decomposability": {
+        "rating": "medium",
+        "reason": "One block or one analytic lemma can be checked in isolation. Neither resolves the full statement."
+      },
+      "methods": {
+        "rating": "high",
+        "reason": "Published sieves, prime tables and analytic estimates give explicit starting points."
+      },
+      "search_or_symbolic": {
+        "rating": "high",
+        "reason": "Prime certificates and interval bounds admit exact checking."
+      },
+      "checkability": {
+        "rating": "medium",
+        "reason": "A single witness can be replayed; coverage and analytic reductions cost substantially more."
+      },
+      "expertise": {
+        "rating": "high",
+        "reason": "Uniformity of constants and zero estimates needs an analytic number theorist."
+      },
+      "significance": {
+        "rating": "high",
+        "reason": "The conjecture tests additive structure in the primes at every even target."
+      },
+      "verification_difficulty": {
+        "rating": "high",
+        "reason": "Checking a general proof requires all exceptional cases and quantifiers."
+      }
+    },
+    "evidence_level": "untested_forecast",
+    "assessment_date": "2026-11-29",
+    "model_scope": "A tool-using model with exact integer arithmetic and access to the cited papers. Analytic work also needs reliable symbolic or interval arithmetic where the argument uses numerical bounds. No named model was evaluated.",
+    "uncertainty": "Untested forecast. No model ran the tasks for this entry. The frequency of the target minimum in a chosen block and the prospects for settling either analytic step are unknown.",
+    "evidence_refs": []
+  },
+  "judgments": {
+    "difficulty": {
+      "rating": "high",
+      "basis": "The conjecture has resisted both analytic and computational approaches. A single partition is easy to verify; finding a first occurrence or closing a uniform analytic estimate can be difficult.",
+      "evidence": "editorial_estimate_not_measured"
+    },
+    "correctness": {
+      "status": "no_project_answer",
+      "basis": "No proof, primality certificate or analytic subclaim was verified by the project in this entry."
+    },
+    "novelty": {
+      "status": "requires_future_literature_review",
+      "basis": "The minimum at 8731 is a public replication target. Check later tables, versions and reviews before claiming priority for any other result."
+    },
+    "significance": {
+      "rating": "high",
+      "basis": "Goldbach asks whether the primes form an additive basis of order two for the even integers from 4 onward. Its force lies in the word “every”: estimates on average and very long runs of examples leave room for a single exception."
+    }
+  }
+}

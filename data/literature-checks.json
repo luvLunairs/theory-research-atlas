@@ -13316,5 +13316,110 @@
     "limitations": [
       "No encompassing existence theorem for arbitrary matter or uniform nonperturbative control of the self-force was established by this search."
     ]
+  },
+  {
+    "id": "LC-Q-LAND-306-20261129",
+    "problem_id": "Q-LAND-306",
+    "checked_on": "2026-11-29",
+    "status_before": "source_reports_open",
+    "status_after": "open_after_scoped_check",
+    "statement_assessment": "matched",
+    "coverage": "statement_and_later_literature",
+    "search_queries": [
+      "binary Goldbach conjecture proof November 2026 withdrawn conditional spectral hypotheses",
+      "Goldbach exceptional set 2026 exponent Zhao 23/33 Dirichlet zeros",
+      "Goldbach verification November 2026 4 × 10^18 minimal Goldbach partition 8423",
+      "Goldbach numbers in short intervals 123 November 2026 under RH",
+      "explicit Chen threshold 32.7 29.28 2026 Wang",
+      "November 2026 Dirichlet GRH Andrew Sutherland verification"
+    ],
+    "search_scope": "The binary conjecture for every even integer above two. Compared finite computations, almost-prime and ternary theorems, exceptional-set and short-interval bounds, zero hypotheses and November proof claims.",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-310",
+        "locator": "Landau problem list, item 1.",
+        "finding": "Identifies the binary Goldbach conjecture as a question about every even integer greater than 2."
+      },
+      {
+        "source_id": "SRC-LAND-930",
+        "locator": "Mathematics of Computation 83, 2033–2060. Abstract, §2 and Table 5.",
+        "finding": "The authors verified every even integer from 4 through 4 × 10^18 and tabulated first occurrences of least prime summands."
+      },
+      {
+        "source_id": "SRC-LAND-931",
+        "locator": "Snapshot headed 28 November 2026, 17:40 UTC. Progress and Top 30 ridges, first row.",
+        "finding": "The project reports two separate search ranges and a minimum prime summand of 8731 for 4116913566435093404."
+      },
+      {
+        "source_id": "SRC-LAND-932",
+        "locator": "Abstract and introduction. Submitted in 2013, revised January 2014.",
+        "finding": "Every odd integer above 5 is a sum of three primes. The introduction traces the binary and ternary questions to the Goldbach–Euler correspondence."
+      },
+      {
+        "source_id": "SRC-LAND-933",
+        "locator": "Version 6. Theorem 3, Corollary 4 and §9 (equation 81 and Lemma 41).",
+        "finding": "For every even N above exp(exp(32.7)), Corollary 4 gives a prime plus a square-free integer greater than one with at most two prime factors. Section 9 explains a trade-off limiting the threshold."
+      },
+      {
+        "source_id": "SRC-LAND-934",
+        "locator": "Analysis Mathematica 52, 767–808, published 23 September 2026. Abstract, introduction and sections on power savings and explicit formulas.",
+        "finding": "Surveys the density-zero and power-saving results for unrepresented even integers, and gives an explicit major-arc formula."
+      },
+      {
+        "source_id": "SRC-LAND-935",
+        "locator": "Version 2, 23 January 2026, abstract and main bound.",
+        "finding": "The revised preprint reports E(X) = O(X^(7/10)) with an ineffective implied constant."
+      },
+      {
+        "source_id": "SRC-LAND-936",
+        "locator": "8 October update, Proposition 5, Theorem 9 and §9 on reproducibility.",
+        "finding": "The author reports an exceptional-set bound and identifies the passage from analytic estimates to the finite certificate as needing independent review."
+      },
+      {
+        "source_id": "SRC-LAND-937",
+        "locator": "Research in Number Theory 12, article 82, 14 August 2026. Introduction, Theorem 1 and §§4–5.",
+        "finding": "Under RH, every real x ≥ 2 has a sum of two odd primes in (x, x + 123(log x)^2]. The authors ask how short such intervals can be."
+      },
+      {
+        "source_id": "SRC-LAND-938",
+        "locator": "19 October 2026. Abstract, §1 (Goldston’s GRH bound) and Theorem 1. The cumulative estimate follows by summing dyadic intervals.",
+        "finding": "Assuming all nontrivial zeros of primitive Dirichlet L-functions have real part at most one fixed Θ with 1/2 ≤ Θ < 11/12, the authors report E₊(N) ≪Θ N^(1/2)(log N)^100."
+      },
+      {
+        "source_id": "SRC-LAND-939",
+        "locator": "Shandong University, 13 November 2026. Authors’ abstract, first and last paragraphs.",
+        "finding": "The authors report representations of sufficiently large even N with summands between N/3 and 2N/3 under Dirichlet GRH together with either of two additional spectral hypotheses."
+      },
+      {
+        "source_id": "SRC-LAND-940",
+        "locator": "Version history and withdrawal comment, 21 November 2026. The original submission was dated 6 November.",
+        "finding": "The authors withdrew the claimed proof after flaws were identified. The original abstract is still displayed."
+      },
+      {
+        "source_id": "SRC-LAND-941",
+        "locator": "Version 2, introduction, Lemma 6, §8 and the provenance statement. The author credits He Li for an independent refinement.",
+        "finding": "The author claims an RH-conditional interval of length (log x)^2 starting at r defined by r + (log r)^2 = 6, with x ≥ r. The proof uses a first-moment estimate in Lemma 6."
+      },
+      {
+        "source_id": "SRC-LAND-942",
+        "locator": "Author-uploaded manuscript, 5 August 2026. Abstract and definition of π₂ in §1.",
+        "finding": "The author claims exp(exp(29.28)) as a lower cutoff for an explicit prime-plus-almost-prime theorem."
+      },
+      {
+        "source_id": "SRC-LAND-943",
+        "locator": "11 October 2026, abstract, first assertion.",
+        "finding": "The authors obtain E(X) ≪ε X^(7/12+ε) given a common fixed zero-free half-plane Re(s) > θ₀, θ₀ < 1, for Dirichlet L-functions."
+      },
+      {
+        "source_id": "SRC-LAND-944",
+        "locator": "27 November 2026 update. Summary and five statements under “What was verified”.",
+        "finding": "Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers."
+      }
+    ],
+    "conclusion": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
+    "limitations": [
+      "The large computations and recent analytic proofs were not rerun or independently certified here.",
+      "This search covers selected public sources as of the check date. It does not rank every announced exponent or specify a global first occurrence for 8423."
+    ]
   }
 ]
