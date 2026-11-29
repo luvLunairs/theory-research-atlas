@@ -4,7 +4,7 @@
 
 This selection contains literature-origin questions whose recorded evidence still supports an open status. Follow each entry for the exact statement and the limits of its status check. An open label is dated evidence, not a guarantee that no solution exists elsewhere.
 
-**283 research candidates · 26 full research cards · 257 outlines awaiting detailed assessment.** The broader atlas also retains 30 known-result calibration records, listed separately in the [complete index](candidates.md#known-result-calibration).
+**283 research candidates · 27 full research cards · 256 outlines awaiting detailed assessment.** The broader atlas also retains 30 known-result calibration records, listed separately in the [complete index](candidates.md#known-result-calibration).
 
 A bounded first milestone can be proposed by the curator within a literature problem. Such a milestone is identified in the card and is not automatically a separately established open problem. Easy witness checking does not imply easy discovery. Resource ceilings are stopping limits unless explicitly supported by measurements.
 
@@ -38,6 +38,7 @@ These cards include methods, resources and validation plans. All AI assessments 
 | [Complete EFX for four additive goods agents](cards/Q-MODEL-201.md) | Exact linear constraints let AI propose regions and allocation menus while a separate checker tests each claim. A specialist must first judge whether the chosen region adds anything to known reductions. | [Resources and checks](cards/Q-MODEL-201.md#verification) | 2026-10-14 |
 | [Complete EFX for more than four common bi-valued chore agents](cards/Q-MODEL-202.md) | First check whether the proposed five-agent, eleven-chore, ratio-three pilot is covered by an existing special-case theorem, and select a useful unresolved class. Exact integer checks could then support AI-generated cost patterns and proposed extensions of the four-agent structure. | [Resources and checks](cards/Q-MODEL-202.md#verification) | 2026-10-14 |
 | [EFX and Pareto optimality for personalized bi-valued goods](cards/Q-MODEL-204.md) | The problem is explicit and has reusable published arguments. Assessing a specific AI attempt requires a narrower, independently checked target. | [Resources and checks](cards/Q-MODEL-204.md#verification) | 2026-10-20 |
+| [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md) | The reported minimum is a ready calibration. The first-occurrence table offers a bounded search with a clear stopping point. The two analytic audits address explicit steps whose hypotheses a specialist can inspect. | [Resources and checks](cards/Q-LAND-306.md#verification) | 2026-11-29 |
 | [Exact capacity of the independent binary deletion channel](cards/Q-FORMAL-328.md) | The published computation supplies concrete methods and checking obligations. Reviewing its assumptions and obtaining complete inputs should precede a new attempt. | [Resources and checks](cards/Q-FORMAL-328.md#verification) | 2026-11-06 |
 | [Nonlinear stationary axisymmetric tidal response of Kerr black holes](cards/Q-MODEL-492.md) | Symbolic tensor manipulation can assist finite-order field equations and matching checks. Choosing an informative sector and interpreting its coefficients require GR and EFT expertise; no AI trial has been run. | [Resources and checks](cards/Q-MODEL-492.md#verification) | 2026-10-20 |
 | [Optimal acceleration from predetermined gradient-descent stepsizes](cards/Q-FORMAL-510.md) | The problem is explicit and has reusable published arguments. Assessing a specific AI attempt requires a narrower, independently checked target. | [Resources and checks](cards/Q-FORMAL-510.md#verification) | 2026-10-20 |
@@ -94,7 +95,6 @@ These questions have source-backed statements, status notes and brief research p
 | [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Source reports open | 2026-10-14 |
 | [Rational Hodge conjecture](candidates/Q-LAND-303.md) | [Algebraic geometry](domains/math.md#math-geom-alg) | Frontier | Source reports open | 2026-10-14 |
 | [P versus NP](candidates/Q-LAND-304.md) | [Computational complexity](domains/cs.md#cs-complex) | Frontier | Source reports open | 2026-10-14 |
-| [Even Goldbach conjecture](candidates/Q-LAND-306.md) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | 2026-10-14 |
 | [Twin prime conjecture](candidates/Q-LAND-307.md) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | 2026-10-14 |
 | [Resolvent degree of the general sextic polynomial](candidates/Q-LAND-308.md) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | 2026-10-14 |
 | [Resolvent degree of the general septic polynomial](candidates/Q-LAND-309.md) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | 2026-10-14 |

@@ -148,7 +148,7 @@ Rigorous four-dimensional quantum Yang-Mills theory with positive mass gap.
 | 5 | [Continuous transformation groups](#hilbert-05) | Formulation dependent | Historical context; no separate candidate yet |
 | 6 | [Axiomatization of physics](#hilbert-06) | Broad program | Historical context; no separate candidate yet |
 | 7 | [Transcendence of algebraic powers](#hilbert-07) | Resolved | Historical context; no separate candidate yet |
-| 8 | [Prime numbers and zeta zeros](#hilbert-08) | Partly open | [Riemann hypothesis](candidates/Q-LAND-301.md); [Even Goldbach conjecture](candidates/Q-LAND-306.md); [Twin prime conjecture](candidates/Q-LAND-307.md) |
+| 8 | [Prime numbers and zeta zeros](#hilbert-08) | Partly open | [Riemann hypothesis](candidates/Q-LAND-301.md); [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md); [Twin prime conjecture](candidates/Q-LAND-307.md) |
 | 9 | [General reciprocity laws](#hilbert-09) | Formulation dependent | Historical context; no separate candidate yet |
 | 10 | [Diophantine decidability over the integers](#hilbert-10) | Resolved | Historical context; no separate candidate yet |
 | 11 | [Quadratic forms over number fields](#hilbert-11) | Formulation dependent | Historical context; no separate candidate yet |

@@ -1082,14 +1082,14 @@
   {
     "problem_id": "Q-LAND-306",
     "difficulty": "frontier",
-    "difficulty_basis": "The full statement is a longstanding foundational research target. A bounded example or computational check would address only part of it.",
-    "ai_role": "A tool-using mathematical assistant could check finite intervals with certificates, track explicit constants and suggest restricted analytic lemmas.",
+    "difficulty_basis": "The conjecture has resisted both analytic and computational approaches. A single partition is easy to verify; finding a first occurrence or closing a uniform analytic estimate can be difficult.",
+    "ai_role": "The reported minimum is a ready calibration. The first-occurrence table offers a bounded search with a clear stopping point. The two analytic audits address explicit steps whose hypotheses a specialist can inspect.",
     "verification_burden": "high",
-    "verification_basis": "A finite counterexample can be checked by complete prime-pair enumeration; a proof must cover all even integers, including any finite exceptional range.",
-    "resource_expectation": "No physical experiment or empirical dataset is required. Proof development has no reliable time or computing estimate; finite calculations need a separately chosen size and budget.",
-    "assessment_date": "2026-10-14",
+    "verification_basis": "Low for the arithmetic of one partition; higher for completeness of a minimum or block. General analytic claims require specialist review.",
+    "resource_expectation": "One proposed partition takes two primality checks; proving its minimality also requires checking each smaller prime. For a block of even endpoints L and U there are (U−L)/2 + 1 inputs. Choose the block to fit available time and storage. Full-range replay is a different undertaking. No project cost or runtime was measured.",
+    "assessment_date": "2026-11-29",
     "evidence_level": "untested_forecast",
-    "uncertainty": "No named model or research run has been evaluated. A role in supporting lemmas is plausible; ability to settle the full target is unknown. Specialist review remains necessary."
+    "uncertainty": "Untested forecast. No model ran the tasks for this entry. The frequency of the target minimum in a chosen block and the prospects for settling either analytic step are unknown."
   },
   {
     "problem_id": "Q-LAND-307",

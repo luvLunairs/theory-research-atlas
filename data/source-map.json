@@ -4084,5 +4084,110 @@
       "PHYS.GRAV"
     ],
     "mapping_basis": "Reviews the small-body expansion and the later extension of gravitational self-force calculations to second perturbative order."
+  },
+  {
+    "source_id": "SRC-LAND-930",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The authors verified every even integer from 4 through 4 × 10^18 and tabulated first occurrences of least prime summands."
+  },
+  {
+    "source_id": "SRC-LAND-931",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The project reports two separate search ranges and a minimum prime summand of 8731 for 4116913566435093404."
+  },
+  {
+    "source_id": "SRC-LAND-932",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Every odd integer above 5 is a sum of three primes. The introduction traces the binary and ternary questions to the Goldbach–Euler correspondence."
+  },
+  {
+    "source_id": "SRC-LAND-933",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "For every even N above exp(exp(32.7)), Corollary 4 gives a prime plus a square-free integer greater than one with at most two prime factors. Section 9 explains a trade-off limiting the threshold."
+  },
+  {
+    "source_id": "SRC-LAND-934",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Surveys the density-zero and power-saving results for unrepresented even integers, and gives an explicit major-arc formula."
+  },
+  {
+    "source_id": "SRC-LAND-935",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The revised preprint reports E(X) = O(X^(7/10)) with an ineffective implied constant."
+  },
+  {
+    "source_id": "SRC-LAND-936",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The author reports an exceptional-set bound and identifies the passage from analytic estimates to the finite certificate as needing independent review."
+  },
+  {
+    "source_id": "SRC-LAND-937",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Under RH, every real x ≥ 2 has a sum of two odd primes in (x, x + 123(log x)^2]. The authors ask how short such intervals can be."
+  },
+  {
+    "source_id": "SRC-LAND-938",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Assuming all nontrivial zeros of primitive Dirichlet L-functions have real part at most one fixed Θ with 1/2 ≤ Θ < 11/12, the authors report E₊(N) ≪Θ N^(1/2)(log N)^100."
+  },
+  {
+    "source_id": "SRC-LAND-939",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The authors report representations of sufficiently large even N with summands between N/3 and 2N/3 under Dirichlet GRH together with either of two additional spectral hypotheses."
+  },
+  {
+    "source_id": "SRC-LAND-940",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The authors withdrew the claimed proof after flaws were identified. The original abstract is still displayed."
+  },
+  {
+    "source_id": "SRC-LAND-941",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The author claims an RH-conditional interval of length (log x)^2 starting at r defined by r + (log r)^2 = 6, with x ≥ r. The proof uses a first-moment estimate in Lemma 6."
+  },
+  {
+    "source_id": "SRC-LAND-942",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The author claims exp(exp(29.28)) as a lower cutoff for an explicit prime-plus-almost-prime theorem."
+  },
+  {
+    "source_id": "SRC-LAND-943",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The authors obtain E(X) ≪ε X^(7/12+ε) given a common fixed zero-free half-plane Re(s) > θ₀, θ₀ < 1, for Dirichlet L-functions."
+  },
+  {
+    "source_id": "SRC-LAND-944",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers."
   }
 ]

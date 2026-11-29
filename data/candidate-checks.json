@@ -976,12 +976,13 @@
   {
     "problem_id": "Q-LAND-306",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-LAND-310: 2014, SRC-LAND-307: 1902. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Compared journal papers, versioned manuscripts, a withdrawal and a dated computation report on 29 November 2026.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Refresh the live first-occurrence records before any search; absence from a top-30 list does not establish that a minimum has never been observed.",
+      "Obtain independent specialist review of the recent analytic claims and their constants, including the additional spectral assumptions."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Count the number of summands, check primality and read the quantifier over N. Results about three primes, almost primes, most inputs or a single number per interval have different conclusions."
   },
   {
     "problem_id": "Q-LAND-307",

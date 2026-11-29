@@ -11,9 +11,9 @@ The atlas contributes an organized research directory: original summaries, subje
 | Resource | Contents |
 | --- | --- |
 | [Subject directory](README.md) | 16 main domains and 113 subjects and subfields |
-| [Problem index](candidates.md) | 552 identified questions, including 45 full cards |
-| [Sources](sources.md) | 538 bibliographic and research-entry records |
-| [Literature checks](literature-checks.md) | 490 dated checks, with findings and limitations |
+| [Problem index](candidates.md) | 552 identified questions, including 46 full cards |
+| [Sources](sources.md) | 553 bibliographic and research-entry records |
+| [Literature checks](literature-checks.md) | 491 dated checks, with findings and limitations |
 
 ## Research findings
 

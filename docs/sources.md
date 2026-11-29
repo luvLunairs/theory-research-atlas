@@ -535,6 +535,21 @@ Find literature by [domain](README.md), or scan the complete directory below. **
 | [A Rigorous Derivation of Gravitational Self-force](sources.md#src-phys-928) | Research entry | 2008 |
 | [Equation of Motion of Small Bodies in Relativity](sources.md#src-phys-929) | Research entry | 2003 |
 | [Black hole perturbation theory and gravitational self-force](sources.md#src-phys-930) | Research entry | 2021 |
+| [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](sources.md#src-land-930) | Research entry | 2014 |
+| [Goldbach Verification Network: public verification board](sources.md#src-land-931) | Research entry | 2026 |
+| [The ternary Goldbach conjecture is true](sources.md#src-land-932) | Research entry | 2013 |
+| [An explicit version of Chen’s theorem and the linear sieve](sources.md#src-land-933) | Research entry | 2022 |
+| [The exceptional set of the Goldbach problem](sources.md#src-land-934) | Research entry | 2026 |
+| [The exceptional set of Goldbach problem and Linnik’s constant](sources.md#src-land-935) | Research entry | 2025 |
+| [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](sources.md#src-land-936) | Research entry | 2026 |
+| [On Goldbach numbers in short intervals](sources.md#src-land-937) | Research entry | 2026 |
+| [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](sources.md#src-land-938) | Research entry | 2026 |
+| [A Conditional Proof of the Goldbach Conjecture](sources.md#src-land-939) | Research entry | 2026 |
+| [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](sources.md#src-land-940) | Research entry | 2026 |
+| [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](sources.md#src-land-941) | Research entry | 2026 |
+| [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](sources.md#src-land-942) | Research entry | 2026 |
+| [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](sources.md#src-land-943) | Research entry | 2026 |
+| [Verification files for the Lean proof of the Riemann Hypothesis](sources.md#src-land-944) | Research entry | 2026 |
 
 ## Classification references
 
@@ -4674,7 +4689,7 @@ No candidate has been extracted from this entry yet.
 
 **Indexed tasks using this source**
 
-- [Even Goldbach conjecture](candidates/Q-LAND-306.md)
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
 - [Twin prime conjecture](candidates/Q-LAND-307.md)
 
 [Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
@@ -4776,7 +4791,7 @@ No candidate has been extracted from this entry yet.
 
 **Indexed tasks using this source**
 
-- [Even Goldbach conjecture](candidates/Q-LAND-306.md)
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
 - [Twin prime conjecture](candidates/Q-LAND-307.md)
 
 [Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
@@ -18809,6 +18824,501 @@ No candidate has been extracted from this entry yet.
 **Indexed tasks using this source**
 
 - [A rigorous negligible-mass limit for geodesic motion](candidates/Q-MODEL-462.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-930"></a>
+
+<details>
+<summary>SRC-LAND-930 · Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸</summary>
+
+[Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](https://www.ams.org/mcom/2014-83-288/S0025-5718-2013-02787-1/S0025-5718-2013-02787-1.pdf)
+
+**Authors / responsible organization:** Tomás Oliveira e Silva; Siegfried Herzog; Silvio Pardi.
+
+**Publication year:** 2014. **Access / attempt date:** 2026-11-29.
+
+**Type:** Journal article. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Mathematics of Computation 83, 2033–2060. Abstract, §2 and Table 5.
+
+**Supports**
+
+- The authors verified every even integer from 4 through 4 × 10^18 and tabulated first occurrences of least prime summands.
+
+**Limits:** The verification ends at a finite inclusive bound. Table 5 records the information available at publication.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The authors verified every even integer from 4 through 4 × 10^18 and tabulated first occurrences of least prime summands.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-931"></a>
+
+<details>
+<summary>SRC-LAND-931 · Goldbach Verification Network: public verification board</summary>
+
+[Goldbach Verification Network: public verification board](https://goldbach.net01.io/board)
+
+**Authors / responsible organization:** Goldbach Verification Network.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Live project record. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Snapshot headed 28 November 2026, 17:40 UTC. Progress and Top 30 ridges, first row.
+
+**Supports**
+
+- The project reports two separate search ranges and a minimum prime summand of 8731 for 4116913566435093404.
+
+**Limits:** The page changes. Its live counters and individual rows are reports by the project. Independent replay and complete coverage up to 5 × 10^18 have not been established here.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The project reports two separate search ranges and a minimum prime summand of 8731 for 4116913566435093404.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-932"></a>
+
+<details>
+<summary>SRC-LAND-932 · The ternary Goldbach conjecture is true</summary>
+
+[The ternary Goldbach conjecture is true](https://arxiv.org/abs/1312.7748)
+
+**Authors / responsible organization:** H. A. Helfgott.
+
+**Publication year:** 2013. **Access / attempt date:** 2026-11-29.
+
+**Type:** Research paper. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Abstract and introduction. Submitted in 2013, revised January 2014.
+
+**Supports**
+
+- Every odd integer above 5 is a sum of three primes. The introduction traces the binary and ternary questions to the Goldbach–Euler correspondence.
+
+**Limits:** The theorem concerns odd targets and three summands.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** Every odd integer above 5 is a sum of three primes. The introduction traces the binary and ternary questions to the Goldbach–Euler correspondence.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-933"></a>
+
+<details>
+<summary>SRC-LAND-933 · An explicit version of Chen’s theorem and the linear sieve</summary>
+
+[An explicit version of Chen’s theorem and the linear sieve](https://arxiv.org/html/2207.09452v6)
+
+**Authors / responsible organization:** Matteo Bordignon; Daniel R. Johnston; Valeriia Starichkova.
+
+**Publication year:** 2022. **Access / attempt date:** 2026-11-29.
+
+**Type:** Research paper. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Version 6. Theorem 3, Corollary 4 and §9 (equation 81 and Lemma 41).
+
+**Supports**
+
+- For every even N above exp(exp(32.7)), Corollary 4 gives a prime plus a square-free integer greater than one with at most two prime factors. Section 9 explains a trade-off limiting the threshold.
+
+**Limits:** The second summand can be composite. The cutoff is the one in this source.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** For every even N above exp(exp(32.7)), Corollary 4 gives a prime plus a square-free integer greater than one with at most two prime factors. Section 9 explains a trade-off limiting the threshold.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-934"></a>
+
+<details>
+<summary>SRC-LAND-934 · The exceptional set of the Goldbach problem</summary>
+
+[The exceptional set of the Goldbach problem](https://link.springer.com/article/10.1007/s10476-026-00191-z)
+
+**Authors / responsible organization:** Gautami Bhowmik; Lasse Grimmelt.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Journal article. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Analysis Mathematica 52, 767–808, published 23 September 2026. Abstract, introduction and sections on power savings and explicit formulas.
+
+**Supports**
+
+- Surveys the density-zero and power-saving results for unrepresented even integers, and gives an explicit major-arc formula.
+
+**Limits:** An exceptional-set estimate permits individual exceptions. The formula describes the major arcs, one part of the circle-method argument.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** Surveys the density-zero and power-saving results for unrepresented even integers, and gives an explicit major-arc formula.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-935"></a>
+
+<details>
+<summary>SRC-LAND-935 · The exceptional set of Goldbach problem and Linnik’s constant</summary>
+
+[The exceptional set of Goldbach problem and Linnik’s constant](https://arxiv.org/abs/2511.05631v2)
+
+**Authors / responsible organization:** Genheng Zhao.
+
+**Publication year:** 2025. **Access / attempt date:** 2026-11-29.
+
+**Type:** Preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Version 2, 23 January 2026, abstract and main bound.
+
+**Supports**
+
+- The revised preprint reports E(X) = O(X^(7/10)) with an ineffective implied constant.
+
+**Limits:** The exponent and version matter. The bound allows a nonempty exceptional set.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The revised preprint reports E(X) = O(X^(7/10)) with an ineffective implied constant.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-936"></a>
+
+<details>
+<summary>SRC-LAND-936 · A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem</summary>
+
+[A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](https://lorenzoschiavone.com/writing/goldbach-exceptional-set-bound/)
+
+**Authors / responsible organization:** Lorenzo Schiavone.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Author manuscript. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** 8 October update, Proposition 5, Theorem 9 and §9 on reproducibility.
+
+**Supports**
+
+- The author reports an exceptional-set bound and identifies the passage from analytic estimates to the finite certificate as needing independent review.
+
+**Limits:** Unrefereed author manuscript. Its claimed bound and certificate have not been independently established by the atlas.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The author reports an exceptional-set bound and identifies the passage from analytic estimates to the finite certificate as needing independent review.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-937"></a>
+
+<details>
+<summary>SRC-LAND-937 · On Goldbach numbers in short intervals</summary>
+
+[On Goldbach numbers in short intervals](https://link.springer.com/article/10.1007/s40993-026-00767-6)
+
+**Authors / responsible organization:** Andrés Chirre; Markus Valås Hagen.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Journal article. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Research in Number Theory 12, article 82, 14 August 2026. Introduction, Theorem 1 and §§4–5.
+
+**Supports**
+
+- Under RH, every real x ≥ 2 has a sum of two odd primes in (x, x + 123(log x)^2]. The authors ask how short such intervals can be.
+
+**Limits:** An interval can contain many even integers. The guarantee is conditional and existential within each interval.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** Under RH, every real x ≥ 2 has a sum of two odd primes in (x, x + 123(log x)^2]. The authors ask how short such intervals can be.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-938"></a>
+
+<details>
+<summary>SRC-LAND-938 · Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes</summary>
+
+[Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](https://arxiv.org/html/2610.26756v1)
+
+**Authors / responsible organization:** Huixi Li; Zhixin Liu.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** 19 October 2026. Abstract, §1 (Goldston’s GRH bound) and Theorem 1. The cumulative estimate follows by summing dyadic intervals.
+
+**Supports**
+
+- Assuming all nontrivial zeros of primitive Dirichlet L-functions have real part at most one fixed Θ with 1/2 ≤ Θ < 11/12, the authors report E₊(N) ≪Θ N^(1/2)(log N)^100.
+
+**Limits:** The hypothesis and logarithmic factor matter. This estimate permits exceptions.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** Assuming all nontrivial zeros of primitive Dirichlet L-functions have real part at most one fixed Θ with 1/2 ≤ Θ < 11/12, the authors report E₊(N) ≪Θ N^(1/2)(log N)^100.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-939"></a>
+
+<details>
+<summary>SRC-LAND-939 · A Conditional Proof of the Goldbach Conjecture</summary>
+
+[A Conditional Proof of the Goldbach Conjecture](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
+
+**Authors / responsible organization:** Jiamin Li; Jianya Liu.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Institutional manuscript record. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Shandong University, 13 November 2026. Authors’ abstract, first and last paragraphs.
+
+**Supports**
+
+- The authors report representations of sufficiently large even N with summands between N/3 and 2N/3 under Dirichlet GRH together with either of two additional spectral hypotheses.
+
+**Limits:** Institutional abstract. The spectral hypotheses, the proof and a threshold connecting the asymptotic result to a finite check were not independently verified.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The authors report representations of sufficiently large even N with summands between N/3 and 2N/3 under Dirichlet GRH together with either of two additional spectral hypotheses.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-940"></a>
+
+<details>
+<summary>SRC-LAND-940 · An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)</summary>
+
+[An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](https://arxiv.org/abs/2611.09007v2)
+
+**Authors / responsible organization:** Khaled Qazaqzeh; Aymen Rawashdeh.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Withdrawn preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Version history and withdrawal comment, 21 November 2026. The original submission was dated 6 November.
+
+**Supports**
+
+- The authors withdrew the claimed proof after flaws were identified. The original abstract is still displayed.
+
+**Limits:** The withdrawal records a failed claim and supplies no resolution of the conjecture.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The authors withdrew the claimed proof after flaws were identified. The original abstract is still displayed.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-941"></a>
+
+<details>
+<summary>SRC-LAND-941 · Goldbach numbers in intervals of length log² x under the Riemann hypothesis</summary>
+
+[Goldbach numbers in intervals of length log² x under the Riemann hypothesis](https://hexagonmath.org/2611.00885v2)
+
+**Authors / responsible organization:** Anton Vynohradov.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Version 2, introduction, Lemma 6, §8 and the provenance statement. The author credits He Li for an independent refinement.
+
+**Supports**
+
+- The author claims an RH-conditional interval of length (log x)^2 starting at r defined by r + (log r)^2 = 6, with x ≥ r. The proof uses a first-moment estimate in Lemma 6.
+
+**Limits:** AI-assisted preprint. The author discloses the analytic proof has not been independently checked by the author. The atlas has not verified the argument or accompanying code.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The author claims an RH-conditional interval of length (log x)^2 starting at r defined by r + (log r)^2 = 6, with x ≥ r. The proof uses a first-moment estimate in Lemma 6.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-942"></a>
+
+<details>
+<summary>SRC-LAND-942 · An explicit form of Chen’s theorem with threshold exp(exp(29.28))</summary>
+
+[An explicit form of Chen’s theorem with threshold exp(exp(29.28))](https://www.researchgate.net/publication/411272647_AN_EXPLICIT_FORM_OF_CHEN%27S_THEOREM_WITH_THRESHOLD_expexp2928)
+
+**Authors / responsible organization:** Xinjun Wang.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** Author-uploaded manuscript, 5 August 2026. Abstract and definition of π₂ in §1.
+
+**Supports**
+
+- The author claims exp(exp(29.28)) as a lower cutoff for an explicit prime-plus-almost-prime theorem.
+
+**Limits:** Preprint. The modified estimates and their numerical constants were not independently checked.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The author claims exp(exp(29.28)) as a lower cutoff for an explicit prime-plus-almost-prime theorem.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-943"></a>
+
+<details>
+<summary>SRC-LAND-943 · The Goldbach exceptional set: an exponent 7/12 and conditional refinement</summary>
+
+[The Goldbach exceptional set: an exponent 7/12 and conditional refinement](https://arxiv.org/abs/2610.15559v1)
+
+**Authors / responsible organization:** János Pintz; Ingo Althöfer.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Preprint. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** 11 October 2026, abstract, first assertion.
+
+**Supports**
+
+- The authors obtain E(X) ≪ε X^(7/12+ε) given a common fixed zero-free half-plane Re(s) > θ₀, θ₀ < 1, for Dirichlet L-functions.
+
+**Limits:** Their use of a separately announced zero-free result is a distinct dependency. Its validity was not checked here.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** The authors obtain E(X) ≪ε X^(7/12+ε) given a common fixed zero-free half-plane Re(s) > θ₀, θ₀ < 1, for Dirichlet L-functions.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
+
+[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
+
+</details>
+
+<a id="src-land-944"></a>
+
+<details>
+<summary>SRC-LAND-944 · Verification files for the Lean proof of the Riemann Hypothesis</summary>
+
+[Verification files for the Lean proof of the Riemann Hypothesis](https://math.mit.edu/~drew/grh/index.html)
+
+**Authors / responsible organization:** Andrew Sutherland.
+
+**Publication year:** 2026. **Access / attempt date:** 2026-11-29.
+
+**Type:** Independent verification record. **Purpose:** Research entry. **Inspection:** Opened.
+
+**Inspected location:** 27 November 2026 update. Summary and five statements under “What was verified”.
+
+**Supports**
+
+- Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers.
+
+**Limits:** The checked statements concern zeros of L-functions. The checks do not cover the Goldbach arguments, the spectral assumptions of Jiamin Li and Jianya Liu, or the binary conjecture.
+
+**Related subjects:** [Analytic number theory](domains/math.md#math-num-analytic).
+
+**Connection to these subjects:** Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers.
+
+**Indexed tasks using this source**
+
+- [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md)
 
 [Structured source data](../data/sources.json) · [Back to the directory](#source-directory)
 
