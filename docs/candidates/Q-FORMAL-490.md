@@ -10,27 +10,27 @@ Does every automatic group admit a finite convergent string-rewriting presentati
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
+**Status basis:** Gray and Linton obtain finite complete rewriting systems for several classes of groups. Their theorems do not cover all automatic groups, and one construction allows a free product with an additional free group. The general implication still needs a status check.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The entry was first dated 1998; later references on the page do not constitute a current-status audit.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
+**Scope limits:** Only the first question of RTA Problem 91, about a presentation of the group itself. The automatic monoid question has a different scope.
 
 **Information still needed**
 
-- Check later automatic-group counterexamples or positive subclasses and distinguish changing the generating set from a fixed presentation.
+- Check the literature on automatic groups beyond the classes in this preprint. Results for an enlarged group do not immediately descend to the original group.
 
 **Primary branch:** [Programming languages and verification theory](../domains/cs.md#cs-semantics). **Related branches:** None recorded.
 
-**Sources:** [RTA Problem 91: Finite convergent presentations of automatic groups](../sources.md#src-formal-479).
+**Sources:** [RTA Problem 91: Finite convergent presentations of automatic groups](../sources.md#src-formal-479); [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601).
 
-**Exact locator:** Problem 91
+**Exact locator:** RTA Problem 91, first question. Gray and Linton, abstract and introduction.
 
-**Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
+**Potential difficulty:** Unknown. The known constructions cover restricted classes. Their relevance to automatic groups in general remains unclear.
 
 **Possible AI role:** After definitions and present status are checked, enumerate bounded terms and reduction peaks, search for finite counterexamples, and help formalize candidate lemmas. Bounded enumeration cannot certify general confluence or decidability.
 
@@ -38,13 +38,41 @@ Does every automatic group admit a finite convergent string-rewriting presentati
 
 **Resource expectations:** No physical experiment or external dataset is intrinsic. Term enumeration can grow exponentially; proof-assistant and expert-review effort are unestimated.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No model has been tested. Current status, useful subcases and feasible computational scale require further review.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** No model has been tested. Current status, useful subcases and feasible computational scale require further review.
 
 **Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+Gray and Linton obtain finite complete rewriting systems for several classes of groups. Their theorems do not cover all automatic groups, and one construction allows a free product with an additional free group. The general implication still needs a status check.
+
+**Search scope:** Only the first question of RTA Problem 91, about a presentation of the group itself. The automatic monoid question has a different scope.
+
+**Inspected evidence**
+
+- [RTA Problem 91: Finite convergent presentations of automatic groups](../sources.md#src-formal-479) — Problem 91, first question, Friedrich Otto. The first part asks about finite convergent presentations of automatic groups.
+- [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601) — Version 1, abstract and introduction. The authors treat HNN extensions of finitely generated free groups over finitely generated subgroups. Their result for finite graphs of free groups can require taking a free product with the free group of rank two.
+
+**Limits and remaining work**
+
+- Check the literature on automatic groups beyond the classes in this preprint. Results for an enlarged group do not immediately descend to the original group.
+
+<details>
+<summary>Search queries</summary>
+
+- RTA problem 91 automatic groups finite complete rewriting systems
+- Gray Linton 2026 graphs of free groups finite complete rewriting systems
+
+
+</details>
 
 ### 2026-10-14
 

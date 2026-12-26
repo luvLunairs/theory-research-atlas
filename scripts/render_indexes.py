@@ -1,5 +1,6 @@
 """Generate domain browsing, source discovery and candidate views from structured data."""
 from html import escape
+from catalog import cited_source_ids
 from research_records import records_for_problem
 from render_cards import contribution_links
 from render_verifications import ROOT, problem_verification_section, verification_summary
@@ -56,6 +57,7 @@ def render_indexes(d, root=ROOT):
     nodes = {n['id']: n for n in d['nodes']}
     sources = {s['id']: s for s in d['sources']}
     cards = {c['id']: c for c in d['cards']}
+    candidates_by_id = {c['id']: c for c in d['candidates']}
     profiles = {p['problem_id']: p for p in d['profiles']}
     checks = {p['problem_id']: p for p in d['checks']}
     literature_checks = {}
@@ -129,11 +131,11 @@ def render_indexes(d, root=ROOT):
     text += (f'**{len(roots)} main domains · {len(nodes)} subjects and subfields · {len(sources)} source records · '
              f'{len(d["candidates"])} candidate records · {len(cards)} full cards.** '
              f'The cards are included in the {len(d["candidates"])} candidates.\n\n')
+    text += ('Open [all questions on one page](candidates.md#record-details) and use your browser’s '
+             '**Find** command to search by title or ID. See [recent status changes](literature-checks.md#recent-status-changes).\n\n')
     text += '## Choose a domain\n\n'
     text += table(['Domain', 'Research sources', 'Questions', 'Full cards'], [
         (node_link(n['id']), counts(n['id'])[1], counts(n['id'])[2], counts(n['id'])[3]) for n in roots])
-    text += ('Use your browser\'s **Find** command to look for a term on the current page. '
-             'Expand any collapsed section you want to search.\n\n')
     text += '## Choose a way to help\n\n' + table(['If you want to…', 'Start here'], [
         ('Explore a research question', '[Open research candidates](research-candidates.md), with detailed tasks first; [difficulty view](difficulty.md) for a wider comparison.'),
         ('Check a source, clarify a statement or update a status', '[Questions awaiting checks](pending-checks.md). Each entry explains the missing information and links to a correction form.'),
@@ -144,7 +146,6 @@ def render_indexes(d, root=ROOT):
     reference = bullets([
         '[Full subject outline](taxonomy.md) — scan the hierarchy before choosing a branch.',
         '[Problem cards by assessment and method](cards/README.md) — compare scoped tasks.',
-        '[All candidate questions](candidates.md) — separate literature-origin questions, proposals and calibrations.',
         '[Source directory](sources.md) and [literature checks](literature-checks.md) — inspect evidence and its limits.',
         '[Millennium and Hilbert problems](landmark-problems.md) — distinguish open questions from historical resolutions.',
         '[Coverage and next actions](coverage.md) — find branches that need sources or deeper curation.',
@@ -312,6 +313,18 @@ def render_indexes(d, root=ROOT):
     text += f'**{len(latest)} distinct questions · {len(d.get("literature_checks", []))} dated literature checks.** Latest-check counts appear below; earlier findings remain in each question\'s history.\n\n'
     text += table(['Latest check coverage', 'Questions'], [(label(v), sum(r['coverage'] == v for r in latest)) for v in ['statement_and_later_literature', 'statement_only', 'access_limited']])
     text += table(['Resulting evidence status', 'Questions'], [(label(v), sum(r['status_after'] == v for r in latest)) for v in sorted({r['status_after'] for r in latest})])
+    text += '## Recent status changes\n\n'
+    recent = sorted((r for r in latest if r['status_before'] != r['status_after']),
+                    key=lambda r: (r['checked_on'], r['problem_id']), reverse=True)[:10]
+    if recent:
+        rows = []
+        for check in recent:
+            pid = check['problem_id']
+            question = f'[{candidates_by_id[pid]["title"]}](candidates/{pid}.md#literature-checks)'
+            rows.append((check['checked_on'], question, label(check['status_before']), label(check['status_after'])))
+        text += table(['Date', 'Question and evidence', 'Previous status', 'Current status'], rows)
+    else:
+        text += 'The latest checks recorded no changes in status.\n\n'
     changed = [r for r in latest if r['status_after'] in {'resolved', 'disproved'}]
     if changed:
         text += '## Resolutions and counterexamples to review\n\nThese entries retain their original identities. Follow each record for the exact result and its acceptance basis.\n\n'
@@ -432,7 +445,6 @@ def render_indexes(d, root=ROOT):
              'links reuse canonical problem records. Unlinked open components still need a precise statement and specialist assessment.\n\n')
     text += ('A reported resolution awaiting scrutiny is kept distinct from an accepted solution. '
              'For the Millennium collection, numbering below is a navigation convention, not an official problem number.\n\n')
-    candidates_by_id={c['id']:c for c in d['candidates']}
     def landmark_status(value):
         return 'Resolved' if value=='resolved' else label(value)
     for collection,title in [('millennium','Millennium Prize Problems'),('hilbert',"Hilbert's 23 problems")]:
@@ -456,6 +468,11 @@ def render_indexes(d, root=ROOT):
         text += '## ' + ('Research entry points' if role == 'research_entry' else 'Classification references') + '\n\n'
         text += source_table([s['id'] for s in d['sources'] if s['role'] == role])
     text += '## Source notes\n\nExpand a source to see its authors, exact location, supported claims, limitations and linked candidates.\n\n'
+    tasks_by_source = {source_id: [] for source_id in sources}
+    for candidate in d['candidates']:
+        pid = candidate['id']
+        for source_id in cited_source_ids(candidate, cards.get(pid), literature_checks.get(pid, [])):
+            tasks_by_source[source_id].append(candidate)
     for s in d['sources']:
         text += f'<a id="{s["id"].lower()}"></a>\n\n'
         body = f'[{s["title"]}]({s["url"]})\n\n'
@@ -466,7 +483,7 @@ def render_indexes(d, root=ROOT):
         body += '**Supports**\n\n' + bullets(s['supports']) + '**Limits:** ' + s['limitations'] + '\n\n'
         body += '**Related subjects:** ' + ', '.join(node_link(i) for i in mappings[s['id']]['domain_ids']) + '.\n\n'
         body += '**Connection to these subjects:** ' + mappings[s['id']]['mapping_basis'] + '\n\n'
-        referencing = [c for c in d['candidates'] if s['id'] in c['source_ids']]
+        referencing = tasks_by_source[s['id']]
         body += '**Indexed tasks using this source**\n\n' + (bullets(problem_link(c) for c in referencing) if referencing else 'No candidate has been extracted from this entry yet.\n\n')
         body += '[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)\n'
         text += details(f'{s["id"]} · {s["title"]}', body)

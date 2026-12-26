@@ -22,12 +22,15 @@
     "SRC-LAND-941",
     "SRC-LAND-942",
     "SRC-LAND-943",
-    "SRC-LAND-944"
+    "SRC-LAND-944",
+    "SRC-LAND-960",
+    "SRC-LAND-961",
+    "SRC-LAND-962"
   ],
   "source_locator": "Tao, Landau problem 1. Oliveira e Silva, Herzog and Pardi, §2 and Table 5. Bhowmik and Grimmelt, introduction. See the dated literature check for the recent claims and their versions.",
   "status": "open_after_scoped_check",
-  "status_basis": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
-  "last_checked": "2026-11-29",
+  "status_basis": "The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "even-goldbach-conjecture",
   "proposed_card": true,
@@ -53,7 +56,8 @@
     "Two neighbouring theorems. Helfgott proved that every odd integer greater than 5 is a sum of three primes. Chen’s theorem gives a prime plus an integer with at most two prime factors for every sufficiently large even N. Bordignon, Johnston and Starichkova give the explicit threshold exp(exp(32.7)) and a square-free second summand. Helfgott allows a third prime, and Chen allows a composite summand.",
     "Almost all even integers. Bhowmik and Grimmelt survey the unconditional bound E(X) ≪ X^(1−δ) for some δ > 0. Exceptions have density zero, but the bound can grow with X. Zhao’s revised preprint reports E(X) ≪ X^(7/10) with an ineffective constant.",
     "Intervals. Chirre and Hagen proved, on the Riemann hypothesis (RH), that for every real x ≥ 2 the interval (x, x + 123(log x)^2] contains a sum of two odd primes. This gives one representable number per interval. The positions of other even numbers in the same interval remain unrestricted.",
-    "Status of the zero hypotheses. On 27 November Andrew Sutherland reported independent formal checks of RH and the corresponding zero statements for Dirichlet L-functions. This supplies separate evidence for the RH inputs in the cited papers. Each downstream argument, and any additional spectral hypothesis, still needs to be assessed on its own terms."
+    "Status of the zero hypotheses. On 27 November Andrew Sutherland reported independent formal checks of RH and the corresponding zero statements for Dirichlet L-functions. This supplies separate evidence for the RH inputs in the cited papers. Each downstream argument, and any additional spectral hypothesis, still needs to be assessed on its own terms.",
+    "A sufficient condition. Huang and Li’s Corollary 1 would give a representation for every sufficiently large even N from their distribution hypothesis for Λ(n)μ(N−n) at level N^θ′, with 1/2 < θ′ < 1. Their remark allows the residue class n ≡ N modulo q for (q,N) = 1. Covering smaller N also requires a usable threshold and a complete check below it."
   ],
   "prerequisites": [
     "For finite tasks: prime sieves, primality certificates and exact integer arithmetic.",
@@ -105,7 +109,8 @@
     "statement_alignment": "Count the number of summands, check primality and read the quantifier over N. Results about three primes, almost primes, most inputs or a single number per interval have different conclusions."
   },
   "known_attempts": [
-    "Live computation. The Goldbach Verification Network board at 17:40 UTC on 28 November reported a forward search from 4 × 10^18 to about 4.156250 × 10^18 and a reverse search from 5 × 10^18 down to about 4.998141 × 10^18. The two reported ranges leave a gap. Its reported minimum for the calibration task was transcribed from that snapshot.",
+    "Live computation. The Goldbach Verification Network board at 17:40 UTC on 28 November reported a forward search from 4 × 10^18 to about 4.156250 × 10^18 and a reverse search from 5 × 10^18 down to about 4.998141 × 10^18. The two reported ranges leave a gap. Its reported minimum for the calibration task was transcribed from that snapshot. The 25 December snapshot still showed separated ranges and the same calibration row.",
+    "Two limits on analytic arguments. Cantarini’s conditional signed averages over the additive parameter do not yield the pointwise control in Huang and Li. Under Dirichlet GRH, Yilin Liu reports failures of Li and Liu’s hypothesis R even at integers with many representations. This objection leaves the alternative hypothesis S and Goldbach itself undecided.",
     "Exceptional-set preprints. Schiavone reports exponent 23/33 + ε and identifies the analytic step connecting Zhao’s estimates to a finite check as requiring independent review. Pintz and Althöfer give 7/12 + ε under a common fixed zero-free half-plane. Under Dirichlet GRH, Goldston’s older estimate already gives E(X) ≪ X^(1/2)(log X)^3. Huixi Li and Zhixin Liu report E(X) ≪Θ X^(1/2)(log X)^100 under a common bound Θ < 11/12 on the real parts of nontrivial Dirichlet zeros, with 1/2 ≤ Θ. These estimates address how many exceptions could remain.",
     "Recent refinements. Xinjun Wang reports a cutoff of exp(exp(29.28)) for a prime plus an almost prime. Anton Vynohradov’s v2, crediting an independent refinement by He Li, claims under RH that (x, x + (log x)^2] contains a Goldbach number for x ≥ r, where r + (log r)^2 = 6 and r > 4. The change in starting point matters. Both are preprint claims.",
     "Conditional binary result. On 13 November Jiamin Li and Jianya Liu reported a route for sufficiently large even N, assuming Dirichlet GRH and one of two additional spectral hypotheses. Their extra condition and the finite range remain separate obligations.",
@@ -120,7 +125,7 @@
       "Christian Goldbach",
       "Leonhard Euler"
     ],
-    "citation": "Credit the 1742 Goldbach–Euler correspondence for the origin. Cite Oliveira e Silva, Herzog and Pardi (2014) for finite coverage, and the relevant named authors and versions below for analytic bounds, conjectural refinements or verification data.",
+    "citation": "Credit the 1742 Goldbach–Euler correspondence for the origin. Cite Oliveira e Silva, Herzog and Pardi (2014) for finite coverage, and the relevant named authors and versions below for analytic bounds, conjectural refinements or verification data. For the distribution criterion cite Huang and Li (2020), Corollary 1. For the recent qualifications cite Cantarini (v2) and Yilin Liu (v1).",
     "curator_credit": "Theory Research Atlas. AI assistance with literature search and editorial comparison."
   },
   "status_search": {
@@ -130,7 +135,11 @@
       "Goldbach verification November 2026 4 × 10^18 minimal Goldbach partition 8423",
       "Goldbach numbers in short intervals 123 November 2026 under RH",
       "explicit Chen threshold 32.7 29.28 2026 Wang",
-      "November 2026 Dirichlet GRH Andrew Sutherland verification"
+      "November 2026 Dirichlet GRH Andrew Sutherland verification",
+      "binary Goldbach conjecture December 2026 proof withdrawal",
+      "Huang Li Goldbach Elliott Halberstam twisted Möbius Cantarini",
+      "Goldbach Li Liu hypothesis R Dirichlet GRH",
+      "Goldbach Verification Network December 2026"
     ],
     "checked_sources": [
       "SRC-LAND-310",
@@ -149,10 +158,13 @@
       "SRC-LAND-941",
       "SRC-LAND-942",
       "SRC-LAND-943",
-      "SRC-LAND-944"
+      "SRC-LAND-944",
+      "SRC-LAND-960",
+      "SRC-LAND-961",
+      "SRC-LAND-962"
     ],
-    "result": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
-    "limitations": "Search of selected journal articles, preprints, author records and computing projects. No independent replay of large computations or adjudication of the new analytic arguments."
+    "result": "The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.",
+    "limitations": "The recent preprints have not been independently refereed here. The live computation has not been replayed. Neither weighted averages nor a partial search exclude all exceptions."
   },
   "experimental_dependency": "none_for_formal_task",
   "epistemic_layers": {
@@ -163,6 +175,10 @@
     {
       "date": "2026-11-29",
       "change": "Expanded the existing candidate into a full card with a dated literature check, verification criteria and four tasks for independent work."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added the twisted distribution criterion, the scope of two recent preprints and a second reading of the live verification board."
     }
   ],
   "ai_assessment": {

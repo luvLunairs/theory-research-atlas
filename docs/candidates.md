@@ -39,7 +39,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Ternary length-seven covering codes of radius two](#q-code-202) | [Coding theory](domains/info.md#info-codes) | High | Source reports open | [Full card](cards/Q-CODE-202.md) |
 | [Quaternary length-six covering codes of radius two](#q-code-203) | [Coding theory](domains/info.md#info-codes) | High | Source reports open | [Full card](cards/Q-CODE-203.md) |
 | [Quaternary length-eight covering codes of radius two](#q-code-204) | [Coding theory](domains/info.md#info-codes) | Unknown | Source reports open | Outline |
-| [A 150-point no-three-in-line configuration on a 75 by 75 grid](#q-math-201) | [Geometry](domains/math.md#math-geom) | High | Open after scoped check | [Full card](cards/Q-MATH-201.md) |
+| [A 150-point no-three-in-line configuration on a 75 by 75 grid](#q-math-201) | [Geometry](domains/math.md#math-geom) | High | Reported resolved | [Full card](cards/Q-MATH-201.md) |
 | [A triangle-free 40-vertex graph with independence number at most nine](#q-math-202) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Open after scoped check | [Full card](cards/Q-MATH-202.md) |
 | [The exact ten-point Heilbronn number in the unit square](#q-math-203) | [Geometry](domains/math.md#math-geom) | High | Open after scoped check | [Full card](cards/Q-MATH-203.md) |
 | [Improve the lower bound for R(4,6) with a 36-vertex graph](#q-math-204) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Open after scoped check | [Full card](cards/Q-MATH-204.md) |
@@ -63,13 +63,13 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Exact EFX for common three-value additive goods](#q-model-206) | [Mechanism design and fair allocation](domains/econ.md#econ-mech) | Unknown | Source reports open | Outline |
 | [Global synchronization of random cubic graphs](#q-model-207) | [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | Unknown | Unverified | Outline |
 | [Complete EFX for binary submodular chore costs](#q-model-208) | [Mechanism design and fair allocation](domains/econ.md#econ-mech) | Unknown | Source reports open | Outline |
-| [Riemann hypothesis](#q-land-301) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | Outline |
-| [Birch and Swinnerton-Dyer rank conjecture over Q](#q-land-302) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Source reports open | Outline |
+| [Riemann hypothesis](#q-land-301) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Unverified | Outline |
+| [Birch and Swinnerton-Dyer rank conjecture over Q](#q-land-302) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Unverified | Outline |
 | [Rational Hodge conjecture](#q-land-303) | [Algebraic geometry](domains/math.md#math-geom-alg) | Frontier | Source reports open | Outline |
 | [P versus NP](#q-land-304) | [Computational complexity](domains/cs.md#cs-complex) | Frontier | Source reports open | Outline |
 | [Three-dimensional Navier–Stokes global regularity without forcing](#q-land-305) | [Differential equations and variational analysis](domains/math.md#math-anal-pde) | Frontier | Unverified | Outline |
 | [Strong Goldbach conjecture (even or binary Goldbach)](#q-land-306) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Open after scoped check | [Full card](cards/Q-LAND-306.md) |
-| [Twin prime conjecture](#q-land-307) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | Outline |
+| [Twin prime conjecture](#q-land-307) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Open after scoped check | Outline |
 | [Resolvent degree of the general sextic polynomial](#q-land-308) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
 | [Resolvent degree of the general septic polynomial](#q-land-309) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
 | [Resolvent degree of the general octic polynomial](#q-land-310) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
@@ -89,7 +89,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [The smooth slice–ribbon conjecture](#q-math-314) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
 | [Computability of the unknotting number](#q-math-315) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
 | [The 11/8 conjecture for smooth spin four-manifolds](#q-math-316) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
-| [Smooth four-dimensional Schoenflies conjecture](#q-math-317) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
+| [Smooth four-dimensional Schoenflies conjecture](#q-math-317) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Open after scoped check | Outline |
 | [Whitehead's asphericity conjecture](#q-math-318) | [Topology](domains/math.md#math-top) | Frontier | Source reports open | Outline |
 | [Zeeman's collapsibility conjecture](#q-math-319) | [Topology](domains/math.md#math-top) | Frontier | Source reports open | Outline |
 | [The Erdős–Straus conjecture](#q-math-320) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Conflicting evidence | Outline |
@@ -411,7 +411,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Decidability separation for constant restrictions](#q-formal-482) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
 | [Unification modulo mid-commutativity](#q-formal-483) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
 | [Decidable confluence classes for hypergraph rewriting](#q-formal-484) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
-| [Unique normal forms under infinitary nonoverlap](#q-formal-485) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
+| [Unique normal forms under infinitary nonoverlap](#q-formal-485) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Conflicting evidence | Outline |
 | [Strong sequentiality for general rewrite systems](#q-formal-486) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
 | [Combining orderings with typed beta-eta reduction](#q-formal-487) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
 | [Modularity of total termination](#q-formal-488) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
@@ -827,7 +827,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-201"></a>
 
-[Q-MATH-201 · A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md) — Open after scoped check.
+[Q-MATH-201 · A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md) — Reported resolved.
 
 <a id="q-math-202"></a>
 
@@ -927,11 +927,11 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-land-301"></a>
 
-[Q-LAND-301 · Riemann hypothesis](candidates/Q-LAND-301.md) — Source reports open.
+[Q-LAND-301 · Riemann hypothesis](candidates/Q-LAND-301.md) — Unverified.
 
 <a id="q-land-302"></a>
 
-[Q-LAND-302 · Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) — Source reports open.
+[Q-LAND-302 · Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) — Unverified.
 
 <a id="q-land-303"></a>
 
@@ -951,7 +951,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-land-307"></a>
 
-[Q-LAND-307 · Twin prime conjecture](candidates/Q-LAND-307.md) — Source reports open.
+[Q-LAND-307 · Twin prime conjecture](candidates/Q-LAND-307.md) — Open after scoped check.
 
 <a id="q-land-308"></a>
 
@@ -1031,7 +1031,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-317"></a>
 
-[Q-MATH-317 · Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md) — Source reports open.
+[Q-MATH-317 · Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md) — Open after scoped check.
 
 <a id="q-math-318"></a>
 
@@ -2319,7 +2319,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-485"></a>
 
-[Q-FORMAL-485 · Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md) — Unverified.
+[Q-FORMAL-485 · Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md) — Conflicting evidence.
 
 <a id="q-formal-486"></a>
 

@@ -115,11 +115,28 @@ class CardPresentationTests(unittest.TestCase):
                 self.assertEqual(text.count('<details>'), text.count('</details>'))
                 self.assertRegex(text, r'<summary>[^\n]+</summary>\n\n')
                 self.assertNotIn('```json', text)
-                self.assertIn('Untested forecast', text)
                 if path != 'docs/cards/README.md':
                     self.assertIn('larger burden', text)
                     self.assertIn('Scientific review', text)
                     self.assertIn('[JSON record]', text)
+
+    def test_evidence_labels_match_each_card_and_its_index_entry(self):
+        labels = {
+            'untested_forecast': 'Untested forecast',
+            'public_attempt_evidence': 'Evidence from a public attempt',
+            'project_measured': 'Measured project evidence',
+        }
+        index = self.outputs['docs/cards/README.md']
+        for card in self.data['cards']:
+            with self.subTest(card=card['id']):
+                expected = labels[card['ai_assessment']['evidence_level']]
+                page = self.outputs[f'docs/cards/{card["id"]}.md']
+                self.assertIn(f'**Evidence:** {expected}.', page)
+                entry = index.split(f']({card["id"]}.md)', 1)[1].split('\n### ', 1)[0]
+                self.assertIn(f'**Assessment evidence:** {expected}.', entry)
+                for other in set(labels.values()) - {expected}:
+                    self.assertNotIn(f'**Evidence:** {other}.', page)
+                    self.assertNotIn(f'**Assessment evidence:** {other}.', entry)
 
     def test_sources_and_domains_use_named_stable_links(self):
         sources = {source['id']: source for source in self.data['sources']}

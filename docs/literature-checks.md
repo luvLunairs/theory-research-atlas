@@ -4,22 +4,37 @@
 
 Each check records what was read, which formulation was compared, and what remains uncertain. A statement-only check does not establish present-day open status. A reported resolution is attributed to its source; it does not mean this project has independently verified the proof. Human review remains separate.
 
-**404 distinct questions · 491 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
+**409 distinct questions · 506 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
 
 | Latest check coverage | Questions |
 | --- | --- |
-| Statement and later literature | 172 |
-| Statement only | 230 |
+| Statement and later literature | 181 |
+| Statement only | 226 |
 | Access limited | 2 |
 
 | Resulting evidence status | Questions |
 | --- | --- |
-| Conflicting evidence | 1 |
+| Conflicting evidence | 2 |
 | Disproved | 1 |
-| Open after scoped check | 9 |
-| Reported resolved | 9 |
+| Open after scoped check | 11 |
+| Reported resolved | 10 |
 | Source reports open | 160 |
-| Unverified | 224 |
+| Unverified | 225 |
+
+## Recent status changes
+
+| Date | Question and evidence | Previous status | Current status |
+| --- | --- | --- | --- |
+| 2026-12-26 | [Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md#literature-checks) | Source reports open | Open after scoped check |
+| 2026-12-26 | [A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md#literature-checks) | Open after scoped check | Reported resolved |
+| 2026-12-26 | [Twin prime conjecture](candidates/Q-LAND-307.md#literature-checks) | Source reports open | Open after scoped check |
+| 2026-12-26 | [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Riemann hypothesis](candidates/Q-LAND-301.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md#literature-checks) | Unverified | Conflicting evidence |
+| 2026-11-28 | [A rigorous negligible-mass limit for geodesic motion](candidates/Q-MODEL-462.md#literature-checks) | Unverified | Reported resolved |
+| 2026-11-28 | [Chordal enhanced power graphs of finite simple groups](candidates/Q-MATH-475.md#literature-checks) | Source reports open | Unverified |
+| 2026-11-28 | [Hopficity of restricted wreath products](candidates/Q-MATH-473.md#literature-checks) | Source reports open | Unverified |
+| 2026-11-28 | [Sharp Cohn–Elkies bounds for planar circle packing](candidates/Q-MATH-463.md#literature-checks) | Source reports open | Unverified |
 
 ## Resolutions and counterexamples to review
 
@@ -37,6 +52,7 @@ These entries retain their original identities. Follow each record for the exact
 | [Q-MODEL-434](candidates/Q-MODEL-434.md#literature-checks) | Reported resolved | A polynomial-time FJR rule is given by Frank and Peters. Teh subsequently treats that result as established and supplies a polynomial-time rule for the stronger FJR+ axiom. This independent scholarly uptake and matching construction support a sourced resolution of the historical existence question; journal acceptance and project proof certification are not asserted. |
 | [Q-MODEL-445](candidates/Q-MODEL-445.md#literature-checks) | Reported resolved | The classification applies to the stated parallel model and voting rules, with first-phase MES distinguished from completion by sequential Phragmén. |
 | [Q-MODEL-462](candidates/Q-MODEL-462.md#literature-checks) | Reported resolved | Gralla and Wald derive geodesic motion for the limiting worldline of a shrinking gravitating body under explicit smoothness and scaling conditions. Their expansion also gives the first-order self-force and spin correction. This answers the indexed request for one controlled limit. Ehlers and Geroch prove a complementary geodesic result under a local energy condition. Extending these hypotheses is a separate research question. |
+| [Q-MATH-201](candidates/Q-MATH-201.md#literature-checks) | Reported resolved | On 24 December Flammenkamp recorded a construction by Samridh. The published coordinates give 150 distinct grid points with no collinear triple, attaining the upper bound of two points per row. |
 
 ## Corrected statements
 
@@ -100,10 +116,15 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-004 · Determine the two-color Ramsey number R(5,5)](candidates/Q-MATH-004.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-010 · Relate the Aubry set of a vector-field Lagrangian to chain recurrence](candidates/Q-MATH-010.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-107 · Independent audit of the Fano quadratic-Gröbner obstruction](candidates/Q-MATH-107.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-MATH-203 · The exact ten-point Heilbronn number in the unit square](candidates/Q-MATH-203.md#literature-checks) | 2026-10-17 | Statement and later literature | Matched | Open after scoped check |
-| [Q-MATH-207 · Two points on each side in every optimal ten-point Heilbronn configuration](candidates/Q-MATH-207.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-LAND-305 · Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
-| [Q-LAND-306 · Strong Goldbach conjecture (even or binary Goldbach)](candidates/Q-LAND-306.md#literature-checks) | 2026-11-29 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-201 · A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
+| [Q-MATH-203 · The exact ten-point Heilbronn number in the unit square](candidates/Q-MATH-203.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-207 · Two points on each side in every optimal ten-point Heilbronn configuration](candidates/Q-MATH-207.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-LAND-301 · Riemann hypothesis](candidates/Q-LAND-301.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-LAND-302 · Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-LAND-305 · Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-LAND-306 · Strong Goldbach conjecture (even or binary Goldbach)](candidates/Q-LAND-306.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
+| [Q-LAND-307 · Twin prime conjecture](candidates/Q-LAND-307.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-317 · Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-426 · Extremal product-free subsets across finite groups](candidates/Q-MATH-426.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-427 · Asymptotic density of sum-free subsets of integer grids](candidates/Q-MATH-427.md#literature-checks) | 2026-10-14 | Statement only | Corrected | Source reports open |
 | [Q-MATH-428 · Positive density of the classical Ulam sequence](candidates/Q-MATH-428.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Unverified |
@@ -291,12 +312,12 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-482 · Decidability separation for constant restrictions](candidates/Q-FORMAL-482.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-483 · Unification modulo mid-commutativity](candidates/Q-FORMAL-483.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-484 · Decidable confluence classes for hypergraph rewriting](candidates/Q-FORMAL-484.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-FORMAL-485 · Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-FORMAL-485 · Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Conflicting evidence |
 | [Q-FORMAL-486 · Strong sequentiality for general rewrite systems](candidates/Q-FORMAL-486.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-487 · Combining orderings with typed beta-eta reduction](candidates/Q-FORMAL-487.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-FORMAL-488 · Modularity of total termination](candidates/Q-FORMAL-488.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-489 · Path-order constraints with irreducibility](candidates/Q-FORMAL-489.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-FORMAL-490 · Finite convergent presentations of automatic groups](candidates/Q-FORMAL-490.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-FORMAL-490 · Finite convergent presentations of automatic groups](candidates/Q-FORMAL-490.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-491 · Exact complexity of word equations](candidates/Q-FORMAL-491.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-492 · Nonlooping nontermination with one string rule](candidates/Q-FORMAL-492.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-493 · Word problems for low-order proper combinators](candidates/Q-FORMAL-493.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
@@ -381,11 +402,11 @@ Read the source comparison before reusing these formulations.
 | --- | --- | --- | --- | --- |
 | [Q-MODEL-318 · The mechanism that generates neutrino masses and flavor mixing](candidates/Q-MODEL-318.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-321 · Are the light neutrinos Dirac or Majorana particles?](candidates/Q-MODEL-321.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
-| [Q-MODEL-456 · Weak cosmic censorship for generic collapse](candidates/Q-MODEL-456.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-MODEL-457 · Strong cosmic censorship for generic vacuum initial data](candidates/Q-MODEL-457.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-456 · Weak cosmic censorship for generic collapse](candidates/Q-MODEL-456.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-457 · Strong cosmic censorship for generic vacuum initial data](candidates/Q-MODEL-457.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-458 · The general non-time-symmetric Penrose inequality](candidates/Q-MODEL-458.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-459 · Smooth stationary black-hole uniqueness without analyticity](candidates/Q-MODEL-459.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
-| [Q-MODEL-460 · Penrose's final-state conjecture](candidates/Q-MODEL-460.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-MODEL-460 · Penrose's final-state conjecture](candidates/Q-MODEL-460.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-461 · Domains of validity of post-Newtonian expansions](candidates/Q-MODEL-461.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-462 · A rigorous negligible-mass limit for geodesic motion](candidates/Q-MODEL-462.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Reported resolved |
 | [Q-MODEL-463 · Criteria for constant-mean-curvature slices](candidates/Q-MODEL-463.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Unverified |
@@ -393,7 +414,7 @@ Read the source comparison before reusing these formulations.
 | [Q-MODEL-465 · Nonspherical anti-de Sitter nonlinear instability](candidates/Q-MODEL-465.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-466 · Stable versus unstable initial data near anti-de Sitter spacetime](candidates/Q-MODEL-466.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-467 · Higher-dimensional stationary black-hole classification](candidates/Q-MODEL-467.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Source reports open |
-| [Q-MODEL-468 · Cosmic no-hair beyond homogeneous or small-data models](candidates/Q-MODEL-468.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-468 · Cosmic no-hair beyond homogeneous or small-data models](candidates/Q-MODEL-468.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-469 · BKL locality for generic cosmological singularities](candidates/Q-MODEL-469.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-470 · The full Mixmaster past attractor for Bianchi IX](candidates/Q-MODEL-470.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-491 · Structured resonances and avalanche diagnostics in the quasiperiodic XXZ chain](candidates/Q-MODEL-491.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |

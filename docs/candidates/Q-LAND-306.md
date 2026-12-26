@@ -10,24 +10,23 @@ Is every even integer N>2 expressible as p+q for primes p and q, with equality p
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Open after scoped check. **Last checked:** 2026-11-29.
+**Current status:** Open after scoped check. **Last checked:** 2026-12-26.
 
-**Status basis:** The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.
+**Status basis:** The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Compared journal papers, versioned manuscripts, a withdrawal and a dated computation report on 29 November 2026.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** Count the number of summands, check primality and read the quantifier over N. Results about three primes, almost primes, most inputs or a single number per interval have different conclusions.
+**Scope limits:** Binary Goldbach for every even integer above two. Check the quantifiers in the distribution estimates, the scope of the spectral objection, the withdrawal and the ranges on the live board.
 
 **Information still needed**
 
-- Refresh the live first-occurrence records before any search; absence from a top-30 list does not establish that a minimum has never been observed.
-- Obtain independent specialist review of the recent analytic claims and their constants, including the additional spectral assumptions.
+- The recent preprints have not been independently refereed here. The live computation has not been replayed. Neither weighted averages nor a partial search exclude all exceptions.
 
 **Primary branch:** [Analytic number theory](../domains/math.md#math-num-analytic). **Related branches:** None recorded.
 
-**Sources:** [254A announcement: Analytic prime number theory](../sources.md#src-land-310); [Mathematical Problems](../sources.md#src-land-307); [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930); [Goldbach Verification Network: public verification board](../sources.md#src-land-931); [The ternary Goldbach conjecture is true](../sources.md#src-land-932); [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933); [The exceptional set of the Goldbach problem](../sources.md#src-land-934); [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935); [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936); [On Goldbach numbers in short intervals](../sources.md#src-land-937); [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938); [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939); [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940); [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941); [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942); [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943); [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944).
+**Sources:** [254A announcement: Analytic prime number theory](../sources.md#src-land-310); [Mathematical Problems](../sources.md#src-land-307); [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930); [Goldbach Verification Network: public verification board](../sources.md#src-land-931); [The ternary Goldbach conjecture is true](../sources.md#src-land-932); [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933); [The exceptional set of the Goldbach problem](../sources.md#src-land-934); [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935); [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936); [On Goldbach numbers in short intervals](../sources.md#src-land-937); [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938); [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939); [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940); [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941); [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942); [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943); [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944); [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960); [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961); [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962).
 
 **Exact locator:** Tao, Landau problem 1. Oliveira e Silva, Herzog and Pardi, §2 and Table 5. Bhowmik and Grimmelt, introduction. See the dated literature check for the recent claims and their versions.
 
@@ -46,6 +45,40 @@ Is every even integer N>2 expressible as p+q for primes p and q, with equality p
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Open after scoped check → Open after scoped check.
+
+The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.
+
+**Search scope:** Binary Goldbach for every even integer above two. Check the quantifiers in the distribution estimates, the scope of the spectral objection, the withdrawal and the ranges on the live board.
+
+**Inspected evidence**
+
+- [254A announcement: Analytic prime number theory](../sources.md#src-land-310) — Landau problem 1. The binary problem asks for a sum of two primes for each even integer above two.
+- [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940) — Version 2, withdrawal notice dated 21 November. The authors withdrew their general proof claim.
+- [Goldbach Verification Network: public verification board](../sources.md#src-land-931) — 25 December, 17:21 UTC, progress and first ridge. The displayed ranges still leave an interval unchecked. The same minimum summand of 8731 appears for 4116913566435093404.
+- [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960) — Pages 4–5, Corollary 1 and following remark. A Möbius-twisted distribution hypothesis at a level strictly between 1/2 and 1 suffices for all sufficiently large even integers. The indicated residue class alone suffices.
+- [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961) — Version 2, 9 December, abstract. The author studies signed weighted averages over the additive parameter under GRH, simple zeta zeros and a weak Gonek–Hejhal hypothesis.
+- [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962) — Version 1, abstract and authorship disclosure. Under Dirichlet GRH the author reports violations of hypothesis R even for many integers with numerous Goldbach representations.
+
+**Limits and remaining work**
+
+- The recent preprints have not been independently refereed here. The live computation has not been replayed. Neither weighted averages nor a partial search exclude all exceptions.
+
+<details>
+<summary>Search queries</summary>
+
+- binary Goldbach conjecture December 2026 proof withdrawal
+- Huang Li Goldbach Elliott Halberstam twisted Möbius Cantarini
+- Goldbach Li Liu hypothesis R Dirichlet GRH
+- Goldbach Verification Network December 2026
+
+
+</details>
 
 ### 2026-11-29
 

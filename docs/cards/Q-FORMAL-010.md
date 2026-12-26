@@ -18,7 +18,7 @@ A compact algebraic expression may expand into too many terms to list. Can one a
 | Related fields | [Algorithms and data structures](../domains/cs.md#cs-alg), [Algebra](../domains/math.md#math-alg) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
 | Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-20 |
-| AI suitability | [Not yet assessed](../ai-assessment.md) · Untested forecast |
+| AI suitability | [No trial priority assigned](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
 <a id="problem"></a>
@@ -214,7 +214,7 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 
 ## AI trial assessment
 
-**Label:** [Not yet assessed](../ai-assessment.md). **Evidence:** Untested forecast. **Assessed:** 2026-10-20.
+**Label:** [No trial priority assigned](../ai-assessment.md). **Evidence:** Untested forecast. **Assessed:** 2026-10-20.
 
 The card records the literature and verification conditions. No task-specific model evaluation or evidence of tractability is available.
 

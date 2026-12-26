@@ -2,7 +2,7 @@
 
 [Browse](README.md) · [Results](results.md) · [Contribute](../CONTRIBUTING.md)
 
-**Collection updated: 2026-11-29.** 16 domains, 113 nodes, 553 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
+**Collection updated: 2026-12-26.** 16 domains, 113 nodes, 580 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
 
 Research sources are directly mapped to the selected node or its descendants; ancestor mappings are not inherited. Cards are included in candidate counts. Cross-linked tasks keep one primary record. Source counts include separately cited versions and cannot be summed across domains. Each source and question retains its own inspection date.
 
@@ -10,13 +10,13 @@ Research sources are directly mapped to the selected node or its descendants; an
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 155 | 158 | 10 | Extend coverage and review these cards |
+| [Mathematics](domains/math.md) | 173 | 158 | 10 | Extend coverage and review these cards |
 | [Logic and foundations](domains/logic.md) | 24 | 24 | 1 | Extend coverage and review these cards |
-| [Theoretical computer science](domains/cs.md) | 173 | 112 | 6 | Extend coverage and review these cards |
+| [Theoretical computer science](domains/cs.md) | 176 | 112 | 6 | Extend coverage and review these cards |
 | [Probability theory](domains/prob.md) | 44 | 15 | 1 | Extend coverage and review these cards |
 | [Statistical and learning theory](domains/stat.md) | 38 | 19 | 2 | Extend coverage and review these cards |
 | [Information and coding theory](domains/info.md) | 41 | 26 | 7 | Extend coverage and review these cards |
-| [Theoretical physics](domains/phys.md) | 58 | 30 | 6 | Extend coverage and review these cards |
+| [Theoretical physics](domains/phys.md) | 65 | 30 | 6 | Extend coverage and review these cards |
 | [Mathematical physics](domains/mphy.md) | 29 | 19 | 1 | Extend coverage and review these cards |
 | [Theoretical chemistry and materials](domains/chem.md) | 18 | 22 | 1 | Extend coverage and review these cards |
 | [Theoretical biology](domains/bio.md) | 20 | 29 | 1 | Extend coverage and review these cards |
@@ -31,9 +31,9 @@ Cross-links, full-card views and historical collection positions do not add reco
 
 | Domain | Primary records | Open-status evidence | Unverified |
 | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 158 | 139 | 12 |
+| [Mathematics](domains/math.md) | 158 | 136 | 14 |
 | [Logic and foundations](domains/logic.md) | 24 | 22 | 0 |
-| [Theoretical computer science](domains/cs.md) | 112 | 44 | 63 |
+| [Theoretical computer science](domains/cs.md) | 112 | 44 | 62 |
 | [Probability theory](domains/prob.md) | 15 | 7 | 6 |
 | [Statistical and learning theory](domains/stat.md) | 19 | 6 | 9 |
 | [Information and coding theory](domains/info.md) | 26 | 15 | 10 |
@@ -62,18 +62,18 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | [Algebra](domains/math.md#math-alg) | 20 | 46 | 1 | Extend coverage and review these cards |
 | [Commutative and homological algebra](domains/math.md#math-alg-comm) | 3 | 2 | 1 | Extend coverage and review these cards |
 | [Groups and representation theory](domains/math.md#math-alg-rep) | 1 | 6 | 0 | Develop detailed problem cards |
-| [Number theory and arithmetic geometry](domains/math.md#math-num) | 30 | 17 | 1 | Extend coverage and review these cards |
-| [Analytic number theory](domains/math.md#math-num-analytic) | 19 | 4 | 1 | Extend coverage and review these cards |
-| [Geometry](domains/math.md#math-geom) | 27 | 18 | 2 | Extend coverage and review these cards |
+| [Number theory and arithmetic geometry](domains/math.md#math-num) | 41 | 17 | 1 | Extend coverage and review these cards |
+| [Analytic number theory](domains/math.md#math-num-analytic) | 28 | 4 | 1 | Extend coverage and review these cards |
+| [Geometry](domains/math.md#math-geom) | 30 | 18 | 2 | Extend coverage and review these cards |
 | [Algebraic geometry](domains/math.md#math-geom-alg) | 8 | 4 | 0 | Develop detailed problem cards |
 | [Differential and symplectic geometry](domains/math.md#math-geom-diff) | 6 | 5 | 0 | Develop detailed problem cards |
-| [Topology](domains/math.md#math-top) | 8 | 24 | 0 | Develop detailed problem cards |
-| [Low-dimensional topology](domains/math.md#math-top-low) | 6 | 21 | 0 | Develop detailed problem cards |
+| [Topology](domains/math.md#math-top) | 10 | 24 | 0 | Develop detailed problem cards |
+| [Low-dimensional topology](domains/math.md#math-top-low) | 8 | 21 | 0 | Develop detailed problem cards |
 | [Combinatorics and discrete mathematics](domains/math.md#math-comb) | 39 | 39 | 5 | Extend coverage and review these cards |
 | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | 23 | 39 | 5 | Extend coverage and review these cards |
 | [Enumerative and algebraic combinatorics](domains/math.md#math-comb-enum) | 2 | 0 | 0 | Identify well-specified questions |
-| [Analysis](domains/math.md#math-anal) | 18 | 7 | 0 | Develop detailed problem cards |
-| [Differential equations and variational analysis](domains/math.md#math-anal-pde) | 8 | 1 | 0 | Develop detailed problem cards |
+| [Analysis](domains/math.md#math-anal) | 20 | 7 | 0 | Develop detailed problem cards |
+| [Differential equations and variational analysis](domains/math.md#math-anal-pde) | 10 | 1 | 0 | Develop detailed problem cards |
 | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | 4 | 3 | 0 | Develop detailed problem cards |
 | [Functional and operator analysis](domains/math.md#math-anal-func) | 6 | 2 | 0 | Develop detailed problem cards |
 | [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | 18 | 4 | 0 | Develop detailed problem cards |
@@ -142,7 +142,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | 17 | 7 | 2 | Extend coverage and review these cards |
 | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | 9 | 6 | 1 | Extend coverage and review these cards |
 | [Cryptographic foundations](domains/cs.md#cs-crypto) | 2 | 0 | 0 | Identify well-specified questions |
-| [Programming languages and verification theory](domains/cs.md#cs-semantics) | 45 | 41 | 0 | Develop detailed problem cards |
+| [Programming languages and verification theory](domains/cs.md#cs-semantics) | 48 | 41 | 0 | Develop detailed problem cards |
 | [Computational geometry and topology](domains/cs.md#cs-geom) | 57 | 34 | 0 | Develop detailed problem cards |
 | [Computational learning theory](domains/cs.md#cs-learn) | 10 | 5 | 0 | Develop detailed problem cards |
 | [Quantum computation theory](domains/cs.md#cs-quant) | 0 | 0 | 0 | Find specialist sources |
@@ -245,7 +245,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | [Quantum field, particle and nuclear theory](domains/phys.md#phys-field) | 10 | 4 | 0 | Develop detailed problem cards |
 | [Condensed matter and materials theory](domains/phys.md#phys-cond) | 10 | 5 | 2 | Extend coverage and review these cards |
 | [Statistical and nonequilibrium physics](domains/phys.md#phys-stat) | 15 | 2 | 1 | Extend coverage and review these cards |
-| [Gravitation and spacetime theory](domains/phys.md#phys-grav) | 22 | 16 | 1 | Extend coverage and review these cards |
+| [Gravitation and spacetime theory](domains/phys.md#phys-grav) | 29 | 16 | 1 | Extend coverage and review these cards |
 | [Optics, waves and atomic theory](domains/phys.md#phys-optics) | 1 | 0 | 0 | Identify well-specified questions |
 
 | Node | Classification references | Cross-linked candidates |
@@ -953,9 +953,9 @@ Selected binary, ternary and quaternary covering-code gaps have exact finite wit
 
 **Gaps:** These entries do not cover all open Ramsey numbers, lattice configurations or Heilbronn variants. Ramsey parameters share methods but have different forbidden subgraphs and witnesses.
 
-**Status limits:** No-three-in-line size 75 is inferred from the maintained frontier gap, not explicitly certified open by an exhaustive literature audit. Heilbronn source tolerances and the strongest unrestricted upper bound require further review. The seed neighborhoods proposed in the graph cards have not been checked for prior exhaustion.
+**Status limits:** The size-75 no-three-in-line problem has a published construction. For ten-point Heilbronn, the numerical upper estimate still lacks a rigorous certificate. The proposed graph search neighborhoods have not been checked for prior exhaustion.
 
-**Sources:** [Small Ramsey Numbers, Dynamic Survey DS1, revision 18](sources.md#src-math-001).
+**Sources:** [Small Ramsey Numbers, Dynamic Survey DS1, revision 18](sources.md#src-math-001), [The No-Three-in-Line Problem](sources.md#src-math-201), [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](sources.md#src-math-954).
 
 
 </details>

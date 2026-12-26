@@ -16,7 +16,7 @@ Each entry brings together a precise task, its sources, prerequisites and ways t
 
 Origin is separate from current status. Reproductions help assess methods; their completion would not constitute a new solution to an open problem. [Research progress](../progress.md) records actual attempts and reviews.
 
-[Priority for a later trial](#priority-trial) · [Preparation needed](#preparation-required) · [Exploratory](#exploratory) · [Not yet assessed](#unassessed) · [Browse by method](#browse-by-method)
+[Priority for a later trial](#priority-trial) · [Preparation needed](#preparation-required) · [Exploratory](#exploratory) · [No trial priority assigned](#unassessed) · [Browse by method](#browse-by-method)
 
 <a id="priority-trial"></a>
 
@@ -97,31 +97,6 @@ Build a small, complete catalog of set families that are closed under union, wit
 
 </details>
 
-<a id="q-math-201"></a>
-
-### [A 150-point no-three-in-line configuration on a 75 by 75 grid](Q-MATH-201.md)
-
-[Geometry](../domains/math.md#math-geom) · Literature-origin question
-
-Place 150 lattice points on a 75 by 75 board so that no straight line contains three. A finite output is easy to check independently, although finding it may be hard.
-
-**Status:** Open after a scoped check; checked 2026-10-14. **Assessment evidence:** Untested forecast.
-
-**Background:** Integer determinant geometry; SAT or constraint programming; Symmetry and orbit constraints.
-
-**Verification:** Exact computation, Proof. [How to check a result](Q-MATH-201.md#verification).
-
-<details>
-<summary>Review notes and full computing requirements</summary>
-
-**Reason for this priority:** Priority applies to the bounded construction experiment: its output is precise and independently checkable. It does not predict that the frontier target will be solved.
-
-**Computing requirements and limits:** Proposed cap: 8 CPU-hours and 16 GiB RAM. The grid has 5,625 positions. A positive witness needs C(150,3)=551,300 exact triple checks. Full impossibility may require much larger resources.
-
-**Human review:** Low for a positive witness; high for a global impossibility proof.
-
-</details>
-
 <a id="q-math-203"></a>
 
 ### [The exact ten-point Heilbronn number in the unit square](Q-MATH-203.md)
@@ -130,7 +105,7 @@ Place 150 lattice points on a 75 by 75 board so that no straight line contains t
 
 Arrange ten points in a unit square so that the smallest of their 120 triangles is as large as possible. A better arrangement has a short exact certificate; proving that no better arrangement exists is much harder.
 
-**Status:** Open after a scoped check; checked 2026-10-17. **Assessment evidence:** Untested forecast.
+**Status:** Open after a scoped check; checked 2026-12-26. **Assessment evidence:** Untested forecast.
 
 **Background:** Determinant area formulas; Nonconvex max-min optimization; Rational and real-algebraic arithmetic; Interval certification and the difference between local and global optima.
 
@@ -759,7 +734,7 @@ Can two 4x4 matrices be multiplied using 47 bilinear products instead of the 48 
 
 Can every even number from 4 onward be split into two primes? For example, 4 = 2 + 2 and 28 = 5 + 23. Every even number from 4 through 4 × 10^18 has a published computational verification. Beyond any finite range, a proof must explain why a prime partner always exists.
 
-**Status:** Open after a scoped check; checked 2026-11-29. **Assessment evidence:** Untested forecast.
+**Status:** Open after a scoped check; checked 2026-12-26. **Assessment evidence:** Untested forecast.
 
 **Background:** For finite tasks: prime sieves, primality certificates and exact integer arithmetic; For analytic tasks: Dirichlet characters and L-functions, the circle method, uniform estimates or explicit formulas for primes in short intervals.
 
@@ -1157,7 +1132,7 @@ A memory is useful only if information can be loaded into its protected state. T
 
 <a id="unassessed"></a>
 
-## Not yet assessed
+## No trial priority assigned
 
 <a id="q-formal-010"></a>
 
@@ -1181,6 +1156,31 @@ A compact algebraic expression may expand into too many terms to list. Can one a
 **Computing requirements and limits:** Symbolic examples and implementations can support preparation, but no resource estimate is established for discovering or validating a general algorithm. Explicit expansion and exhaustive enumeration can be exponential.
 
 **Human review:** Specialist review is required for the structural argument and the uniform complexity bound.
+
+</details>
+
+<a id="q-math-201"></a>
+
+### [A 150-point no-three-in-line configuration on a 75 by 75 grid](Q-MATH-201.md)
+
+[Geometry](../domains/math.md#math-geom) · Literature-origin question
+
+Samridh placed 150 points on a 75 × 75 grid without putting three on a line. The published coordinates let readers check the result directly.
+
+**Status:** Reported resolution in literature; checked 2026-12-26. **Assessment evidence:** Evidence from a public attempt.
+
+**Background:** Integer determinants; Flammenkamp’s coordinate encoding.
+
+**Verification:** Exact computation, Proof. [How to check a result](Q-MATH-201.md#verification).
+
+<details>
+<summary>Review notes and full computing requirements</summary>
+
+**Reason for this priority:** The construction is available. The October search proposal no longer merits a trial. The ratings below describe the original search task.
+
+**Computing requirements and limits:** Checking all triples requires 551,300 integer determinants. Repeating the GPU search is unnecessary.
+
+**Human review:** The main risk is using the wrong alphabet or confusing the class marker with a coordinate.
 
 </details>
 

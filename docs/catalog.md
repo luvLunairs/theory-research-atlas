@@ -12,7 +12,7 @@ python scripts/catalog.py --id Q-CODE-201 --format json
 python scripts/catalog.py --list-domains
 ```
 
-Search is case-insensitive. All words must match somewhere in the record, including its statement, source metadata, information gaps or literature history. A match in an older check may concern a previous formulation; read the current statement before using it. To search a phrase, put double quotes inside the query, for example `'"sample compression"'`.
+Search ignores case and Latin accents, so `Erdos` also finds `Erdős`. Each word must appear in a record value, such as a statement, source title, information gap or earlier check. An older check may refer to a previous formulation. For an exact phrase, put double quotes inside the query, for example `'"sample compression"'`.
 
 The default output lists every match with a reading path. `--format json` includes complete candidate, profile, check, source and literature records, plus the full card where one exists and any linked attempts, reviews, verification specifications and verification runs. Every entry has a `statement_digest`: it covers the candidate statement, or the statement, assumptions, scope, target and success criteria of a full card. Specifications include their current digest; runs include a derived `verification_state`. These export-only fields must not be copied into canonical JSON files. Stable IDs provide the join keys for other tools. See [research records](maintaining.md) for versioned evidence and [machine verification](machine-verification.md) for the scope of its labels.
 

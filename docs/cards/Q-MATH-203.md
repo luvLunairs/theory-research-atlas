@@ -17,7 +17,7 @@ Arrange ten points in a unit square so that the smallest of their 120 triangles 
 | Primary field | [Geometry](../domains/math.md#math-geom) |
 | Related fields | [Optimization and operations research](../domains/math.md#math-opt), [Numerical analysis and scientific computation](../domains/math.md#math-numer) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-10-17 |
+| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Priority for a later trial](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -107,7 +107,7 @@ For P=(p_1,...,p_10) in ([0,1]^2)^10, let a(P)=min_(i&lt;j&lt;k) |det(p_j-p_i,p_
 ### Checks still needed
 
 - Independently check the published n=10 algebraic witness before using it as a numerical baseline.
-- Identify and check a rigorous unrestricted upper bound before using one in a proof; distinguish numerical solver bounds from exact optimality and account for the precision qualification in Sudermann-Merx v2, Section 4.1.
+- Seek an unrestricted upper bound with a rigorous certificate. The numerical upper estimate in version 3 does not provide one.
 - Check newer exact constructions and unrestricted bounds before a novelty claim.
 - Reconcile solver-objective and recomputed-area discrepancies rather than treating them as distinct certified records.
 
@@ -115,11 +115,11 @@ For P=(p_1,...,p_10) in ([0,1]^2)^10, let a(P)=min_(i&lt;j&lt;k) |det(p_j-p_i,p_
 
 ## Evidence and context
 
-**Status basis:** Both inspected preprints leave unrestricted n=10 optimality unresolved; the 2026 paper supplies an exact incumbent. A scoped search through 2026-10-14 found no authoritative matching global bound. Inspection of Sudermann-Merx v2 on 2026-10-17 confirmed that n=10 certification remains a stated open direction and clarified the numerical precision of the reported optimization certificates. Solver-tolerance discrepancies in the 2025 paper are retained as unresolved numerical evidence.
+**Status basis:** Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.
 
 [Dated literature checks and remaining limits](../candidates/Q-MATH-203.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** Monji et al. v1, Table 5 and Section 5; Sudermann-Merx v1, Section 7 and Appendix A, Table 11; v2, Sections 4.1, 5.6 and 7, and Appendix A, Table 11.
+**Exact problem / theorem locator:** Monji et al., Table 5. Sudermann-Merx, v1 and v2, Appendix A, Table 11, and v3, §§4.7, 5.1 and 6.
 
 ### Sources
 
@@ -132,9 +132,13 @@ For P=(p_1,...,p_10) in ([0,1]^2)^10, let a(P)=min_(i&lt;j&lt;k) |det(p_j-p_i,p_
 - [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901). Nathan Sudermann-Merx. 2026. [Read source](https://arxiv.org/html/2603.11107v2).
   - **Relevant sections:** arXiv:2603.11107v2; Sections 4.1, 5.6 and 7; Appendix A, Table 11.
   - **Source limitations:** Selected passages inspected. Optimization runs and certificates were not independently replayed. The reported nine-point algebraic value is not adopted as a rigorously certified upper bound for the ten-point problem.
+- [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954). Nathan Sudermann-Merx. 2026. [Read source](https://arxiv.org/html/2603.11107v3).
+  - **Relevant sections:** Version 3, §§4.7, 5.1 and 6.
+  - **Source limitations:** The solver bound depends on numerical precision. Global optimality for ten points remains uncertified.
 
 ### Known results and partial progress
 
+- Version 3 of Sudermann-Merx gives exact coordinates for ten points and a minimum area of at least 0.0465374. The numerical upper estimate of 0.0465430 depends on solver precision. The exact value L in the task statement remains the comparison target.
 - Appendix A, Table 11 of the 2026 preprint reproduces Comellas-Yebra coordinates and the exact lower bound L above; global optimality is explicitly unproved.
 - Sudermann-Merx gives an exact nine-point configuration with minimum triangle area -11/64+9*sqrt(65)/320 and reports numerical global optimization. Version 2, Section 4.1, qualifies the optimization certificate by solver precision. Although H_10 &lt;= H_9, the algebraic value is not adopted here as a rigorously certified upper bound for H_10: exact coordinate recovery does not by itself prove global optimality. Any upper bound used in a future argument needs its own checked justification.
 - The 2025 paper's n=10 model uses unproved restrictions. Its Table 5 distinguishes solver objective 0.0465383 from recomputed minimum area 0.0465369; this card does not adopt the larger floating-point value as an exact bound.
@@ -147,18 +151,24 @@ No formal dependency or equivalence is asserted.
 
 ### Scope of the status check
 
-**Finding:** The scoped search through 2026-10-14 found no authoritative resolution of unrestricted n=10 optimality. The 2026-10-17 version check inspected Sudermann-Merx v2, whose Section 7 still identifies n=10 certification as an open direction; Section 4.1 limits the reported optimization certificates to numerical precision. This version check does not replace or extend the earlier search into an exhaustive status review.
+**Finding:** Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.
 
-**Search limits:** The 2026-10-17 check concerns the cited version and relevant passages, not an independent audit of optimization certificates or a complete survey of later and unpublished records. The strongest rigorously justified unrestricted upper bound remains to be checked.
+**Search limits:** The optimization runs have not been independently reproduced. A more recent certified bound may exist.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- Heilbronn triangle unit square n=10 global optimality exact bound December 2026
+- 2603.11107v3 ten points upper bound
 
 **Sources checked:**
 
 - [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204)
 - [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205)
 - [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901)
+- [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954)
 
 </details>
 
@@ -181,7 +191,7 @@ No formal dependency or equivalence is asserted.
 - Burak Kocuk
 - Nathan Sudermann-Merx
 
-**Suggested citation:** Sudermann-Merx (2026), arXiv:2603.11107v1, Appendix A, Table 11 and Sections 3.5 and 7; v2, Sections 4.1, 5.6 and 7 and Appendix A, Table 11. Monji, Modir and Kocuk (2025), arXiv:2512.14505v1, Table 5. Credit for the exact construction follows their reference to Comellas and Yebra (2002); that original paper was not directly inspected.
+**Suggested citation:** Sudermann-Merx (2026), arXiv:2603.11107v1, Appendix A, Table 11 and Sections 3.5 and 7; v2, Sections 4.1, 5.6 and 7 and Appendix A, Table 11. Monji, Modir and Kocuk (2025), arXiv:2512.14505v1, Table 5. Credit for the exact construction follows their reference to Comellas and Yebra (2002); that original paper was not directly inspected. See also Sudermann-Merx, arXiv:2603.11107v3, §§4.7, 5.1 and 6.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -247,6 +257,7 @@ No project attempts or human reviews have been recorded.
 | Date | Change |
 | --- | --- |
 | 2026-10-17 | Added Sudermann-Merx v2 and corrected the distinction between an exact nine-point construction and a numerical global optimality certificate. The algebraic nine-point value is not adopted as a certified upper bound for H_10. The ten-point target and open-status category are unchanged. |
+| 2026-12-26 | Added the third version of Sudermann-Merx and separated its numerical upper estimate from the exact lower bound. |
 
 </details>
 

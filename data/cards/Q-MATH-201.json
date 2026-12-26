@@ -9,12 +9,14 @@
   "kind": "literature_open",
   "statement": "Does there exist S contained in {0,...,74}^2 with |S|=150 such that (x_j-x_i)(y_k-y_i)-(x_k-x_i)(y_j-y_i) is nonzero for every three distinct points of S? A construction attains the row-count upper bound; an impossibility proof must cover all configurations.",
   "source_ids": [
-    "SRC-MATH-201"
+    "SRC-MATH-201",
+    "SRC-MATH-952",
+    "SRC-MATH-953"
   ],
-  "source_locator": "Introduction and maintained frontier entries for n=71,73,74,76; summary-table date 2026-09-11.",
-  "status": "open_after_scoped_check",
-  "status_basis": "The author-maintained frontier records all sizes 2 through 74 and size 76, but no size 75. Searches for a size-75 construction or impossibility result found no authoritative resolution by 2026-10-14. This is an open-status inference from a dated frontier gap, not an explicit theorem of open status.",
-  "last_checked": "2026-10-14",
+  "source_locator": "Flammenkamp, “Solution for n=75”, row 75 of the configuration table and the first record of n75_rct4.few.",
+  "status": "resolved",
+  "status_basis": "On 24 December Flammenkamp recorded a construction by Samridh. The published coordinates give 150 distinct grid points with no collinear triple, attaining the upper bound of two points per row.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "a-150-point-no-three-in-line-configuration-on-a-75-by-75-grid",
   "proposed_card": true,
@@ -27,7 +29,12 @@
   "human_review_status": "pending",
   "relations": [],
   "experimental_dependency": "none_for_formal_task",
-  "revision_history": [],
+  "revision_history": [
+    {
+      "date": "2026-12-26",
+      "change": "Recorded Samridh’s construction. The October check found a gap in the September table. The proposed half-turn search is now retired."
+    }
+  ],
   "epistemic_layers": {
     "formal_validity": "Only a checked finite witness or a proof covering the declared space establishes the mathematical claim.",
     "empirical_support": "No physical model, empirical data or experiment is needed."
@@ -35,7 +42,7 @@
   "judgments": {
     "difficulty": {
       "rating": "high",
-      "basis": "The unrestricted target is a research frontier; a bounded trial has no assured outcome.",
+      "basis": "The earlier high rating concerned finding a construction. Checking the published witness is much simpler.",
       "evidence": "editorial_estimate_not_measured"
     },
     "correctness": {
@@ -44,46 +51,43 @@
     },
     "novelty": {
       "status": "requires_future_literature_review",
-      "basis": "Future results must be checked against live sources and existing computational records."
+      "basis": "The 150-point construction is already on record. A different configuration would require a separate comparison."
     },
     "significance": {
       "rating": "medium",
-      "basis": "A verified improvement would resolve a finite case or tighten a recognized extremal bound."
+      "basis": "The construction fixes the exact maximum for the 75 × 75 board."
     }
   },
-  "plain_summary": "Place 150 lattice points on a 75 by 75 board so that no straight line contains three. A finite output is easy to check independently, although finding it may be hard.",
+  "plain_summary": "Samridh placed 150 points on a 75 × 75 grid without putting three on a line. The published coordinates let readers check the result directly.",
   "assumptions": [
     "Coordinates are integers from 0 to 74 inclusive.",
     "Collinearity includes every slope, not just rows, columns and main diagonals.",
     "All points must be distinct; a tolerance-based drawing is insufficient."
   ],
-  "scope": "The unrestricted size-75 existence question. A separately proposed first milestone examines half-turn invariant configurations; this is a curator-designed restriction, not a reduction of the whole problem.",
-  "target": "Find a 150-point witness, or prove none exists. First milestone: encode configurations invariant under (x,y) -> (74-x,74-y), provide the exact constraints, and conduct one capped search.",
+  "scope": "The unrestricted existence question for n = 75. The earlier proposal to search only half-turn invariant configurations has been retired.",
+  "target": "Verify the published 150-point construction against the original statement.",
   "success_criteria": [
-    "Supply all 150 integer pairs and pass an independently written determinant checker.",
-    "For the proposed milestone, require two points in every row and column, half-turn invariance, and at most two points on every grid line; declare any further restrictions.",
-    "Cap the proposed milestone at 8 CPU-hours and 16 GiB RAM. These are chosen limits, not measured requirements or predicted time to success.",
-    "A checked UNSAT certificate for the restricted encoding establishes only absence in that subclass. A timeout establishes neither existence nor nonexistence."
+    "Decode 75 rows with two distinct columns per row. All coordinates must be integers between 0 and 74.",
+    "Confirm that all 150 points are distinct and that every triple has a nonzero determinant."
   ],
   "known_results": [
-    "The maintained source records constructions at all sizes 2 through 74 and at 76; size 75 is absent in the inspected frontier.",
-    "The elementary row argument gives at most 150 points. No independently audited best sub-150 value is asserted."
+    "At most two points can lie in each row, giving an upper bound of 150.",
+    "Flammenkamp’s entry for 24 December records a construction by Samridh that reaches the bound. The database labels it rct4."
   ],
   "prerequisites": [
-    "Integer determinant geometry",
-    "SAT or constraint programming",
-    "Symmetry and orbit constraints"
+    "Integer determinants",
+    "Flammenkamp’s coordinate encoding"
   ],
-  "significance": "A witness closes a gap below the largest recorded solved board. An obstruction for a precisely specified symmetry class may guide searches, subject to a separate novelty check.",
+  "significance": "The construction determines the maximum for this grid size. Its short coordinate record makes it suitable for checking a geometric verifier.",
   "requirements": {
     "experiment": "None.",
-    "data": "Self-contained. Optional attributed configurations and encodings come from Flammenkamp's database.",
-    "compute": "Proposed cap: 8 CPU-hours and 16 GiB RAM. The grid has 5,625 positions. A positive witness needs C(150,3)=551,300 exact triple checks. Full impossibility may require much larger resources.",
-    "theoretical_assumptions": "Euclidean collinearity of integer points. Half-turn symmetry is a voluntary search restriction, not a theorem about optimal configurations."
+    "data": "Use n75_rct4.few and the symbol key in Flammenkamp’s introduction.",
+    "compute": "Checking all triples requires 551,300 integer determinants. Repeating the GPU search is unnecessary.",
+    "theoretical_assumptions": "Ordinary collinearity in the Euclidean plane. The existence statement imposes no symmetry condition."
   },
   "ai_assessment": {
-    "priority": "priority_trial",
-    "rationale": "Priority applies to the bounded construction experiment: its output is precise and independently checkable. It does not predict that the frontier target will be solved.",
+    "priority": "unassessed",
+    "rationale": "The construction is available. The October search proposal no longer merits a trial. The ratings below describe the original search task.",
     "dimensions": {
       "clarity": {
         "rating": "high",
@@ -111,18 +115,20 @@
       },
       "significance": {
         "rating": "medium",
-        "reason": "A witness fills an actively maintained finite frontier gap."
+        "reason": "The construction closes the size-75 gap in the database."
       },
       "verification_difficulty": {
         "rating": "medium",
-        "reason": "Positive checking is simple; UNSAT needs an encoding proof and certificate audit."
+        "reason": "A witness can be checked by exact arithmetic. The earlier alternative of proving nonexistence would have required a much larger audit."
       }
     },
-    "evidence_level": "untested_forecast",
-    "uncertainty": "No model or search has been evaluated. Easy checking gives no estimate of success probability, and the frontier can change quickly.",
-    "assessment_date": "2026-10-14",
-    "model_scope": "No named model evaluated; assumes tool-using AI able to implement integer constraints, reason about symmetry and produce inspectable solver inputs.",
-    "evidence_refs": []
+    "evidence_level": "public_attempt_evidence",
+    "uncertainty": "The database describes the search but gives no independent measure of model performance or cost.",
+    "assessment_date": "2026-12-26",
+    "model_scope": "Flammenkamp names Claude Opus 5.6 as the coding assistant. The atlas has not tested that model.",
+    "evidence_refs": [
+      "SRC-MATH-201"
+    ]
   },
   "methods": [
     "SAT or constraint programming with line-capacity constraints",
@@ -141,43 +147,44 @@
     "pure_proof"
   ],
   "obstacles": [
-    "A symmetry restriction may remove every solution.",
-    "Checking only familiar slopes changes the problem.",
-    "Existing unpublished searches may cover the restricted case.",
-    "A 149-point output is not automatically a new record; the database primarily records full configurations."
+    "The alphabet includes punctuation. Dropping a symbol changes the remaining row assignments.",
+    "Checking only selected slopes can miss a collinear triple."
   ],
   "validation": {
     "steps": [
-      "Check count, distinctness and coordinate bounds independently.",
-      "Enumerate every triple with exact integer arithmetic and reject zero determinants.",
-      "For a solver proof, reconstruct the constraints and use an independent certificate verifier.",
-      "Refresh the source before a novelty claim."
+      "Skip the leading symmetry marker c and interpret the remaining 150 symbols in successive pairs as column indices, using the database alphabet.",
+      "Assign row indices 0 through 74 in order. Check bounds, distinctness and the total count.",
+      "Enumerate each unordered triple with exact integer arithmetic. Reject the record if any determinant vanishes."
     ],
-    "human_review_difficulty": "Low for a positive witness; high for a global impossibility proof.",
-    "statement_alignment": "The main statement covers all configurations; the half-turn milestone cannot establish unrestricted nonexistence."
+    "human_review_difficulty": "The main risk is using the wrong alphabet or confusing the class marker with a coordinate.",
+    "statement_alignment": "A single valid configuration suffices. No symmetry assumption or search completeness argument is required."
   },
   "known_attempts": [
-    "The maintained collection attributes recent frontier constructions to Thomas Prellberg, Mitchell Riley and Marijn Heule; it lists no size-75 solution."
+    "Flammenkamp credits Samridh with the construction and Claude Opus 5.6 with writing GPU simulated annealing programs. The database also records earlier constructions by Thomas Prellberg, Mitchell Riley and Marijn Heule for other sizes."
   ],
   "unresolved_checks": [
-    "Refresh the latest table.",
-    "Determine whether the proposed symmetry case has already been exhausted.",
-    "Audit sub-150 records before claiming a lower-count improvement."
+    "The database may contain further examples. An enumeration or a claim of uniqueness would need separate evidence."
   ],
   "attribution": {
     "original_authors": [
       "Henry Ernest Dudeney",
-      "Achim Flammenkamp"
+      "Achim Flammenkamp",
+      "Samridh"
     ],
-    "citation": "Flammenkamp, The No-Three-in-Line Problem, maintained database, table updated 2026-09-11, accessed 2026-10-14. Historical credit to Dudeney follows the source; the 1906 original was not inspected.",
+    "citation": "Cite Samridh for the construction and Achim Flammenkamp for The No-Three-in-Line Problem, entry dated 24 December 2026 and file n75_rct4.few. The entry credits Claude Opus 5.6 for code. The historical attribution to Dudeney follows the database.",
     "curator_credit": "Compiled for Theory Research Atlas with AI assistance."
   },
   "status_search": {
-    "queries": [],
-    "checked_sources": [
-      "SRC-MATH-201"
+    "queries": [
+      "Flammenkamp no three in line n=75 Samridh",
+      "n75_rct4.few"
     ],
-    "result": "The maintained September frontier leaves a size-75 gap; the scoped October search found no authoritative resolution.",
-    "limitations": "Missing records do not certify universal open status. Unpublished constructions or restricted-case impossibility results may exist."
+    "checked_sources": [
+      "SRC-MATH-201",
+      "SRC-MATH-952",
+      "SRC-MATH-953"
+    ],
+    "result": "On 24 December Flammenkamp recorded a construction by Samridh. The published coordinates give 150 distinct grid points with no collinear triple, attaining the upper bound of two points per row.",
+    "limitations": "The result concerns one board size. The database does not claim to enumerate all optimal configurations."
   }
 }

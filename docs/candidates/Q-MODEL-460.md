@@ -10,24 +10,23 @@ Do generic asymptotically flat vacuum data disperse or approach, in the exterior
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.
+**Status basis:** Hintz reports stability near a single subextremal Kerr exterior under explicit decay assumptions. Shen and Wan construct vacuum data that develop several causally independent trapped regions. Whether those regions merge or yield distinct late-time black holes remains a separate question. The sources leave the generic large-data conjecture unsettled.
 
-**Statement check:** Needs clarification. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-405: 2018. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate.
+**Scope limits:** The target concerns the late-time exterior of generic asymptotically flat vacuum data, including data far from Kerr and configurations with several collapsing regions. The mathematical results apply within the stated models. Observational support for those models is a separate question.
 
 **Information still needed**
 
-- Genericity, convergence and exclusion of naked singularities require precise hypotheses; local Kerr stability does not prove the large-data statement.
-- Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.
+- A precise genericity condition and a definition of convergence to several separating exteriors are still needed. Neither cited result classifies the outcome of generic large-data evolution.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411); [Cauchy Data for Formation of Multiple Black Holes with Prescribed ADM Parameters](../sources.md#src-model-954).
 
 **Exact locator:** §2.4, The Final State Conjecture
 
@@ -46,6 +45,35 @@ Do generic asymptotically flat vacuum data disperse or approach, in the exterior
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+Hintz reports stability near a single subextremal Kerr exterior under explicit decay assumptions. Shen and Wan construct vacuum data that develop several causally independent trapped regions. Whether those regions merge or yield distinct late-time black holes remains a separate question. The sources leave the generic large-data conjecture unsettled.
+
+**Search scope:** The target concerns the late-time exterior of generic asymptotically flat vacuum data, including data far from Kerr and configurations with several collapsing regions. The mathematical results apply within the stated models. Observational support for those models is a separate question.
+
+**Inspected evidence**
+
+- [Mathematical General Relativity](../sources.md#src-model-405) — §2.4, PDF p. 17, “The Final State Conjecture”. The conjecture includes dispersion and convergence to a finite collection of separating Kerr exteriors for generic vacuum data.
+- [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411) — Version 2, 3 August 2026. Abstract, Theorem 1.1 and the first consequence on PDF p. 7. For small vacuum perturbations satisfying the asymptotic expansion and decay assumptions, Hintz reports convergence to a nearby subextremal Kerr metric in spatially compact regions. He also derives continuous stability of the Cauchy horizon for rotating Kerr using Dafermos and Luk.
+- [Cauchy Data for Formation of Multiple Black Holes with Prescribed ADM Parameters](../sources.md#src-model-954) — Abstract and Theorem 1.1, followed by the discussion on PDF pp. 3–4. The authors construct smooth asymptotically flat vacuum initial data without trapped surfaces for which trapped surfaces form in separate future domains of dependence.
+
+**Limits and remaining work**
+
+- A precise genericity condition and a definition of convergence to several separating exteriors are still needed. Neither cited result classifies the outcome of generic large-data evolution.
+
+<details>
+<summary>Search queries</summary>
+
+- 2026 Penrose final state conjecture subextremal Kerr stability Hintz multiple black holes formation vacuum Shen Wan
+- Kerr multiple black holes separating late time vacuum final state conjecture December 2026
+
+
+</details>
 
 ### 2026-10-14
 

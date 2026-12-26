@@ -10,28 +10,25 @@ For P=(p_1,...,p_10) in ([0,1]^2)^10, let a(P)=min_(i<j<k) |det(p_j-p_i,p_k-p_i)
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Open after scoped check. **Last checked:** 2026-10-17.
+**Current status:** Open after scoped check. **Last checked:** 2026-12-26.
 
-**Status basis:** Both inspected preprints leave unrestricted n=10 optimality unresolved; the 2026 paper supplies an exact incumbent. A scoped search through 2026-10-14 found no authoritative matching global bound. Inspection of Sudermann-Merx v2 on 2026-10-17 confirmed that n=10 certification remains a stated open direction and clarified the numerical precision of the reported optimization certificates. Solver-tolerance discrepancies in the 2025 paper are retained as unresolved numerical evidence.
+**Status basis:** Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-204: 2025; SRC-MATH-205 and SRC-REVIEW-901: 2026. The scoped status search ended on 2026-10-14; the 2026-10-17 check inspected version 2 and its numerical-certification limits, without repeating a comprehensive literature search.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** Use the full card for assumptions and validation limits.
+**Scope limits:** Ten unrestricted points in the closed unit square. Compare the algebraic construction with the solver bounds in the October revision.
 
 **Information still needed**
 
-- Independently check the published n=10 algebraic witness before using it as a numerical baseline.
-- Identify and check a rigorous unrestricted upper bound before using one in a proof; distinguish numerical solver bounds from exact optimality and account for the precision qualification in Sudermann-Merx v2, Section 4.1.
-- Check newer exact constructions and unrestricted bounds before a novelty claim.
-- Reconcile solver-objective and recomputed-area discrepancies rather than treating them as distinct certified records.
+- The optimization runs have not been independently reproduced. A more recent certified bound may exist.
 
 **Primary branch:** [Geometry](../domains/math.md#math-geom). **Related branches:** [Optimization and operations research](../domains/math.md#math-opt), [Numerical analysis and scientific computation](../domains/math.md#math-numer).
 
-**Sources:** [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204); [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205); [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901).
+**Sources:** [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204); [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205); [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901); [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954).
 
-**Exact locator:** Monji et al. v1, Table 5 and Section 5; Sudermann-Merx v1, Section 7 and Appendix A, Table 11; v2, Sections 4.1, 5.6 and 7, and Appendix A, Table 11.
+**Exact locator:** Monji et al., Table 5. Sudermann-Merx, v1 and v2, Appendix A, Table 11, and v3, §§4.7, 5.1 and 6.
 
 **Potential difficulty:** High. The unrestricted target is a research frontier; a bounded trial has no assured outcome.
 
@@ -48,6 +45,34 @@ For P=(p_1,...,p_10) in ([0,1]^2)^10, let a(P)=min_(i<j<k) |det(p_j-p_i,p_k-p_i)
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Open after scoped check → Open after scoped check.
+
+Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.
+
+**Search scope:** Ten unrestricted points in the closed unit square. Compare the algebraic construction with the solver bounds in the October revision.
+
+**Inspected evidence**
+
+- [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205) — Version 1, Appendix A, Table 11. The ten-point column gives the reference construction attributed to Comellas and Yebra.
+- [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954) — Version 3, §§4.7, 5.1 and 6. The exact ten-point construction gives a lower bound of at least 0.0465374. The reported upper value of 0.0465430 comes from numerical optimization.
+
+**Limits and remaining work**
+
+- The optimization runs have not been independently reproduced. A more recent certified bound may exist.
+
+<details>
+<summary>Search queries</summary>
+
+- Heilbronn triangle unit square n=10 global optimality exact bound December 2026
+- 2603.11107v3 ten points upper bound
+
+
+</details>
 
 ### 2026-10-17
 

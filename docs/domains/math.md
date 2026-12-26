@@ -6,7 +6,7 @@ Abstract structures, spaces, quantities and transformations.
 
 **Boundary:** Formal questions; applications cross-link to their model domain.
 
-**Research sources: 155 · Primary tasks: 158 · Full cards: 10 · Cross-linked tasks: 66.**
+**Research sources: 173 · Primary tasks: 158 · Full cards: 10 · Cross-linked tasks: 66.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -32,7 +32,7 @@ Abstract structures, spaces, quantities and transformations.
 | [Dirichlet interval eigenfunctions and completeness](../candidates/Q-MATH-105.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MATH-105 |
 | [Discrete Gauss-Bonnet on a closed triangular surface](../candidates/Q-MATH-106.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MATH-106 |
 | [Independent audit of the Fano quadratic-Gröbner obstruction](../candidates/Q-MATH-107.md) | Unknown | Curator proposal | Unverified | Outline · Q-MATH-107 |
-| [A 150-point no-three-in-line configuration on a 75 by 75 grid](../cards/Q-MATH-201.md) | High | Literature-origin question | Open after scoped check | Full card · Q-MATH-201 |
+| [A 150-point no-three-in-line configuration on a 75 by 75 grid](../cards/Q-MATH-201.md) | High | Literature-origin question | Reported resolved | Full card · Q-MATH-201 |
 | [A triangle-free 40-vertex graph with independence number at most nine](../cards/Q-MATH-202.md) | High | Literature-origin question | Open after scoped check | Full card · Q-MATH-202 |
 | [The exact ten-point Heilbronn number in the unit square](../cards/Q-MATH-203.md) | High | Literature-origin question | Open after scoped check | Full card · Q-MATH-203 |
 | [Improve the lower bound for R(4,6) with a 36-vertex graph](../cards/Q-MATH-204.md) | High | Literature-origin question | Open after scoped check | Full card · Q-MATH-204 |
@@ -40,12 +40,12 @@ Abstract structures, spaces, quantities and transformations.
 | [Determine R(3,12) within the verified interval 53 to 59](../candidates/Q-MATH-206.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-206 |
 | [Two points on each side in every optimal ten-point Heilbronn configuration](../candidates/Q-MATH-207.md) | Unknown | Curator proposal | Unverified | Outline · Q-MATH-207 |
 | [Lower bounds on the number of critical Heilbronn triangles](../candidates/Q-MATH-208.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-208 |
-| [Riemann hypothesis](../candidates/Q-LAND-301.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-301 |
-| [Birch and Swinnerton-Dyer rank conjecture over Q](../candidates/Q-LAND-302.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-302 |
+| [Riemann hypothesis](../candidates/Q-LAND-301.md) | Frontier | Literature-origin question | Unverified | Outline · Q-LAND-301 |
+| [Birch and Swinnerton-Dyer rank conjecture over Q](../candidates/Q-LAND-302.md) | Frontier | Literature-origin question | Unverified | Outline · Q-LAND-302 |
 | [Rational Hodge conjecture](../candidates/Q-LAND-303.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-303 |
 | [Three-dimensional Navier–Stokes global regularity without forcing](../candidates/Q-LAND-305.md) | Frontier | Literature-origin question | Unverified | Outline · Q-LAND-305 |
 | [Strong Goldbach conjecture (even or binary Goldbach)](../cards/Q-LAND-306.md) | Frontier | Literature-origin question | Open after scoped check | Full card · Q-LAND-306 |
-| [Twin prime conjecture](../candidates/Q-LAND-307.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-307 |
+| [Twin prime conjecture](../candidates/Q-LAND-307.md) | Frontier | Literature-origin question | Open after scoped check | Outline · Q-LAND-307 |
 | [Resolvent degree of the general sextic polynomial](../candidates/Q-LAND-308.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-308 |
 | [Resolvent degree of the general septic polynomial](../candidates/Q-LAND-309.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-309 |
 | [Resolvent degree of the general octic polynomial](../candidates/Q-LAND-310.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-310 |
@@ -65,7 +65,7 @@ Abstract structures, spaces, quantities and transformations.
 | [The smooth slice–ribbon conjecture](../candidates/Q-MATH-314.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-314 |
 | [Computability of the unknotting number](../candidates/Q-MATH-315.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-315 |
 | [The 11/8 conjecture for smooth spin four-manifolds](../candidates/Q-MATH-316.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-316 |
-| [Smooth four-dimensional Schoenflies conjecture](../candidates/Q-MATH-317.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-317 |
+| [Smooth four-dimensional Schoenflies conjecture](../candidates/Q-MATH-317.md) | Frontier | Literature-origin question | Open after scoped check | Outline · Q-MATH-317 |
 | [Whitehead's asphericity conjecture](../candidates/Q-MATH-318.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-318 |
 | [Zeeman's collapsibility conjecture](../candidates/Q-MATH-319.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-319 |
 | [The Erdős–Straus conjecture](../candidates/Q-MATH-320.md) | Frontier | Literature-origin question | Conflicting evidence | Outline · Q-MATH-320 |
@@ -343,6 +343,24 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942) | Research entry | 2026 |
 | [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943) | Research entry | 2026 |
 | [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944) | Research entry | 2026 |
+| [Announcement of a formal proof of the Riemann hypothesis](../sources.md#src-land-950) | Research entry | 2026 |
+| [The extended Riemann hypothesis](../sources.md#src-land-951) | Research entry | 2026 |
+| [Millennium Prize Problems Update](../sources.md#src-land-952) | Research entry | 2026 |
+| [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](../sources.md#src-land-953) | Research entry | 2026 |
+| [Lean exports of OpenAI’s proofs of weak BSD and related results](../sources.md#src-land-954) | Research entry | 2026 |
+| [Variants of the Selberg sieve, and bounded intervals containing many primes](../sources.md#src-land-955) | Research entry | 2014 |
+| [Bounded Gaps Between Primes: An Upper Bound of 176](../sources.md#src-land-956) | Research entry | 2026 |
+| [On the Proof of the Twin Prime Conjecture](../sources.md#src-land-957) | Research entry | 2026 |
+| [Exotic four-spheres detected by Khovanov homology](../sources.md#src-math-950) | Research entry | 2026 |
+| [Diary 1: Initial thoughts](../sources.md#src-math-951) | Research entry | 2026 |
+| [Navier-Stokes Equation](../sources.md#src-land-958) | Research entry | Not verified |
+| [A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing](../sources.md#src-land-959) | Research entry | 2026 |
+| [Number of No Three in Line Configurations](../sources.md#src-math-952) | Research entry | Not verified |
+| [No-three-in-line configuration for n = 75 (rct4)](../sources.md#src-math-953) | Research entry | 2026 |
+| [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954) | Research entry | 2026 |
+| [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960) | Research entry | 2020 |
+| [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961) | Research entry | 2026 |
+| [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -611,7 +629,7 @@ Arithmetic of integers, fields and arithmetic varieties.
 
 **Representative objects:** primes, Diophantine equations, elliptic curves.
 
-**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [Hilbert's 12th problem via p-adic Galois deformations](../sources.md#src-land-311), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On odd perfect numbers with exactly one even exponent greater than 2](../sources.md#src-math-304), [Small Mahler measures with bounds on the house and shortness](../sources.md#src-math-305), [Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24)](../sources.md#src-math-310), [A solution to the Straus–Erdős conjecture](../sources.md#src-math-311), [Odd perfect numbers](../sources.md#src-math-314), [Ulam numbers have zero density (version 12)](../sources.md#src-math-409).
+**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [Hilbert's 12th problem via p-adic Galois deformations](../sources.md#src-land-311), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On odd perfect numbers with exactly one even exponent greater than 2](../sources.md#src-math-304), [Small Mahler measures with bounds on the house and shortness](../sources.md#src-math-305), [Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24)](../sources.md#src-math-310), [A solution to the Straus–Erdős conjecture](../sources.md#src-math-311), [Odd perfect numbers](../sources.md#src-math-314), [Ulam numbers have zero density (version 12)](../sources.md#src-math-409), [Millennium Prize Problems Update](../sources.md#src-land-952), [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](../sources.md#src-land-953), [Lean exports of OpenAI’s proofs of weak BSD and related results](../sources.md#src-land-954).
 
 **Primary tasks in this branch and its descendants**
 
@@ -673,7 +691,7 @@ Analytic methods for arithmetic quantities.
 
 **Representative objects:** L-functions, prime counts, exponential sums.
 
-**Direct source entries:** [Riemann Hypothesis: official problem description](../sources.md#src-land-302), [254A announcement: Analytic prime number theory](../sources.md#src-land-310), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306), [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930), [Goldbach Verification Network: public verification board](../sources.md#src-land-931), [The ternary Goldbach conjecture is true](../sources.md#src-land-932), [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933), [The exceptional set of the Goldbach problem](../sources.md#src-land-934), [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935), [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936), [On Goldbach numbers in short intervals](../sources.md#src-land-937), [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938), [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939), [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940), [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941), [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942), [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943), [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944).
+**Direct source entries:** [Riemann Hypothesis: official problem description](../sources.md#src-land-302), [254A announcement: Analytic prime number theory](../sources.md#src-land-310), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306), [Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10¹⁸](../sources.md#src-land-930), [Goldbach Verification Network: public verification board](../sources.md#src-land-931), [The ternary Goldbach conjecture is true](../sources.md#src-land-932), [An explicit version of Chen’s theorem and the linear sieve](../sources.md#src-land-933), [The exceptional set of the Goldbach problem](../sources.md#src-land-934), [The exceptional set of Goldbach problem and Linnik’s constant](../sources.md#src-land-935), [A computer-assisted 23/33 + ε bound for the exceptional set in the binary Goldbach problem](../sources.md#src-land-936), [On Goldbach numbers in short intervals](../sources.md#src-land-937), [Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes](../sources.md#src-land-938), [A Conditional Proof of the Goldbach Conjecture](../sources.md#src-land-939), [An Elementary Proof of the Binary Goldbach Conjecture (withdrawn)](../sources.md#src-land-940), [Goldbach numbers in intervals of length log² x under the Riemann hypothesis](../sources.md#src-land-941), [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942), [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943), [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944), [Announcement of a formal proof of the Riemann hypothesis](../sources.md#src-land-950), [The extended Riemann hypothesis](../sources.md#src-land-951), [Millennium Prize Problems Update](../sources.md#src-land-952), [Variants of the Selberg sieve, and bounded intervals containing many primes](../sources.md#src-land-955), [Bounded Gaps Between Primes: An Upper Bound of 176](../sources.md#src-land-956), [On the Proof of the Twin Prime Conjecture](../sources.md#src-land-957), [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960), [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961), [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962).
 
 **Primary tasks in this branch and its descendants**
 
@@ -719,7 +737,7 @@ Metric, differential and algebraic structures on spaces.
 
 **Representative objects:** varieties, metrics, curvature.
 
-**Direct source entries:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The No-Three-in-Line Problem](../sources.md#src-math-201), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Constructions and bounds for subspace codes](../sources.md#src-phys-702), [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703), [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704), [What Is a Scissors Congruence?](../sources.md#src-land-923), [The Kepler conjecture](../sources.md#src-land-925), [Dense crystalline dimer packings of regular tetrahedra](../sources.md#src-land-926).
+**Direct source entries:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The No-Three-in-Line Problem](../sources.md#src-math-201), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Constructions and bounds for subspace codes](../sources.md#src-phys-702), [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703), [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704), [What Is a Scissors Congruence?](../sources.md#src-land-923), [The Kepler conjecture](../sources.md#src-land-925), [Dense crystalline dimer packings of regular tetrahedra](../sources.md#src-land-926), [Number of No Three in Line Configurations](../sources.md#src-math-952), [No-three-in-line configuration for n = 75 (rct4)](../sources.md#src-math-953), [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954).
 
 **Primary tasks in this branch and its descendants**
 
@@ -965,7 +983,7 @@ Topology of knots and low-dimensional manifolds.
 
 **Representative objects:** knots, three-manifolds, four-manifolds.
 
-**Direct source entries:** [K3: A new problem list in low-dimensional topology — Workshop Summary](../sources.md#src-math-005), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [A Dunfield–Gong 4-Sphere is Standard](../sources.md#src-math-312), [The congruence subgroup property for mapping class groups and the residual finiteness of hyperbolic groups](../sources.md#src-math-609), [From arcs to curves: Quadratic growth of 1-systems](../sources.md#src-math-800), [Sparse curve systems have intermediate growth type](../sources.md#src-math-801).
+**Direct source entries:** [K3: A new problem list in low-dimensional topology — Workshop Summary](../sources.md#src-math-005), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [A Dunfield–Gong 4-Sphere is Standard](../sources.md#src-math-312), [The congruence subgroup property for mapping class groups and the residual finiteness of hyperbolic groups](../sources.md#src-math-609), [From arcs to curves: Quadratic growth of 1-systems](../sources.md#src-math-800), [Sparse curve systems have intermediate growth type](../sources.md#src-math-801), [Exotic four-spheres detected by Khovanov homology](../sources.md#src-math-950), [Diary 1: Initial thoughts](../sources.md#src-math-951).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1326,7 +1344,7 @@ Existence, regularity and structure of ODE/PDE solutions.
 
 **Representative objects:** weak solutions, boundary problems, energies.
 
-**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Navier-Stokes Announcement](../sources.md#src-math-015), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Existence and Smoothness of the Navier-Stokes Equation](../sources.md#src-land-306), [On the Navier–Stokes Millennium Prize Problem](../sources.md#src-land-904), [Finite-time blow-up for the Navier–Stokes equations](../sources.md#src-land-905), [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](../sources.md#src-land-906).
+**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Navier-Stokes Announcement](../sources.md#src-math-015), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Existence and Smoothness of the Navier-Stokes Equation](../sources.md#src-land-306), [On the Navier–Stokes Millennium Prize Problem](../sources.md#src-land-904), [Finite-time blow-up for the Navier–Stokes equations](../sources.md#src-land-905), [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](../sources.md#src-land-906), [Navier-Stokes Equation](../sources.md#src-land-958), [A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing](../sources.md#src-land-959).
 
 **Primary tasks in this branch and its descendants**
 

@@ -2424,7 +2424,8 @@
   {
     "source_id": "SRC-MATH-601",
     "domain_ids": [
-      "LOGIC.RECUR"
+      "LOGIC.RECUR",
+      "CS.SEMANTICS"
     ],
     "mapping_basis": "The inspected statement or follow-up result directly bears on the candidate in this subject area; this mapping does not imply complete coverage."
   },
@@ -4189,5 +4190,195 @@
       "MATH.NUM.ANALYTIC"
     ],
     "mapping_basis": "Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers."
+  },
+  {
+    "source_id": "SRC-LAND-950",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Alpöge credits Claude and reports a proof and formalization of the Riemann hypothesis."
+  },
+  {
+    "source_id": "SRC-LAND-951",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Sutherland reports that OpenAI’s separate formalization at commit 0a7d702ba75d passed its checks. The challenge includes the classical Riemann hypothesis."
+  },
+  {
+    "source_id": "SRC-LAND-952",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC",
+      "MATH.NUM"
+    ],
+    "mapping_basis": "Clay acknowledges the announcements for the Riemann hypothesis and Birch and Swinnerton-Dyer and explains the role of human understanding and broad acceptance in evaluating them."
+  },
+  {
+    "source_id": "SRC-LAND-953",
+    "domain_ids": [
+      "MATH.NUM"
+    ],
+    "mapping_basis": "The authors claim equality of analytic and algebraic rank for all elliptic curves over ℚ and explicitly distinguish the stronger leading-term formula."
+  },
+  {
+    "source_id": "SRC-LAND-954",
+    "domain_ids": [
+      "MATH.NUM"
+    ],
+    "mapping_basis": "Sutherland reports eight successful checks of WeierstrassCurve.Affine.Rat.weakBSD at commit 25d68c071b48. It asserts rank equality for every elliptic curve over ℚ."
+  },
+  {
+    "source_id": "SRC-LAND-955",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The Polymath project gives an unconditional upper bound of 246 for the limit inferior of consecutive prime gaps."
+  },
+  {
+    "source_id": "SRC-LAND-956",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The authors report infinitely many consecutive prime gaps at most 176."
+  },
+  {
+    "source_id": "SRC-LAND-957",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The author explicitly identifies an outstanding estimate in the fixed-shift proof. The result covering almost all shifts has different quantifiers."
+  },
+  {
+    "source_id": "SRC-MATH-950",
+    "domain_ids": [
+      "MATH.TOP.LOW"
+    ],
+    "mapping_basis": "The authors state that their punctured examples cannot arise as complementary regions of a smooth three-sphere in the standard four-sphere."
+  },
+  {
+    "source_id": "SRC-MATH-951",
+    "domain_ids": [
+      "MATH.TOP.LOW"
+    ],
+    "mapping_basis": "Ren explains the additional embedding condition and describes smooth four-dimensional Schoenflies as open."
+  },
+  {
+    "source_id": "SRC-LAND-958",
+    "domain_ids": [
+      "MATH.ANAL.PDE"
+    ],
+    "mapping_basis": "The institute places Navier–Stokes in its active category."
+  },
+  {
+    "source_id": "SRC-LAND-959",
+    "domain_ids": [
+      "MATH.ANAL.PDE"
+    ],
+    "mapping_basis": "The authors present a simplified construction that starts from rest, uses a smooth compactly supported force and develops a singularity at time one."
+  },
+  {
+    "source_id": "SRC-MODEL-950",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "In spherical symmetry, the preprint reports nonlinear stability of a family of self-similar naked singularities under perturbations in a localized Hölder topology."
+  },
+  {
+    "source_id": "SRC-MODEL-951",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors report trapped-surface formation for arbitrarily small anisotropic perturbations of outgoing data in a scale-critical norm around a family of nonspherical solutions."
+  },
+  {
+    "source_id": "SRC-MODEL-952",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "For vacuum data satisfying the stated conditions inside a black hole, the metric extends continuously across part of a Cauchy horizon."
+  },
+  {
+    "source_id": "SRC-MODEL-953",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "Under a specified nonlinear Price-law estimate inside a black hole approaching subextremal Kerr, the author reports curvature blow-up and Lipschitz inextendibility across a portion of the horizon near future timelike infinity."
+  },
+  {
+    "source_id": "SRC-MODEL-954",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors construct smooth asymptotically flat vacuum initial data without trapped surfaces for which trapped surfaces form in separate future domains of dependence."
+  },
+  {
+    "source_id": "SRC-MODEL-955",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "With positive cosmological constant, initial expansion everywhere, suitable two-dimensional symmetry orbits, energy conditions and restrictions on singularities, the authors obtain de Sitter behaviour on arbitrarily large spacetime regions even for large initial density fluctuations."
+  },
+  {
+    "source_id": "SRC-MODEL-956",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The author proves nonlinear stability for vacuum perturbations of de Sitter space in at least three spatial dimensions and describes the regularity of the conformally rescaled metric at the future boundary."
+  },
+  {
+    "source_id": "SRC-MATH-952",
+    "domain_ids": [
+      "MATH.GEOM"
+    ],
+    "mapping_basis": "The table records a known configuration in class rct4 for n = 75."
+  },
+  {
+    "source_id": "SRC-MATH-953",
+    "domain_ids": [
+      "MATH.GEOM"
+    ],
+    "mapping_basis": "After the class marker c, the file gives two column symbols per row for all 75 rows. It supplies the witness for the existence claim."
+  },
+  {
+    "source_id": "SRC-MATH-954",
+    "domain_ids": [
+      "MATH.GEOM"
+    ],
+    "mapping_basis": "The exact ten-point construction gives a lower bound of at least 0.0465374. The reported upper value of 0.0465430 comes from numerical optimization."
+  },
+  {
+    "source_id": "SRC-FORMAL-950",
+    "domain_ids": [
+      "CS.SEMANTICS"
+    ],
+    "mapping_basis": "The authors claim unique normal forms for non-ω-overlapping systems."
+  },
+  {
+    "source_id": "SRC-FORMAL-951",
+    "domain_ids": [
+      "CS.SEMANTICS"
+    ],
+    "mapping_basis": "The author reports a three-term counterexample to Lemma 64 and explains why the published proof depends on it."
+  },
+  {
+    "source_id": "SRC-LAND-960",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "A Möbius-twisted distribution hypothesis at a level strictly between 1/2 and 1 suffices for all sufficiently large even integers. The indicated residue class alone suffices."
+  },
+  {
+    "source_id": "SRC-LAND-961",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "The author studies signed weighted averages over the additive parameter under GRH, simple zeta zeros and a weak Gonek–Hejhal hypothesis."
+  },
+  {
+    "source_id": "SRC-LAND-962",
+    "domain_ids": [
+      "MATH.NUM.ANALYTIC"
+    ],
+    "mapping_basis": "Under Dirichlet GRH the author reports violations of hypothesis R even for many integers with numerous Goldbach representations."
   }
 ]

@@ -8,8 +8,8 @@ Difficulty concerns the stated target, not the ease of stating a question. A fin
 | --- | --- | --- | --- |
 | Low | A routine or tightly bounded task under stated prerequisites. | 0 | 0 |
 | Medium | Substantial but structured work; feasibility still needs testing. | 0 | 0 |
-| High | Specialist research with significant unresolved obstacles. | 59 | 100 |
-| Frontier | A major long-standing target or comparably deep general problem. | 77 | 16 |
+| High | Specialist research with significant unresolved obstacles. | 58 | 100 |
+| Frontier | A major long-standing target or comparably deep general problem. | 75 | 18 |
 | Unknown | Insufficient task-specific evidence for a defensible rating. | 147 | 106 |
 
 ## Candidates with open-status evidence
@@ -24,7 +24,6 @@ Difficulty concerns the stated target, not the ease of stating a question. A fin
 | [Binary length-12 covering codes of radius three](cards/Q-CODE-201.md) | Low | No named model evaluated; assumes a tool-using model able to implement finite search and integer checkers, with human review of problem encoding and novelty. An explicit finite witness is cheap to inspect and the target is precise, making bounded construction search a reasonable first trial. The search itself may still be difficult. |
 | [Ternary length-seven covering codes of radius two](cards/Q-CODE-202.md) | Low | No named model evaluated; assumes a tool-using model able to implement finite search and integer checkers, with human review of problem encoding and novelty. An explicit finite witness is cheap to inspect and the target is precise, making bounded construction search a reasonable first trial. The search itself may still be difficult. |
 | [Quaternary length-six covering codes of radius two](cards/Q-CODE-203.md) | Low | No named model evaluated; assumes a tool-using model able to implement finite search and integer checkers, with human review of problem encoding and novelty. The recent construction must first be checked and its restrictions understood. A bounded improvement search is then plausible, with a particularly simple independent witness test. |
-| [A 150-point no-three-in-line configuration on a 75 by 75 grid](cards/Q-MATH-201.md) | Medium | No named model evaluated; assumes tool-using AI able to implement integer constraints, reason about symmetry and produce inspectable solver inputs. Priority applies to the bounded construction experiment: its output is precise and independently checkable. It does not predict that the frontier target will be solved. |
 | [A triangle-free 40-vertex graph with independence number at most nine](cards/Q-MATH-202.md) | Medium | No named model evaluated; assumes tool-using AI with graph algorithms, exact SAT formulations and certificate handling. There is a decisive compact witness, but existing extensive searches make an arbitrary small neighborhood uncertain. Validate the checker and justify seed selection first. |
 | [The exact ten-point Heilbronn number in the unit square](cards/Q-MATH-203.md) | Medium | No named model evaluated; assumes tool-using AI with nonconvex optimization, symbolic algebra, rational reconstruction and exact or interval checking. Priority applies to the capped construction search and exact certificate workflow. The twenty-variable formulation and 120-triangle checker make a limited experiment reviewable; the full global optimum remains difficult. |
 | [Improve the lower bound for R(4,6) with a 36-vertex graph](cards/Q-MATH-204.md) | Low | No named model evaluated; assumes tool-using AI with exact graph algorithms, SAT encodings and reproducible solver inputs. The proposed bounded construction trial has reusable attributed seeds and a transparent independent checker. The recommendation concerns reviewability and controlled scope, not an expectation of solving the full problem. |
@@ -83,8 +82,6 @@ Difficulty concerns the stated target, not the ease of stating a question. A fin
 | Question | Verification burden | Possible AI role |
 | --- | --- | --- |
 | [Yang-Mills existence and a mass gap in four dimensions](candidates/Q-MODEL-004.md) | High | A tool-using assistant could organize axioms, test estimates in restricted models and help formalize lemmas; a full solution is not forecast. |
-| [Riemann hypothesis](candidates/Q-LAND-301.md) | High | A tool-using mathematical assistant could compare equivalent criteria, audit analytic estimates and construct rigorously bounded finite-height calculations. |
-| [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) | High | A tool-using mathematical assistant could compare descent and L-function evidence for a chosen curve family and assist in checking the hypotheses of known rank theorems. |
 | [Rational Hodge conjecture](candidates/Q-LAND-303.md) | High | A tool-using mathematical assistant could organize cycle computations in a specified family and help compare Hodge-theoretic criteria with explicit algebraic constructions. |
 | [P versus NP](candidates/Q-LAND-304.md) | High | A tool-using mathematical assistant could audit a proposed algorithm or lower-bound lemma, check quantifiers, and compare a restricted approach with known proof barriers. |
 | [Strong Goldbach conjecture (even or binary Goldbach)](cards/Q-LAND-306.md) | High | The reported minimum is a ready calibration. The first-occurrence table offers a bounded search with a clear stopping point. The two analytic audits address explicit steps whose hypotheses a specialist can inspect. |
@@ -426,10 +423,12 @@ These source-defined questions remain provisional or have conflicting evidence. 
 </details>
 
 <details>
-<summary>Frontier · 16 provisional candidates</summary>
+<summary>Frontier · 18 provisional candidates</summary>
 
 | Question | Primary branch | Evidence status | Verification burden |
 | --- | --- | --- | --- |
+| [Riemann hypothesis](candidates/Q-LAND-301.md) | [Analytic number theory](domains/math.md#math-num-analytic) | Unverified | High |
+| [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Unverified | High |
 | [Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md) | [Differential equations and variational analysis](domains/math.md#math-anal-pde) | Unverified | High |
 | [The Erdős–Straus conjecture](candidates/Q-MATH-320.md) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Conflicting evidence | High |
 | [The invariant subspace problem on complex Hilbert space](candidates/Q-MATH-324.md) | [Functional and operator analysis](domains/math.md#math-anal-func) | Conflicting evidence | High |
@@ -534,7 +533,7 @@ These source-defined questions remain provisional or have conflicting evidence. 
 | [Decidability separation for constant restrictions](candidates/Q-FORMAL-482.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
 | [Unification modulo mid-commutativity](candidates/Q-FORMAL-483.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
 | [Decidable confluence classes for hypergraph rewriting](candidates/Q-FORMAL-484.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
-| [Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
+| [Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Conflicting evidence | High |
 | [Strong sequentiality for general rewrite systems](candidates/Q-FORMAL-486.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
 | [Combining orderings with typed beta-eta reduction](candidates/Q-FORMAL-487.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
 | [Modularity of total termination](candidates/Q-FORMAL-488.md) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unverified | High |
