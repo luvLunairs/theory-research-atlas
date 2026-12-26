@@ -2,7 +2,7 @@
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
-How much speed can gradient descent gain by changing only its predetermined step lengths? The answer would identify a basic limit of this widely used optimization method.
+How fast can gradient descent converge if all step lengths are fixed in advance? Recent preprints report matching bounds when the stopping time is known and matching polynomial exponents when one schedule must work at every stopping time.
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-510%3A+Optimal+acceleration+from+predetermined+gradient-descent+stepsizes&target=Q-FORMAL-510) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-510%3A+Optimal+acceleration+from+predetermined+gradient-descent+stepsizes&target=Q-FORMAL-510)
 
@@ -17,7 +17,7 @@ How much speed can gradient descent gain by changing only its predetermined step
 | Primary field | [Optimization and operations research](../domains/math.md#math-opt) |
 | Related fields | [Algorithms and data structures](../domains/cs.md#cs-alg) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-20 |
+| Current status | [Needs further verification](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -29,7 +29,7 @@ How much speed can gradient descent gain by changing only its predetermined step
 
 For x_t=x_(t-1)-eta_t grad f(x_(t-1)), with positive deterministic stepsizes chosen before the run, determine the sharp asymptotic worst-case last-iterate objective-gap rate on all finite-dimensional convex L-smooth functions admitting a minimizer. Write R_N for the gap normalized by L||x_0-x_*||^2, taking its supremum over dimension, objective, minimizer x_* and initial point x_0 outside the minimizer set. In the known-horizon setting, minimize this supremum over length-N schedules; in the anytime setting, require one infinite schedule to satisfy its guarantee at every stopping time.
 
-**Required output:** Close or narrow one of the two source-reported rate gaps, specifying which setting is addressed.
+**Required output:** Check the reported fixed-horizon match up to constants. For the anytime problem, determine what gap remains after retaining all factors in the upper and lower bounds.
 
 **Scope:** Two related rates are recorded together to prevent conflation. A known-horizon schedule may depend on N; an anytime schedule cannot depend on its future stopping time. Quadratic-only or stochastic-gradient results answer different questions.
 
@@ -72,6 +72,8 @@ For x_t=x_(t-1)-eta_t grad f(x_(t-1)), with positive deterministic stepsizes cho
 2. Audit every inequality and its dimension dependence.
 3. Check finite identities with exact or certified arithmetic when applicable.
 4. Have an optimization specialist inspect horizon and asymptotic quantifiers.
+5. For predetermined positive steps, check the upper construction at all required lengths and the inclusion of this schedule class in each lower bound.
+6. Distinguish a lower bound at every horizon from one at infinitely many horizons for each fixed schedule. Preserve the full exponent correction.
 
 **Statement alignment:** Distinguish final iterate from best iterate, known horizon from anytime, and general smooth convex objectives from quadratics.
 
@@ -95,21 +97,22 @@ For x_t=x_(t-1)-eta_t grad f(x_(t-1)), with positive deterministic stepsizes cho
 - A successful schedule on selected functions need not control the worst case.
 - Interchanging schedule, dimension, instance and horizon quantifiers changes the target.
 - Large steps can cause transient growth even when terminal performance improves.
+- A vanishing correction to the exponent can still give an unbounded factor. The anytime lower bound applies along a subsequence that can depend on the schedule.
 
 ### Checks still needed
 
-- Independent audit of the latest lower-bound proof.
-- Refresh later literature for the exact setting before making a novelty claim.
+- Check the fixed-horizon lower bound and the extension of the upper bound from silver terminal lengths to arbitrary N.
+- Check whether later work removes the subpolynomial discrepancy for anytime schedules under the same positivity and normalization conventions.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The September 2026 paper leaves the sharp rates unresolved. The scoped later-work search found no matching resolution or correction. Acceleration beyond 1/N is already known in both settings.
+**Status basis:** Jeong and Hong report a sharp fixed-horizon rate with exponent p = log₂(1+√2). Ye and Liu report the optimal anytime exponent 2p/(1+p). Matching exponents alone leave room for factors that vary with the horizon.
 
 [Dated literature checks and remaining limits](../candidates/Q-FORMAL-510.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** Jung, Cho and Yun, equation (1), Theorems 1.1-1.2 and Section 5; Altschuler and Parrilo, Sections 1-3; Zhang et al., publisher abstract.
+**Exact problem / theorem locator:** Jung, Cho and Yun, equation (1), Theorems 1.1-1.2 and Section 5; Altschuler and Parrilo, Sections 1-3; Zhang et al., publisher abstract. Jeong and Hong on the fixed horizon. Ye and Liu, version 3, Theorem 1.2 on anytime schedules.
 
 ### Sources
 
@@ -122,12 +125,18 @@ For x_t=x_(t-1)-eta_t grad f(x_(t-1)), with positive deterministic stepsizes cho
 - [Anytime Acceleration of Gradient Descent](../sources.md#src-impact-003). Zihan Zhang; Jason Lee; Simon Du; Yuxin Chen. 2025. [Read source](https://proceedings.mlr.press/v291/zhang25a.html).
   - **Relevant sections:** COLT 2025, PMLR 291:5991-6013; conference 30 June-4 July 2025; publisher abstract and bibliography.
   - **Source limitations:** Publisher abstract inspected; the full proof was not audited. The sharp anytime exponent remains a separate question.
+- [Silver rate is sharp for gradient descent](../sources.md#src-cur-037). Yechan Jeong; Youngjoon Hong. 2026. [Read source](https://arxiv.org/abs/2611.30100).
+  - **Relevant sections:** Version 2, abstract and Theorem 1.1. See also the discussion of anytime schedules.
+  - **Source limitations:** The fixed-horizon result does not settle a guarantee at every stopping time.
+- [Silver Rate Is (Almost) Optimal for Gradient Descent](../sources.md#src-cur-038). Yuhan Ye; Kaizhao Liu. 2026. [Read source](https://arxiv.org/html/2609.09152v3).
+  - **Relevant sections:** Version 3, Theorems 1.1 and 1.2 and conclusion.
+  - **Source limitations:** The exponent comparison does not establish a constant-factor match or cover adaptive steps.
 
 ### Known results and partial progress
 
-- Let a=log_2(1+sqrt(2)) and b=log_2(1+sqrt(3)). The silver construction gives O(N^-a) at terminal lengths N=2^k-1; the September 2026 paper records this best-known non-anytime exponent and reports Omega(N^-b) for every length-N schedule.
-- For anytime schedules, the published upper exponent is 2a/(1+a). The later barrier is limsup_N N^(2b/(1+b)) R_N &gt;= c for a universal c&gt;0.
-- These are different optimization problems; the anytime barrier is not a lower bound at every N.
+- Let p = log₂(1+√2) and a = 2p/(1+p). Altschuler and Parrilo’s silver schedule gives O(N^(−p)) at terminal lengths 2^k−1. Zhang and coauthors report an anytime upper bound O(N^(−a)).
+- Jung, Cho and Yun gave earlier lower bounds in both settings. Jeong and Hong now report a sharp fixed-horizon rate Θ(N^(−p)). Their lower bound allows arbitrary predetermined real steps, including the positive schedules considered here.
+- Ye and Liu’s Theorem 1.2 reports that for some universal C &gt; 0, every infinite nonnegative schedule satisfies R_N ≥ N^(−a−C√(log log N / log N)) for infinitely many N. This matches the polynomial exponent and leaves a subpolynomial factor in the comparison.
 
 **Research value:** Determines how much acceleration can come from stepsizes alone. Relevance to optimization theory is direct; benefits for nonconvex training require separate evidence.
 
@@ -137,9 +146,9 @@ No formal dependency or equivalence is asserted.
 
 ### Scope of the status check
 
-**Finding:** The September 2026 paper leaves the sharp rates unresolved. The scoped later-work search found no matching resolution or correction. Acceleration beyond 1/N is already known in both settings.
+**Finding:** Jeong and Hong report a sharp fixed-horizon rate with exponent p = log₂(1+√2). Ye and Liu report the optimal anytime exponent 2p/(1+p). Matching exponents alone leave room for factors that vary with the horizon.
 
-**Search limits:** Bounded title, identifier and terminology searches; unpublished results or different terminology may be missed. No full proof audit.
+**Search limits:** Check positive-step upper bounds and any residual factors in the anytime estimates before claiming a sharp rate up to constants.
 
 <details>
 <summary>Literature references checked</summary>
@@ -149,19 +158,22 @@ No formal dependency or equivalence is asserted.
 - "gradient descent" "step-size" "1.450" October 2026
 - "gradient descent" "stepsize" "October 2026" "lower bound"
 - "2609.04032" correction
+- gradient descent silver rate sharp fixed horizon anytime lower bound 2026
 
 **Sources checked:**
 
 - [Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent](../sources.md#src-impact-001)
 - [Acceleration by stepsize hedging: Silver Stepsize Schedule for smooth convex optimization](../sources.md#src-impact-002)
 - [Anytime Acceleration of Gradient Descent](../sources.md#src-impact-003)
+- [Silver rate is sharp for gradient descent](../sources.md#src-cur-037)
+- [Silver Rate Is (Almost) Optimal for Gradient Descent](../sources.md#src-cur-038)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- The cited papers supply upper and lower bounds. No project research attempt has been run.
+- Jeong and Hong address fixed horizons. Ye and Liu also treat anytime schedules. The reported proofs have not been independently verified by the Atlas.
 
 </details>
 
@@ -179,8 +191,12 @@ No formal dependency or equivalence is asserted.
 - Minchan Jung
 - Hanseul Cho
 - Chulhee Yun
+- Yechan Jeong
+- Youngjoon Hong
+- Yuhan Ye
+- Kaizhao Liu
 
-**Suggested citation:** Cite the specific bound used: Altschuler and Parrilo, Mathematical Programming 213 (2025), 1105-1118; Zhang et al., COLT 2025, PMLR 291; Jung, Cho and Yun, arXiv:2609.04032v2.
+**Suggested citation:** Cite the specific bound used: Altschuler and Parrilo, Mathematical Programming 213 (2025), 1105-1118; Zhang et al., COLT 2025, PMLR 291; Jung, Cho and Yun, arXiv:2609.04032v2. For the later bounds, see Jeong and Hong, arXiv:2611.30100v2, Theorem 1.1, and Ye and Liu, arXiv:2609.09152v3, Theorems 1.1–1.2.
 
 **Editorial credit:** Compiled for Theory Research Atlas with Codex assistance.
 
@@ -217,14 +233,14 @@ No project proof, counterexample or research computation is supplied.
 
 **Novelty:** Requires future literature review.
 
-Any new claim needs a focused comparison at the time of submission.
+A new claim must identify which setting, residual factor or schedule class it improves relative to the November revisions.
 
 <details>
 <summary>Difficulty and significance</summary>
 
 **Difficulty:** High.
 
-The full target requires a general argument beyond the inspected partial results.
+Checking the reported fixed-horizon rate requires uniform bounds over all schedules and dimensions. The anytime result has an additional vanishing exponent term and an infinitely-often quantifier.
 
 **Evidence type:** Editorial estimate not measured.
 
@@ -241,6 +257,15 @@ The reasons are given under [research value](#evidence).
 No project attempts or human reviews have been recorded.
 
 <details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Separated the claimed sharp fixed-horizon rate from the anytime exponent and recorded its full lower-bound quantifiers. |
+
+</details>
+
+<details>
 <summary>Record information</summary>
 
 | Field | Recorded value |
@@ -252,7 +277,7 @@ No project attempts or human reviews have been recorded.
 | Primary domain ID | `MATH.OPT` |
 | Cross-domain IDs | `CS.ALG` |
 | Origin code | `literature_open` |
-| Status code | `source_reports_open` |
+| Status code | `unverified` |
 | Curator-designed scope | No |
 | Detailed entry | Yes |
 | Record level | `C` |

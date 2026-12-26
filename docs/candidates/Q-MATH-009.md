@@ -10,23 +10,24 @@ For dimensions n>5, construct a polytope K that is an intersection body but is n
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-13.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
 **Status basis:** Listed as a construction problem in the 2010 workshop notes. No current status audit has been completed.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-011: 2010. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The 26 December 2026 check concerns access to the original document only.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
 **Information still needed**
 
 - Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Geometry](../domains/math.md#math-geom). **Related branches:** [Analysis](../domains/math.md#math-anal).
 
-**Sources:** [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011).
+**Sources:** [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011); [Mahler's conjecture and duality in convex geometry — workshop](../sources.md#src-event-006).
 
 **Exact locator:** Problem 16, printed page 3.
 
@@ -41,6 +42,37 @@ For dimensions n>5, construct a polytope K that is an intersection body but is n
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Access limited. **Statement:** Needs clarification.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The historical source report is unchanged. The current status was not established.
+
+**Search scope:** The original AIM file returned HTTP 404. The workshop listing identifies the event but does not supply the problem text. The earlier attribution is retained pending recovery of the document.
+
+**Inspected evidence**
+
+- [Mahler's conjecture and duality in convex geometry — workshop](../sources.md#src-event-006) — Workshop heading. Identifies the AIM workshop associated with SRC-MATH-011.
+
+**Limits and remaining work**
+
+- The event page cannot confirm the precise formulation or any later result.
+
+<details>
+<summary>Search queries</summary>
+
+- https://aimath.org/WWN/mahlerduality/mahlerduality.pdf
+- https://aimath.org/workshops/mahlerduality/
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

@@ -1,10 +1,10 @@
-# A linear bound for avoiding a specified automaton state
+# Avoiding a specified automaton state in at most 2n−2 steps
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
-A resettable finite machine can be driven away from a chosen state. The question is whether fewer than twice as many input symbols as states always suffice. A single small counterexample would be decisive; an unsuccessful sample search would not establish the bound.
+In a strongly connected synchronizing machine with n states, can one input word of at most 2n−2 symbols keep every starting state from ending at a chosen state? A single machine requiring 2n−1 symbols or more would disprove the conjecture.
 
-[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-201%3A+A+linear+bound+for+avoiding+a+specified+automaton+state&target=Q-FORMAL-201) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-201%3A+A+linear+bound+for+avoiding+a+specified+automaton+state&target=Q-FORMAL-201)
+[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-201%3A+Avoiding+a+specified+automaton+state+in+at+most+2n%E2%88%922+steps&target=Q-FORMAL-201) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-201%3A+Avoiding+a+specified+automaton+state+in+at+most+2n%E2%88%922+steps&target=Q-FORMAL-201)
 
 [At a glance](#at-a-glance) · [The task](#problem) · [Resources and verification](#verification) · [Evidence and context](#evidence) · [AI trial assessment](#assessment) · [Research records](#audit-trail)
 
@@ -17,7 +17,7 @@ A resettable finite machine can be driven away from a chosen state. The question
 | Primary field | [Algorithms and data structures](../domains/cs.md#cs-alg) |
 | Related fields | [Combinatorics and discrete mathematics](../domains/math.md#math-comb) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-14 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -102,14 +102,17 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 
 - Confirm that any proposed sample family lies outside published classifications and later exhaustive checks.
 - The 2026 survey wording differs from the original by omitting strong connectivity; the original hypothesis governs this card.
+- Check the revised suffix-image argument and its formal statement before relying on the new quadratic bound. Its n ≥ 3 assumption excludes the two-state case.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The original formulation supplies the essential strong-connectivity condition. The 2026 survey still presents the avoiding bound as a conjecture; no general resolution was found in the scoped later-source check.
+**Status basis:** Szykuła’s survey lists the 2n−2 bound as a conjecture. Su reports a quadratic upper bound for every avoidable state in a broader class of automata. The linear target remains distinct.
 
-**Exact problem / theorem locator:** Kisielewicz–Kowalski–Szykuła, §3, Conjecture 5; Szykuła, §2.2, Conjecture 2.
+[Dated literature checks and remaining limits](../candidates/Q-FORMAL-201.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
+
+**Exact problem / theorem locator:** Kisielewicz–Kowalski–Szykuła, §3, Conjecture 5; Szykuła, §2.2, Conjecture 2. Su, Hexagon 2612.02734v2, abstract.
 
 ### Sources
 
@@ -122,12 +125,16 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 - [Synchronizing Automata: Open Problems](../sources.md#src-formal-201). Marek Szykuła. 2026. [Read source](https://arxiv.org/pdf/2608.24245).
   - **Relevant sections:** EPTCS 451, pp. 33–47; §§2.2–2.6; Conjectures 2 and 6, Open Problems 4 and 13.
   - **Source limitations:** The statement of Conjecture 2 omits the strong-connectivity condition present in the original KKS formulation. The atlas retains that condition. Later September and October 2026 preprints change some examples in this survey; its Figure 3 conjecture is not treated here as unresolved.
+- [Avoiding a state by counting suffix images](../sources.md#src-cur-054). Xinping Su. 2026. [Read source](https://hexagonmath.org/2612.02734v2).
+  - **Relevant sections:** Version 2, 16 December 2026, abstract and provenance.
+  - **Source limitations:** Hexagon names Xinping Su as contributor and flags primarily AI-generated text. The reported Lean proof awaits independent review.
 
 ### Known results and partial progress
 
 - The original KKS conjecture includes strong connectivity; omitting it admits unavoidably fixed sink states.
 - Ferens–Szykuła–Vorel give extremal avoiding constructions and report binary checks through 11 states.
 - The 2026 survey records a quadratic general upper bound, (n−2)(n−1)+2, and retains the linear-bound conjecture.
+- A December manuscript contributed by Xinping Su reports a bound of n(n+1)/2−2 for any avoidable state of a complete deterministic automaton with n ≥ 3. It requires neither strong connectivity nor synchronization. The bound is quadratic and leaves the proposed 2n−2 guarantee unresolved.
 
 **Research value:** Avoiding-word bounds feed into bounds for synchronization. A new extremal construction or a rigorous structural lemma would have broader value than another unqualified random sample.
 
@@ -138,12 +145,16 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 
 ### Scope of the status check
 
-**Finding:** The scoped check found the avoiding conjecture retained in the 2026 survey; the later preprints address other synchronization invariants.
+**Finding:** Szykuła’s survey lists the 2n−2 bound as a conjecture. Su reports a quadratic upper bound for every avoidable state in a broader class of automata. The linear target remains distinct.
 
-**Search limits:** This establishes a dated source-reported open question, not an exhaustive proof that no resolution exists. Finite-source claims await independent review.
+**Search limits:** The quadratic estimate does not establish the conjectured linear bound. No independent Lean replay is recorded.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- short avoiding words 2n-2 synchronizing automata suffix images 2026
 
 **Sources checked:**
 
@@ -152,6 +163,7 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 - [Synchronizing Automata: Open Problems](../sources.md#src-formal-201)
 - [The triple rendezvous time of a synchronizing automaton can be floor(4n/3)](../sources.md#src-formal-204)
 - [The compress-with-another threshold of Szykuła's Figure 3 family](../sources.md#src-formal-205)
+- [Avoiding a state by counting suffix images](../sources.md#src-cur-054)
 
 </details>
 
@@ -159,6 +171,7 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 <summary>Previous attempts and public records</summary>
 
 - The 2016 and 2021 papers report finite exhaustive checks and explicit constructions; their computations have not been rerun here.
+- The Hexagon submission reports a polynomial-time construction and a Lean proof of the quadratic estimate. It discloses primarily AI-generated text. The Atlas has not replayed the proof.
 
 </details>
 
@@ -171,7 +184,7 @@ For every complete deterministic strongly connected synchronizing automaton A=(Q
 - Jakub Kowalski
 - Marek Szykuła
 
-**Suggested citation:** Kisielewicz, Kowalski and Szykuła, Experiments with Synchronizing Automata (2016), §3, Conjecture 5; see also Ferens, Szykuła and Vorel (2021) and Szykuła (2026).
+**Suggested citation:** Kisielewicz, Kowalski and Szykuła, Experiments with Synchronizing Automata (2016), §3, Conjecture 5; see also Ferens, Szykuła and Vorel (2021) and Szykuła (2026). For the later quadratic bound, see Avoiding a state by counting suffix images, Hexagon 2612.02734v2, contributed by Xinping Su (16 December 2026).
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -230,6 +243,15 @@ Avoiding thresholds are connected to synchronization upper bounds.
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Made the exact 2n−2 target explicit and distinguished it from the reported quadratic bound for arbitrary avoidable states. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

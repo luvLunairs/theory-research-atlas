@@ -29,7 +29,7 @@ General mathematical limits and design principles for engineered systems.
 | [A Lyapunov characterization of measurement-to-error stability](../candidates/Q-CROSS-408.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-408 |
 | [Computing the best achievable delay margin](../candidates/Q-CROSS-409.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-409 |
 | [Nilpotent bases for analytic control distributions](../candidates/Q-CROSS-410.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-410 |
-| [Unreachable states of the boundary-controlled Lame system](../candidates/Q-CROSS-411.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-411 |
+| [The defect space of the boundary-controlled Lamé system](../candidates/Q-CROSS-411.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-411 |
 | [Time-optimal steering with bounded angular acceleration](../candidates/Q-CROSS-412.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-412 |
 
 <a id="sources"></a>
@@ -173,7 +173,7 @@ Recovering hidden quantities from indirect measurements.
 
 **Primary tasks in this branch and its descendants**
 
-- [Unreachable states of the boundary-controlled Lame system](../candidates/Q-CROSS-411.md)
+- [The defect space of the boundary-controlled Lamé system](../candidates/Q-CROSS-411.md)
 
 [Back to domain tasks](#tasks) · [Branch guide](#branches)
 

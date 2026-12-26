@@ -10,23 +10,24 @@ For q a prime power, 0 < beta < alpha <= q-1, and a,b in F_q, decide whether x^a
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-13.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
 **Status basis:** Historical source explicitly asks this question. Current algorithms, randomized versus deterministic interpretations, and field representation costs are unverified.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-006: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The 26 December 2026 check concerns access to the original document only.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
 **Information still needed**
 
 - Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006).
+**Sources:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006); [The computational complexity of polynomial factorization — workshop](../sources.md#src-event-002).
 
 **Exact locator:** Section 2.1, Erich Kaltofen's question.
 
@@ -41,6 +42,37 @@ For q a prime power, 0 < beta < alpha <= q-1, and a,b in F_q, decide whether x^a
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Access limited. **Statement:** Needs clarification.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The historical source report is unchanged. The current status was not established.
+
+**Search scope:** The original AIM file returned HTTP 404. The workshop listing identifies the event but does not supply the problem text. The earlier attribution is retained pending recovery of the document.
+
+**Inspected evidence**
+
+- [The computational complexity of polynomial factorization — workshop](../sources.md#src-event-002) — Workshop heading. Identifies the AIM workshop associated with SRC-MATH-006.
+
+**Limits and remaining work**
+
+- The event page cannot confirm the precise formulation or any later result.
+
+<details>
+<summary>Search queries</summary>
+
+- https://aimath.org/WWN/polyfactor/polyfactor.pdf
+- https://aimath.org/workshops/polyfactor/
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

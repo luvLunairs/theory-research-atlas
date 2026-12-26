@@ -17,7 +17,7 @@ When every chore is either cheap or expensive for each person, and everyone uses
 | Primary field | [Mechanism design and fair allocation](../domains/econ.md#econ-mech) |
 | Related fields | [Computational complexity](../domains/cs.md#cs-complex), [Optimization and operations research](../domains/math.md#math-opt) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-14 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -110,9 +110,11 @@ For every n≥5, finite chore set M and common real ratio r&gt;2, with additive 
 
 ## Evidence and context
 
-**Status basis:** He and Tao explicitly leave the more-than-four-agent common bi-valued case open. Their r≤2 case works for any n; m≤2n is also known. No later general resolution was located. Particular bounded pilots may already be known.
+**Status basis:** He and Tao’s November revision still asks whether complete EFX always exists for more than four agents with two common positive costs. The four-agent theorem and the all-agent guarantee for ratios at most two leave the stated range unresolved.
 
-**Exact problem / theorem locator:** He and Tao, Section 2, start of Section 5 and Section 6; Garg and Murhekar, abstract.
+[Dated literature checks and remaining limits](../candidates/Q-MODEL-202.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
+
+**Exact problem / theorem locator:** He and Tao, version 3, §§2, 5.7 and 6. See also the earlier version for the original formulation.
 
 ### Sources
 
@@ -122,12 +124,15 @@ For every n≥5, finite chore set M and common real ratio r&gt;2, with additive 
 - [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206). Jugal Garg; Aniket Murhekar. 2026. [Read source](https://ojs.aaai.org/index.php/AAAI/article/view/38738).
   - **Relevant sections:** AAAI 2026, 40(20), 16922–16929; abstract; published 14 March 2026.
   - **Source limitations:** The opened publisher abstract supports these scope statements; detailed proofs were not audited. A factor-two bound does not establish exact EFX.
+- [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071). Wentao He; Biaoshuai Tao. 2026. [Read source](https://arxiv.org/html/2606.08872v3).
+  - **Relevant sections:** Version 3, 30 November 2026, §§2, 5.7 and 6.
+  - **Source limitations:** The negative examples for three cost values and the Pareto incompatibility result concern different targets.
 
 ### Known results and partial progress
 
-- He and Tao prove common bi-valued EFX for four agents and describe an all-n construction when r≤2.
-- Garg and Murhekar report the exact m≤2n boundary. Their general 2-EFX theorem does not solve exact EFX.
-- He and Tao's incompatibility with Pareto optimality for some bi-valued instances is not an EFX nonexistence theorem.
+- He and Tao’s 30 November revision gives a common bi-valued construction for four agents. Round-robin allocation also works for any number of agents when r ≤ 2. Section 6 still asks about existence beyond four agents.
+- Garg and Murhekar recover exact EFX for m ≤ 2n. Their general guarantee is 2-EFX. The proposed five-agent pilot uses eleven chores, one more than this exact bound covers.
+- He and Tao’s counterexamples to joint EFX and Pareto optimality allow the possibility of EFX alone. Their counterexamples to EFX alone use three cost levels.
 
 **Research value:** This restricted cost model isolates a surviving exact-fairness question after general additive chores were shown to fail. A small counterexample or a structural extension would clarify the true boundary.
 
@@ -137,24 +142,29 @@ For every n≥5, finite chore set M and common real ratio r&gt;2, with additive 
 
 ### Scope of the status check
 
-**Finding:** He and Tao explicitly leave the more-than-four-agent common bi-valued case open. Their r≤2 case works for any n; m≤2n is also known. No later general resolution was located. Particular bounded pilots may already be known.
+**Finding:** He and Tao’s November revision still asks whether complete EFX always exists for more than four agents with two common positive costs. The four-agent theorem and the all-agent guarantee for ratios at most two leave the stated range unresolved.
 
-**Search limits:** Dated primary-source checks and targeted later-work searches cannot establish that no unpublished or newly posted solution exists. Refresh the literature before claiming progress.
+**Search limits:** The novelty of the five-agent, eleven-chore case remains unverified.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- EFX bi-valued additive chores five agents He Tao November 2026
 
 **Sources checked:**
 
 - [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202)
 - [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206)
+- [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- He and Tao's four-agent proof and Garg and Murhekar's approximation framework are external mathematical work. No project trial is recorded.
+- He and Tao give a four-agent construction in §5 and distinguish common from personalized costs in §5.7. Garg and Murhekar present a framework for approximate EFX.
 
 </details>
 
@@ -168,7 +178,7 @@ For every n≥5, finite chore set M and common real ratio r&gt;2, with additive 
 - Jugal Garg
 - Aniket Murhekar
 
-**Suggested citation:** He and Tao (2026), arXiv:2606.08872v1, Sections 5–6; Garg and Murhekar (2026), AAAI 40(20), 16922–16929, doi:10.1609/aaai.v40i20.38738. The five-agent pilot is curator-proposed.
+**Suggested citation:** He and Tao (2026), arXiv:2606.08872v3, §§2 and 5–6. Garg and Murhekar (2026), AAAI 40(20), 16922–16929, doi:10.1609/aaai.v40i20.38738. The five-agent pilot is curator-proposed.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -227,6 +237,15 @@ The reasons are given under [research value](#evidence).
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Updated the common bi-valued case to He and Tao’s third version and distinguished the five-agent pilot from the published bounds. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

@@ -10,25 +10,25 @@ Construct four orthonormal bases of C^6 for which squared inner products between
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** A 4 November 2026 preprint claims nonexistence for the exact target (Theorem 3). Its proof and certificates remain unreviewed here; the earlier open label is no longer sufficient.
+**Status basis:** OpenAI reports a computer-assisted exclusion of four bases in dimension six. Jaswal reports a separate implementation of that discretization argument. Cárdenes Wuttig and Tindall report the same exclusion via a topological classification. The computational certificates remain unverified here.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The dated literature check records the exact source versions inspected on 2026-11-06.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Four arbitrary complex orthonormal bases in dimension six. Compare the two proof methods and the provenance of the computational checks.
 
 **Information still needed**
 
-- Assess the new claim and its complete domain coverage; inspect independent responses and computational certificates.
+- The discretization computations rely on floating-point and compilation assumptions. A second implementation shares the underlying argument.
 
 **Primary branch:** [Quantum information theory](../domains/info.md#info-quant). **Related branches:** [Combinatorics and discrete mathematics](../domains/math.md#math-comb).
 
-**Sources:** [Five Open Problems in Quantum Information Theory](../sources.md#src-model-018); [Using topology to reveal all mutually unbiased bases in dimension six](../sources.md#src-phys-700).
+**Sources:** [Five Open Problems in Quantum Information Theory](../sources.md#src-model-018); [Using topology to reveal all mutually unbiased bases in dimension six](../sources.md#src-phys-700); [The maximum number of mutually unbiased bases in dimension six](../sources.md#src-cur-068); [An independent certified computation excluding four mutually unbiased bases in dimension six](../sources.md#src-cur-069).
 
-**Exact locator:** Horodecki et al., Problem 2; Cárdenes Wuttig and Tindall, Theorem 3 (v1).
+**Exact locator:** Horodecki et al., Problem 2. OpenAI and Jaswal, abstracts. Cárdenes Wuttig and Tindall, Theorem 3 and §III.2.
 
 **Potential difficulty:** Unknown. No separate difficulty review of this exact statement is recorded. Its origin or current status does not establish tractability.
 
@@ -45,6 +45,34 @@ Construct four orthonormal bases of C^6 for which squared inner products between
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+OpenAI reports a computer-assisted exclusion of four bases in dimension six. Jaswal reports a separate implementation of that discretization argument. Cárdenes Wuttig and Tindall report the same exclusion via a topological classification. The computational certificates remain unverified here.
+
+**Search scope:** Four arbitrary complex orthonormal bases in dimension six. Compare the two proof methods and the provenance of the computational checks.
+
+**Inspected evidence**
+
+- [The maximum number of mutually unbiased bases in dimension six](../sources.md#src-cur-068) — 24 September 2026 manuscript, build/paper.tex, abstract. The authors claim a maximum of three bases through a computation that excludes arbitrary complex quartets.
+- [An independent certified computation excluding four mutually unbiased bases in dimension six](../sources.md#src-cur-069) — Author’s preprint page, 13 October 2026, abstract and citation. Jaswal reports independently implementing the OpenAI discretization argument and excluding four bases using integer and outward-rounded interval calculations.
+- [Using topology to reveal all mutually unbiased bases in dimension six](../sources.md#src-phys-700) — §III.1, Theorem 3, and §III.2. The claimed classification stops at triples. The authors also describe a direct interval-based exclusion of quartets.
+
+**Limits and remaining work**
+
+- The discretization computations rely on floating-point and compilation assumptions. A second implementation shares the underlying argument.
+
+<details>
+<summary>Search queries</summary>
+
+- 2026 dimension six MUB OpenAI proof independent verification Zauner arxiv
+
+
+</details>
 
 ### 2026-11-06
 

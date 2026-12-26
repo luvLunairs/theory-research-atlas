@@ -10,23 +10,23 @@ Given a complete n-state automaton, nonempty S⊆Q and nonempty A⊊S, with at l
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** Open Problem 4 in the August 2026 survey explicitly asks for the parameter-sensitive tight bound. The case |S|=2, |A|=1 already has tight examples and is not proposed as new.
+**Status basis:** Szykuła asks for a tight bound depending on n, |S| and |A|. Wang and Dong report sharp results for reachable images missing four or five states in strongly connected synchronizing automata. Other cases remain outside that result.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-201: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Tight avoid-or-compress lengths, separating arbitrary subsets from reachable images of specified size.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The reported computer-assisted argument has not been independently replayed. The known |S| = 2, |A| = 1 case is also excluded from new targets.
 
 **Primary branch:** [Algorithms and data structures](../domains/cs.md#cs-alg). **Related branches:** [Combinatorics and discrete mathematics](../domains/math.md#math-comb).
 
-**Sources:** [Synchronizing Automata: Open Problems](../sources.md#src-formal-201).
+**Sources:** [Synchronizing Automata: Open Problems](../sources.md#src-formal-201); [Avoid-or-Compress Words for Reachable Images Missing Four or Five States](../sources.md#src-cur-060).
 
 **Exact locator:** Szykuła, §2.2, Lemma 3 and Open Problem 4.
 
@@ -41,6 +41,37 @@ Given a complete n-state automaton, nonempty S⊆Q and nonempty A⊊S, with at l
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Szykuła asks for a tight bound depending on n, |S| and |A|. Wang and Dong report sharp results for reachable images missing four or five states in strongly connected synchronizing automata. Other cases remain outside that result.
+
+**Search scope:** Tight avoid-or-compress lengths, separating arbitrary subsets from reachable images of specified size.
+
+**Inspected evidence**
+
+- [Synchronizing Automata: Open Problems](../sources.md#src-formal-201) — Section 2.2, Lemma 3 and Open Problem 4. The survey gives n−|A| as a general upper bound and asks for sharp dependence on all three parameters.
+- [Avoid-or-Compress Words for Reachable Images Missing Four or Five States](../sources.md#src-cur-060) — Version 2, abstract. Wang and Dong report maxima min(n−|A|, 11) and min(n−|A|, 14) for reachable images missing four and five states respectively, with binary examples attaining both.
+
+**Limits and remaining work**
+
+- The reported computer-assisted argument has not been independently replayed. The known |S| = 2, |A| = 1 case is also excluded from new targets.
+
+<details>
+<summary>Search queries</summary>
+
+- avoid or compress words tight reachable images four five states automata 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

@@ -25,10 +25,11 @@ Does a Newtonian choreography, with bodies following the same curve at equal tim
 - For a concrete target, fix n, collision exclusion, the configuration-span rank and equal time spacing.
 - Theorem 1.2 covers rank n−1, rank n−2, and odd n with rank n−3; distinguish these from the unresolved target.
 - Check later literature and possible degenerate cases before asserting novelty.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Celestial dynamics](../domains/astro.md#astro-dyn). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Variational Methods in Celestial Mechanics](../sources.md#src-model-404); [Equal masses results for choreographies n-body problems](../sources.md#src-model-615).
+**Sources:** [Variational Methods in Celestial Mechanics](../sources.md#src-model-404); [Equal masses results for choreographies n-body problems](../sources.md#src-model-615); [Variational Methods in Celestial Mechanics — workshop](../sources.md#src-event-008).
 
 **Exact locator:** Chenciner, AIM Problem 11; Tibboel (2020), Introduction, Remark 1.1 and Theorem 1.2.
 

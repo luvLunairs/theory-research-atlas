@@ -10,12 +10,14 @@
   "source_ids": [
     "SRC-PHYS-006",
     "SRC-PHYS-007",
-    "SRC-PHYS-008"
+    "SRC-PHYS-008",
+    "SRC-CUR-087",
+    "SRC-CUR-088"
   ],
-  "source_locator": "Rodríguez et al., section 6.3.2, PDF p.112; Gounis et al., section 5.1; Chakraborty et al., introduction and final discussion.",
+  "source_locator": "Rodríguez et al., §6.3.2, p. 112. Gounis et al., §5.1. Ben Achour and Lupsasca, “Nonlinear Love symmetry”. Kehagias and Riotto, §7.",
   "status": "open_after_scoped_check",
-  "status_basis": "The review explicitly identifies the incomplete multipolar calculation and EFT matching. The October 2026 Kerr-Newman result concerns linear response. A targeted later-literature search found no closure of this specific gap.",
-  "last_checked": "2026-10-20",
+  "status_basis": "Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "kerr-nonlinear-stationary-axisymmetric-multipolar-eft-response",
   "proposed_card": true,
@@ -32,7 +34,7 @@
     "Separate conservative static response from dissipation and frequency-dependent response.",
     "State the spin range explicitly. For subextremal calculations use |a|<M in geometrized units; an extremal limit requires its own boundary analysis."
   ],
-  "scope": "The literature gap is multipolar nonlinear response and EFT matching, not the already-studied linear Kerr response.",
+  "scope": "The target combines nonlinear multipolar response in stationary axisymmetric Kerr with matching to a worldline effective field theory (EFT). The December results distinguish the absence of a decaying mode in a particular solution from the identification of nonlinear worldline coefficients.",
   "target": "A controlled response calculation or theorem with explicit multipole coverage and identifiable coefficients.",
   "success_criteria": [
     "State which tidal orders, multipoles and spin values are covered.",
@@ -40,8 +42,9 @@
     "Recover established limits and state which coefficients cannot be determined under axisymmetry."
   ],
   "known_results": [
-    "Gounis et al. calculate an axisymmetric quadrupolar tidal tail and make a broader vanishing claim; the later review still identifies incomplete multipolar matching.",
-    "The October Kerr-Newman preprint reports a linear conservative Love matrix, leaving beyond-linear response separate."
+    "Gounis, Kehagias and Riotto report a vanishing axisymmetric quadrupolar tidal tail for Kerr. Rodríguez, Santoni and Solomon identify the remaining multipolar calculation and EFT matching in §6.3.2.",
+    "Ben Achour and Lupsasca report that their finite-amplitude Kerr deformation produces no decaying multipole in the distortion potential. The nonlinear symmetry acts in a subsector of twisting Weyl–Papapetrou solutions.",
+    "Chakraborty et al. analyze the linear conservative Love matrix of Kerr–Newman. Kehagias and Riotto later report vanishing static response at all orders under their near-zone prescription for Kerr–Newman. Section 7 explicitly leaves the nonlinear worldline identification for further study."
   ],
   "prerequisites": [
     "General-relativistic perturbation theory and horizon boundary conditions.",
@@ -74,7 +77,7 @@
   "obstacles": [
     "Gauge-dependent tails can be mistaken for physical response.",
     "Axisymmetry may conceal independent EFT operators.",
-    "All-orders language can exceed the calculation actually established."
+    "An all-orders result for a specified family of distortions can leave other tidal channels and the relation to worldline coefficients undetermined."
   ],
   "validation": {
     "steps": [
@@ -87,11 +90,12 @@
     "statement_alignment": "A finite-order calculation establishes only its stated channels and approximation; it is not a complete all-multipole or observational result."
   },
   "known_attempts": [
-    "The source papers provide relevant calculations; no project research attempt has been run."
+    "Ben Achour and Lupsasca use a symmetry of stationary axisymmetric solutions. Kehagias and Riotto use a Harrison transformation relating tidally deformed Kerr and Kerr–Newman solutions."
   ],
   "unresolved_checks": [
-    "Select a finite tidal order and multipole sector; this narrowing is Curator-proposed; pending review.",
-    "Check subsequent literature for that exact sector before claiming novelty."
+    "Select a finite tidal order and multipole sector. This restriction is curator-proposed and awaits review.",
+    "Check whether the selected distortion belongs to the family treated by Ben Achour and Lupsasca. Compare its response prescription with the one in Kehagias and Riotto before claiming new coverage.",
+    "Check subsequent literature for a worldline matching calculation in that sector."
   ],
   "attribution": {
     "original_authors": [
@@ -102,7 +106,7 @@
       "A. Kehagias",
       "A. Riotto"
     ],
-    "citation": "Rodríguez, Santoni and Solomon (2026), arXiv:2604.08653v1, section 6.3.2; Gounis, Kehagias and Riotto, JCAP 03 (2025) 002. Credit each additional result used.",
+    "citation": "Rodríguez, Santoni and Solomon (2026), arXiv:2604.08653v1, §6.3.2. Gounis, Kehagias and Riotto, JCAP 03 (2025) 002. Chakraborty et al. (2026), arXiv:2610.17179v1. Jibril Ben Achour and Alexandru Lupsasca (2026), arXiv:2612.29245v1. Alex Kehagias and Antonio Riotto (2026), arXiv:2612.33230v1, §7.",
     "curator_credit": "Compiled for Theory Research Atlas with Codex assistance."
   },
   "status_search": {
@@ -111,21 +115,29 @@
       "Kerr nonlinear Love numbers stationary axisymmetric EFT matching 2026 multipoles",
       "\"Kerr\" \"nonlinear\" \"Love\" \"October\" \"2026\"",
       "\"nonlinear\" \"Kerr Love\" \"2026\"",
-      "\"non-linear\" \"Kerr\" \"EFT\" \"2026\""
+      "\"non-linear\" \"Kerr\" \"EFT\" \"2026\"",
+      "2026 nonlinear Kerr Love numbers matching response multipole stationary axisymmetric worldline December"
     ],
     "checked_sources": [
       "SRC-PHYS-006",
       "SRC-PHYS-007",
-      "SRC-PHYS-008"
+      "SRC-PHYS-008",
+      "SRC-CUR-087",
+      "SRC-CUR-088"
     ],
-    "result": "The scoped gap remains supported by the inspected literature.",
-    "limitations": "Targeted search, not exhaustive citation tracking or an independent audit of the source proofs."
+    "result": "Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.",
+    "limitations": "The results depend on the solution class and response prescription. Axisymmetry can leave independent worldline couplings indistinguishable. These theoretical claims do not establish observational constraints."
   },
   "epistemic_layers": {
     "formal_validity": "A result would hold under the stated GR and boundary assumptions.",
     "empirical_support": "No observational test of nonlinear tidal coefficients is supplied by this entry."
   },
-  "revision_history": [],
+  "revision_history": [
+    {
+      "date": "2026-12-26",
+      "change": "Distinguished the finite-amplitude Kerr construction and the Kerr–Newman near-zone result from nonlinear worldline matching."
+    }
+  ],
   "ai_assessment": {
     "priority": "preparation_required",
     "rationale": "Symbolic tensor manipulation can assist finite-order field equations and matching checks. Choosing an informative sector and interpreting its coefficients require GR and EFT expertise; no AI trial has been run.",

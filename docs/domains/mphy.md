@@ -6,7 +6,7 @@ Rigorous analysis of structures and models motivated by physics.
 
 **Boundary:** Primary placement follows the theorem target; physics relevance is cross-linked.
 
-**Research sources: 29 · Primary tasks: 19 · Full cards: 1 · Cross-linked tasks: 41.**
+**Research sources: 44 · Primary tasks: 19 · Full cards: 1 · Cross-linked tasks: 41.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -79,6 +79,21 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [The large-time behaviour of the heat kernel: subcriticality versus criticality](../sources.md#src-phys-909) | Research entry | 2010 |
 | [Schauder basis for Schrödinger operators with periodic boundary conditions](../sources.md#src-phys-923) | Research entry | 2015 |
 | [Convergence of spectral decompositions of Hill operators with trigonometric polynomial potentials](../sources.md#src-phys-924) | Research entry | 2009 |
+| [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007) | Research entry | Not verified |
+| [Completeness of eigenfunctions for Schrödinger operators with complex potentials](../sources.md#src-sheet-001) | Research entry | 2015 |
+| [Magnetic Schrödinger operator](../sources.md#src-sheet-002) | Research entry | 2015 |
+| [Schauder bases of periodic functions and multipliers](../sources.md#src-sheet-003) | Research entry | 2015 |
+| [Non-self-adjoint inverse problems](../sources.md#src-sheet-004) | Research entry | 2015 |
+| [Computations of the instability index for non-self-adjoint operators](../sources.md#src-sheet-005) | Research entry | 2015 |
+| [Upper bounds on the norm of the resolvent](../sources.md#src-sheet-006) | Research entry | 2015 |
+| [Semiclassical pseudomodes of Schrödinger operators with discontinuous potentials](../sources.md#src-sheet-007) | Research entry | 2015 |
+| [Complex eigenvalues of indefinite pencil](../sources.md#src-sheet-008) | Research entry | 2015 |
+| [Non-polynomial complex potentials](../sources.md#src-sheet-009) | Research entry | 2015 |
+| [Riesz basis for Schrödinger operator with complex potential](../sources.md#src-sheet-010) | Research entry | 2015 |
+| [Numerical approximation of rigorous enclosures for the spectrum of J-self-adjoint operators](../sources.md#src-sheet-011) | Research entry | 2015 |
+| [Isoresonant potentials](../sources.md#src-sheet-012) | Research entry | 2015 |
+| [Inverse spectral problems for non-self-adjoint operators, especially in the semiclassical limit](../sources.md#src-sheet-013) | Research entry | 2015 |
+| [Open problem for complex-valued periodic potentials](../sources.md#src-sheet-014) | Research entry | 2015 |
 
 <a id="branches"></a>
 
@@ -139,7 +154,7 @@ Rigorous properties of physical operators and spectra.
 
 **Representative objects:** Schrodinger operators, spectral gaps.
 
-**Direct source entries:** [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401), [Some Problems in Density Functional Theory](../sources.md#src-model-402), [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L=-d²/dx²+cx^(2/3)](../sources.md#src-model-607), [Systems of Dilated Functions: completeness, minimality, basisness](../sources.md#src-model-608), [Pseudomodes for Schrödinger operators with complex potentials](../sources.md#src-model-609), [A proof of the Davies–Levitin lens conjecture for the indefinite tridiagonal pencil](../sources.md#src-model-618), [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L_c = -d²/dx² + cx^α](../sources.md#src-phys-800), [Variation of discrete spectra for non-selfadjoint perturbations of selfadjoint operators](../sources.md#src-phys-801), [Upper bound to the gradient-based kinetic energy density of noninteracting electrons in an external potential](../sources.md#src-phys-803), [Tensor trick for perturbed operators](../sources.md#src-phys-807), [Open problems in non-self-adjoint spectral theory](../sources.md#src-phys-808), [Large-time behavior of the heat equation: subcriticality versus criticality](../sources.md#src-phys-908), [The large-time behaviour of the heat kernel: subcriticality versus criticality](../sources.md#src-phys-909), [Schauder basis for Schrödinger operators with periodic boundary conditions](../sources.md#src-phys-923), [Convergence of spectral decompositions of Hill operators with trigonometric polynomial potentials](../sources.md#src-phys-924).
+**Direct source entries:** [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401), [Some Problems in Density Functional Theory](../sources.md#src-model-402), [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L=-d²/dx²+cx^(2/3)](../sources.md#src-model-607), [Systems of Dilated Functions: completeness, minimality, basisness](../sources.md#src-model-608), [Pseudomodes for Schrödinger operators with complex potentials](../sources.md#src-model-609), [A proof of the Davies–Levitin lens conjecture for the indefinite tridiagonal pencil](../sources.md#src-model-618), [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L_c = -d²/dx² + cx^α](../sources.md#src-phys-800), [Variation of discrete spectra for non-selfadjoint perturbations of selfadjoint operators](../sources.md#src-phys-801), [Upper bound to the gradient-based kinetic energy density of noninteracting electrons in an external potential](../sources.md#src-phys-803), [Tensor trick for perturbed operators](../sources.md#src-phys-807), [Open problems in non-self-adjoint spectral theory](../sources.md#src-phys-808), [Large-time behavior of the heat equation: subcriticality versus criticality](../sources.md#src-phys-908), [The large-time behaviour of the heat kernel: subcriticality versus criticality](../sources.md#src-phys-909), [Schauder basis for Schrödinger operators with periodic boundary conditions](../sources.md#src-phys-923), [Convergence of spectral decompositions of Hill operators with trigonometric polynomial potentials](../sources.md#src-phys-924), [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007), [Completeness of eigenfunctions for Schrödinger operators with complex potentials](../sources.md#src-sheet-001), [Magnetic Schrödinger operator](../sources.md#src-sheet-002), [Schauder bases of periodic functions and multipliers](../sources.md#src-sheet-003), [Non-self-adjoint inverse problems](../sources.md#src-sheet-004), [Computations of the instability index for non-self-adjoint operators](../sources.md#src-sheet-005), [Upper bounds on the norm of the resolvent](../sources.md#src-sheet-006), [Semiclassical pseudomodes of Schrödinger operators with discontinuous potentials](../sources.md#src-sheet-007), [Complex eigenvalues of indefinite pencil](../sources.md#src-sheet-008), [Non-polynomial complex potentials](../sources.md#src-sheet-009), [Riesz basis for Schrödinger operator with complex potential](../sources.md#src-sheet-010), [Numerical approximation of rigorous enclosures for the spectrum of J-self-adjoint operators](../sources.md#src-sheet-011), [Isoresonant potentials](../sources.md#src-sheet-012), [Inverse spectral problems for non-self-adjoint operators, especially in the semiclassical limit](../sources.md#src-sheet-013), [Open problem for complex-valued periodic potentials](../sources.md#src-sheet-014).
 
 **Primary tasks in this branch and its descendants**
 

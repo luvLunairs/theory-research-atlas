@@ -68,12 +68,14 @@
     "source_ids": [
       "SRC-MATH-001",
       "SRC-MATH-013",
-      "SRC-MATH-014"
+      "SRC-MATH-014",
+      "SRC-CUR-003",
+      "SRC-CUR-004"
     ],
-    "source_locator": "DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2.",
+    "source_locator": "DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2. Tatarevic, version 2, abstract and comments. Ramsey Graph Repository, record 3-3-3-3-50-1.",
     "status": "open_after_scoped_check",
-    "status_basis": "The April 2026 author-maintained survey explicitly calls this open and states 51 <= N <= 62. Targeted October 2026 searches found no source establishing an exact value; the inspected recent-sounding multiplicity paper addresses a different quantity. This is a scoped literature check, not proof that no solution exists.",
-    "last_checked": "2026-10-13",
+    "status_basis": "Chung’s coloring gives a lower bound of 51. Tatarevic reports an upper bound of 60 in version 2, which the Ramsey Graph Repository now lists. The sources checked give no exact value.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:ramsey:4colors:triangle:exact-threshold",
     "proposed_card": true,
@@ -125,12 +127,13 @@
     "kind": "literature_open",
     "statement": "Given a degree-n dense univariate polynomial over a represented finite field F_q, find a deterministic factorization algorithm whose bit complexity is polynomial in n and log q; representation, preprocessing, and uniformity conventions require specification before a full card.",
     "source_ids": [
-      "SRC-MATH-006"
+      "SRC-MATH-006",
+      "SRC-EVENT-002"
     ],
     "source_locator": "Section 1.1, question 1.",
     "status": "source_reports_open",
     "status_basis": "The inspected AIM list labels the question open. Its date and all subsequent algorithmic results remain to be checked; no 2026 openness claim.",
-    "last_checked": "2026-10-13",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:finite-field:dense-factorization:deterministic-polytime",
     "proposed_card": false,
@@ -153,12 +156,13 @@
     "kind": "literature_open",
     "statement": "For q a prime power, 0 < beta < alpha <= q-1, and a,b in F_q, decide whether x^alpha + a*x^beta + b has an F_q root in time polynomial in log q, with the field and sparse exponents explicitly encoded.",
     "source_ids": [
-      "SRC-MATH-006"
+      "SRC-MATH-006",
+      "SRC-EVENT-002"
     ],
     "source_locator": "Section 2.1, Erich Kaltofen's question.",
     "status": "source_reports_open",
     "status_basis": "Historical source explicitly asks this question. Current algorithms, randomized versus deterministic interpretations, and field representation costs are unverified.",
-    "last_checked": "2026-10-13",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:finite-field:sparse-trinomial:root-decision",
     "proposed_card": false,
@@ -180,7 +184,8 @@
     "statement": "For positive n and positive even degree d, classify when every convex real, nonhomogeneous n-variable polynomial of degree at most d has an SOS Hessian: Hessian(p)=M(x)^T M(x) for some real polynomial matrix M.",
     "source_ids": [
       "SRC-MATH-008",
-      "SRC-MATH-012"
+      "SRC-MATH-012",
+      "SRC-EVENT-004"
     ],
     "source_locator": "Historical AIM report, 'Sum of Squares and Polynomial Convexity'; Ahmadi–Parrilo abstract, nonhomogeneous-polynomial characterization.",
     "status": "resolved",
@@ -207,12 +212,13 @@
     "kind": "literature_open",
     "statement": "Given a K3 surface X over Q and x in X(Q), must there be a rational curve R contained in X, defined over Q, and containing x? The meaning of rational curve over Q versus geometrically rational curve must be reconciled with the problem's original context before promotion.",
     "source_ids": [
-      "SRC-MATH-009"
+      "SRC-MATH-009",
+      "SRC-EVENT-005"
     ],
     "source_locator": "Problem 10, final page, question attributed to Jean-Louis Colliot-Thélène.",
     "status": "source_reports_open",
     "status_basis": "Directly recorded question in the inspected problem list. Neither the date nor later special/general cases have been audited; not a verified 2026 open status.",
-    "last_checked": "2026-10-13",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:k3:rational-curve-through-rational-point:q",
     "proposed_card": false,
@@ -234,12 +240,13 @@
     "kind": "literature_open",
     "statement": "For dimensions n>5, construct a polytope K that is an intersection body but is not the polar body of a zonotope; confirm the source's symmetry, normalization, and definition of intersection body before treating this as an executable specification.",
     "source_ids": [
-      "SRC-MATH-011"
+      "SRC-MATH-011",
+      "SRC-EVENT-006"
     ],
     "source_locator": "Problem 16, printed page 3.",
     "status": "source_reports_open",
     "status_basis": "Listed as a construction problem in the 2010 workshop notes. No current status audit has been completed.",
-    "last_checked": "2026-10-13",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:intersection-body:polytope:not-polar-zonotope:n>5",
     "proposed_card": false,
@@ -262,7 +269,8 @@
     "statement": "Let M be a compact smooth manifold with a Riemannian metric and smooth vector field f, and let L(x,v)=0.5*||v-f(x)||^2. Characterize the projection to M of the zero-cohomology Aubry set using the dynamics of the flow of f; specifically, does this projection contain the chain recurrent set?",
     "source_ids": [
       "SRC-MATH-007",
-      "SRC-MATH-613"
+      "SRC-MATH-613",
+      "SRC-EVENT-003"
     ],
     "source_locator": "Chapter A, problem 1, attributed to Albert Fathi; printed page 3.",
     "status": "unverified",
@@ -373,7 +381,7 @@
       "Discrete mathematics"
     ],
     "kind": "literature_open",
-    "statement": "Determine which extremal rays of the five-variable Shannon cone contain entropic points and which are almost entropic; preserve the distinction between membership and closure.",
+    "statement": "Which extremal rays of the five-variable Shannon cone contain a nonzero entropy vector? Which contain a nonzero point in the closure of the entropic region?",
     "source_ids": [
       "SRC-FORMAL-004",
       "SRC-FORMAL-016"
@@ -381,7 +389,7 @@
     "source_locator": "SRC-FORMAL-004, Section 9.5 Problem 2; SRC-FORMAL-016, Introduction",
     "status": "source_reports_open",
     "status_basis": "The 2025 survey poses it and the inspected 2026 paper still identifies unresolved rays. No exhaustive post-March-2026 resolution check.",
-    "last_checked": "2026-10-13",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "classify-entropic-and-almost-entropic-extremal-rays-of-the-five-variable-shannon-cone",
     "proposed_card": false,
@@ -434,12 +442,14 @@
     "statement": "Is there a universal C such that every Boolean f on the uniform discrete cube satisfies sum_S fhat(S)^2 log2(1/fhat(S)^2) <= C sum_S |S| fhat(S)^2, with zero summands interpreted as zero?",
     "source_ids": [
       "SRC-FORMAL-005",
-      "SRC-FORMAL-013"
+      "SRC-FORMAL-013",
+      "SRC-CUR-055",
+      "SRC-CUR-056"
     ],
     "source_locator": "Named FEI entry in SRC-FORMAL-005; SRC-FORMAL-013 Section 1.1",
     "status": "source_reports_open",
-    "status_basis": "A 2025 primary-paper revision still treats this as a conjecture. Search found bounds, not an inspected complete proof; current open status is not exhaustively certified.",
-    "last_checked": "2026-10-13",
+    "status_basis": "The problem collection asks for a universal bound. New preprints cover plateaued functions and linear threshold functions. Neither establishes the inequality for all Boolean functions.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "fourier-entropy-influence-conjecture",
     "proposed_card": false,
@@ -463,12 +473,13 @@
     "statement": "For Boolean f represented by a DNF with s>1 terms and epsilon in (0,1/2], does some collection of at most s^(O(log(1/epsilon))) Fourier coefficients carry at least 1-epsilon of squared Fourier mass?",
     "source_ids": [
       "SRC-FORMAL-005",
-      "SRC-FORMAL-013"
+      "SRC-FORMAL-013",
+      "SRC-CUR-057"
     ],
     "source_locator": "SRC-FORMAL-005, Mansour's Conjecture; SRC-FORMAL-013 Introduction",
     "status": "source_reports_open",
-    "status_basis": "Exact strong statement comes from the 2012 collection; the 2025 paper discusses related consequences. No complete modern status audit; do not merge the strong statement with weaker constant-epsilon variants.",
-    "last_checked": "2026-10-13",
+    "status_basis": "The collection asks for s^O(log(1/ε)) concentration for unrestricted DNFs. A December preprint extends a related estimate for read-k formulas. Its occurrence restriction and dependence on ε matter.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "mansour-s-fourier-concentration-conjecture-for-dnf",
     "proposed_card": false,
@@ -521,12 +532,13 @@
       "SRC-FORMAL-008",
       "SRC-PHYS-702",
       "SRC-PHYS-703",
-      "SRC-PHYS-704"
+      "SRC-PHYS-704",
+      "SRC-CUR-058"
     ],
     "source_locator": "Etzion, Research problem 36; Kurz, Section 6 and Theorem 6.2; Kiermaier et al., Theorem 1; Bamberg et al., v2 withdrawal notice.",
     "status": "source_reports_open",
-    "status_basis": "Kurz (2025), Section 6, retains the binary q-Fano plane as unknown. The surviving automorphism restriction allows order two; the stronger 2017 trivial-automorphism claim was withdrawn. This scoped search did not establish a later resolution.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Kurz records existence as unknown and allows automorphisms of order two. The stronger trivial-automorphism claim was withdrawn. Braun now reports an upper bound of 22 alpha-points in any such plane.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "existence-of-a-binary-q-fano-plane",
     "proposed_card": false,
@@ -554,12 +566,13 @@
       "SRC-IMPACT-012",
       "SRC-IMPACT-013",
       "SRC-IMPACT-014",
-      "SRC-IMPACT-015"
+      "SRC-IMPACT-015",
+      "SRC-CUR-002"
     ],
-    "source_locator": "SRC-FORMAL-007 introduction and section 5; SRC-IMPACT-011 introduction, theorems 1.1-1.2 and definitions 2.1-2.2; SRC-IMPACT-012 corollary 2.7; SRC-IMPACT-013 introduction and theorem 1. SRC-IMPACT-014 definitions 2.2.1 and 2.2.6, theorem 2.2.8 and section 2.6; SRC-IMPACT-015 section 1.1.",
+    "source_locator": "Circuit definitions and the bit cost of rational constants in SRC-IMPACT-014, Definitions 2.2.1 and 2.2.6 and the following paragraph. The polynomial formal-degree restriction specifies the atlas version. See also SRC-FORMAL-007, introduction and §5, Kaplan and Shpilka, Theorems 1.1–1.2, SRC-IMPACT-012, Corollary 2.7, SRC-IMPACT-013, Theorem 1, and SRC-IMPACT-015, §1.1.",
     "status": "source_reports_open",
     "status_basis": "The 2026 bounded-read paper identifies general deterministic PIT as open. The cited complexity references specify the formal-degree and bit-encoding conventions used here. Later restricted-model improvements were inspected; no resolution of this polynomial-formal-degree, commutative bit-complexity target was located in the scoped search.",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "deterministic-polynomial-time-identity-testing-for-general-arithmetic-circuits",
     "proposed_card": true,
@@ -764,12 +777,15 @@
       "SRC-FORMAL-604",
       "SRC-PHYS-011",
       "SRC-PHYS-012",
-      "SRC-PHYS-707"
+      "SRC-PHYS-707",
+      "SRC-CUR-065",
+      "SRC-CUR-066",
+      "SRC-CUR-067"
     ],
-    "source_locator": "Horodecki et al., Problem 1; existing finite-copy sources; Tomar, author landing-page abstract and PDF introduction.",
-    "status": "source_reports_open",
-    "status_basis": "The latest inspected author report still describes all-copy NPT bound entanglement as open. Its three-copy claim does not supply one fixed NPT state undistillable for every finite copy number.",
-    "last_checked": "2026-11-06",
+    "source_locator": "Horodecki et al., Problem 4, p. 7. Faisal, Theorem 1 and Table I. Lu, NPTEnt project summary. Johnston and Lovitz, Theorem 5.",
+    "status": "unverified",
+    "status_basis": "Faisal reports a fixed NPT Werner state in each local dimension d ≥ 3 with zero distillable entanglement for every finite copy count. Lu reports a Lean formalization for explicit states. Johnston and Lovitz build on the claim. The general existence claim awaits independent assessment here.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "npt-bound-entanglement-all-copy",
     "proposed_card": false,
@@ -822,12 +838,14 @@
     "statement": "Construct four orthonormal bases of C^6 for which squared inner products between vectors in different bases all equal 1/6. This is the construction alternative explicitly included in the source's Problem 2.",
     "source_ids": [
       "SRC-MODEL-018",
-      "SRC-PHYS-700"
+      "SRC-PHYS-700",
+      "SRC-CUR-068",
+      "SRC-CUR-069"
     ],
-    "source_locator": "Horodecki et al., Problem 2; Cárdenes Wuttig and Tindall, Theorem 3 (v1).",
+    "source_locator": "Horodecki et al., Problem 2. OpenAI and Jaswal, abstracts. Cárdenes Wuttig and Tindall, Theorem 3 and §III.2.",
     "status": "unverified",
-    "status_basis": "A 4 November 2026 preprint claims nonexistence for the exact target (Theorem 3). Its proof and certificates remain unreviewed here; the earlier open label is no longer sufficient.",
-    "last_checked": "2026-11-06",
+    "status_basis": "OpenAI reports a computer-assisted exclusion of four bases in dimension six. Jaswal reports a separate implementation of that discretization argument. Cárdenes Wuttig and Tindall report the same exclusion via a topological classification. The computational certificates remain unverified here.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "four-mubs-complex-dimension-six",
     "proposed_card": false,
@@ -1131,12 +1149,13 @@
     "statement": "For every finite matroid M of positive rank on [n], with set of bases B(M), let phi: Q[y_B : B in B(M)] -> Q[x_1,...,x_n] send y_B to the product of x_i for i in B. Is ker(phi) generated by homogeneous quadratic binomials? All quadratic binomials preserving element multiplicities are allowed; the claim does not require symmetric-exchange generators or a quadratic Gröbner basis.",
     "source_ids": [
       "SRC-MATH-104",
-      "SRC-MATH-105"
+      "SRC-MATH-105",
+      "SRC-CUR-005"
     ],
     "source_locator": "SRC-MATH-104, Conjecture 1.1(3) and its toric-ideal interpretation; SRC-MATH-105, Conjecture 1.1.",
     "status": "source_reports_open",
-    "status_basis": "The June 2026 source explicitly states quadratic generation as a conjecture. The July 2026 source separates it from the symmetric-exchange version it disproves and reports no counterexample to this weak version. A targeted update search found no later resolution, which is not proof of global open status.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Larson separates generation by arbitrary quadratics from generation by symmetric exchanges. Ercan reports further positive cases, including all relaxations in a family based on Larson’s example. The unrestricted quadratic-generation question remains open in these sources.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "quadratic-generation-of-matroid-toric-ideals-the-weak-white-conjecture",
     "proposed_card": true,
@@ -1327,18 +1346,20 @@
       "Extremal graph theory"
     ],
     "kind": "literature_open",
-    "statement": "For finite simple undirected graphs with identical natural frequencies and unit positive edge coupling, let mu_c be the infimum of thresholds guaranteeing convergence to the all-in-phase state from almost every initial phase configuration whenever minimum degree/(n-1) exceeds the threshold. Determine whether mu_c = 3/4. This concerns nonlinear almost-everywhere global synchronization, not merely the absence of positive eigenvalues at selected equilibria.",
+    "statement": "For finite simple undirected graphs with identical natural frequencies and unit positive edge coupling, let mu_c be the infimum of thresholds guaranteeing convergence to the all-in-phase state from almost every initial phase configuration whenever minimum degree/(n-1) exceeds the threshold. Determine the exact value of mu_c. The historical conjecture proposed 3/4. This concerns nonlinear almost-everywhere global synchronization, not merely the absence of positive eigenvalues at selected equilibria.",
     "source_ids": [
       "SRC-FORMAL-104",
       "SRC-FORMAL-105",
       "SRC-FORMAL-106",
       "SRC-FORMAL-619",
-      "SRC-FORMAL-620"
+      "SRC-FORMAL-620",
+      "SRC-CUR-034",
+      "SRC-CUR-035"
     ],
-    "source_locator": "Kassabov et al., abstract and Sections I, VI; McRae (2026 v2), Section 3.4.3; Lepsveridze and Zhang (2026), Theorem 1, footnote 1 and Remark 1; O'Keeffe (2026), Section I, footnotes 1–2 and Theorem 1",
-    "status": "source_reports_open",
-    "status_basis": "The dynamical 3/4 conjecture remains source-reported open. Later papers distinguish it from a local-minimum conjecture and report new bounds; see the dated literature check. These preprint claims have not received independent review here.",
-    "last_checked": "2026-11-05",
+    "source_locator": "Kassabov et al., abstract and Sections I, VI; McRae (2026 v2), Section 3.4.3; Lepsveridze and Zhang (2026), Theorem 1, footnote 1 and Remark 1; O'Keeffe (2026), Section I, footnotes 1–2 and Theorem 1. Huang, Theorem 1.1 and Table 1. O’Keeffe, December revision, Theorem 1(b).",
+    "status": "unverified",
+    "status_basis": "Huang and O’Keeffe report a threshold of about 0.6929077064 for almost-everywhere synchrony. Both claims address the dynamics. The earlier 3/4 proposal is above even the previously reported upper bound.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "kuramoto-critical-connectivity-three-quarters",
     "proposed_card": true,
@@ -1917,14 +1938,15 @@
       "Numerical analysis"
     ],
     "kind": "literature_open",
-    "statement": "For n>=3 points maximizing the smallest triangle area in the unit square, call a triple critical if its area equals that minimum. Establish a nontrivial lower bound, as a function of n, on the number of critical triples in an optimal configuration; state explicitly whether the bound holds for every optimum or only for a selected optimum. The source suggests linear growth as a worthwhile possible target, without asserting it.",
+    "statement": "For n ≥ 3 points in the unit square maximizing the smallest triangle area, call a triple critical when its area equals this minimum. How many critical triples must an optimal configuration have? For n ≥ 5, does every optimum have at least 2n−7? Distinguish a bound for one optimum from a bound for all optima.",
     "source_ids": [
-      "SRC-MATH-205"
+      "SRC-MATH-205",
+      "SRC-MATH-954"
     ],
-    "source_locator": "Section 6.1, displayed research question following Table 10.",
+    "source_locator": "Sudermann-Merx, version 1, §6.1. See version 3, §7.1, Lemma 4 and Conjecture 1 for the explicit bound.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 preprint explicitly poses the question. A scoped search found no subsequent resolution, but the quantifier over nonunique optima and possible prior general results in nonsmooth optimization need specialist review before promotion.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Version 3 makes the proposed lower bound explicit. Conjecture 1 asks for at least 2n−7 critical triangles when n ≥ 5. Lemma 4 proves the bound assuming at least 2n+1 active constraints.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "lower-bounds-on-the-number-of-critical-heilbronn-triangles",
     "proposed_card": false,
@@ -1938,7 +1960,7 @@
   },
   {
     "id": "Q-FORMAL-201",
-    "title": "A linear bound for avoiding a specified automaton state",
+    "title": "Avoiding a specified automaton state in at most 2n−2 steps",
     "domain": "Algorithms and data structures",
     "cross_domains": [
       "Combinatorics and discrete mathematics"
@@ -1948,12 +1970,13 @@
     "source_ids": [
       "SRC-FORMAL-210",
       "SRC-FORMAL-202",
-      "SRC-FORMAL-201"
+      "SRC-FORMAL-201",
+      "SRC-CUR-054"
     ],
-    "source_locator": "Kisielewicz–Kowalski–Szykuła, §3, Conjecture 5; Szykuła, §2.2, Conjecture 2.",
+    "source_locator": "Kisielewicz–Kowalski–Szykuła, §3, Conjecture 5; Szykuła, §2.2, Conjecture 2. Su, Hexagon 2612.02734v2, abstract.",
     "status": "source_reports_open",
-    "status_basis": "The original formulation supplies the essential strong-connectivity condition. The 2026 survey still presents the avoiding bound as a conjecture; no general resolution was found in the scoped later-source check.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Szykuła’s survey lists the 2n−2 bound as a conjecture. Su reports a quadratic upper bound for every avoidable state in a broader class of automata. The linear target remains distinct.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "a-linear-bound-for-avoiding-a-specified-automaton-state",
     "proposed_card": true,
@@ -1976,12 +1999,13 @@
     "source_ids": [
       "SRC-FORMAL-201",
       "SRC-FORMAL-204",
-      "SRC-FORMAL-205"
+      "SRC-FORMAL-205",
+      "SRC-CUR-059"
     ],
     "source_locator": "Szykuła, §2.3, Conjecture 6; Zhang, §6; Wang, Theorem 2.",
     "status": "source_reports_open",
-    "status_basis": "The general conjecture is recorded in the 2026 survey. The October paper resolves the corrected Figure 3 family only; that family is therefore excluded as an open subtask.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The survey asks for a uniform linear bound. Wang and Dong report an exact 4n/3 threshold at one state of a corrected binary family, leaving the general upper bound open in these sources.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "a-linear-bound-for-merging-a-specified-state-with-some-other-state",
     "proposed_card": false,
@@ -2058,12 +2082,13 @@
     "kind": "literature_open",
     "statement": "Characterize causal DAGs, allowing latent variables, and disjoint observed variable sets X, M and Y on which the unadjusted front-door functional Σ_m P(m|x*) Σ_x P(y|m,x)P(x) equals P(y|do(x*)) for every compatible causal model whose joint distribution over all observed variables is strictly positive. Here x, m and y denote joint values of the corresponding sets. The target is validity of this particular functional, not identifiability by some other formula.",
     "source_ids": [
-      "SRC-FORMAL-107"
+      "SRC-FORMAL-107",
+      "SRC-CUR-036"
     ],
-    "source_locator": "Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6.",
-    "status": "source_reports_open",
-    "status_basis": "The April 2026 primary preprint explicitly leaves a necessary-and-sufficient graphical criterion open and gives examples outside its sufficient criterion. A scoped subsequent-literature search found no complete resolution; latent-variable and positivity conventions still require specialist review.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6. Freni, Henckel and Weichwald, Theorem 4.10 and Corollaries 4.11–4.12.",
+    "status": "unverified",
+    "status_basis": "Freni, Henckel and Weichwald report a necessary and sufficient criterion for the specific front-door formula. Its correspondence to every positive discrete model on a fixed latent DAG needs review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "a-complete-graphical-criterion-for-the-front-door-formula",
     "proposed_card": true,
@@ -2140,12 +2165,13 @@
     "kind": "literature_open",
     "statement": "Given a complete n-state automaton, nonempty S⊆Q and nonempty A⊊S, with at least one state of A avoidable from Q, determine the tight worst-case length of a word w satisfying A⊈δ(S,w) or |δ(S,w)|<|S|, as a function of n, |S| and |A|, particularly for strongly connected synchronizing automata. The general bound in Lemma 3 is n−|A|.",
     "source_ids": [
-      "SRC-FORMAL-201"
+      "SRC-FORMAL-201",
+      "SRC-CUR-060"
     ],
     "source_locator": "Szykuła, §2.2, Lemma 3 and Open Problem 4.",
     "status": "source_reports_open",
-    "status_basis": "Open Problem 4 in the August 2026 survey explicitly asks for the parameter-sensitive tight bound. The case |S|=2, |A|=1 already has tight examples and is not proposed as new.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Szykuła asks for a tight bound depending on n, |S| and |A|. Wang and Dong report sharp results for reachable images missing four or five states in strongly connected synchronizing automata. Other cases remain outside that result.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "sharp-bounds-for-avoiding-or-compressing-a-subset",
     "proposed_card": false,
@@ -2166,10 +2192,10 @@
     "source_ids": [
       "SRC-FORMAL-201"
     ],
-    "source_locator": "Szykuła, §2.6, Open Problem 13 and Proposition 14.",
+    "source_locator": "Szykuła, §2.6, Open Problem 13 and Proposition 14, p. 7.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 survey asks for an improvement over quadratic time. Its conditional lower bound for compressibility of a specified pair does not automatically settle the synchronization-decision question.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Szykuła asks for o(n²) recognition over a fixed alphabet. Proposition 14 addresses a specified pair under SETH and concerns O(n^(2−ε)) for fixed ε > 0. It does not settle the recognition question.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "faster-worst-case-recognition-of-synchronizing-automata",
     "proposed_card": false,
@@ -2186,15 +2212,15 @@
       "Optimization and operations research"
     ],
     "kind": "literature_open",
-    "statement": "Let M2 consist of algorithms that choose once, before seeing the input, between two deterministic online bin-stretching policies with an arbitrary fixed mixing probability. Determine the optimal expected worst-case stretch for two bins against an oblivious adversary; the reported bounds are 29/24 and 5/4.",
+    "statement": "With two bins of offline capacity one, a policy in M2 randomly chooses one of two deterministic online policies before any items arrive. Minimize, over both policies and the mixing probability, the supremum over feasible input sequences of the expected final maximum load. The adversary fixes the sequence without seeing the choice.",
     "source_ids": [
       "SRC-FORMAL-206",
       "SRC-FORMAL-209"
     ],
     "source_locator": "Randomized bin-stretching paper, §§4.2–4.3, Theorem 4.5.",
     "status": "source_reports_open",
-    "status_basis": "The lower bound applies to the restricted class M2; the upper algorithm lies in that class. No matching result was located in the scoped follow-up check. This is distinct from the unrestricted randomized optimum.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The paper bounds this optimum between 29/24 and 5/4. A bound for unrestricted randomization or for a fixed discretization of item sizes need not give the exact value for M2.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "optimal-two-bin-stretch-using-an-initial-mixture-of-two-deterministic-policies",
     "proposed_card": false,
@@ -2217,12 +2243,13 @@
     "statement": "For four agents and every finite set M of indivisible goods with nonnegative additive values v_i, does there exist a complete partition X of M such that v_i(X_i)≥v_i(X_j\\{g}) for all agents i,j and every g∈X_j? The deletion quantifier includes goods of zero value to i (EFX0).",
     "source_ids": [
       "SRC-MODEL-201",
-      "SRC-MODEL-202"
+      "SRC-MODEL-202",
+      "SRC-CUR-070"
     ],
-    "source_locator": "Alkassar et al., Introduction and Theorem 1; He and Tao, Section 6.",
+    "source_locator": "Alkassar et al., Theorem 1. Li, §1, equation (1) and Theorems 1–2.",
     "status": "source_reports_open",
-    "status_basis": "The August 2026 source still reports the unrestricted four-agent question as open while proving m≤9. Targeted later searches found no general resolution; the suggested m=10 pilot has not received a separate exhaustive novelty check.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Li reports complete EFX for four additive agents with at most ten goods, including goods worth zero to the comparing agent. With arbitrarily many goods the prescribed-cycle theorem guarantees at least eleven of the twelve directed comparisons. The all-pairs question remains open in that account.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "efx0-four-additive-goods-complete",
     "proposed_card": true,
@@ -2246,12 +2273,13 @@
     "statement": "For every n≥5, finite chore set M and common real ratio r>2, with additive costs c_i(g)∈{1,r} for every agent i and chore g, must there be a complete partition X with c_i(X_i\\{g})≤c_i(X_j) for all i,j and every g∈X_i? Empty bundles impose no deletion comparison. No Pareto-optimality condition is required.",
     "source_ids": [
       "SRC-MODEL-202",
-      "SRC-MODEL-206"
+      "SRC-MODEL-206",
+      "SRC-CUR-071"
     ],
-    "source_locator": "He and Tao, Section 2, start of Section 5 and Section 6; Garg and Murhekar, abstract.",
+    "source_locator": "He and Tao, version 3, §§2, 5.7 and 6. See also the earlier version for the original formulation.",
     "status": "source_reports_open",
-    "status_basis": "He and Tao explicitly leave the more-than-four-agent common bi-valued case open. Their r≤2 case works for any n; m≤2n is also known. No later general resolution was located. Particular bounded pilots may already be known.",
-    "last_checked": "2026-10-14",
+    "status_basis": "He and Tao’s November revision still asks whether complete EFX always exists for more than four agents with two common positive costs. The four-agent theorem and the all-agent guarantee for ratios at most two leave the stated range unresolved.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "efx-common-bivalued-chores-n-ge5",
     "proposed_card": true,
@@ -2276,12 +2304,13 @@
     "source_ids": [
       "SRC-MODEL-202",
       "SRC-MODEL-203",
-      "SRC-MODEL-208"
+      "SRC-MODEL-208",
+      "SRC-CUR-072"
     ],
-    "source_locator": "He and Tao, Section 6; Zhang, Definition 1 and Section 6; Evidence Press, verification status.",
+    "source_locator": "He and Tao, §6. Zhang, arXiv:2609.10585, Theorems 1.1–1.2, and arXiv:2612.30700, §1.1, Theorem 1.1.",
     "status": "source_reports_open",
-    "status_basis": "The general three-agent question is explicitly open in 2026 sources. Seven and eight chores have positive results. An 8 October unrefereed release claims nine chores, so nine is not identified as an open target here. No arbitrary-cardinality solution was found.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Zhang’s December preprint reports a construction for any number of chores when the three-row cost matrix has rank at most two. Its EFX condition includes zero-cost chores. The paper leaves the general three-agent case open.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "efx0-three-additive-chores-all-m",
     "proposed_card": false,
@@ -2708,9 +2737,10 @@
     "kind": "literature_open",
     "statement": "For every torsion-free group G, must ab=0 in Z[G] imply a=0 or b=0?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
-    "source_locator": "Kourovka Problem 1.3, p. 5; proposer L. A. Bokut'.",
+    "source_locator": "October edition, Kourovka Problem 1.3, p. 5; proposer L. A. Bokut'.",
     "status": "source_reports_open",
     "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness.",
     "last_checked": "2026-10-14",
@@ -2734,9 +2764,10 @@
     "kind": "literature_open",
     "statement": "Does every finitely presented group with one defining relator have a decidable conjugacy problem?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
-    "source_locator": "Kourovka Problem 3.34, p. 10; D. I. Moldavanskii.",
+    "source_locator": "October edition, Kourovka Problem 3.34, p. 10; D. I. Moldavanskii.",
     "status": "source_reports_open",
     "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness.",
     "last_checked": "2026-10-14",
@@ -2760,12 +2791,14 @@
     "kind": "literature_open",
     "statement": "If every element of a profinite group G has finite order, must some integer e≥1 satisfy g^e=1 for every g∈G?",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-006"
     ],
-    "source_locator": "Kourovka Problem 20.116, p. 174; John S. Wilson.",
-    "status": "source_reports_open",
-    "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness.",
-    "last_checked": "2026-10-14",
+    "source_locator": "October edition, Kourovka Problem 20.116, p. 174; John S. Wilson.",
+    "status": "unverified",
+    "status_basis": "Peng and Yang report that every periodic profinite group has finite exponent. The December Kourovka Notebook flags the proposed affirmative answer as an unconfirmed AI contribution. The editors still count the problem as unsolved.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:finite:exponent:for:profinite:torsion:groups",
     "proposed_card": false,
@@ -2786,9 +2819,10 @@
     "kind": "literature_open",
     "statement": "Let p(n) be the number of integer partitions of n. Is p(n) not a divisor of n! for every integer n>39?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
-    "source_locator": "Kourovka Problem 21.89, p. 190; D. MacHale.",
+    "source_locator": "October edition, Kourovka Problem 21.89, p. 190; D. MacHale.",
     "status": "source_reports_open",
     "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness.",
     "last_checked": "2026-10-14",
@@ -2810,9 +2844,10 @@
     "kind": "literature_open",
     "statement": "For every finite group G and prime p, is sum_{φ∈IBr_p(G)} φ(1)^2 ≥ |G|_{p'}, where IBr_p(G) denotes its irreducible p-Brauer characters and |G|_{p'} the prime-to-p part of |G|?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
-    "source_locator": "Kourovka Problem 21.91, p. 190; conjecture W. Willems, proposer G. Malle.",
+    "source_locator": "October edition, Kourovka Problem 21.91, p. 190; conjecture W. Willems, proposer G. Malle.",
     "status": "source_reports_open",
     "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness. The source records the p=2 case as proved; the candidate is the remaining general assertion.",
     "last_checked": "2026-10-14",
@@ -2834,9 +2869,10 @@
     "kind": "literature_open",
     "statement": "If finitely many cosets g_iH_i of finite-index subgroups partition a group G, with at least two cosets, must two subgroup indices [G:H_i] be equal?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
-    "source_locator": "Kourovka Problem 21.93, p. 191; M. Herzog and J. Schönheim, proposed by L. Margolis.",
+    "source_locator": "October edition, Kourovka Problem 21.93, p. 191; M. Herzog and J. Schönheim, proposed by L. Margolis.",
     "status": "source_reports_open",
     "status_basis": "The October 6, 2026 Kourovka edition lists this problem without its solved or unverified-solution marker. This records the editors' dated status, not an exhaustive proof of openness.",
     "last_checked": "2026-10-14",
@@ -3016,12 +3052,13 @@
     "kind": "literature_open",
     "statement": "With normalization V_unknot(t)=1, does V_K(t)=1 imply that the knot K⊂S³ is the unknot?",
     "source_ids": [
-      "SRC-MATH-303"
+      "SRC-MATH-303",
+      "SRC-CUR-007"
     ],
     "source_locator": "K3 Problem 1.24(a); PDF pp. 31–32.",
-    "status": "source_reports_open",
-    "status_basis": "The 2026 K3 author version retains this question; scoped searches did not establish a general resolution. This is source-reported open status. The settled unknot-detection theorem for Khovanov homology is a different statement.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Carmi and Cohen claim that a knot with ordinary Jones polynomial one must be the unknot. Theorem 6.9 addresses the full question. Independent confirmation was not identified.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:does:the:jones:polynomial:detect:the:unknot",
     "proposed_card": false,
@@ -3097,12 +3134,13 @@
     "kind": "literature_open",
     "statement": "Does every smooth closed connected oriented spin four-manifold X satisfy b₂(X)≥(11/8)|σ(X)|?",
     "source_ids": [
-      "SRC-MATH-303"
+      "SRC-MATH-303",
+      "SRC-CUR-008"
     ],
     "source_locator": "K3 Problem 4.15; PDF p. 202.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 K3 author version retains this question; scoped searches did not establish a general resolution. This is source-reported open status.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Liu and Qin report the 11/8 inequality for smooth closed spin four-manifolds with b₁ = 0 and |σ| ≤ 64. The full conjecture in the problem list has neither restriction.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the:11:8:conjecture:for:smooth:spin:four:manifolds",
     "proposed_card": false,
@@ -3151,12 +3189,13 @@
     "kind": "literature_open",
     "statement": "Is every connected subcomplex Y of an aspherical two-dimensional CW complex X itself aspherical?",
     "source_ids": [
-      "SRC-MATH-303"
+      "SRC-MATH-303",
+      "SRC-CUR-009"
     ],
     "source_locator": "K3 Problem 5.11; PDF p. 309.",
-    "status": "source_reports_open",
-    "status_basis": "The 2026 K3 author version retains this question; scoped searches did not establish a general resolution. This is source-reported open status. Rational, pro-p and restricted-presentation analogues do not resolve the integral CW-complex assertion.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Bartholdi, Ionin, Kuzminskiy and Mikhailov claim the full Whitehead asphericity conjecture. Their argument invokes a result on nonsingular systems of equations over groups. The claim awaits independent confirmation.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:whitehead:s:asphericity:conjecture",
     "proposed_card": false,
@@ -3206,8 +3245,8 @@
     ],
     "source_locator": "Dahan abstract and equation (1), p. 1; Bradford abstract and February 2026 submission record.",
     "status": "conflicting",
-    "status_basis": "Dahan's August 2026 preprint explicitly reports the conjecture open, while Bradford's February 2026 preprint claims a solution. The claim has not been independently adjudicated here; retain the discrepancy rather than asserting settled or unqualified open status.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Bradford’s February 2026 abstract describes an outline of a solution. Dahan’s August introduction still treats the conjecture as open. The outline has not been independently assessed here.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the:erd:s:straus:conjecture",
     "proposed_card": false,
@@ -3300,12 +3339,15 @@
     "statement": "Does every bounded linear operator T on a separable infinite-dimensional complex Hilbert space H have a closed linear subspace M with {0}≠M≠H and T(M)⊆M?",
     "source_ids": [
       "SRC-MATH-307",
-      "SRC-MATH-313"
+      "SRC-MATH-313",
+      "SRC-CUR-010",
+      "SRC-CUR-011",
+      "SRC-CUR-012"
     ],
-    "source_locator": "Chalendar–Partington Introduction; Garayev abstract and Section 1.",
-    "status": "conflicting",
-    "status_basis": "The 2025 survey reports the Hilbert-space question open. Garayev's July 2026 preprint claims a general positive solution; no independent acceptance or rejection was established here. Status remains conflicting pending expert review, not resolved.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Chalendar–Partington Introduction; Garayev abstract and Section 1. Garayev, version 2, withdrawal notice. Badea et al., version 2, abstract. Anthropic, abstract and Theorem 1.1 listing.",
+    "status": "unverified",
+    "status_basis": "Garayev withdrew the affirmative claim in August after finding an error in Theorem 3.1. December reports from Anthropic and from Badea et al. describe counterexamples. Both negative claims need independent review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the:invariant:subspace:problem:on:complex:hilbert:space",
     "proposed_card": false,
@@ -3325,12 +3367,15 @@
     "statement": "If a smooth strictly convex planar billiard has an inner annular neighborhood of its boundary foliated by closed caustics, must the boundary be an ellipse? A caustic's tangent lines reflect into tangent lines of the same curve.",
     "source_ids": [
       "SRC-MATH-308",
-      "SRC-MATH-309"
+      "SRC-MATH-309",
+      "SRC-CUR-013",
+      "SRC-CUR-014",
+      "SRC-CUR-015"
     ],
     "source_locator": "Bialy–Mironov Sections 1–2; Glutsyuk 2026 abstract.",
-    "status": "source_reports_open",
-    "status_basis": "The 2026 journal abstract explicitly says the caustic-integrability conjecture remains open, even for algebraic ovals. The polynomial-first-integral theorem has additional assumptions and is not a resolution of this statement.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "OpenAI reports ellipse rigidity for a positively curved smooth boundary with a continuous collar of smooth convex caustics. The indexed formulation leaves the curvature and leaf regularity implicit. A second paper treats invariant curves in phase space under explicit assumptions.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the:birkhoff:caustic:integrability:conjecture",
     "proposed_card": false,
@@ -3351,12 +3396,13 @@
     "kind": "literature_open",
     "statement": "Uniformly over n-element A⊂Z, is ∫₀¹|∑_{a∈A} exp(2πiat)|dt ≥ (4/π²−o(1))log n as n→∞?",
     "source_ids": [
-      "SRC-MATH-302"
+      "SRC-MATH-302",
+      "SRC-CUR-016"
     ],
     "source_locator": "Green, comments following Problem 83, p. 39: Strong Littlewood Conjecture.",
-    "status": "source_reports_open",
-    "status_basis": "The December 2025 author revision explicitly calls the strong conjecture unresolved. A scoped 2026 search found related work on inverse formulations but did not establish this sharp lower bound.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Alsalem’s second version claims the sharp asymptotic coefficient 4/π² for arbitrary integer frequency sets. This directly addresses the strong Littlewood question in Green’s comments. The claimed proof and formalization await independent review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the:sharp:asymptotic:littlewood:inequality:for:exponential:sums",
     "proposed_card": false,
@@ -3563,12 +3609,13 @@
     "kind": "literature_open",
     "statement": "Can isomorphism of arbitrary finite tournaments be decided deterministically in polynomial time?",
     "source_ids": [
-      "SRC-FORMAL-304"
+      "SRC-FORMAL-304",
+      "SRC-CUR-061"
     ],
     "source_locator": "Raßmann–Schweitzer, abstract and introduction, paragraph beginning 'Nevertheless'.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 paper solves bounded-VC and bounded-chromatic tournament classes, while retaining the unrestricted target.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The earlier source retains arbitrary tournaments as an open target. Neuen reports a fixed-parameter algorithm for tournaments excluding a fixed tournament F. Its dependence on |F| prevents a uniform polynomial conclusion.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cs:tournament-isomorphism:polynomial-time",
     "proposed_card": false,
@@ -3589,12 +3636,13 @@
     "kind": "literature_open",
     "statement": "Given two finite groups by complete multiplication tables, decide isomorphism in deterministic time polynomial in the table length.",
     "source_ids": [
-      "SRC-FORMAL-304"
+      "SRC-FORMAL-304",
+      "SRC-CUR-039"
     ],
     "source_locator": "Raßmann–Schweitzer, opening introduction on the two isomorphism bottlenecks.",
-    "status": "source_reports_open",
-    "status_basis": "The current source identifies this verbose-input group problem as an unresolved bottleneck.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Qiao and Zhang report polynomial time in the group order for the multiplication-table problem. The theorem statement leaves the deterministic requirement implicit.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cs:group-isomorphism:cayley-table:polynomial-time",
     "proposed_card": false,
@@ -3642,12 +3690,15 @@
     "kind": "literature_open",
     "statement": "Does rational linear programming admit an algorithm with a number of arithmetic operations polynomial only in the numbers of variables and constraints, and with all intermediate encodings polynomial in the input length?",
     "source_ids": [
-      "SRC-FORMAL-307"
+      "SRC-FORMAL-307",
+      "SRC-CUR-040",
+      "SRC-CUR-041",
+      "SRC-CUR-042"
     ],
     "source_locator": "Servedio, section 3.1 footnote 3.",
-    "status": "source_reports_open",
-    "status_basis": "The survey explicitly reports the general problem open. Later searches found strongly polynomial restricted LP/MDP results, not the general algorithm.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "OpenAI reports a strongly polynomial algorithm and a Lean development for rational linear programs. Li, Tang and Fang report a further bound. Independent verification of the algorithms and formal statements remains pending.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "optimization:linear-programming:strongly-polynomial",
     "proposed_card": false,
@@ -3668,12 +3719,13 @@
     "kind": "literature_open",
     "statement": "Exhibit an explicit family of propositional tautologies whose shortest Frege proofs have superpolynomial total symbol size in the tautology length.",
     "source_ids": [
-      "SRC-FORMAL-308"
+      "SRC-FORMAL-308",
+      "SRC-CUR-001"
     ],
-    "source_locator": "Lu et al., sections 1.1–1.3.",
+    "source_locator": "Li, Tzameret and Wang, abstract. Lu et al., §§1.1–1.3.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 source describes strong proof-system lower bounds as unresolved; non-tautologies with no proofs do not qualify.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The general question appears in the abstract of Li, Tzameret and Wang. The later bounded-depth results do not give unrestricted Frege lower bounds. The indexed target asks for an explicit hard family.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:frege:superpolynomial-size-lower-bound",
     "proposed_card": false,
@@ -3696,12 +3748,13 @@
     "source_ids": [
       "SRC-FORMAL-308",
       "SRC-MATH-805",
-      "SRC-MATH-806"
+      "SRC-MATH-806",
+      "SRC-CUR-043"
     ],
     "source_locator": "Lu-Santhanam-Tzameret, Sections 1.1-1.3; Braun, Theorem 1.1 and Section 1.3; Conneryd, Corollary 1.2 and Theorem 1.3",
-    "status": "source_reports_open",
-    "status_basis": "The inspected ITCS paper leaves explicit hard tautologies open. Later preprints claim bounds for unrestricted Res(parity) and for random formulas at depth 2. Neither establishes this entry's explicit-family lower bound at every fixed formula depth; their proofs and formalization claims remain independently unchecked.",
-    "last_checked": "2026-11-06",
+    "status": "unverified",
+    "status_basis": "Xiao reports exponential AC⁰[p]-Frege lower bounds for explicit Tseitin contradictions at each fixed circuit depth, including p = 2. The proof and the exact proof-system conventions await review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:ac02-frege:known-tautology-lower-bound",
     "proposed_card": false,
@@ -3720,14 +3773,14 @@
       "Circuit complexity"
     ],
     "kind": "literature_open",
-    "statement": "Exhibit an explicit unsatisfiable CNF family whose standard clause-polynomial and Boolean-axiom encoding requires superpolynomial-size constant-depth Ideal Proof System certificates over Q. An IPS certificate C(x,y) satisfies C(x,0)=0 and C(x,F(x))=1.",
+    "statement": "Find an explicit family of unsatisfiable CNFs for which constant-depth Boolean Ideal Proof System refutations over Q require superpolynomial size. Let F list the clause polynomials and the Boolean axioms x_i² − x_i. Require C(x,0) = 0 and C(x,F(x)) = 1 as polynomial identities.",
     "source_ids": [
       "SRC-FORMAL-308"
     ],
-    "source_locator": "Lu et al., section 1.2 and Theorem 16.",
+    "source_locator": "Lu, Santhanam and Tzameret, §1.2, Definition 13 and Theorem 16.",
     "status": "source_reports_open",
-    "status_basis": "The source explicitly distinguishes this unresolved propositional task from lower bounds for purely algebraic instances.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The paper distinguishes lower bounds for CNF encodings from those for algebraic instances. The atlas fixes Q as the coefficient field. Theorem 16 does not establish the requested lower bound.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:constant-depth-ips:propositional-cnf:Q",
     "proposed_card": false,
@@ -3803,12 +3856,15 @@
     "statement": "Does every binary concept class of finite VC dimension d admit an exact realizable compression scheme storing O(d) original labeled examples plus auxiliary bits, counted together, from which a predictor consistent with the entire sample is reconstructed?",
     "source_ids": [
       "SRC-FORMAL-310",
-      "SRC-FORMAL-311"
+      "SRC-FORMAL-311",
+      "SRC-CUR-062",
+      "SRC-CUR-063",
+      "SRC-CUR-064"
     ],
     "source_locator": "Attias et al., Definition 2.1 and following conjecture; arXiv:2603.23561 withdrawal history.",
     "status": "source_reports_open",
-    "status_basis": "The 2025 source reports the conjecture open. A 2026 apparent solution was checked against the current withdrawn record, which identifies an incorrect proof.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Cai and coauthors report a near-quadratic upper bound. Zhou and coauthors give a finite-domain bound. Hanneke and Shaeiri’s quadratic obstruction requires stability. The earlier withdrawn claim supplies no proof of ordinary O(d) compression.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "learning:binary-vc:linear-labeled-compression",
     "proposed_card": false,
@@ -3938,12 +3994,14 @@
     "statement": "Must every complete first-order theory in a countable language have either at most countably many or exactly continuum many countable models up to isomorphism, provably in ZFC without assuming the continuum hypothesis?",
     "source_ids": [
       "SRC-FORMAL-314",
-      "SRC-MATH-910"
+      "SRC-MATH-910",
+      "SRC-CUR-044",
+      "SRC-CUR-045"
     ],
     "source_locator": "Scott Analysis below the Vaught Ordinal, introduction, and Kurilić, Theorem 4.1(a)",
-    "status": "source_reports_open",
-    "status_basis": "The June 2026 study of Scott ranks describes the first-order conjecture as open. Kurilić's September preprint proves the dichotomy for the complete theories of a class of partially ordered sets built from rooted trees. The unrestricted first-order question remains open in the cited literature.",
-    "last_checked": "2026-11-26",
+    "status": "unverified",
+    "status_basis": "Two December manuscripts claim first-order counterexamples. A theory with exactly ℵ₁ countable models up to isomorphism would violate the cardinality dichotomy when the continuum exceeds ℵ₁. Under CH the cardinality statement holds automatically.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:vaught:first-order-countable-language",
     "proposed_card": false,
@@ -3964,12 +4022,14 @@
     "kind": "literature_open",
     "statement": "For every L_{ω1,ω} sentence in a countable vocabulary, must the class of countable models have at most countably many or continuum many isomorphism types, without additional set-theoretic assumptions?",
     "source_ids": [
-      "SRC-FORMAL-314"
+      "SRC-FORMAL-314",
+      "SRC-CUR-046",
+      "SRC-CUR-047"
     ],
     "source_locator": "Gonzalez–Rossegger–Turetsky, introduction and section 3.",
-    "status": "source_reports_open",
-    "status_basis": "The paper retains this stronger infinitary target while resolving some Ehrenfeucht and Scott-rank special cases.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Ackerman, Freer and Knight report an infinitary sentence with ℵ₁ countable models up to isomorphism. This would contradict the cardinality dichotomy when CH fails. Their perfect-set claim is separate.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:vaught:infinitary-Lomega1omega",
     "proposed_card": false,
@@ -4149,12 +4209,14 @@
     "kind": "literature_open",
     "statement": "Given a tournament with nonnegative rational vertex weights, find deterministically in polynomial time a feedback vertex set of weight at most twice the optimum.",
     "source_ids": [
-      "SRC-FORMAL-321"
+      "SRC-FORMAL-321",
+      "SRC-CUR-048",
+      "SRC-CUR-049"
     ],
     "source_locator": "Ghorbani–Mnich, abstract, section 1.1 and section 2.",
-    "status": "source_reports_open",
-    "status_basis": "The September 2026 paper gives (2+ε) for each fixed ε>0 and explicitly leaves the exact deterministic factor-2 question.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Two December preprints report deterministic polynomial-time factor-two algorithms for weighted tournaments. Modak and Saurabh explicitly include nonnegative rational weights.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "algorithms:tournament-dfvs:deterministic-factor2-weighted",
     "proposed_card": false,
@@ -4378,12 +4440,14 @@
     "source_ids": [
       "SRC-MODEL-303",
       "SRC-MODEL-304",
-      "SRC-PHYS-802"
+      "SRC-PHYS-802",
+      "SRC-CUR-073",
+      "SRC-CUR-074"
     ],
-    "source_locator": "Original conjecture and 2023 talk; ConStRAINeD Objective 1 and publication-list item 16.",
-    "status": "source_reports_open",
-    "status_basis": "The institutional project report explicitly leaves arbitrary dimension open and announces a two-species proof by Agazzi, Anderson, Cappelletti, Laurence and Mattingly. Its publication list still marks that manuscript as in preparation.",
-    "last_checked": "2026-11-06",
+    "source_locator": "ConStRAINeD, Objective 1. Cappelletti and Cuniberti, Theorem 3.1. Peng et al., Conjecture 1.1 and Theorem 1.2.",
+    "status": "unverified",
+    "status_basis": "Two December revisions report nonexplosion and positive recurrence on each communicating class of any finite weakly reversible stochastic mass-action network with positive rates. Both extend beyond the earlier two-species announcement. The proofs await independent assessment here.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "chem:stochastic-mass-action:weak-reversibility:positive-recurrence",
     "proposed_card": false,
@@ -4407,12 +4471,15 @@
     "source_ids": [
       "SRC-MODEL-305",
       "SRC-MODEL-306",
-      "SRC-MODEL-921"
+      "SRC-MODEL-921",
+      "SRC-CUR-075",
+      "SRC-CUR-076",
+      "SRC-CUR-077"
     ],
-    "source_locator": "Eilon Solan, EMS Magazine, Problem 251*. Simon, Solan and Tomkowicz, November 2026, Theorems 2.11–2.12.",
-    "status": "source_reports_open",
-    "status_basis": "The November stopping-game paper gives ε-equilibria with arbitrarily many players under a conditionally atomless filtration, and for three players with any filtration. The ordinary four-or-more-player quitting game allows no extra public randomness. The article leaves unrestricted stopping games with more than three players open.",
-    "last_checked": "2026-11-28",
+    "source_locator": "Solan, EMS Magazine, Problem 251*. Otte and Moustakas, abstracts. Cardozo, §1 and Appendix B, Proposition 2.",
+    "status": "unverified",
+    "status_basis": "Otte and Moustakas report independent-strategy ε-Nash equilibria for every finite number of players. Cardozo identifies this as Solan’s Problem 251* and gives a further argument allowing arbitrary perpetual-play payoffs. The five-player counterexample in that paper concerns subgame perfection.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ:quitting-games:four-or-more:epsilon-nash-existence",
     "proposed_card": false,
@@ -4653,10 +4720,10 @@
       "SRC-MODEL-312",
       "SRC-PHYS-902"
     ],
-    "source_locator": "Rosenlyst, problem 2 and section 5. PDG chapter 14.2. KATRIN five-campaign analysis, abstract and Discussion.",
+    "source_locator": "Rosenlyst, §1, problem 2 and §4.2. PDG, §14.2. KATRIN five-campaign analysis, abstract and Discussion.",
     "status": "source_reports_open",
-    "status_basis": "The PDG review describes several distinct ways to obtain neutrino masses. KATRIN's five-campaign tritium spectrum gives an upper bound on the effective electron-neutrino mass. This observable alone does not select a mass-generation model.",
-    "last_checked": "2026-11-26",
+    "status_basis": "Rosenlyst presents a loop-induced mass model in §4. The first five KATRIN campaigns constrain the effective electron-antineutrino mass to below 0.45 eV at 90% confidence. The bound alone cannot distinguish the underlying mass-generation mechanisms.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys:neutrino-mass:underlying-mechanism",
     "proposed_card": false,
@@ -4945,15 +5012,15 @@
     "domain": "Control, estimation and systems theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Given a linear differential plant behavior on variables (w,c) and a desired behavior K on w, characterize controllers on c whose partial interconnection projects to K and satisfies both output-cardinality additivity and McMillan-degree additivity.",
+    "statement": "Given a linear differential plant behavior on (w,c), which desired behaviors K on w can be implemented by a controller on c? Require the partial interconnection to project to K and both output cardinalities and McMillan degrees to add.",
     "source_ids": [
       "SRC-CROSS-401",
       "SRC-CROSS-602"
     ],
-    "source_locator": "Problem 69, section 69.1, pp. 9–12; H. L. Trentelman",
+    "source_locator": "H. L. Trentelman, MTNS Problem 69, §§69.2–69.3, pp. 9–12.",
     "status": "unverified",
     "status_basis": "The original problem allows only partial interconnection. The 2010 paper solves the full-interconnection case and gives qualified partial-interconnection results; a general resolution of the original target has not been established here.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-401:problem 69, section 69.1, pp. 9–12",
     "proposed_card": false,
@@ -5107,14 +5174,14 @@
     "domain": "Control, estimation and systems theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Characterize analytic distributions admitting a basis whose generated Lie algebra is nilpotent.",
+    "statement": "Which distributions spanned by analytic vector fields admit a basis of analytic vector fields that generates a nilpotent Lie algebra?",
     "source_ids": [
       "SRC-CROSS-401"
     ],
     "source_locator": "Problem 27, section 27.1, Problem 1(a), pp. 143–146; Henry G. Hermes and Matthias Kawski",
     "status": "unverified",
     "status_basis": "The question concerns an exact nilpotent basis of an analytic distribution. A nilpotent approximation or a basis of a finite-dimensional matrix algebra is a different object. No matching resolution was confirmed.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-401:problem 27, section 27.1, problem 1(a), pp. 143–146",
     "proposed_card": false,
@@ -5125,18 +5192,18 @@
   },
   {
     "id": "Q-CROSS-411",
-    "title": "Unreachable states of the boundary-controlled Lame system",
+    "title": "The defect space of the boundary-controlled Lamé system",
     "domain": "Inverse problems and imaging theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Characterize the defect subspace of unreachable elastic-wave states before shear-wave filling time.",
+    "statement": "For the boundary-controlled Lamé system of §5.3 with zero initial data and 0 < T < T_s, let U^T consist of the displacements u^f(·,T) reached using f ∈ L²(Γ × [0,T], R³). Characterize N^T, the orthogonal complement of the closure of U^T in H_p^T, the subspace of L²(Ω, ρ dx, R³) consisting of fields supported in the closure of the region reached by pressure waves by time T.",
     "source_ids": [
       "SRC-CROSS-401"
     ],
-    "source_locator": "Problem 5, section 5.4, pp. 133–135; M. I. Belishev",
+    "source_locator": "M. I. Belishev, MTNS Problem 5, §§5.3–5.4, pp. 133–135.",
     "status": "unverified",
     "status_basis": "The target is the pre-filling-time defect subspace for the source boundary-controlled Lame system. General controllability after a sufficiently large time does not characterize this subspace.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-401:problem 5, section 5.4, pp. 133–135",
     "proposed_card": false,
@@ -5196,7 +5263,7 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Predict coupled runoff and groundwater responses to glacier loss and permafrost thaw.",
+    "statement": "How does warming affect runoff and groundwater in cold regions, including areas of glacier retreat and thawing permafrost?",
     "source_ids": [
       "SRC-CROSS-402",
       "SRC-CROSS-609"
@@ -5204,7 +5271,7 @@
     "source_locator": "IAHS UPH question 2; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome. The 2026 remote-sensing agenda identifies continuing related limitations; it does not settle the whole UPH direction.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 2",
     "proposed_card": false,
@@ -5219,14 +5286,14 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Explain how climatic forcing and water use reshape ephemeral rivers and groundwater.",
+    "statement": "How do climate change and water use affect ephemeral rivers and groundwater in arid and semi-arid regions?",
     "source_ids": [
       "SRC-CROSS-402"
     ],
     "source_locator": "IAHS UPH question 3; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 3",
     "proposed_card": false,
@@ -5241,14 +5308,14 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine how land-cover and soil changes alter surface fluxes and groundwater recharge.",
+    "statement": "How do land-cover changes and soil disturbances alter water and energy fluxes at the land surface and the resulting groundwater recharge?",
     "source_ids": [
       "SRC-CROSS-402"
     ],
     "source_locator": "IAHS UPH question 4; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 4",
     "proposed_card": false,
@@ -5263,14 +5330,14 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Explain spatial contrasts in hydrological fluxes and their sensitivity to environmental controls.",
+    "statement": "What explains spatial similarities and differences in runoff, evaporation, subsurface flow and transport of carbon, nutrients and sediment? Why does sensitivity to the controlling factors vary across locations?",
     "source_ids": [
       "SRC-CROSS-402"
     ],
     "source_locator": "IAHS UPH question 5; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 5",
     "proposed_card": false,
@@ -5374,14 +5441,14 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Explain why catchments differ in extreme-runoff sensitivity to landscape changes.",
+    "statement": "Why are runoff extremes in some catchments more sensitive than in others to changes in land use, land cover and geomorphology?",
     "source_ids": [
       "SRC-CROSS-402"
     ],
     "source_locator": "IAHS UPH question 10; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 10",
     "proposed_card": false,
@@ -5420,7 +5487,7 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine when hillslopes, riparian zones, streams and groundwater become dynamically connected.",
+    "statement": "What controls exchanges among hillslopes, riparian zones, streams and groundwater, and when do these compartments become connected?",
     "source_ids": [
       "SRC-CROSS-402",
       "SRC-CROSS-609"
@@ -5428,7 +5495,7 @@
     "source_locator": "IAHS UPH question 12; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome. The 2026 remote-sensing agenda identifies continuing related limitations; it does not settle the whole UPH direction.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 12",
     "proposed_card": false,
@@ -5489,7 +5556,7 @@
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Compare information from conventional and qualitative observations, including when spatial data can substitute for temporal data.",
+    "statement": "How much information do traditional hydrological measurements provide relative to qualitative observations and data mining? Under what conditions can spatial variation substitute for a time series?",
     "source_ids": [
       "SRC-CROSS-402",
       "SRC-CROSS-609"
@@ -5497,7 +5564,7 @@
     "source_locator": "IAHS UPH question 17; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome. The 2026 remote-sensing agenda identifies continuing related limitations; it does not settle the whole UPH direction.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 17",
     "proposed_card": false,
@@ -5554,11 +5621,11 @@
   },
   {
     "id": "Q-CROSS-430",
-    "title": "Separating hydrological uncertainty sources",
+    "title": "Attributing and reducing hydrological uncertainty",
     "domain": "Environmental systems and resource models",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Disentangle structural, parameter and input uncertainty in hydrological prediction.",
+    "statement": "How can the contributions of model structure, parameters and input data to hydrological prediction uncertainty be separated and reduced?",
     "source_ids": [
       "SRC-CROSS-402",
       "SRC-CROSS-609"
@@ -5566,7 +5633,7 @@
     "source_locator": "IAHS UPH question 20; 2019 community list.",
     "status": "unverified",
     "status_basis": "The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome. The 2026 remote-sensing agenda identifies continuing related limitations; it does not settle the whole UPH direction.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "cross:SRC-CROSS-402:iahs uph question 20",
     "proposed_card": false,
@@ -6006,6 +6073,7 @@
     "kind": "literature_open",
     "statement": "Construct an explicit finitely presented simple group whose word problem cannot be decided by any primitive-recursive function.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.19, attributed to F. B. Cannonito.",
@@ -6032,6 +6100,7 @@
     "kind": "literature_open",
     "statement": "Given a finite presentation with the promise that its group is solvable, is there an algorithm deciding whether the group is metabelian?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.21, F. B. Cannonito.",
@@ -6058,6 +6127,7 @@
     "kind": "literature_open",
     "statement": "Is there an algorithm that takes a finite list of group identities and decides whether every group satisfying those identities is abelian?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.23, A. V. Kuznetsov; reformulation following Zamyatin.",
@@ -6084,6 +6154,7 @@
     "kind": "literature_open",
     "statement": "Given a group word B, decide whether every group word can be obtained from B and variables by composition and identities valid in each group, for every group.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.25(a), with preceding definitions, A. V. Kuznetsov.",
@@ -6110,6 +6181,7 @@
     "kind": "literature_open",
     "statement": "Given finitely many group words B1,...,Bm, decide whether they are functionally complete on every group, using the composition-and-identity notion of Problem 7.25.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.25(b), A. V. Kuznetsov.",
@@ -6136,6 +6208,7 @@
     "kind": "literature_open",
     "statement": "Given group words A,B1,...,Bm, is it decidable whether A is expressible from B1,...,Bm and variables on every group by finitely many compositions and replacements by group identities?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.25(c), including the definition of expressibility, A. V. Kuznetsov.",
@@ -6162,6 +6235,7 @@
     "kind": "literature_open",
     "statement": "Given group words A,B1,...,Bm, decide whether A is expressible from the Bi on every finite group in the sense of Problem 7.25. The group varies; this is not the known algorithm for one fixed finite group.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 7.25(d), A. V. Kuznetsov.",
@@ -6188,6 +6262,7 @@
     "kind": "literature_open",
     "statement": "For a free group Fn of finite rank n>=2, is there an algorithm computing, for an input word w, the least number of primitive elements whose product is w? An element is primitive if it belongs to some free basis.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 16.10, referring to 14.84 and 16.9; V. G. Bardakov, V. A. Tolstykh, V. E. Shpilrain.",
@@ -6214,13 +6289,14 @@
     "kind": "literature_open",
     "statement": "For each fixed group G=Fn semidirect Z with Fn finitely generated free, is there an algorithm taking a finite set S of words in G and producing a finite presentation of the subgroup generated by S?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-601"
     ],
     "source_locator": "Problem 21.61, I. Kapovich.",
-    "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 21.61, I. Kapovich) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search. Theorem 1.5 is an existence result for rewriting systems. The effective theorem has additional hypotheses and does not provide the general subgroup-presentation algorithm.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "The December Kourovka Notebook flags a negative answer by T. Stengel as an unconfirmed AI submission. It concerns the algorithm for computing a finite presentation of a finitely generated subgroup. The editors still count the problem as unsolved.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "logic:effective-coherence-of-free-by-cyclic-groups",
     "proposed_card": false,
@@ -6241,6 +6317,7 @@
     "kind": "literature_open",
     "statement": "For each fixed G=Fn semidirect Z, does an algorithm decide, from words w,h1,...,hk in G, whether w lies in the subgroup generated by h1,...,hk?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-601"
     ],
@@ -6727,18 +6804,18 @@
   },
   {
     "id": "Q-MATH-431",
-    "title": "Sharp quantitative arithmetic removal",
+    "title": "Quantitative bounds for arithmetic removal",
     "domain": "Additive combinatorics",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the optimal relation between epsilon and delta in the following statement: if A subset {1,...,N} has at most delta*N^2 solutions of x+y=z, then deleting at most epsilon*N elements makes A sum-free, uniformly in N.",
+    "statement": "Give a quantitative bound for the following removal problem. For ε > 0, how large can one take δ(ε) so that any A ⊆ {1,…,N} with at most δN² solutions of x + y = z can be made sum-free by deleting at most εN elements, uniformly in N? Any improved guarantee is of interest.",
     "source_ids": [
       "SRC-MATH-302"
     ],
-    "source_locator": "Problem 8.",
+    "source_locator": "Green, Problem 8 and comments.",
     "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 8. Deletion is measured by epsilon*N and solution count by delta*N^2; a polynomial bound is already ruled out in the integer setting. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Green asks for a useful quantitative relationship between the deletion fraction and the density of solutions. The discussion rules out a polynomial bound in the integer setting.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:sharp-quantitative-arithmetic-removal",
     "proposed_card": false,
@@ -6756,12 +6833,13 @@
     "statement": "Does there exist c>0 such that the largest subset of {1,...,N} without a nontrivial five-term arithmetic progression has size O(N/(log N)^c)?",
     "source_ids": [
       "SRC-MATH-302",
-      "SRC-MATH-611"
+      "SRC-MATH-611",
+      "SRC-CUR-017"
     ],
     "source_locator": "Problem 9(ii).",
-    "status": "source_reports_open",
-    "status_basis": "The source question asks for a fixed power of log N saving. The inspected Leng–Sah–Sawhney theorem improves the bound but has a weaker denominator. Green's December 2025 update still reports the stronger target as open; the targeted search does not supply a later settlement.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "A September manuscript by OpenAI claims a stretched-exponential saving in log N for each fixed progression length k ≥ 3. At k = 5 this exceeds the logarithmic saving in Green’s question. The proof awaits independent assessment.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:a-logarithmic-saving-for-five-term-progression-free-sets",
     "proposed_card": false,
@@ -6778,12 +6856,13 @@
     "kind": "literature_open",
     "statement": "Does there exist c>0 such that every subset of F5^n without a four-term arithmetic progression of nonzero common difference has at most O(5^((1-c)*n)) elements?",
     "source_ids": [
-      "SRC-MATH-302"
+      "SRC-MATH-302",
+      "SRC-CUR-018"
     ],
     "source_locator": "Problem 9(iii).",
     "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 9(iii). The ambient characteristic is five and the four terms have nonzero common difference; the cap-set three-term theorem is insufficient. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Green asks for exponential decay of the density in the dimension. Grenfell reports stretched-exponential decay for four distinct scalars in characteristic at least five, including the progression pattern over F₅. The reported rate falls short of the target.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:exponential-density-decay-for-four-term-progressions-over-f5",
     "proposed_card": false,
@@ -6800,12 +6879,14 @@
     "kind": "literature_open",
     "statement": "For every finite abelian G of size N and A subset G of density alpha, are there at least alpha^15*N^10 tuples (x1,...,x5,y1,...,y5) with xi+yj in A whenever j=i,i+1,i+2 modulo 5?",
     "source_ids": [
-      "SRC-MATH-302"
+      "SRC-MATH-302",
+      "SRC-CUR-019",
+      "SRC-CUR-020"
     ],
     "source_locator": "Problem 12.",
     "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 12. The cyclic indices specify the fifteen required sums; the target counts ordered ten-tuples. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Davis’s project reports the desired inequality for biregular hosts of density at least 1/4 and gives separate sufficient conditions at lower densities. It explicitly leaves the general question open.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:a-cayley-sidorenko-inequality-for-the-five-by-five-mobius-ladder",
     "proposed_card": false,
@@ -6823,12 +6904,16 @@
     "statement": "For fixed density alpha, suppose A subset Z/NZ has every Fourier coefficient of 1A-alpha equal to o(N). Must the number of four-term arithmetic progressions be at least c*alpha^100*N^2 asymptotically, with an absolute c>0?",
     "source_ids": [
       "SRC-MATH-302",
-      "SRC-MATH-610"
+      "SRC-MATH-610",
+      "SRC-CUR-021",
+      "SRC-CUR-022",
+      "SRC-CUR-023",
+      "SRC-CUR-024"
     ],
     "source_locator": "Problem 13 and comments.",
-    "status": "source_reports_open",
-    "status_basis": "Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Davis’s project reports Fourier-uniform cyclic sets whose four-term progression density falls below every fixed power of the density for sufficiently small fixed densities. This would refute the proposed absolute lower bound. The accompanying Lean work awaits independent review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:four-term-progressions-in-fourier-uniform-sets",
     "proposed_card": false,
@@ -6846,12 +6931,16 @@
     "statement": "Can {1,...,N} be colored with N^o(1) colors so that no progression x,x+d,x+2d,x+3d with d>0 has equal endpoint colors and equal middle-point colors?",
     "source_ids": [
       "SRC-MATH-302",
-      "SRC-MATH-610"
+      "SRC-MATH-610",
+      "SRC-CUR-021",
+      "SRC-CUR-025",
+      "SRC-CUR-023",
+      "SRC-CUR-024"
     ],
     "source_locator": "Problem 13, comments quoting Deng–Tidor–Zhao Conjecture 1.6.",
-    "status": "source_reports_open",
-    "status_basis": "Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Davis’s project reports a coloring with N^o(1) colors and at most one equal-color pair in every nonconstant four-term progression. This would exclude simultaneous endpoint and middle matches. The proof and Lean evidence await independent review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:subpolynomial-colorings-avoiding-symmetric-four-term-progressions",
     "proposed_card": false,
@@ -6868,12 +6957,13 @@
     "kind": "literature_open",
     "statement": "Is there f:N to Z and an absolute C such that |f(n+1)-f(n)|<=C for all n and the graph {(n,f(n))} contains no nontrivial three-term arithmetic progression in Z^2?",
     "source_ids": [
-      "SRC-MATH-302"
+      "SRC-MATH-302",
+      "SRC-CUR-026"
     ],
     "source_locator": "Problem 15.",
-    "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 15. The Lipschitz constant is uniform on the infinite domain. The known four-term-free construction is not a three-term-free construction. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Gabrić and Shallit report an infinite additive-square-free word over five integers. Under Green’s partial-sum correspondence this would give the desired bounded-increment graph. The construction awaits independent verification.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:a-lipschitz-integer-graph-without-three-term-progressions",
     "proposed_card": false,
@@ -7218,18 +7308,20 @@
   },
   {
     "id": "Q-MATH-454",
-    "title": "The second-order extremal size of Sidon subsets of an interval",
+    "title": "Sharper bounds for Sidon subsets of an interval",
     "domain": "Additive combinatorics",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "If F(N) is the largest size of a Sidon subset of {1,...,N}, determine the second-order size of F(N)-sqrt(N), improving the bounds discussed in the source beyond the leading sqrt(N) term.",
+    "statement": "Let F(N) be the largest size of a subset of {1,…,N} whose nonzero ordered differences are all distinct. Can the known bounds on F(N) − √N be improved, even for infinitely many N?",
     "source_ids": [
-      "SRC-MATH-302"
+      "SRC-MATH-302",
+      "SRC-CUR-027",
+      "SRC-CUR-028"
     ],
     "source_locator": "Problem 31 and its updates.",
     "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 31 and its updates. The 2021 and 2023 upper-bound constant improvements do not determine the second-order asymptotic. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Carter, O’Bryant and Tao improve the explicit upper bound for finite Sidon sets. Voskresenskii reports a further improvement valid for every N. Both address Green’s request for sharper estimates. The stronger goal of determining the second-order behavior remains unsettled in these sources.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:the-second-order-extremal-size-of-sidon-subsets-of-an-interval",
     "proposed_card": false,
@@ -7350,18 +7442,18 @@
   },
   {
     "id": "Q-MATH-460",
-    "title": "Minimum norms of a nonnegative autoconvolution",
+    "title": "Bounds for norms of nonnegative autoconvolutions",
     "domain": "Harmonic analysis",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "For each p with 1<p<=infinity, determine the infimum of ||f*f||_p over nonnegative integrable f supported on [0,1] with integral one, and characterize extremizers when they exist.",
+    "statement": "For 1 < p ≤ ∞, obtain bounds on the infimum of ||f ∗ f||_p over nonnegative integrable functions f supported on [0,1] with integral one.",
     "source_ids": [
       "SRC-MATH-302"
     ],
-    "source_locator": "Problem 35.",
+    "source_locator": "Green, Problem 35 and comments.",
     "status": "source_reports_open",
-    "status_basis": "Green's author-maintained collection, last updated December 2025, poses this target at Problem 35. The normalization is a unit integral on [0,1]. Reported upper-bound improvements do not identify the infimum. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Green’s Problem 35 asks for estimates under unit-mass normalization. An improved upper bound alone need not determine the infimum.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:minimum-norms-of-a-nonnegative-autoconvolution",
     "proposed_card": false,
@@ -7490,12 +7582,14 @@
     "kind": "literature_open",
     "statement": "For a nonabelian free group F, does there exist B:F to F with B(g)B(h)=B(g B(g) h B(g)^(-1)) for all g,h, and image B=[F,F]?",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-029"
     ],
     "source_locator": "Problem 20.124; V. G. Bardakov.",
-    "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 20.124; V. G. Bardakov) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.",
-    "last_checked": "2026-10-14",
+    "status": "resolved",
+    "status_basis": "The December Kourovka Notebook marks Problem 20.124 solved affirmatively. Muliarchyk’s construction gives an injective weight-one Rota–Baxter operator on each nonabelian free group with image its derived subgroup.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:rota-baxter-image-equal-to-a-free-group-commutator-subgroup",
     "proposed_card": false,
@@ -7512,12 +7606,14 @@
     "kind": "literature_open",
     "statement": "Does a left brace (G,+,circle) exist with (G,+) finitely generated abelian and (G,circle) nonsolvable? The brace identity is a circle (b+c)+a=(a circle b)+(a circle c).",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-030"
     ],
     "source_locator": "Problem 20.126(a); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav.",
-    "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 20.126(a); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.",
-    "last_checked": "2026-10-14",
+    "status": "resolved",
+    "status_basis": "The December Kourovka Notebook marks Problem 20.126(a) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that is nonsolvable.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:a-brace-with-finitely-generated-additive-group-and-nonsolvable-multiplicative-group",
     "proposed_card": false,
@@ -7528,18 +7624,20 @@
   },
   {
     "id": "Q-MATH-468",
-    "title": "A brace of finite additive rank containing a multiplicative free subgroup",
+    "title": "A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup",
     "domain": "Group theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Does a left brace with finitely generated additive abelian group have a multiplicative group containing a nonabelian free subgroup?",
+    "statement": "Does there exist a left brace (G,+,∘) such that (G,+) is finitely generated abelian and (G,∘) contains a nonabelian free subgroup?",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-030"
     ],
     "source_locator": "Problem 20.126(b); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav.",
-    "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 20.126(b); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.",
-    "last_checked": "2026-10-14",
+    "status": "resolved",
+    "status_basis": "The December Kourovka Notebook marks Problem 20.126(b) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that contains a nonabelian free subgroup.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:a-brace-of-finite-additive-rank-containing-a-multiplicative-free-subgroup",
     "proposed_card": false,
@@ -7556,6 +7654,7 @@
     "kind": "literature_open",
     "statement": "Let S be a finite simple group and G a finite group admitting a bijection f:G to S such that the order of x divides the order of f(x) for every x. Must G be simple?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.2; M. Amiri.",
@@ -7578,6 +7677,7 @@
     "kind": "literature_open",
     "statement": "For G=An or Sn with n>=21 and solvable H,K<=G, must some x in G satisfy H intersect x^(-1)Kx={1}?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.3(b); M. Anagnostopoulou-Merkouri, T. C. Burness.",
@@ -7600,6 +7700,7 @@
     "kind": "literature_open",
     "statement": "If a finite group G has trivial solvable radical and H1,...,H5 are solvable subgroups, can conjugates of the five subgroups always be chosen with trivial total intersection?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-902"
@@ -7624,6 +7725,7 @@
     "kind": "literature_open",
     "statement": "If a finite solvable group has all Sylow subgroups isomorphic to multiplicative groups of finite left braces, must the group itself be the multiplicative group of a finite left brace?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.7; A. Ballester-Bolinches.",
@@ -7646,6 +7748,7 @@
     "kind": "literature_open",
     "statement": "Is the standard restricted wreath product of two finitely generated Hopfian groups necessarily Hopfian? A group is Hopfian when every surjective endomorphism is injective.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-922",
@@ -7673,6 +7776,7 @@
     "kind": "literature_open",
     "statement": "For each n>=4, classify finite nonabelian simple groups G whose enhanced power graph has no induced cycle of length n; distinct x,y are adjacent exactly when <x,y> is cyclic.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-921",
@@ -7698,6 +7802,7 @@
     "kind": "literature_open",
     "statement": "Classify finite nonabelian simple groups whose enhanced power graphs are chordal, meaning that they have no induced cycles of any length at least four.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-921",
@@ -7723,6 +7828,7 @@
     "kind": "literature_open",
     "statement": "For a finite simple group G and prime divisors p1,p2 of |G|, possibly equal, can Sylow pi-subgroups Hi always be chosen with G=<H1,H2>?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.25; T. Breuer, R. M. Guralnick; submitted by T. C. Burness.",
@@ -7745,6 +7851,7 @@
     "kind": "literature_open",
     "statement": "For a finite nontrivial group G, choose one Sylow pi-subgroup Hi for each prime divisor pi of |G|. Is there one x in G for which every Hi intersect Hi^x is inclusion-minimal among {Hi intersect Hi^g:g in G}?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.26; F. Lisi, L. Sabatini; submitted by T. C. Burness.",
@@ -7767,6 +7874,7 @@
     "kind": "literature_open",
     "statement": "In every finite nonabelian simple transitive permutation group, is each group element a product of two derangements, where a derangement has no fixed point in the given action?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.27; M. Larsen, A. Shalev, P. H. Tiep; submitted by T. C. Burness.",
@@ -7789,6 +7897,7 @@
     "kind": "literature_open",
     "statement": "Does every finite nonabelian simple transitive permutation group have at least an 89/325 proportion of derangements?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-903"
@@ -7813,6 +7922,7 @@
     "kind": "literature_open",
     "statement": "Does every finitely presented group with a single defining relator admit a metrically proper affine isometric action on a Hilbert space?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.30; J. O. Button.",
@@ -7835,6 +7945,7 @@
     "kind": "literature_open",
     "statement": "For every finite solvable group N, is every regular subgroup of Hol(N)=N semidirect Aut(N), in its natural action on N, solvable?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.31; N. Byott.",
@@ -7857,6 +7968,7 @@
     "kind": "literature_open",
     "statement": "Must a totally disconnected locally compact group of rational discrete cohomological dimension at most one be topologically isomorphic to the fundamental group of a graph of profinite groups?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.33; I. Castellano.",
@@ -7879,6 +7991,7 @@
     "kind": "literature_open",
     "statement": "Does there exist a unique-product group with no locally invariant partial order? Unique product requires some uniquely expressible ab for every two finite nonempty subsets A,B; local invariance requires gh>g or gh^(-1)>g for every h different from 1.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.34; A. Clay.",
@@ -7901,6 +8014,7 @@
     "kind": "literature_open",
     "statement": "Does there exist an infinite finitely presented simple group whose minimum number of generators exceeds two?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.45; F. Fournier-Facio.",
@@ -7923,6 +8037,7 @@
     "kind": "literature_open",
     "statement": "Does an infinite finitely presented simple group exist with finite integral cohomological dimension greater than two?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.46; F. Fournier-Facio.",
@@ -7945,6 +8060,7 @@
     "kind": "literature_open",
     "statement": "Does a finitely presented group G exist with G isomorphic to G times H for some nontrivial group H?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.47; F. Fournier-Facio.",
@@ -7967,6 +8083,7 @@
     "kind": "literature_open",
     "statement": "If G has an unbounded homogeneous quasimorphism to R that is not a homomorphism, must G contain a nonabelian free subgroup? A quasimorphism has uniformly bounded additive defect.",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.48; F. Fournier-Facio.",
@@ -7989,6 +8106,7 @@
     "kind": "literature_open",
     "statement": "Is Aut(G) acylindrically hyperbolic whenever G is finitely generated and acylindrically hyperbolic?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.49; A. Genevois.",
@@ -8011,6 +8129,7 @@
     "kind": "literature_open",
     "statement": "For every nontrivial finite 3-group T, does a nontrivial characteristic C<=T exist such that whenever T is a Sylow 3-subgroup of finite G, T intersect G' equals T intersect N_G(C)'?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.50; G. Glauberman.",
@@ -8033,12 +8152,15 @@
     "kind": "literature_open",
     "statement": "For each prime p, determine all n for which every finite p-group having an abelian subgroup of order p^n also has a normal abelian subgroup of that order.",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-031",
+      "SRC-CUR-032"
     ],
     "source_locator": "Problem 21.51(a); G. Glauberman.",
     "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 21.51(a); G. Glauberman) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Gong, Chen and Li report an affirmative answer for abelian subgroups at p = 5 and n = 6. The December editors flag the separate p = 7 claim as unconfirmed. The classification for arbitrary primes remains incomplete in these sources.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:when-abelian-p-subgroups-force-normal-abelian-subgroups-of-the-same-size",
     "proposed_card": false,
@@ -8055,12 +8177,15 @@
     "kind": "literature_open",
     "statement": "For each prime p, determine all n for which every finite p-group containing an elementary abelian subgroup of order p^n contains a normal elementary abelian subgroup of that order.",
     "source_ids": [
-      "SRC-MATH-301"
+      "SRC-EDITION-001",
+      "SRC-MATH-301",
+      "SRC-CUR-031",
+      "SRC-CUR-032"
     ],
     "source_locator": "Problem 21.51(b); G. Glauberman.",
     "status": "source_reports_open",
-    "status_basis": "The October 2026 Kourovka Notebook entry (Problem 21.51(b); G. Glauberman) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Gong, Chen and Li report an affirmative answer for elementary abelian subgroups at p = 5 and n = 6. The December editors flag the separate p = 7 claim as unconfirmed. The classification for arbitrary primes remains incomplete in these sources.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:when-elementary-abelian-subgroups-force-normal-ones-of-the-same-size",
     "proposed_card": false,
@@ -8077,6 +8202,7 @@
     "kind": "literature_open",
     "statement": "Let D be an involution conjugacy class in a finite nonabelian simple group L. Color each edge {a,b} of the complete graph on D by the order of ab. Does every color-preserving permutation of D extend to an automorphism of L?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.52; I. B. Gorshkov.",
@@ -8099,6 +8225,7 @@
     "kind": "literature_open",
     "statement": "For q a power of prime p, let mn(q) be the largest p-length among p-solvable subgroups of GL(n,q). Is mn(q)/log_2(n) asymptotic to one as n tends to infinity?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900",
       "SRC-MATH-901"
@@ -8123,6 +8250,7 @@
     "kind": "literature_open",
     "statement": "Let finite nilpotent A act on finite solvable G. If ell(A) is its composition length and c(G,A) counts trivial A-factors in an A-composition series of G, are there absolute C1,C2 with Fitting height(G)<=C1*ell(A)+C2*c(G,A)?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.56; I. Guloglu.",
@@ -8145,10 +8273,11 @@
     "kind": "literature_open",
     "statement": "Let X be a nonempty class of finite odd-order groups closed under subgroups, quotients and extensions. For an X-maximal subgroup H of finite G and normal N in G, must H intersect N be X-maximal in N?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301",
       "SRC-MATH-900"
     ],
-    "source_locator": "Kourovka Problem 21.57, November edition, printed p. 187",
+    "source_locator": "October edition, Kourovka Problem 21.57, November edition, printed p. 187",
     "status": "unverified",
     "status_basis": "The November Kourovka Notebook marks Problem 21.57 with a proposed negative answer. The editors attribute it to Di Siena and explicitly mark the AI-assisted solution as unverified.",
     "last_checked": "2026-11-26",
@@ -8168,6 +8297,7 @@
     "kind": "literature_open",
     "statement": "If G is finite almost simple and finite H has the same multiset of irreducible complex character degrees, including multiplicities, must H be isomorphic to G?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.59(a); A. Iranmanesh, F. Shirjian.",
@@ -8190,6 +8320,7 @@
     "kind": "literature_open",
     "statement": "If every continuous cohomology group H^n(G,Fp) of a pro-p group G is finite-dimensional, must the graded cohomology ring H^*(G,Fp) be finitely generated as an Fp-algebra?",
     "source_ids": [
+      "SRC-EDITION-001",
       "SRC-MATH-301"
     ],
     "source_locator": "Problem 21.78; P. Kropholler.",
@@ -8686,8 +8817,8 @@
     ],
     "source_locator": "Problem 2.24 and remarks; N. Salter.",
     "status": "source_reports_open",
-    "status_basis": "The 2026 author version of K3 presents the target at Problem 2.24 and remarks; N. Salter. The question is about holomorphic fibrations of one compact complex surface; smooth examples with many fibrations are not resolutions. The selected statement and local progress remarks were inspected on 2026-10-14; a complete later-literature review is not claimed.",
-    "last_checked": "2026-10-14",
+    "status_basis": "K3 asks for three nonisomorphic surface bundle structures on the same complex surface. It does not explicitly require all bundle maps to be holomorphic. The remarks distinguish this question from examples on arbitrary smooth four-manifolds.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:three-distinct-surface-bundle-structures-on-a-complex-surface",
     "proposed_card": false,
@@ -8727,12 +8858,13 @@
     "statement": "Is every connected component of every stratum of abelian differentials a K(pi,1), in the orbifold sense or after passing to a torsion-free finite cover?",
     "source_ids": [
       "SRC-MATH-303",
-      "SRC-MATH-608"
+      "SRC-MATH-608",
+      "SRC-CUR-033"
     ],
     "source_locator": "Problem 2.26, asphericity part, and Remarks (1)–(2); M. Kontsevich, A. Zorich; scribed by N. Salter.",
-    "status": "source_reports_open",
-    "status_basis": "The 2026 author version of K3 presents the target at Problem 2.26, asphericity part, and Remarks (1)–(2); M. Kontsevich, A. Zorich; scribed by N. Salter. The source asks for orbifold asphericity of each connected component, not injectivity of a monodromy map or stable homology. The selected statement and local progress remarks were inspected on 2026-10-14; a complete later-literature review is not claimed. The 2026 result concerns stable homology in a range; it is not a proof that all components are orbifold K(pi,1)s.",
-    "last_checked": "2026-10-14",
+    "status": "unverified",
+    "status_basis": "Chen, Huang, Qiu and Yu report that principal strata of Abelian differentials fail to be orbifold K(π,1) spaces in every genus at least three. They address both projectivized and unprojectivized strata. Their claim would refute the universal statement.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:asphericity-of-strata-of-abelian-differentials",
     "proposed_card": false,
@@ -9161,8 +9293,8 @@
     ],
     "source_locator": "TOPP Problem 28: Statement and Partial and Related Results; Khoury (2026), Theorem 1; Benway, version 2 (2026), Section 1 and Corollary 4.2",
     "status": "source_reports_open",
-    "status_basis": "TOPP's 2008 entry reports the general fixed-point Euclidean question as open. Khoury's September 2026 preprint reports connectivity for four through eight points. Benway's October 2026 revision concerns cusped hyperbolic manifolds, a different setting. An accepted resolution for arbitrary finite Euclidean point sets was not established.",
-    "last_checked": "2026-11-06",
+    "status_basis": "The December 2026 revision of TOPP 28 still lists the question for nine or more points. It records the eight-point result. Benway’s hyperbolic setting differs from the Euclidean one here.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:415:connectivity-of-geometric-tetrahedralization-flip-graphs",
     "proposed_card": false,
@@ -9185,8 +9317,8 @@
     ],
     "source_locator": "TOPP Problem 29, Chin–Ding–Wang section 2, and Escalona–Fabila-Monroy–Urrutia Theorem 1 and section 3",
     "status": "source_reports_open",
-    "status_basis": "The Open Problems Project labels the unrestricted question open. Chin, Ding and Wang rule out pulling as a universal construction. Escalona, Fabila-Monroy and Urrutia prove a positive case for general-position point sets with at most 20 hull vertices and a broader bound allowing added points.",
-    "last_checked": "2026-11-26",
+    "status_basis": "The Open Problems Project lists the unrestricted question as open and credits Abdul-Hadi with the maximum-degree-four case. The special case allows nonsimplicial facets and requires no general-position assumption.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:416:hamiltonian-tetrahedralizations-of-convex-polytopes",
     "proposed_card": false,
@@ -9227,12 +9359,13 @@
     "kind": "literature_open",
     "statement": "For sleeping robots in a finite metric space and one awake robot, can the minimum time to awaken all robots be approximated in polynomial time within o(log n)? An awake robot may wake another by reaching its location.",
     "source_ids": [
-      "SRC-FORMAL-418"
+      "SRC-FORMAL-418",
+      "SRC-CUR-050"
     ],
-    "source_locator": "TOPP Problem 35: Statement, general-metric question",
-    "status": "unverified",
-    "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "source_locator": "TOPP Problem 35: Statement, general-metric question. Current Status/Conjectures, arbitrary metrics.",
+    "status": "resolved",
+    "status_basis": "The Open Problems Project credits Könemann, Levin and Sinha with an O(√log n) approximation in arbitrary metric spaces. This answers the sublogarithmic question. A constant factor remains a separate open target.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:418:sublogarithmic-approximation-for-metric-freeze-tag",
     "proposed_card": false,
@@ -9432,14 +9565,15 @@
     "domain": "Computational geometry and topology",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the complexity of a tour visiting all vertices of a hole-free planar grid graph while minimizing right-angle turns, counting a reversal as two turns.",
+    "statement": "What is the complexity of minimizing the number of quarter turns in a single closed walk visiting every vertex of a hole-free planar grid graph? A reversal counts twice. The tour convention here permits repeated visits.",
     "source_ids": [
-      "SRC-FORMAL-426"
+      "SRC-FORMAL-426",
+      "SRC-FORMAL-427"
     ],
-    "source_locator": "TOPP Problem 53: Related Open Problems",
+    "source_locator": "TOPP 53, Related Open Problems, first item. Compare the tour convention in TOPP 54.",
     "status": "unverified",
-    "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "status_basis": "TOPP lists the hole-free follow-up separately from the hardness result for general cycle covers. Check the single-tour and revisit conventions against any proposed resolution.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:427:minimum-turn-tours-in-solid-grid-graphs",
     "proposed_card": false,
@@ -9545,14 +9679,15 @@
     "domain": "Computational geometry and topology",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "For a rectangular grid labelled 1 through 6, determine the complexity of deciding whether a standard labelled cube can roll across every cell exactly once, always showing the specified top label, from the stated initial placement.",
+    "statement": "Given a rectangle with cells labelled 1 through 6 and a standard die in a prescribed orientation at the upper-left corner, determine the complexity of deciding whether the die can roll through every cell exactly once with its top face matching each label, including the starting cell.",
     "source_ids": [
-      "SRC-FORMAL-431"
+      "SRC-FORMAL-431",
+      "SRC-CUR-051"
     ],
-    "source_locator": "TOPP Problem 68: Statement; Partial and Related Results",
-    "status": "unverified",
-    "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "source_locator": "TOPP Problem 68: Statement; Partial and Related Results. December update on Hamiltonian paths with a prescribed initial orientation.",
+    "status": "resolved",
+    "status_basis": "The Open Problems Project credits Uljaj with NP-completeness of the fully labeled rectangle path problem, including a prescribed initial orientation at the upper-left corner. The cycle variant remains open.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:432:complexity-of-rolling-a-die-across-a-fully-labelled-rectangle",
     "proposed_card": false,
@@ -9637,15 +9772,15 @@
     "domain": "Statistical and learning theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the worst-case mean-selection loss ratio sup_D L_D^*(n)/L_D^* for finite multisets D in R^d, where L_D is average squared Euclidean loss and L_D^*(n) is the best full-data loss attained by the mean of n selected points, using the source's multiplicity and zero-denominator conventions. The exact scalar ratio is known; the remaining question includes finite d>1 and n>1.",
+    "statement": "For a finite multiset D in R^d let L_D be average squared Euclidean loss and L* its minimum. Let L*(n) be the least full-data loss of the mean of n points chosen from the support of D with repetition allowed, as in §1.1. Determine sup_D L*(n)/L* for d > 1 and n > 1. Use 1 for 0/0 and infinity for a positive numerator over zero.",
     "source_ids": [
       "SRC-FORMAL-435",
       "SRC-FORMAL-610"
     ],
-    "source_locator": "Abstract, mean-estimation instance",
+    "source_locator": "Data Selection for ERMs, §1.1, Theorem 1 and §5.",
     "status": "source_reports_open",
-    "status_basis": "The 2025 primary paper solves the scalar case and explicitly leaves the exact finite higher-dimensional ratio open in Section 5. Both the known case and unresolved part are retained within the original mean-selection question; later resolution status is unchecked.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Theorem 1 of Data Selection for ERMs gives the scalar ratio 2n/(2n−1). The finite higher-dimensional case appears in §5.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:436:data-selection-for-mean-estimation",
     "proposed_card": false,
@@ -9733,14 +9868,14 @@
     "domain": "Statistical and learning theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the optimal instance-dependent number of noisy payoff samples required to find an approximate Nash equilibrium of a two-player zero-sum matrix game.",
+    "statement": "For an unknown real n × m zero-sum payoff matrix A, each query returns a chosen entry plus zero-mean 1-subgaussian noise. As a function of A, ε and δ, what matching upper and lower sample bounds suffice to return mixed strategies with probability at least 1 − δ of each player gaining at most ε by unilateral deviation?",
     "source_ids": [
       "SRC-FORMAL-438"
     ],
-    "source_locator": "Abstract",
+    "source_locator": "Maiti, COLT 2025, §2, payoff queries, approximation inequalities and Open Problem.",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:440:instance-optimal-sampling-for-approximate-matrix-game-equilibria",
     "proposed_card": false,
@@ -9801,14 +9936,14 @@
     "domain": "Statistical and learning theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "For the source's rank-r third-order tensor model and randomly initialized alternating least squares, determine whether k=o(r^2) fitted components suffice for global convergence, or whether k=Omega(r^(1+c)) is necessary for some constant c>0.",
+    "statement": "For the stated rank-r third-order tensor model, can randomly initialized alternating least squares converge globally with k = o(r²) fitted components? Separately, must k be Ω(r^(1+c)) for some c > 0?",
     "source_ids": [
       "SRC-FORMAL-440"
     ],
     "source_locator": "Abstract",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:443:overparameterization-needed-by-alternating-least-squares-for-tensors",
     "proposed_card": false,
@@ -9849,12 +9984,13 @@
     "kind": "literature_open",
     "statement": "For a known probability distribution q on a finite domain and epsilon in (0,1], find a succinct functional Phi(q,epsilon) that characterizes, up to universal constant factors, the least number of independent samples from an arbitrary unknown p needed to distinguish p=q from TV(p,q)>epsilon, with each error probability at most 1/3. The source asks ideally for a closed form or efficient computation from explicit q; this succinctness criterion is not fully formalized.",
     "source_ids": [
-      "SRC-FORMAL-442"
+      "SRC-FORMAL-442",
+      "SRC-CUR-052"
     ],
     "source_locator": "Canonne (2024), Section 1; Sections 2-3, epsilon-dependent gaps; Section 5, Open Question 1.",
     "status": "unverified",
-    "status_basis": "The COLT 2024 source poses this fixed-q, fixed-epsilon sample-complexity target. Its warning about constant changes to epsilon is essential: existing bounds can differ by arbitrarily large multiplicative factors. The scoped search did not establish a solution to Question 1; a located 2026 claim addresses only the different lower-bound repair in Question 3.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Zhang reports a constant-factor characterization for every reference distribution and distance, including the required error level. The form and cost of evaluating the proposed expression across the full distance range need review.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:445:tight-instance-optimal-identity-testing",
     "proposed_card": false,
@@ -9871,12 +10007,13 @@
     "kind": "literature_open",
     "statement": "Give a direct analytic proof of the inequalities relating the truncated two-thirds quasinorm functional Phi_VV and the K-functional Phi_BCG in equations (1) and (3), without passing through a statistical-testing problem.",
     "source_ids": [
-      "SRC-FORMAL-442"
+      "SRC-FORMAL-442",
+      "SRC-CUR-052"
     ],
     "source_locator": "Canonne (2024), Section 5, Open Question 2; definitions and bounds (1) and (3) in Section 2.",
     "status": "unverified",
-    "status_basis": "The source asks for a direct analytic comparison of the two existing functionals, whose relationship is obtained through testing bounds. This differs from finding a fully tight functional (Question 1) or repairing the corner-case lower-bound argument (Question 3). The scoped search did not establish a later direct proof.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Zhang cites a November preprint by Shmalo on the direct comparison in Canonne’s Question 2. The preprint itself remains uninspected, so the claimed inequalities and parameter ranges await confirmation.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:446:direct-comparison-of-identity-testing-complexity-functionals",
     "proposed_card": false,
@@ -9959,14 +10096,14 @@
     "domain": "Information theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Characterize achievable distortion when the source's obfuscation requirement is relaxed to bounded mutual-information leakage.",
+    "statement": "For a memoryless source Xⁿ jointly distributed with sensitive attributes Sⁿ, characterize the attainable distortion of lossy coding when the encoder output Uⁿ may reveal a bounded amount of mutual information I(Uⁿ; Sⁿ). Specify whether the bound is per block or per symbol.",
     "source_ids": [
       "SRC-FORMAL-445"
     ],
-    "source_locator": "p. 690, Ligong Wang and Gregory Wornell",
+    "source_locator": "Wang and Wornell, Source Coding with Information Obfuscation, p. 690, open problem 1.",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:450:source-coding-with-information-masking",
     "proposed_card": false,
@@ -10025,14 +10162,14 @@
     "domain": "Information theory",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the optimal Type-II exponent when two sensors communicate interactively before testing their hypothesis.",
+    "statement": "Two sensors can exchange messages before deciding between two hypotheses. What is the best type-II error exponent? State the communication budget in each direction, the allowed rounds, the decision rule and the type-I error constraint.",
     "source_ids": [
       "SRC-FORMAL-445"
     ],
-    "source_locator": "p. 698, Michèle Wigger",
+    "source_locator": "Wigger, p. 698, final open question.",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:453:interactive-distributed-testing-exponent",
     "proposed_card": false,
@@ -10123,12 +10260,13 @@
     "source_ids": [
       "SRC-FORMAL-446",
       "SRC-MATH-907",
-      "SRC-MATH-908"
+      "SRC-MATH-908",
+      "SRC-CUR-053"
     ],
-    "source_locator": "El Gamal–Kim, relay channel slides, Ponniah v2 Theorem 4, and Shiu sections 2–4",
-    "status": "conflicting",
-    "status_basis": "Ponniah claims a general capacity formula. Shiu's 16 September preprint gives a binary channel with a rate exceeding the original proposal. Ponniah's 20 September revision still claims a characterization. Independent adjudication of the revised formula was not located.",
-    "last_checked": "2026-11-26",
+    "source_locator": "El Gamal–Kim, relay channel slides, Ponniah v2 Theorem 4, and Shiu sections 2–4. Ponniah, version 3, withdrawal notice of 18 December.",
+    "status": "unverified",
+    "status_basis": "Ponniah withdrew the capacity claim on 18 December 2026. Shiu’s counterexample addresses the earlier proposal. Neither record establishes the general capacity formula.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:457:general-relay-channel-capacity",
     "proposed_card": false,
@@ -10188,14 +10326,14 @@
     "domain": "Programming-language semantics and rewriting",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Characterize the complete partial orders of reduction-sequence spectra of orthogonal rewrite systems under the source's cofinality preorder.",
+    "statement": "For finite and infinite reductions from a fixed term, what properties does the quotient complete partial order under the cofinality preorder have, especially for orthogonal systems? How does non-erasure affect the spectrum?",
     "source_ids": [
       "SRC-FORMAL-449"
     ],
     "source_locator": "Problem 2",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:460:reduction-spectra-of-orthogonal-rewriting",
     "proposed_card": false,
@@ -10663,10 +10801,10 @@
     "source_ids": [
       "SRC-FORMAL-470"
     ],
-    "source_locator": "Problem 65",
+    "source_locator": "RTA Problem 65, [CW91]. D. Cohen and Phil Watson, An efficient representation of arithmetic for term rewriting, RTA 1991, LNCS 488, pp. 240–251.",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:481:termination-of-cohen-watson-arithmetic",
     "proposed_card": false,
@@ -10883,15 +11021,15 @@
     "domain": "Programming-language semantics and rewriting",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Determine the exact complexity of satisfiability of finite word equations over a free monoid.",
+    "statement": "What is the exact complexity of deciding whether a finite system of word equations over a finite alphabet has a solution? Variables range over the free monoid and may be assigned the empty word. No regular constraints are imposed.",
     "source_ids": [
       "SRC-FORMAL-480",
       "SRC-FORMAL-613"
     ],
-    "source_locator": "Problem 92",
+    "source_locator": "RTA Problem 92. Abdulla et al., introduction and the Word Equations paragraph defining Σ* and ε.",
     "status": "source_reports_open",
     "status_basis": "A primary paper first published online in September 2025 explicitly says the precise complexity of word-equation satisfiability remains open. Its PSPACE upper bound and NP-hardness concern ordinary equations; adding regular constraints changes the problem.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:491:exact-complexity-of-word-equations",
     "proposed_card": false,
@@ -11131,14 +11269,14 @@
     "domain": "Algorithms and constraint satisfaction",
     "cross_domains": [],
     "kind": "literature_open",
-    "statement": "Classify list-homomorphism edge deletion for the five-vertex mixed-loop target drawn in section 3, parameterized by deletion budget.",
+    "statement": "Fix the undirected graph H on {1,2,3,4,5} with edges 12, 23, 34 and 35 and loops precisely at 3, 4 and 5. Given a graph G, lists L(v) ⊆ V(H) and a budget k, can at most k edges be deleted so that G admits a homomorphism to H respecting all lists? Determine the parameterized complexity in k.",
     "source_ids": [
       "SRC-FORMAL-488"
     ],
-    "source_locator": "Question 3",
+    "source_locator": "G. Osipov, PACS 2024, §3, diagram immediately above Question 3, p. 2.",
     "status": "unverified",
     "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:502:edge-deletion-to-a-mixed-list-homomorphism-target",
     "proposed_card": false,
@@ -11223,10 +11361,12 @@
     "kind": "literature_open",
     "statement": "For 0<α≤2/3, is the eigensystem of −d²/dx²+i|x|^α complete on R, or on R+ with a Dirichlet condition?",
     "source_ids": [
+      "SRC-SHEET-001",
       "SRC-MODEL-401",
       "SRC-MODEL-607",
       "SRC-PHYS-800",
-      "SRC-PHYS-808"
+      "SRC-PHYS-808",
+      "SRC-EVENT-007"
     ],
     "source_locator": "Almog, AIM §1.1; Tumanov (2021), Theorem 1 and Corollary.",
     "status": "unverified",
@@ -11250,14 +11390,16 @@
       "Quantum theory"
     ],
     "kind": "literature_open",
-    "statement": "Is the spectrum nonempty for A=−∂x²−(∂y−ix²/2)²+icy on y>0 with the domain specified in §1.2, for all nonzero real c?",
+    "statement": "On the half-plane y > 0 let A = −∂x² − (∂y − ix²/2)² + icy with domain H¹₀ ∩ {u : Au ∈ L²}. Is its spectrum nonempty for every nonzero real c?",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-002",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§1.2, Yaniv Almog",
     "status": "unverified",
-    "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Almog reports nonempty spectrum for sufficiently small and sufficiently large |c|. The question asks for all nonzero c.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "mphy.spectral:spectrum-of-a-half-plane-magnetic-non-self-adjoint-operator",
     "proposed_card": false,
@@ -11276,15 +11418,17 @@
       "Quantum theory"
     ],
     "kind": "literature_open",
-    "statement": "Under §2.1's symmetry and periodicity assumptions on f, characterize its Fourier coefficients for which {f(nx)} is a Schauder basis of Lp(0,1), p≠2.",
+    "statement": "Under the symmetry and periodicity assumptions of §2.1, which conditions on the Fourier coefficients of f make {f(nx)} a Schauder basis of Lᵖ(0,1) for 1 < p < ∞, p ≠ 2?",
     "source_ids": [
+      "SRC-SHEET-003",
       "SRC-MODEL-401",
-      "SRC-MODEL-608"
+      "SRC-MODEL-608",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§2.1, Lyonell Boulton",
     "status": "unverified",
     "status_basis": "Partial later results were located, but the general necessary-and-sufficient characterization remains unverified.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "mphy.spectral:multiplier-criteria-for-periodic-schauder-bases",
     "proposed_card": false,
@@ -11305,7 +11449,9 @@
     "kind": "literature_open",
     "statement": "For the discrete-spectrum evolution and polynomial-exponential observation signal in §3.1, determine how to recover eigenvalues and multiplicities from finite-time observations.",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-004",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§3.1(iv), Amin Boumenir",
     "status": "unverified",
@@ -11331,7 +11477,9 @@
     "kind": "literature_open",
     "statement": "Find conditions under which finite trigonometric truncations preserve the total unstable-eigenvalue count of a non-self-adjoint differential operator with periodic boundary conditions.",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-005",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§4.1, Marina Chugunova",
     "status": "unverified",
@@ -11357,9 +11505,10 @@
     "kind": "literature_open",
     "statement": "Let A be bounded and self-adjoint on a Hilbert space, and let K be an arbitrary trace-class perturbation. Can the estimates Σ_{λ∈σd(A+K)} dist(λ,σ(A))^(1+ε) ≤ C(ε)||K||_(1+ε)^(1+ε), for every ε>0, yield Σ_{λ∈σd(A+K)} dist(λ,σ(A)) ≤ C||K||_1 with C independent of A and K? Count discrete eigenvalues with algebraic multiplicity.",
     "source_ids": [
+      "SRC-PHYS-807",
       "SRC-MODEL-401",
       "SRC-PHYS-801",
-      "SRC-PHYS-807"
+      "SRC-EVENT-007"
     ],
     "source_locator": "Hansmann, Tensor trick for perturbed operators (2015), one-page problem; Hansmann (2013), Introduction and Corollary 1.",
     "status": "unverified",
@@ -11385,7 +11534,9 @@
     "kind": "literature_open",
     "statement": "For the semiclassical Weyl operators described in §9.1, is the exp(O(h^−n)) resolvent upper bound sharp when n≥2?",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-006",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§9.1, Michael Hitrik",
     "status": "unverified",
@@ -11411,8 +11562,10 @@
     "kind": "literature_open",
     "statement": "Extend semiclassical Schrödinger pseudomode constructions to discontinuous complex potentials beyond the Heaviside-type example discussed in §10.1.",
     "source_ids": [
+      "SRC-SHEET-007",
       "SRC-MODEL-401",
-      "SRC-MODEL-609"
+      "SRC-MODEL-609",
+      "SRC-EVENT-007"
     ],
     "source_locator": "AIM §10.1, David Krejčiřík; Krejčiřík–Siegl, Introduction, Assumption II, Theorem 4.9 and §4.4.",
     "status": "resolved",
@@ -11438,8 +11591,10 @@
     "kind": "literature_open",
     "statement": "For every integer n≥1 and c∈(0,2), let A be the 2n×2n symmetric tridiagonal matrix with diagonal c and off-diagonals 1, and let B=diag(I_n,−I_n). Must every nonreal eigenvalue λ of BA satisfy both |λ−c|≤2 and |λ+c|≤2?",
     "source_ids": [
+      "SRC-SHEET-008",
       "SRC-MODEL-401",
-      "SRC-MODEL-618"
+      "SRC-MODEL-618",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§11.1, Michael Levitin",
     "status": "unverified",
@@ -11465,9 +11620,10 @@
     "kind": "literature_open",
     "statement": "For −d²/dx² + V(x) on (0,π) with periodic boundary conditions and V(x) = Σ_{k=−m}^m vₖ exp(2ikx), which complex coefficient tuples (v₋ₘ,…,vₘ) give a Schauder basis of eigenfunctions in L²(0,π)?",
     "source_ids": [
-      "SRC-MODEL-401",
       "SRC-PHYS-923",
-      "SRC-PHYS-924"
+      "SRC-MODEL-401",
+      "SRC-PHYS-924",
+      "SRC-EVENT-007"
     ],
     "source_locator": "Mityagin, 2015 AIM sheet 23, Open Problem and Known Case. Djakov and Mityagin, abstract, cases (i) and (ii).",
     "status": "unverified",
@@ -11491,14 +11647,16 @@
       "Quantum theory"
     ],
     "kind": "literature_open",
-    "statement": "Does a non-self-adjoint, nonpolynomial Schrödinger potential on R or R+ have infinitely many real eigenvalues and only finitely many nonreal ones?",
+    "statement": "Does there exist a nonpolynomial potential on R or R₊ for which the associated non-self-adjoint Schrödinger operator has infinitely many real eigenvalues and only finitely many nonreal ones?",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-009",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§14.1, Kwang Shin",
     "status": "unverified",
     "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "mphy.spectral:nonpolynomial-complex-potentials-with-almost-entirely-real-spectra",
     "proposed_card": false,
@@ -11519,8 +11677,10 @@
     "kind": "literature_open",
     "statement": "For A=−d²/dx²+x²+V on L²(R), V∈L∞(R;C), is its eigensystem a Riesz basis?",
     "source_ids": [
+      "SRC-SHEET-010",
       "SRC-MODEL-401",
-      "SRC-MODEL-609"
+      "SRC-MODEL-609",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§15.1, Petr Siegl",
     "status": "unverified",
@@ -11546,7 +11706,9 @@
     "kind": "literature_open",
     "statement": "Develop rigorous spectral enclosures for J-self-adjoint operators using finite-dimensional projections that retain the conjugation structure.",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-011",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§17.1(i–ii), Lyonell Boulton",
     "status": "unverified",
@@ -11572,7 +11734,9 @@
     "kind": "literature_open",
     "statement": "For compactly supported complex Schrödinger potentials sharing all resonances, identify additional spectral or pseudospectral data that distinguish the potentials.",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-012",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§18.1, Tanya J. Christiansen",
     "status": "unverified",
@@ -11598,7 +11762,9 @@
     "kind": "literature_open",
     "statement": "Determine what classical-symbol information is identifiable from the semiclassical spectrum of non-self-adjoint pseudodifferential operators.",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-013",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
     "source_locator": "§20.1, Michael Hitrik",
     "status": "unverified",
@@ -11624,9 +11790,10 @@
     "kind": "literature_open",
     "statement": "On a connected open set Ω in Euclidean space, let H₊ and H₀ be self-adjoint elliptic differential operators on L²(Ω) with spectral bottom zero and well-defined heat kernels. Assume H₊ admits a strictly positive Hardy weight and subtracting any nonzero nonnegative smooth compactly supported potential from H₀ makes its spectral bottom negative. Does k₊(t,x,y)/k₀(t,x,y) tend to zero as t tends to infinity, locally uniformly on Ω × Ω?",
     "source_ids": [
-      "SRC-MODEL-401",
       "SRC-PHYS-908",
-      "SRC-PHYS-909"
+      "SRC-MODEL-401",
+      "SRC-PHYS-909",
+      "SRC-EVENT-007"
     ],
     "source_locator": "Krejčiřík's 2015 AIM sheet, Conjecture 2 and preceding hypotheses. His 2010 workshop sheet, Theorem 1.",
     "status": "unverified",
@@ -11650,14 +11817,16 @@
       "Quantum theory"
     ],
     "kind": "literature_open",
-    "statement": "Can a periodic or antiperiodic eigenvalue of geometric multiplicity two have d(λ)−pi(λ)−ri(λ)>0, using §22.1's multiplicity definitions?",
+    "statement": "For a periodic or antiperiodic eigenvalue λ of geometric multiplicity two, can the defect d(λ) − p_i(λ) − r_i(λ) be positive, with the multiplicities defined in §22.1?",
     "source_ids": [
-      "SRC-MODEL-401"
+      "SRC-SHEET-014",
+      "SRC-MODEL-401",
+      "SRC-EVENT-007"
     ],
-    "source_locator": "§22.1, Rudi Weikard",
+    "source_locator": "Weikard, §22.1, display (3) and final question.",
     "status": "unverified",
     "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "mphy.spectral:multiplicity-defect-for-complex-periodic-schrodinger-potentials",
     "proposed_card": false,
@@ -12050,12 +12219,13 @@
     "statement": "Is there an approval-based committee rule satisfying both extended justified representation and committee monotonicity on unrestricted approval profiles?",
     "source_ids": [
       "SRC-MODEL-403",
-      "SRC-MODEL-412"
+      "SRC-MODEL-412",
+      "SRC-CUR-078"
     ],
-    "source_locator": "§7.1, Q2; Chandak–Goel–Peters (2026), Appendix B.2 and Theorem B.8.",
+    "source_locator": "Lackner and Skowron, Q2. Chandak, Goel and Peters, Appendix B.2. Becker and Frank, §1 and Theorem 3.",
     "status": "source_reports_open",
-    "status_basis": "The 2022 book question is explicitly reiterated as open by Chandak, Goel and Peters in their February 2026 article, Appendix B.2. Their reduction from online Weak EJR does not solve multi-winner EJR with committee monotonicity. No exhaustive October 2026 literature check is claimed.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Becker and Frank still describe prefix-EJR as open in December 2026. Their impossibility requires each prefix to satisfy weak Pareto optimality as well. It does not rule out EJR with committee monotonicity alone.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:committee-monotonicity-compatible-with-ejr",
     "proposed_card": false,
@@ -12077,12 +12247,14 @@
     "statement": "Does every approval election admit a size-k committee unblocked by every coalition entitled to purchase a proportionate-sized alternative committee?",
     "source_ids": [
       "SRC-MODEL-403",
-      "SRC-MODEL-602"
+      "SRC-MODEL-602",
+      "SRC-CUR-079",
+      "SRC-CUR-080"
     ],
-    "source_locator": "Lackner and Skowron, Chapter 7, Q3; Becker, Greger and Peters v2, Sections 2–3, 6 and 8.",
+    "source_locator": "Lackner and Skowron, Q3. Becker, Greger and Peters, Theorems 6.5 and 8.1. Aziz and Vollen, Theorems 1–2. Neoh and Teh, §1.",
     "status": "unverified",
-    "status_basis": "The revised preprint retains the ordinary Hare-core existence claim and also gives existence for Droop core+. Its report of formalization specifically covers Hare-quota core existence. The atlas has not independently checked that formalization.",
-    "last_checked": "2026-11-26",
+    "status_basis": "Becker, Greger and Peters report existence for the ordinary Hare core and even for Droop core+. Neoh and Teh use that result, and Aziz and Vollen give a related construction whose every completion is in the core. The original authors also report a Lean proof of Hare-core existence.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:nonempty-core-in-approval-based-committee-elections",
     "proposed_card": false,
@@ -12105,12 +12277,14 @@
     "source_ids": [
       "SRC-MODEL-403",
       "SRC-MODEL-601",
-      "SRC-MODEL-706"
+      "SRC-MODEL-706",
+      "SRC-CUR-081",
+      "SRC-MODEL-602"
     ],
-    "source_locator": "Lackner-Skowron, Section 7.1 Q5 and Definition 4.7; Frank-Peters, Theorem 1; Teh, Theorem 3.5 and Corollary 3.6.",
+    "source_locator": "Lackner and Skowron, Q5 and Definition 4.7. Frank and Peters, Theorem 1. Teh, Theorem 3.5 and Corollary 3.6. Ai, Theorems 5.8 and 5.10.",
     "status": "resolved",
-    "status_basis": "A polynomial-time FJR rule is given by Frank and Peters. Teh subsequently treats that result as established and supplies a polynomial-time rule for the stronger FJR+ axiom. This independent scholarly uptake and matching construction support a sourced resolution of the historical existence question; journal acceptance and project proof certification are not asserted.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Frank and Peters give a polynomial-time FJR rule. Ai independently gives polynomial-time rules at both Hare and Droop quotas. Becker, Greger and Peters credit both approaches, and Teh gives a polynomial-time rule for the stronger FJR+ axiom. These matching results and subsequent use support the historical resolution.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:polynomial-time-full-justified-representation",
     "proposed_card": false,
@@ -12132,12 +12306,13 @@
     "statement": "For every finite approval profile A and target size k, can a polynomial-time rule output a size-k committee satisfying proportional justified representation (PJR) and Pareto optimality under approval-count utilities? This asks for efficient construction; such committees are known to exist.",
     "source_ids": [
       "SRC-MODEL-403",
-      "SRC-MODEL-603"
+      "SRC-MODEL-603",
+      "SRC-MODEL-602"
     ],
-    "source_locator": "Lackner and Skowron, Section 7.1, Q5; Dong (2026), Section 2, Definitions 1-3, and Section 3, Theorem 1 and its PJR consequence.",
+    "source_locator": "Lackner and Skowron, Q5. Dong, Definitions 1–3 and Theorem 1. Becker, Greger and Peters, §6, discussion following Proposition 6.9.",
     "status": "unverified",
-    "status_basis": "Dong's September 2026 preprint states NP-hardness of constructing a committee satisfying even JR and Pareto optimality on unrestricted profiles. Its explicit PJR consequence is conditional on P differing from NP. The full theorem and model are now located, but independent acceptance and correctness of the reduction remain unverified.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Dong reports NP-hardness for constructing a committee satisfying even JR and Pareto optimality. The stated consequence for PJR rules out polynomial time unless P = NP. Becker, Greger and Peters invoke this result in their discussion of winner determination.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:efficient-proportional-and-pareto-optimal-committees",
     "proposed_card": false,
@@ -12185,12 +12360,13 @@
     "kind": "literature_open",
     "statement": "Does an approval-based committee rule always select a committee that is both priceable and Pareto efficient?",
     "source_ids": [
-      "SRC-MODEL-403"
+      "SRC-MODEL-403",
+      "SRC-MODEL-602"
     ],
-    "source_locator": "§7.2, Q10",
-    "status": "unverified",
-    "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Lackner and Skowron, §7.2, Q10. Becker, Greger and Peters, §6, discussion after Proposition 6.6.",
+    "status": "source_reports_open",
+    "status_basis": "Becker, Greger and Peters explicitly leave compatibility of priceability and Pareto optimality open. Their harmonic entropy rule satisfies Pareto optimality but can fail priceability.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:priceability-together-with-pareto-efficiency",
     "proposed_card": false,
@@ -12212,12 +12388,14 @@
     "statement": "Can a committee in the approval-election core be found in polynomial time on instances promised to have a nonempty core?",
     "source_ids": [
       "SRC-MODEL-403",
-      "SRC-MODEL-602"
+      "SRC-MODEL-602",
+      "SRC-CUR-079",
+      "SRC-CUR-080"
     ],
-    "source_locator": "Lackner and Skowron, Chapter 7, Q11; Becker, Greger and Peters v2, Sections 7–8, Theorem 7.2.",
+    "source_locator": "Lackner and Skowron, Q11. Becker, Greger and Peters, Theorem 7.2 and §8. Aziz and Vollen, Theorem 2. Neoh and Teh, §1 and Theorem 5.1.",
     "status": "unverified",
-    "status_basis": "The revised preprint reports a polynomial-time construction at the ordinary Hare quota. Theorem 7.2 has polynomial dependence on the input size and 1/delta, where delta = q - n/(k+1). Its bound does not cover the Droop core+ endpoint delta = 0.",
-    "last_checked": "2026-11-26",
+    "status_basis": "Becker, Greger and Peters report a polynomial-time algorithm at the ordinary Hare quota. Aziz and Vollen give a related polynomial construction. Neoh and Teh distinguish this from exact Droop core+ search, which they report is PLS-complete.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:core-committee-construction-when-the-core-exists",
     "proposed_card": false,
@@ -12314,15 +12492,15 @@
       "Algorithms"
     ],
     "kind": "literature_open",
-    "statement": "Determine winner-decision complexity when sequential Thiele, Phragmén or equal-share rules return committees obtainable under some tiebreaking order.",
+    "statement": "Given an approval election, a committee size and a proposed committee, can some tiebreaking order make that committee win under the selected sequential Thiele, sequential Phragmén or Method of Equal Shares rule? Determine the complexity for each rule.",
     "source_ids": [
       "SRC-MODEL-403",
       "SRC-MODEL-606"
     ],
-    "source_locator": "§7.2, Q15",
+    "source_locator": "Lackner and Skowron, §7.2, Q15 and Q16.",
     "status": "unverified",
-    "status_basis": "Later results settle important neighboring formulations, but the candidate's unspecified winner-decision variant prevents a full resolution judgment.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The book separates the question of whether a given committee can win from the question of whether some winning committee contains a specified candidate. Results for one variant need separate examination before being applied to the other.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "econ.social:parallel-universe-tiebreaking-in-committee-rules",
     "proposed_card": false,
@@ -12428,7 +12606,8 @@
     "kind": "literature_open",
     "statement": "For negative-energy Newtonian three-body exchange orbits, determine how close C²E/L can approach 1, where L is its circular Euler-motion value.",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 1, Christian Marchal",
     "status": "unverified",
@@ -12454,7 +12633,8 @@
     "kind": "literature_open",
     "statement": "In the planar restricted three-body problem, must transit orbits exist for every Jacobi constant giving a barbell-shaped Hill region?",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 2, Rick Moeckel",
     "status": "unverified",
@@ -12478,14 +12658,15 @@
       "Classical mathematical physics"
     ],
     "kind": "literature_open",
-    "statement": "Determine when action minimization with prescribed pairwise winding numbers kij produces a collision-free periodic planar three-body orbit.",
+    "statement": "Which prescribed pairwise winding numbers (k₁₂, k₂₃, k₃₁) admit collision-free periodic planar three-body solutions obtained by minimizing the action?",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
-    "source_locator": "Problem 4, Alain Chenciner, after Poincaré",
+    "source_locator": "Alain Chenciner, after Poincaré, Problem 4 and remarks, p. 4.",
     "status": "unverified",
-    "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "status_basis": "For nonzero entries throughout, the workshop notes identify the equilateral solutions for (1,1,1) and (−1,−1,−1). They report collisions for all other such triples. This classification does not cover triples with a zero entry.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "astro.dyn:periodic-three-body-minimizers-with-prescribed-winding-numbers",
     "proposed_card": false,
@@ -12506,7 +12687,8 @@
     "kind": "literature_open",
     "statement": "Is the equal-mass planar three-body figure-eight an action minimizer among periodic loops with pairwise winding numbers (0,0,0)?",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 5, Alain Chenciner",
     "status": "unverified",
@@ -12533,7 +12715,8 @@
     "statement": "Does a Newtonian choreography, with bodies following the same curve at equal time shifts, force equal masses?",
     "source_ids": [
       "SRC-MODEL-404",
-      "SRC-MODEL-615"
+      "SRC-MODEL-615",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Chenciner, AIM Problem 11; Tibboel (2020), Introduction, Remark 1.1 and Theorem 1.2.",
     "status": "unverified",
@@ -12559,7 +12742,8 @@
     "kind": "literature_open",
     "statement": "Which subgroups of O(2)×O(d)×Sn occur as symmetry groups of periodic n-body solutions?",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 13, Davide Ferrario and Alain Chenciner",
     "status": "unverified",
@@ -12586,7 +12770,8 @@
     "statement": "Can the tetrahedral volume of a spatial Newtonian four-body configuration stay bounded above and bounded away from zero for all time?",
     "source_ids": [
       "SRC-MODEL-404",
-      "SRC-MODEL-616"
+      "SRC-MODEL-616",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 19, Joseph Gerver",
     "status": "unverified",
@@ -12610,14 +12795,15 @@
       "Classical mathematical physics"
     ],
     "kind": "literature_open",
-    "statement": "Find sharp Morse-index bounds for spatial central configurations and planar configurations embedded in spatial configuration space.",
+    "statement": "What is the sharp upper bound on the Morse index of a nonplanar central configuration as a critical point of the potential on normalized configuration space? What is the sharp lower bound for a planar central configuration considered in the spatial configuration space?",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
-    "source_locator": "Problem 25, Rick Moeckel",
+    "source_locator": "Appendix A, Problem 25, pp. 6–7.",
     "status": "unverified",
     "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "astro.dyn:morse-indices-of-spatial-central-configurations",
     "proposed_card": false,
@@ -12638,7 +12824,8 @@
     "kind": "literature_open",
     "statement": "For negative-energy three-body trajectories unbounded in both time directions, characterize the pairs of asymptotic elliptic/hyperbolic Kepler elements that can be connected.",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 28, Richard Montgomery",
     "status": "unverified",
@@ -12664,7 +12851,8 @@
     "kind": "literature_open",
     "statement": "Prove existence of prograde orbits for three distinct comparable masses without assuming a nearly vanishing mutual-distance ratio.",
     "source_ids": [
-      "SRC-MODEL-404"
+      "SRC-MODEL-404",
+      "SRC-EVENT-008"
     ],
     "source_locator": "Problem 29, Kuo-Chang Chen",
     "status": "unverified",
@@ -12722,11 +12910,14 @@
       "SRC-MODEL-610",
       "SRC-MODEL-952",
       "SRC-MODEL-411",
-      "SRC-MODEL-953"
+      "SRC-MODEL-953",
+      "SRC-CUR-082",
+      "SRC-CUR-083",
+      "SRC-CUR-084"
     ],
-    "source_locator": "§2.1",
+    "source_locator": "Coley, §2.1, p. 9. OpenAI, abstracts of the three 23 September 2026 near-Kerr manuscripts. See the earlier check on Dafermos and Luk, Hintz and Gurriaran.",
     "status": "unverified",
-    "status_basis": "The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.",
+    "status_basis": "The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data. Three September manuscripts report generic future inextendibility near a fixed rotating subextremal Kerr bridge. They treat C¹, C² and continuous metrics with locally square-integrable weak connection under specified data topologies. The claims concern nearby two-ended vacuum data. Coley also singles out compact initial manifolds.",
     "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:strong-cosmic-censorship-for-generic-vacuum-initial-data",
@@ -12751,12 +12942,13 @@
       "SRC-MODEL-405",
       "SRC-MODEL-613",
       "SRC-PHYS-701",
-      "SRC-PHYS-708"
+      "SRC-PHYS-708",
+      "SRC-CUR-085"
     ],
     "source_locator": "Coley, The Penrose inequality, printed p.10; Xu v1 abstract and v5 Theorems 2.54-2.55; Bray et al., Conjecture 1.1 and Theorem 1.2.",
     "status": "unverified",
-    "status_basis": "Xu v5 explicitly narrows the earlier unconditional claim. Bray et al. give a theorem for maximally parameterized data, with additional completion and asymptotic hypotheses. Neither inspected statement establishes the unrestricted target; its precise area and mass conventions still need clarification.",
-    "last_checked": "2026-11-06",
+    "status_basis": "A reported Kerr–Newman inequality covers one-ended axisymmetric electrovacuum exteriors with zero ADM momentum, a connected outermost and outer-area-minimizing future marginally outer trapped boundary, and an explicit area bound. Xu’s revised claim and the maximally parameterized result of Bray et al. also carry restrictions. The unrestricted spacetime inequality remains unverified.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:the-general-non-time-symmetric-penrose-inequality",
     "proposed_card": false,
@@ -12779,12 +12971,13 @@
     "source_ids": [
       "SRC-MODEL-405",
       "SRC-PHYS-705",
-      "SRC-PHYS-706"
+      "SRC-PHYS-706",
+      "SRC-CUR-086"
     ],
-    "source_locator": "Coley, analyticity discussion, printed p.17 (PDF page 17); Huang et al., Main Theorem and corollary; Han et al., Theorem 1.1 and Remark 1.2.",
+    "source_locator": "Coley, p. 17. Huang et al., arXiv:2611.03766, Main Theorem. Huang et al., arXiv:2611.16853, Theorem 1.1 and Remarks 1.1–1.2. Han et al., Theorem 1.1.",
     "status": "unverified",
-    "status_basis": "The November 2026 vacuum uniqueness claim retains analyticity. The September electrovacuum claim assumes axial symmetry and axis analyticity. These results do not remove the assumptions in the indexed smooth-uniqueness question; its vacuum and electrovacuum formulations still need separate specification.",
-    "last_checked": "2026-11-06",
+    "status_basis": "Huang, Li, Li and Zhu report smooth vacuum uniqueness for a single rotating nondegenerate black hole without analyticity or a smallness assumption. Their theorem identifies the domain of outer communications with a subextremal Kerr exterior under specified geometric hypotheses. The broader question includes other horizon and matter assumptions.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:smooth-stationary-black-hole-uniqueness-without-analyticity",
     "proposed_card": false,
@@ -13650,12 +13843,14 @@
     "source_ids": [
       "SRC-PHYS-006",
       "SRC-PHYS-007",
-      "SRC-PHYS-008"
+      "SRC-PHYS-008",
+      "SRC-CUR-087",
+      "SRC-CUR-088"
     ],
-    "source_locator": "Rodríguez et al., section 6.3.2, PDF p.112; Gounis et al., section 5.1; Chakraborty et al., introduction and final discussion.",
+    "source_locator": "Rodríguez et al., §6.3.2, p. 112. Gounis et al., §5.1. Ben Achour and Lupsasca, “Nonlinear Love symmetry”. Kehagias and Riotto, §7.",
     "status": "open_after_scoped_check",
-    "status_basis": "The review explicitly identifies the incomplete multipolar calculation and EFT matching. The October 2026 Kerr-Newman result concerns linear response. A targeted later-literature search found no closure of this specific gap.",
-    "last_checked": "2026-10-20",
+    "status_basis": "Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "kerr-nonlinear-stationary-axisymmetric-multipolar-eft-response",
     "proposed_card": true,
@@ -13736,12 +13931,15 @@
     "statement": "For the main three-dimensional stabilizer-memory family with random embedding of Balasubramanian, Davydova and Lin, can the logical-zero thermal state |0><0|_L tensor rho_beta be initialized efficiently from an accessible state by the within-sector thermalization route in Section 1.3? Specify allowed initial controls, bath dynamics, temperature, preparation error, logical error and system-size scaling.",
     "source_ids": [
       "SRC-PHYS-013",
-      "SRC-PHYS-014"
+      "SRC-PHYS-014",
+      "SRC-CUR-089",
+      "SRC-CUR-090",
+      "SRC-CUR-091"
     ],
-    "source_locator": "Balasubramanian, Davydova and Lin, Section 1.3, item 2; later classical result, abstract and Section 1.",
+    "source_locator": "Balasubramanian, Davydova and Lin, §1.3, item 2. Hayden, Part I, abstract. Yuan, p. 5 and Appendix C, equation (C3). Open Quantum Problems, B16.",
     "status": "source_reports_open",
-    "status_basis": "Section 1.3 explicitly leaves efficient initialization untreated. The later two-dimensional classical stability result addresses a different task. A focused search found no solution for the stated quantum construction; this is not an exhaustive status determination.",
-    "last_checked": "2026-10-20",
+    "status_basis": "The original authors leave efficient passive initialization open. Hayden studies stability of a variant, and Yuan assumes a decoder-defined thermal encoding for the lifetime bound. The B16 catalogue continues to list passive initialization as unresolved.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "three-dimensional-passive-quantum-memory-thermal-initialization-bdl2026",
     "proposed_card": true,
@@ -13765,12 +13963,14 @@
     "source_ids": [
       "SRC-IMPACT-001",
       "SRC-IMPACT-002",
-      "SRC-IMPACT-003"
+      "SRC-IMPACT-003",
+      "SRC-CUR-037",
+      "SRC-CUR-038"
     ],
-    "source_locator": "Jung, Cho and Yun, equation (1), Theorems 1.1-1.2 and Section 5; Altschuler and Parrilo, Sections 1-3; Zhang et al., publisher abstract.",
-    "status": "source_reports_open",
-    "status_basis": "The September 2026 paper leaves the sharp rates unresolved. The scoped later-work search found no matching resolution or correction. Acceleration beyond 1/N is already known in both settings.",
-    "last_checked": "2026-10-20",
+    "source_locator": "Jung, Cho and Yun, equation (1), Theorems 1.1-1.2 and Section 5; Altschuler and Parrilo, Sections 1-3; Zhang et al., publisher abstract. Jeong and Hong on the fixed horizon. Ye and Liu, version 3, Theorem 1.2 on anytime schedules.",
+    "status": "unverified",
+    "status_basis": "Jeong and Hong report a sharp fixed-horizon rate with exponent p = log₂(1+√2). Ye and Liu report the optimal anytime exponent 2p/(1+p). Matching exponents alone leave room for factors that vary with the horizon.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "smooth-convex-gd-predetermined-positive-stepsizes-sharp-last-iterate-rate",
     "proposed_card": true,

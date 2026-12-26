@@ -1,24 +1,24 @@
-# Unreachable states of the boundary-controlled Lame system
+# The defect space of the boundary-controlled Lamé system
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
 **Q-CROSS-411 · Candidate outline.**
 
-[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-CROSS-411%3A+Unreachable+states+of+the+boundary-controlled+Lame+system&target=Q-CROSS-411) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-CROSS-411%3A+Unreachable+states+of+the+boundary-controlled+Lame+system&target=Q-CROSS-411)
+[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-CROSS-411%3A+The+defect+space+of+the+boundary-controlled+Lam%C3%A9+system&target=Q-CROSS-411) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-CROSS-411%3A+The+defect+space+of+the+boundary-controlled+Lam%C3%A9+system&target=Q-CROSS-411)
 
-Characterize the defect subspace of unreachable elastic-wave states before shear-wave filling time.
+For the boundary-controlled Lamé system of §5.3 with zero initial data and 0 < T < T_s, let U^T consist of the displacements u^f(·,T) reached using f ∈ L²(Γ × [0,T], R³). Characterize N^T, the orthogonal complement of the closure of U^T in H_p^T, the subspace of L²(Ω, ρ dx, R³) consisting of fields supported in the closure of the region reached by pressure waves by time T.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The target is the pre-filling-time defect subspace for the source boundary-controlled Lame system. General controllability after a sufficiently large time does not characterize this subspace.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-CROSS-401: 2002. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
-**Scope limits:** The target is the pre-filling-time defect subspace for the source boundary-controlled Lame system. General controllability after a sufficiently large time does not characterize this subspace.
+**Scope limits:** The target is the orthogonal defect before the shear-wave filling time. Later controllability does not determine that subspace.
 
 **Information still needed**
 
@@ -29,7 +29,7 @@ Characterize the defect subspace of unreachable elastic-wave states before shear
 
 **Sources:** [2002 MTNS Problem Book: Open Problems on the Mathematical Theory of Systems](../sources.md#src-cross-401).
 
-**Exact locator:** Problem 5, section 5.4, pp. 133–135; M. I. Belishev
+**Exact locator:** M. I. Belishev, MTNS Problem 5, §§5.3–5.4, pp. 133–135.
 
 **Potential difficulty:** High. The general formulation requires specialist control or operator theory, and local computations do not settle the universal claim.
 
@@ -46,6 +46,32 @@ Characterize the defect subspace of unreachable elastic-wave states before shear
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+The defect is an orthogonal complement in the pressure-wave subspace before the shear waves fill the domain.
+
+**Search scope:** Compared the indexed wording with M. I. Belishev, MTNS Problem 5, §§5.3–5.4, pp. 133–135.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Characterize the defect subspace of unreachable elastic-wave states before shear-wave filling time.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [2002 MTNS Problem Book: Open Problems on the Mathematical Theory of Systems](../sources.md#src-cross-401) — M. I. Belishev, MTNS Problem 5, §§5.3–5.4, pp. 133–135. The defect is an orthogonal complement in the pressure-wave subspace before the shear waves fill the domain.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

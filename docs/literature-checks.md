@@ -4,37 +4,37 @@
 
 Each check records what was read, which formulation was compared, and what remains uncertain. A statement-only check does not establish present-day open status. A reported resolution is attributed to its source; it does not mean this project has independently verified the proof. Human review remains separate.
 
-**409 distinct questions · 506 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
+**445 distinct questions · 614 dated literature checks.** Latest-check counts appear below; earlier findings remain in each question's history.
 
 | Latest check coverage | Questions |
 | --- | --- |
-| Statement and later literature | 181 |
-| Statement only | 226 |
-| Access limited | 2 |
+| Statement and later literature | 207 |
+| Statement only | 234 |
+| Access limited | 4 |
 
 | Resulting evidence status | Questions |
 | --- | --- |
 | Conflicting evidence | 2 |
 | Disproved | 1 |
-| Open after scoped check | 11 |
-| Reported resolved | 10 |
-| Source reports open | 160 |
-| Unverified | 225 |
+| Open after scoped check | 12 |
+| Reported resolved | 15 |
+| Source reports open | 168 |
+| Unverified | 247 |
 
 ## Recent status changes
 
 | Date | Question and evidence | Previous status | Current status |
 | --- | --- | --- | --- |
-| 2026-12-26 | [Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md#literature-checks) | Source reports open | Open after scoped check |
-| 2026-12-26 | [A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md#literature-checks) | Open after scoped check | Reported resolved |
-| 2026-12-26 | [Twin prime conjecture](candidates/Q-LAND-307.md#literature-checks) | Source reports open | Open after scoped check |
-| 2026-12-26 | [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md#literature-checks) | Source reports open | Unverified |
-| 2026-12-26 | [Riemann hypothesis](candidates/Q-LAND-301.md#literature-checks) | Source reports open | Unverified |
-| 2026-12-26 | [Unique normal forms under infinitary nonoverlap](candidates/Q-FORMAL-485.md#literature-checks) | Unverified | Conflicting evidence |
-| 2026-11-28 | [A rigorous negligible-mass limit for geodesic motion](candidates/Q-MODEL-462.md#literature-checks) | Unverified | Reported resolved |
-| 2026-11-28 | [Chordal enhanced power graphs of finite simple groups](candidates/Q-MATH-475.md#literature-checks) | Source reports open | Unverified |
-| 2026-11-28 | [Hopficity of restricted wreath products](candidates/Q-MATH-473.md#literature-checks) | Source reports open | Unverified |
-| 2026-11-28 | [Sharp Cohn–Elkies bounds for planar circle packing](candidates/Q-MATH-463.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Priceability together with Pareto efficiency](candidates/Q-MODEL-437.md#literature-checks) | Unverified | Source reports open |
+| 2026-12-26 | [Approximate equilibrium in quitting games with at least four players](candidates/Q-MODEL-309.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Chemical recurrence for weakly reversible stochastic reaction networks](candidates/Q-MODEL-308.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [NPT bound entanglement](candidates/Q-MODEL-005.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Asphericity of strata of abelian differentials](candidates/Q-MATH-521.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](candidates/Q-MATH-468.md#literature-checks) | Source reports open | Reported resolved |
+| 2026-12-26 | [A brace with finitely generated additive group and nonsolvable multiplicative group](candidates/Q-MATH-467.md#literature-checks) | Source reports open | Reported resolved |
+| 2026-12-26 | [Rota–Baxter image equal to a free-group commutator subgroup](candidates/Q-MATH-466.md#literature-checks) | Source reports open | Reported resolved |
+| 2026-12-26 | [A Lipschitz integer graph without three-term progressions](candidates/Q-MATH-437.md#literature-checks) | Source reports open | Unverified |
+| 2026-12-26 | [Subpolynomial colorings avoiding symmetric four-term progressions](candidates/Q-MATH-436.md#literature-checks) | Source reports open | Unverified |
 
 ## Resolutions and counterexamples to review
 
@@ -43,13 +43,18 @@ These entries retain their original identities. Follow each record for the exact
 | Question | Status | Finding |
 | --- | --- | --- |
 | [Q-CROSS-401](candidates/Q-CROSS-401.md#literature-checks) | Disproved | The weak-Markovian counterexample and the finite-dimensional strong-Markovian theorem address different properties. The original converse remains disproved. |
+| [Q-MATH-466](candidates/Q-MATH-466.md#literature-checks) | Reported resolved | The December Kourovka Notebook marks Problem 20.124 solved affirmatively. Muliarchyk’s construction gives an injective weight-one Rota–Baxter operator on each nonabelian free group with image its derived subgroup. |
+| [Q-MATH-467](candidates/Q-MATH-467.md#literature-checks) | Reported resolved | The December Kourovka Notebook marks Problem 20.126(a) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that is nonsolvable. |
+| [Q-MATH-468](candidates/Q-MATH-468.md#literature-checks) | Reported resolved | The December Kourovka Notebook marks Problem 20.126(b) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that contains a nonabelian free subgroup. |
 | [Q-FORMAL-409](candidates/Q-FORMAL-409.md#literature-checks) | Reported resolved | The hardness result counts endpoint contacts. Polygon triangulations, Steiner vertices and approximation guarantees define separate problems. |
+| [Q-FORMAL-418](candidates/Q-FORMAL-418.md#literature-checks) | Reported resolved | The Open Problems Project credits Könemann, Levin and Sinha with an O(√log n) approximation in arbitrary metric spaces. This answers the sublogarithmic question. A constant factor remains a separate open target. |
+| [Q-FORMAL-432](candidates/Q-FORMAL-432.md#literature-checks) | Reported resolved | The Open Problems Project credits Uljaj with NP-completeness of the fully labeled rectangle path problem, including a prescribed initial orientation at the upper-left corner. The cycle variant remains open. |
 | [Q-FORMAL-438](candidates/Q-FORMAL-438.md#literature-checks) | Reported resolved | Resolved affirmatively in the subsequent literature: Lau and Scarlett give the matching nonadaptive theorem and explicitly recognize concurrent solutions, including Hu and Zhong. The acceptance basis is acknowledgement by the original problem authors and their own construction; this is not independent proof certification by the project. |
 | [Q-FORMAL-447](candidates/Q-FORMAL-447.md#literature-checks) | Reported resolved | Cesari and Colomboni establish the sharp horizon-uniform rate up to constants, (log K)/Δ + (log K)/ε. Their upper bound holds for every horizon and matches the known worst-case lower bound in its regime. SIAM lists the paper as accepted for SODA 2027. |
 | [Q-FORMAL-466](candidates/Q-FORMAL-466.md#literature-checks) | Reported resolved | Czajka proves confluence for CL-pc1 with the listed rules and the convertibility condition. The unconditional and symmetric conditional systems are different targets. |
 | [Q-FORMAL-500](candidates/Q-FORMAL-500.md#literature-checks) | Reported resolved | The prime-power theorem gives exact fixed-parameter tractability for the modulus-4 deletion problem. Official FOCS acceptance supports its recorded resolution. |
 | [Q-MODEL-408](candidates/Q-MODEL-408.md#literature-checks) | Reported resolved | The published mollification construction answers AIM Problem 10.1 for the specified rough-potential classes and large-energy limit. |
-| [Q-MODEL-434](candidates/Q-MODEL-434.md#literature-checks) | Reported resolved | A polynomial-time FJR rule is given by Frank and Peters. Teh subsequently treats that result as established and supplies a polynomial-time rule for the stronger FJR+ axiom. This independent scholarly uptake and matching construction support a sourced resolution of the historical existence question; journal acceptance and project proof certification are not asserted. |
+| [Q-MODEL-434](candidates/Q-MODEL-434.md#literature-checks) | Reported resolved | Frank and Peters give a polynomial-time FJR rule. Ai independently gives polynomial-time rules at both Hare and Droop quotas. Becker, Greger and Peters credit both approaches, and Teh gives a polynomial-time rule for the stronger FJR+ axiom. These matching results and subsequent use support the historical resolution. |
 | [Q-MODEL-445](candidates/Q-MODEL-445.md#literature-checks) | Reported resolved | The classification applies to the stated parallel model and voting rules, with first-phase MES distinguished from completion by sequential Phragmén. |
 | [Q-MODEL-462](candidates/Q-MODEL-462.md#literature-checks) | Reported resolved | Gralla and Wald derive geodesic motion for the limiting worldline of a shrinking gravitating body under explicit smoothness and scaling conditions. Their expansion also gives the first-order self-force and spin correction. This answers the indexed request for one controlled limit. Ehlers and Geroch prove a complementary geodesic result under a local energy condition. Extending these hypotheses is a separate research question. |
 | [Q-MATH-201](candidates/Q-MATH-201.md#literature-checks) | Reported resolved | On 24 December Flammenkamp recorded a construction by Samridh. The published coordinates give 150 distinct grid points with no collinear triple, attaining the upper bound of two points per row. |
@@ -60,6 +65,43 @@ Read the source comparison before reusing these formulations.
 
 | Question | Date | Scope of correction |
 | --- | --- | --- |
+| [Q-MODEL-453](candidates/Q-MODEL-453.md#literature-checks) | 2026-12-26 | The two extremal questions have opposite directions. |
+| [Q-MODEL-448](candidates/Q-MODEL-448.md#literature-checks) | 2026-12-26 | The remarks explicitly cover triples with no zero entry. The restricted three-body question is separate. |
+| [Q-MODEL-442](candidates/Q-MODEL-442.md#literature-checks) | 2026-12-26 | Q15 defines winning committees across tie orders. Q16 instead asks about a particular candidate. |
+| [Q-MODEL-417](candidates/Q-MODEL-417.md#literature-checks) | 2026-12-26 | The index i in both multiplicities is a subscript. |
+| [Q-MODEL-411](candidates/Q-MODEL-411.md#literature-checks) | 2026-12-26 | Shin asks for existence of an example. |
+| [Q-MODEL-403](candidates/Q-MODEL-403.md#literature-checks) | 2026-12-26 | The multiplier formulation concerns the range 1 < p < ∞ outside the Hilbert case. |
+| [Q-MODEL-402](candidates/Q-MODEL-402.md#literature-checks) | 2026-12-26 | Almog specifies the operator domain and identifies small and large \|c\| as known regimes. |
+| [Q-MATH-468](candidates/Q-MATH-468.md#literature-checks) | 2026-12-26 | The December Kourovka Notebook marks Problem 20.126(b) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that contains a nonabelian free subgroup. |
+| [Q-MATH-460](candidates/Q-MATH-460.md#literature-checks) | 2026-12-26 | Green asks for estimates. Exact values and a classification of all minimizers would go further. |
+| [Q-MATH-454](candidates/Q-MATH-454.md#literature-checks) | 2026-12-26 | Carter, O’Bryant and Tao improve the explicit upper bound for finite Sidon sets. Voskresenskii reports a further improvement valid for every N. Both address Green’s request for sharper estimates. The stronger goal of determining the second-order behavior remains unsettled in these sources. |
+| [Q-MATH-431](candidates/Q-MATH-431.md#literature-checks) | 2026-12-26 | Green requests a quantitative estimate. Determining the optimum is a stronger goal. |
+| [Q-MATH-208](candidates/Q-MATH-208.md#literature-checks) | 2026-12-26 | Version 3 makes the proposed lower bound explicit. Conjecture 1 asks for at least 2n−7 critical triangles when n ≥ 5. Lemma 4 proves the bound assuming at least 2n+1 active constraints. |
+| [Q-FORMAL-502](candidates/Q-FORMAL-502.md#literature-checks) | 2026-12-26 | The diagram specifies four ordinary edges and three loops. The budget counts edges of G. |
+| [Q-FORMAL-491](candidates/Q-FORMAL-491.md#literature-checks) | 2026-12-26 | The monoid convention comes from the later word-equations paper. RTA 92 alone specifies associativity. |
+| [Q-FORMAL-460](candidates/Q-FORMAL-460.md#literature-checks) | 2026-12-26 | RTA Problem 2 asks for structural properties and the effect of non-erasure. A complete classification would be a stronger objective. |
+| [Q-FORMAL-453](candidates/Q-FORMAL-453.md#literature-checks) | 2026-12-26 | Wigger lists the interactive variant separately. The short formulation does not fix a round count or budget. |
+| [Q-FORMAL-450](candidates/Q-FORMAL-450.md#literature-checks) | 2026-12-26 | The workshop allows leakage between the two sequences. It gives no numerical budget or normalization. |
+| [Q-FORMAL-443](candidates/Q-FORMAL-443.md#literature-checks) | 2026-12-26 | The upper and lower bounds address separate questions and could both hold for c < 1. |
+| [Q-FORMAL-440](candidates/Q-FORMAL-440.md#literature-checks) | 2026-12-26 | The question asks for a tight instance-dependent characterization under entrywise sampling. Both players must satisfy their own deviation bound. |
+| [Q-FORMAL-436](candidates/Q-FORMAL-436.md#literature-checks) | 2026-12-26 | Theorem 1 states the scalar ratio 2n/(2n−1) and the zero-loss convention. Section 5 asks about higher dimensions. |
+| [Q-FORMAL-432](candidates/Q-FORMAL-432.md#literature-checks) | 2026-12-26 | The Open Problems Project credits Uljaj with NP-completeness of the fully labeled rectangle path problem, including a prescribed initial orientation at the upper-left corner. The cycle variant remains open. |
+| [Q-FORMAL-427](candidates/Q-FORMAL-427.md#literature-checks) | 2026-12-26 | The related question mentions a tour under a cycle-cover heading. The single-walk convention distinguishes the indexed task from the general cycle-cover hardness result. |
+| [Q-FORMAL-314](candidates/Q-FORMAL-314.md#literature-checks) | 2026-12-26 | Definition 13 gives the Boolean system. Theorem 16 is an implication. The rational field specifies the version indexed here. |
+| [Q-FORMAL-210](candidates/Q-FORMAL-210.md#literature-checks) | 2026-12-26 | The expectation is over a single choice of policy for the entire input. The bounds for this restricted model are 29/24 and 5/4. |
+| [Q-FORMAL-104](candidates/Q-FORMAL-104.md#literature-checks) | 2026-12-26 | Huang and O’Keeffe report a threshold of about 0.6929077064 for almost-everywhere synchrony. Both claims address the dynamics. The earlier 3/4 proposal is above even the previously reported upper bound. |
+| [Q-FORMAL-004](candidates/Q-FORMAL-004.md#literature-checks) | 2026-12-26 | Excluding the origin distinguishes realizability on a ray from the trivial zero vector shared by all rays. |
+| [Q-CROSS-430](candidates/Q-CROSS-430.md#literature-checks) | 2026-12-26 | The question concerns uncertainty reduction as well as attribution. |
+| [Q-CROSS-427](candidates/Q-CROSS-427.md#literature-checks) | 2026-12-26 | The source includes mined information among the less conventional observations. |
+| [Q-CROSS-424](candidates/Q-CROSS-424.md#literature-checks) | 2026-12-26 | Both timing and the mechanisms of exchange matter. |
+| [Q-CROSS-422](candidates/Q-CROSS-422.md#literature-checks) | 2026-12-26 | The comparison separates land use, land cover and changes in landforms. |
+| [Q-CROSS-417](candidates/Q-CROSS-417.md#literature-checks) | 2026-12-26 | UPH 5 covers transport of materials as well as water and asks about both uniformity and variation. |
+| [Q-CROSS-416](candidates/Q-CROSS-416.md#literature-checks) | 2026-12-26 | The surface balance includes both water and energy. |
+| [Q-CROSS-415](candidates/Q-CROSS-415.md#literature-checks) | 2026-12-26 | The geographic restriction is essential to UPH 3. |
+| [Q-CROSS-414](candidates/Q-CROSS-414.md#literature-checks) | 2026-12-26 | Glacier retreat and permafrost thaw illustrate the broader cold-region question. |
+| [Q-CROSS-411](candidates/Q-CROSS-411.md#literature-checks) | 2026-12-26 | The defect is an orthogonal complement in the pressure-wave subspace before the shear waves fill the domain. |
+| [Q-CROSS-410](candidates/Q-CROSS-410.md#literature-checks) | 2026-12-26 | Both the given generators and the sought basis are analytic. |
+| [Q-CROSS-403](candidates/Q-CROSS-403.md#literature-checks) | 2026-12-26 | The target is a condition for existence of a regular feedback implementation of K. Listing all controllers is a stronger task. |
 | [Q-MODEL-463](candidates/Q-MODEL-463.md#literature-checks) | 2026-11-28 | Galloway and Ling give sufficient conditions using the strong energy condition, an expanding Cauchy surface and future timelike geodesic completeness. Ling and Ohanyan construct vacuum cosmological examples with no CMC Cauchy surface on a class of connected sums. Neither paper classifies generic initial data in the broader program. |
 | [Q-MODEL-431](candidates/Q-MODEL-431.md#literature-checks) | 2026-11-28 | Ruggenthaler and van Leeuwen recast the inversion as an iteration on potentials. The problem collection asks which function space and bounds justify contraction in its continuum formulation. For a two-particle spin-singlet Hubbard dimer, Cancès and Duez report global representability with nonunique effective potentials at singular times. That finite-lattice result leaves the continuum question unsettled. |
 | [Q-MODEL-410](candidates/Q-MODEL-410.md#literature-checks) | 2026-11-28 | Mityagin gives an exact test for V(x) = exp(−2ix) + b exp(2ix), namely \|b\| = 1. Earlier work with Djakov proves that for a exp(−2ix) + B exp(4ix), with a and B nonzero, even the root functions fail to form a basis under periodic boundary conditions. The general coefficient classification has no verified current status here. |
@@ -113,30 +155,46 @@ Read the source comparison before reusing these formulations.
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
+| [Q-MATH-003 · Determine the four-color triangle Ramsey number R(3,3,3,3)](candidates/Q-MATH-003.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-004 · Determine the two-color Ramsey number R(5,5)](candidates/Q-MATH-004.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-005 · Deterministic polynomial-time dense factorization over finite fields](candidates/Q-MATH-005.md#literature-checks) | 2026-12-26 | Access limited | Needs clarification | Source reports open |
+| [Q-MATH-006 · Sparse finite-field trinomial root decision](candidates/Q-MATH-006.md#literature-checks) | 2026-12-26 | Access limited | Needs clarification | Source reports open |
+| [Q-MATH-008 · A rational curve through a prescribed rational point on a K3 surface](candidates/Q-MATH-008.md#literature-checks) | 2026-12-26 | Access limited | Needs clarification | Source reports open |
+| [Q-MATH-009 · Construct an intersection-body polytope that is not a polar zonotope](candidates/Q-MATH-009.md#literature-checks) | 2026-12-26 | Access limited | Needs clarification | Source reports open |
 | [Q-MATH-010 · Relate the Aubry set of a vector-field Lagrangian to chain recurrence](candidates/Q-MATH-010.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-104 · Quadratic generation of matroid toric ideals: the weak White conjecture](candidates/Q-MATH-104.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MATH-107 · Independent audit of the Fano quadratic-Gröbner obstruction](candidates/Q-MATH-107.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-MATH-201 · A 150-point no-three-in-line configuration on a 75 by 75 grid](candidates/Q-MATH-201.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
 | [Q-MATH-203 · The exact ten-point Heilbronn number in the unit square](candidates/Q-MATH-203.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MATH-207 · Two points on each side in every optimal ten-point Heilbronn configuration](candidates/Q-MATH-207.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-208 · Lower bounds on the number of critical Heilbronn triangles](candidates/Q-MATH-208.md#literature-checks) | 2026-12-26 | Statement and later literature | Corrected | Source reports open |
 | [Q-LAND-301 · Riemann hypothesis](candidates/Q-LAND-301.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-LAND-302 · Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-LAND-305 · Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-LAND-306 · Strong Goldbach conjecture (even or binary Goldbach)](candidates/Q-LAND-306.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
 | [Q-LAND-307 · Twin prime conjecture](candidates/Q-LAND-307.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-303 · Finite exponent for profinite torsion groups](candidates/Q-MATH-303.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-313 · Does the Jones polynomial detect the unknot?](candidates/Q-MATH-313.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-316 · The 11/8 conjecture for smooth spin four-manifolds](candidates/Q-MATH-316.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MATH-317 · Smooth four-dimensional Schoenflies conjecture](candidates/Q-MATH-317.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MATH-318 · Whitehead's asphericity conjecture](candidates/Q-MATH-318.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-320 · The Erdős–Straus conjecture](candidates/Q-MATH-320.md#literature-checks) | 2026-12-26 | Statement only | Matched | Conflicting evidence |
+| [Q-MATH-324 · The invariant subspace problem on complex Hilbert space](candidates/Q-MATH-324.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-325 · The Birkhoff caustic-integrability conjecture](candidates/Q-MATH-325.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-326 · The sharp asymptotic Littlewood inequality for exponential sums](candidates/Q-MATH-326.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-311 · A strongly polynomial algorithm for general linear programming](candidates/Q-FORMAL-311.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-426 · Extremal product-free subsets across finite groups](candidates/Q-MATH-426.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-427 · Asymptotic density of sum-free subsets of integer grids](candidates/Q-MATH-427.md#literature-checks) | 2026-10-14 | Statement only | Corrected | Source reports open |
 | [Q-MATH-428 · Positive density of the classical Ulam sequence](candidates/Q-MATH-428.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-429 · Eventual periodicity in Dickson's greedy sum-avoiding sequence](candidates/Q-MATH-429.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-430 · Eventual periodicity in Queneau's greedy sequence](candidates/Q-MATH-430.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-431 · Sharp quantitative arithmetic removal](candidates/Q-MATH-431.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-432 · A logarithmic saving for five-term-progression-free sets](candidates/Q-MATH-432.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
-| [Q-MATH-433 · Exponential density decay for four-term progressions over F5](candidates/Q-MATH-433.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-434 · A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](candidates/Q-MATH-434.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-435 · Four-term progressions in Fourier-uniform sets](candidates/Q-MATH-435.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
-| [Q-MATH-436 · Subpolynomial colorings avoiding symmetric four-term progressions](candidates/Q-MATH-436.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
-| [Q-MATH-437 · A Lipschitz integer graph without three-term progressions](candidates/Q-MATH-437.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-431 · Quantitative bounds for arithmetic removal](candidates/Q-MATH-431.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
+| [Q-MATH-432 · A logarithmic saving for five-term-progression-free sets](candidates/Q-MATH-432.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-433 · Exponential density decay for four-term progressions over F5](candidates/Q-MATH-433.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MATH-434 · A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](candidates/Q-MATH-434.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MATH-435 · Four-term progressions in Fourier-uniform sets](candidates/Q-MATH-435.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-436 · Subpolynomial colorings avoiding symmetric four-term progressions](candidates/Q-MATH-436.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MATH-437 · A Lipschitz integer graph without three-term progressions](candidates/Q-MATH-437.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-438 · Avoiding four-distinct-variable solutions to x+3y=2z+2w](candidates/Q-MATH-438.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-439 · Exponential threshold for restricted-difference progressions in F3](candidates/Q-MATH-439.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-440 · A counting lemma for restricted-difference progressions](candidates/Q-MATH-440.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
@@ -152,21 +210,21 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-451 · Color thresholds for large unions of restricted sumsets](candidates/Q-MATH-451.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-452 · Small sets with no uniquely represented sum modulo a prime](candidates/Q-MATH-452.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-453 · Polynomial control of small powers inside an approximate group](candidates/Q-MATH-453.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-454 · The second-order extremal size of Sidon subsets of an interval](candidates/Q-MATH-454.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-454 · Sharper bounds for Sidon subsets of an interval](candidates/Q-MATH-454.md#literature-checks) | 2026-12-26 | Statement and later literature | Corrected | Source reports open |
 | [Q-MATH-455 · Asymptotically optimal Sidon sets in every prime cyclic group](candidates/Q-MATH-455.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-456 · Sidon subsets of the binary integer cube](candidates/Q-MATH-456.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-457 · Large empty intervals after dilating a square-root-size set](candidates/Q-MATH-457.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-458 · Nearly counting-optimal two-sum bases in cyclic groups](candidates/Q-MATH-458.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-459 · Unbounded representations in an asymptotic additive basis](candidates/Q-MATH-459.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-460 · Minimum norms of a nonnegative autoconvolution](candidates/Q-MATH-460.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-460 · Bounds for norms of nonnegative autoconvolutions](candidates/Q-MATH-460.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
 | [Q-MATH-461 · Dense simultaneous sumset encodings for matrix multiplication](candidates/Q-MATH-461.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-462 · Polynomially many rotations for the pyjama covering](candidates/Q-MATH-462.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-463 · Sharp Cohn–Elkies bounds for planar circle packing](candidates/Q-MATH-463.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-464 · Carbery's large-rectangle problem](candidates/Q-MATH-464.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-465 · The three-dimensional box-free grid problem](candidates/Q-MATH-465.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-466 · Rota–Baxter image equal to a free-group commutator subgroup](candidates/Q-MATH-466.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-467 · A brace with finitely generated additive group and nonsolvable multiplicative group](candidates/Q-MATH-467.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-468 · A brace of finite additive rank containing a multiplicative free subgroup](candidates/Q-MATH-468.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-466 · Rota–Baxter image equal to a free-group commutator subgroup](candidates/Q-MATH-466.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
+| [Q-MATH-467 · A brace with finitely generated additive group and nonsolvable multiplicative group](candidates/Q-MATH-467.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
+| [Q-MATH-468 · A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](candidates/Q-MATH-468.md#literature-checks) | 2026-12-26 | Statement and later literature | Corrected | Reported resolved |
 | [Q-MATH-469 · Simplicity from a bijection comparing element orders](candidates/Q-MATH-469.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-470 · Disjoint conjugates of solvable permutation subgroups from degree 21](candidates/Q-MATH-470.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-471 · Five solvable subgroups with trivial conjugate intersection](candidates/Q-MATH-471.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
@@ -188,8 +246,8 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-487 · Nonhomomorphic homogeneous quasimorphisms forcing free subgroups](candidates/Q-MATH-487.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-488 · Automorphisms of acylindrically hyperbolic groups](candidates/Q-MATH-488.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-489 · One characteristic subgroup controlling transfer for 3-groups](candidates/Q-MATH-489.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-490 · When abelian p-subgroups force normal abelian subgroups of the same size](candidates/Q-MATH-490.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-491 · When elementary abelian subgroups force normal ones of the same size](candidates/Q-MATH-491.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-490 · When abelian p-subgroups force normal abelian subgroups of the same size](candidates/Q-MATH-490.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MATH-491 · When elementary abelian subgroups force normal ones of the same size](candidates/Q-MATH-491.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MATH-492 · Recovering a simple group from its involution product-order coloring](candidates/Q-MATH-492.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-493 · Asymptotic p-length of p-solvable linear groups](candidates/Q-MATH-493.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-494 · A linear Fitting-height bound from a nilpotent automorphism group](candidates/Q-MATH-494.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
@@ -217,23 +275,26 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-516 · Recognizing holomorphic Lefschetz monodromy](candidates/Q-MATH-516.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-517 · Shortest positive factorizations of a boundary multitwist](candidates/Q-MATH-517.md#literature-checks) | 2026-10-14 | Statement only | Corrected | Source reports open |
 | [Q-MATH-518 · Negatively curved surface bundles over surfaces](candidates/Q-MATH-518.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-519 · Three distinct surface-bundle structures on a complex surface](candidates/Q-MATH-519.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
+| [Q-MATH-519 · Three distinct surface-bundle structures on a complex surface](candidates/Q-MATH-519.md#literature-checks) | 2026-12-26 | Statement only | Needs clarification | Source reports open |
 | [Q-MATH-520 · Multisections of surface bundles with injective monodromy](candidates/Q-MATH-520.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-521 · Asphericity of strata of abelian differentials](candidates/Q-MATH-521.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
+| [Q-MATH-521 · Asphericity of strata of abelian differentials](candidates/Q-MATH-521.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-522 · Artin groups embedding in mapping class groups](candidates/Q-MATH-522.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-523 · Closed hyperbolic surface subgroups in right-angled Artin groups](candidates/Q-MATH-523.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-524 · Rational stable commutator length in closed surface groups](candidates/Q-MATH-524.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-525 · Groups with sharp regularity thresholds for surface actions](candidates/Q-MATH-525.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-FORMAL-510 · Optimal acceleration from predetermined gradient-descent stepsizes](candidates/Q-FORMAL-510.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-510 · Optimal acceleration from predetermined gradient-descent stepsizes](candidates/Q-FORMAL-510.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 
 ## Logic and foundations
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
-| [Q-FORMAL-313 · Superpolynomial AC0[2]-Frege lower bounds for known tautologies](candidates/Q-FORMAL-313.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Source reports open |
+| [Q-FORMAL-312 · Superpolynomial lower bounds for unrestricted Frege proofs](candidates/Q-FORMAL-312.md#literature-checks) | 2026-12-26 | Statement only | Matched | Source reports open |
+| [Q-FORMAL-313 · Superpolynomial AC0[2]-Frege lower bounds for known tautologies](candidates/Q-FORMAL-313.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-314 · Constant-depth IPS lower bounds for unsatisfiable CNF families](candidates/Q-FORMAL-314.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
 | [Q-FORMAL-315 · Existence of a p-optimal propositional proof system](candidates/Q-FORMAL-315.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-316 · Existence of a p-optimal proof system for true quantified Boolean formulas](candidates/Q-FORMAL-316.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Source reports open |
-| [Q-FORMAL-322 · Vaught's conjecture for complete first-order theories](candidates/Q-FORMAL-322.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-322 · Vaught's conjecture for complete first-order theories](candidates/Q-FORMAL-322.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-323 · The infinitary Vaught conjecture](candidates/Q-FORMAL-323.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-324 · Martin's conjecture, part 1, under determinacy](candidates/Q-FORMAL-324.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
 | [Q-MATH-401 · A finitely presented simple group with no primitive-recursive word-problem solver](candidates/Q-MATH-401.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-402 · Recognizing metabelian finitely presented solvable groups](candidates/Q-MATH-402.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
@@ -243,7 +304,7 @@ Read the source comparison before reusing these formulations.
 | [Q-MATH-406 · Universal expressibility of one group word from others](candidates/Q-MATH-406.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-407 · Expressibility over all finite groups](candidates/Q-MATH-407.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-408 · Computability of primitive length in a free group](candidates/Q-MATH-408.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
-| [Q-MATH-409 · Effective coherence of free-by-cyclic groups](candidates/Q-MATH-409.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
+| [Q-MATH-409 · Effective coherence of free-by-cyclic groups](candidates/Q-MATH-409.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MATH-410 · Uniform subgroup membership in a fixed free-by-cyclic group](candidates/Q-MATH-410.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
 | [Q-MATH-411 · Decidability of mapping-class-group first-order theories](candidates/Q-MATH-411.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
 | [Q-MATH-412 · Solvability of equations and inequations in mapping class and braid groups](candidates/Q-MATH-412.md#literature-checks) | 2026-10-14 | Statement only | Matched | Source reports open |
@@ -252,7 +313,17 @@ Read the source comparison before reusing these formulations.
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
-| [Q-FORMAL-010 · Deterministic polynomial-time identity testing for general arithmetic circuits](candidates/Q-FORMAL-010.md#literature-checks) | 2026-10-20 | Statement and later literature | Corrected | Source reports open |
+| [Q-FORMAL-006 · Fourier entropy–influence conjecture](candidates/Q-FORMAL-006.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-007 · Mansour's Fourier concentration conjecture for DNF](candidates/Q-FORMAL-007.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-010 · Deterministic polynomial-time identity testing for general arithmetic circuits](candidates/Q-FORMAL-010.md#literature-checks) | 2026-12-26 | Statement only | Matched | Source reports open |
+| [Q-FORMAL-201 · Avoiding a specified automaton state in at most 2n−2 steps](candidates/Q-FORMAL-201.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-202 · A linear bound for merging a specified state with some other state](candidates/Q-FORMAL-202.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-208 · Sharp bounds for avoiding or compressing a subset](candidates/Q-FORMAL-208.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-209 · Faster worst-case recognition of synchronizing automata](candidates/Q-FORMAL-209.md#literature-checks) | 2026-12-26 | Statement only | Matched | Source reports open |
+| [Q-FORMAL-210 · Optimal two-bin stretch using an initial mixture of two deterministic policies](candidates/Q-FORMAL-210.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
+| [Q-FORMAL-308 · Polynomial-time tournament isomorphism](candidates/Q-FORMAL-308.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-309 · Polynomial-time isomorphism for multiplication-table groups](candidates/Q-FORMAL-309.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-330 · A deterministic factor-2 approximation for tournament feedback vertex set](candidates/Q-FORMAL-330.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-401 · Voronoi diagrams of lines in three dimensions](candidates/Q-FORMAL-401.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-402 · Near-linear exact Euclidean minimum spanning trees in fixed dimension](candidates/Q-FORMAL-402.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-403 · Optimal complexity of exact planar Euclidean matching](candidates/Q-FORMAL-403.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
@@ -266,10 +337,10 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-412 · Optimal inward-facing vertex floodlight bound](candidates/Q-FORMAL-412.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-413 · Minimum-facet approximation between offset convex polytopes](candidates/Q-FORMAL-413.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-414 · Geometric hexahedral meshing with planar faces](candidates/Q-FORMAL-414.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-FORMAL-415 · Connectivity of geometric tetrahedralization flip graphs](candidates/Q-FORMAL-415.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
-| [Q-FORMAL-416 · Hamiltonian tetrahedralizations of convex polytopes](candidates/Q-FORMAL-416.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-415 · Connectivity of geometric tetrahedralization flip graphs](candidates/Q-FORMAL-415.md#literature-checks) | 2026-12-26 | Statement only | Matched | Source reports open |
+| [Q-FORMAL-416 · Hamiltonian tetrahedralizations of convex polytopes](candidates/Q-FORMAL-416.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-417 · Polynomial separation bounds for sums of square roots](candidates/Q-FORMAL-417.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Open after scoped check |
-| [Q-FORMAL-418 · Sublogarithmic approximation for metric freeze-tag](candidates/Q-FORMAL-418.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-FORMAL-418 · Sublogarithmic approximation for metric freeze-tag](candidates/Q-FORMAL-418.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
 | [Q-FORMAL-419 · Compatible triangulations of equal-size planar point sets](candidates/Q-FORMAL-419.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-420 · Quadratic-time sorting of pairwise sums](candidates/Q-FORMAL-420.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-421 · Vertex unfolding of nonsimplicial polyhedra](candidates/Q-FORMAL-421.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
@@ -278,16 +349,16 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-424 · Two-bend orthogonal drawings of maximum-degree-six graphs](candidates/Q-FORMAL-424.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-425 · Complexity of planar Euclidean maximum TSP](candidates/Q-FORMAL-425.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-426 · Complexity of planar Euclidean maximum-scatter TSP](candidates/Q-FORMAL-426.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Source reports open |
-| [Q-FORMAL-427 · Minimum-turn tours in solid grid graphs](candidates/Q-FORMAL-427.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-FORMAL-427 · Minimum-turn tours in solid grid graphs](candidates/Q-FORMAL-427.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-428 · Shortest tours in solid grid graphs](candidates/Q-FORMAL-428.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-429 · Complexity of pallet loading with a compact input](candidates/Q-FORMAL-429.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-430 · Logarithmic-time fully dynamic planar nearest neighbors](candidates/Q-FORMAL-430.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-431 · Edge unfolding of genus-zero polycubes](candidates/Q-FORMAL-431.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-FORMAL-432 · Complexity of rolling a die across a fully labelled rectangle](candidates/Q-FORMAL-432.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-FORMAL-432 · Complexity of rolling a die across a fully labelled rectangle](candidates/Q-FORMAL-432.md#literature-checks) | 2026-12-26 | Statement and later literature | Corrected | Reported resolved |
 | [Q-FORMAL-433 · Possibly crossing isosceles drawings of triangulations](candidates/Q-FORMAL-433.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-434 · Zipper unfoldings of convex polyhedra](candidates/Q-FORMAL-434.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-459 · Direct lambda definability](candidates/Q-FORMAL-459.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-FORMAL-460 · Reduction spectra of orthogonal rewriting](candidates/Q-FORMAL-460.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-FORMAL-460 · Reduction spectra of orthogonal rewriting](candidates/Q-FORMAL-460.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-461 · Complexity of strong sequentiality](candidates/Q-FORMAL-461.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-462 · Decidability of left-sequentiality](candidates/Q-FORMAL-462.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-463 · Recursive normalizing strategies](candidates/Q-FORMAL-463.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
@@ -308,7 +379,7 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-478 · Canonical semigroup systems without length decrease](candidates/Q-FORMAL-478.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-479 · Confluence of strongly nonoverlapping right-linear systems](candidates/Q-FORMAL-479.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-480 · Deciding confluence of ordered rewriting](candidates/Q-FORMAL-480.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-FORMAL-481 · Termination of Cohen–Watson arithmetic](candidates/Q-FORMAL-481.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-FORMAL-481 · Termination of Cohen–Watson arithmetic](candidates/Q-FORMAL-481.md#literature-checks) | 2026-12-26 | Statement only | Needs clarification | Unverified |
 | [Q-FORMAL-482 · Decidability separation for constant restrictions](candidates/Q-FORMAL-482.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-483 · Unification modulo mid-commutativity](candidates/Q-FORMAL-483.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-484 · Decidable confluence classes for hypergraph rewriting](candidates/Q-FORMAL-484.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
@@ -318,7 +389,7 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-488 · Modularity of total termination](candidates/Q-FORMAL-488.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-489 · Path-order constraints with irreducibility](candidates/Q-FORMAL-489.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-490 · Finite convergent presentations of automatic groups](candidates/Q-FORMAL-490.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
-| [Q-FORMAL-491 · Exact complexity of word equations](candidates/Q-FORMAL-491.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-491 · Exact complexity of word equations](candidates/Q-FORMAL-491.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
 | [Q-FORMAL-492 · Nonlooping nontermination with one string rule](candidates/Q-FORMAL-492.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-493 · Word problems for low-order proper combinators](candidates/Q-FORMAL-493.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-494 · Word problem for the S combinator](candidates/Q-FORMAL-494.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Source reports open |
@@ -329,7 +400,7 @@ Read the source comparison before reusing these formulations.
 | [Q-FORMAL-499 · Finitary separation for constant restrictions](candidates/Q-FORMAL-499.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-500 · Almost-consistent equations over Z4](candidates/Q-FORMAL-500.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Reported resolved |
 | [Q-FORMAL-501 · Approximating negative-cycle deletion](candidates/Q-FORMAL-501.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-FORMAL-502 · Edge deletion to a mixed list-homomorphism target](candidates/Q-FORMAL-502.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-FORMAL-502 · Edge deletion to a mixed list-homomorphism target](candidates/Q-FORMAL-502.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-503 · Partial-Maltsev SAT below meet-in-the-middle](candidates/Q-FORMAL-503.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-504 · Linear nonredundancy of constraint languages](candidates/Q-FORMAL-504.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-FORMAL-505 · Polynomial kernels for Boolean MinCSP](candidates/Q-FORMAL-505.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
@@ -358,18 +429,20 @@ Read the source comparison before reusing these formulations.
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
 | [Q-FORMAL-012 · Characterize admissible e-processes](candidates/Q-FORMAL-012.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Source reports open |
+| [Q-FORMAL-205 · A complete graphical criterion for the front-door formula](candidates/Q-FORMAL-205.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-317 · Linear-size sample compression for every binary VC class](candidates/Q-FORMAL-317.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-435 · Structure-agnostic minimax risk in the partial linear model](candidates/Q-FORMAL-435.md#literature-checks) | 2026-10-15 | Statement and later literature | Needs clarification | Unverified |
-| [Q-FORMAL-436 · Data selection for mean estimation](candidates/Q-FORMAL-436.md#literature-checks) | 2026-10-14 | Statement only | Corrected | Source reports open |
+| [Q-FORMAL-436 · Data selection for mean estimation](candidates/Q-FORMAL-436.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
 | [Q-FORMAL-437 · Data selection for linear regression](candidates/Q-FORMAL-437.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Source reports open |
 | [Q-FORMAL-438 · Noninteractive one-bit mean estimation over finite-moment classes](candidates/Q-FORMAL-438.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Reported resolved |
 | [Q-FORMAL-439 · Sample complexity of approximately private PAC learning](candidates/Q-FORMAL-439.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
-| [Q-FORMAL-440 · Instance-optimal sampling for approximate matrix-game equilibria](candidates/Q-FORMAL-440.md#literature-checks) | 2026-10-14 | Access limited | Needs clarification | Unverified |
+| [Q-FORMAL-440 · Instance-optimal sampling for approximate matrix-game equilibria](candidates/Q-FORMAL-440.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-441 · Optimal adaptation cost in heavy-tailed bandits](candidates/Q-FORMAL-441.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-442 · Assumptions permitting optimal heavy-tail adaptation](candidates/Q-FORMAL-442.md#literature-checks) | 2026-11-26 | Statement and later literature | Corrected | Unverified |
-| [Q-FORMAL-443 · Overparameterization needed by alternating least squares for tensors](candidates/Q-FORMAL-443.md#literature-checks) | 2026-10-14 | Access limited | Needs clarification | Unverified |
+| [Q-FORMAL-443 · Overparameterization needed by alternating least squares for tensors](candidates/Q-FORMAL-443.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-444 · Distribution-independent statistical queries versus dimension complexity](candidates/Q-FORMAL-444.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Unverified |
-| [Q-FORMAL-445 · Tight instance-optimal identity testing](candidates/Q-FORMAL-445.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
-| [Q-FORMAL-446 · Direct comparison of identity-testing complexity functionals](candidates/Q-FORMAL-446.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
+| [Q-FORMAL-445 · Tight instance-optimal identity testing](candidates/Q-FORMAL-445.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
+| [Q-FORMAL-446 · Direct comparison of identity-testing complexity functionals](candidates/Q-FORMAL-446.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-447 · Optimal private stochastic full-information regret](candidates/Q-FORMAL-447.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Reported resolved |
 | [Q-FORMAL-448 · Optimal regret for kernel-based episodic reinforcement learning](candidates/Q-FORMAL-448.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 
@@ -378,34 +451,35 @@ Read the source comparison before reusing these formulations.
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
 | [Q-FORMAL-003 · Build a bounded exact copy-lemma certificate census](candidates/Q-FORMAL-003.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-FORMAL-009 · Existence of a binary q-Fano plane](candidates/Q-FORMAL-009.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
-| [Q-MODEL-005 · NPT bound entanglement](candidates/Q-MODEL-005.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-004 · Classify entropic and almost-entropic extremal rays of the five-variable Shannon cone](candidates/Q-FORMAL-004.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Source reports open |
+| [Q-FORMAL-009 · Existence of a binary q-Fano plane](candidates/Q-FORMAL-009.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-005 · NPT bound entanglement](candidates/Q-MODEL-005.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-006 · Two-copy distillability of the two-ququart Werner boundary state](candidates/Q-MODEL-006.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-MODEL-007 · Four mutually unbiased bases in dimension six](candidates/Q-MODEL-007.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
+| [Q-MODEL-007 · Four mutually unbiased bases in dimension six](candidates/Q-MODEL-007.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-328 · Exact capacity of the independent binary deletion channel](candidates/Q-FORMAL-328.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
 | [Q-FORMAL-449 · Local-to-global tensorization](candidates/Q-FORMAL-449.md#literature-checks) | 2026-10-17 | Statement only | Needs clarification | Unverified |
-| [Q-FORMAL-450 · Source coding with information masking](candidates/Q-FORMAL-450.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-FORMAL-450 · Source coding with information masking](candidates/Q-FORMAL-450.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-451 · Binary-source distributed testing](candidates/Q-FORMAL-451.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-FORMAL-452 · General distributed-testing exponent](candidates/Q-FORMAL-452.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-FORMAL-453 · Interactive distributed-testing exponent](candidates/Q-FORMAL-453.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-FORMAL-453 · Interactive distributed-testing exponent](candidates/Q-FORMAL-453.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-FORMAL-454 · Mismatch-capacity formula](candidates/Q-FORMAL-454.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Source reports open |
 | [Q-FORMAL-455 · Channel reliability function](candidates/Q-FORMAL-455.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Source reports open |
 | [Q-FORMAL-456 · General broadcast-channel capacity](candidates/Q-FORMAL-456.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
-| [Q-FORMAL-457 · General relay-channel capacity](candidates/Q-FORMAL-457.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Conflicting evidence |
+| [Q-FORMAL-457 · General relay-channel capacity](candidates/Q-FORMAL-457.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-FORMAL-458 · Exact Gaussian interference-channel capacity](candidates/Q-FORMAL-458.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-493 · Three-copy undistillability of the Werner endpoint](candidates/Q-MODEL-493.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
-| [Q-MODEL-496 · Efficient passive initialization of a three-dimensional quantum memory](candidates/Q-MODEL-496.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-496 · Efficient passive initialization of a three-dimensional quantum memory](candidates/Q-MODEL-496.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 
 ## Theoretical physics
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
-| [Q-MODEL-318 · The mechanism that generates neutrino masses and flavor mixing](candidates/Q-MODEL-318.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-318 · The mechanism that generates neutrino masses and flavor mixing](candidates/Q-MODEL-318.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-321 · Are the light neutrinos Dirac or Majorana particles?](candidates/Q-MODEL-321.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-456 · Weak cosmic censorship for generic collapse](candidates/Q-MODEL-456.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-457 · Strong cosmic censorship for generic vacuum initial data](candidates/Q-MODEL-457.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
-| [Q-MODEL-458 · The general non-time-symmetric Penrose inequality](candidates/Q-MODEL-458.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
-| [Q-MODEL-459 · Smooth stationary black-hole uniqueness without analyticity](candidates/Q-MODEL-459.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-458 · The general non-time-symmetric Penrose inequality](candidates/Q-MODEL-458.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-459 · Smooth stationary black-hole uniqueness without analyticity](candidates/Q-MODEL-459.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-460 · Penrose's final-state conjecture](candidates/Q-MODEL-460.md#literature-checks) | 2026-12-26 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-461 · Domains of validity of post-Newtonian expansions](candidates/Q-MODEL-461.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-462 · A rigorous negligible-mass limit for geodesic motion](candidates/Q-MODEL-462.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Reported resolved |
@@ -419,7 +493,7 @@ Read the source comparison before reusing these formulations.
 | [Q-MODEL-470 · The full Mixmaster past attractor for Bianchi IX](candidates/Q-MODEL-470.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-491 · Structured resonances and avalanche diagnostics in the quasiperiodic XXZ chain](candidates/Q-MODEL-491.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-494 · Thermodynamic pairing order in the stripe regime of the square-lattice Hubbard model](candidates/Q-MODEL-494.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |
-| [Q-MODEL-492 · Nonlinear stationary axisymmetric tidal response of Kerr black holes](candidates/Q-MODEL-492.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Open after scoped check |
+| [Q-MODEL-492 · Nonlinear stationary axisymmetric tidal response of Kerr black holes](candidates/Q-MODEL-492.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Open after scoped check |
 | [Q-MODEL-495 · Predictive mixed longitudinal-transverse intermittency exponents](candidates/Q-MODEL-495.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Open after scoped check |
 
 ## Mathematical physics
@@ -427,8 +501,8 @@ Read the source comparison before reusing these formulations.
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
 | [Q-MODEL-401 · Completeness for slowly growing imaginary potentials](candidates/Q-MODEL-401.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
-| [Q-MODEL-402 · Spectrum of a half-plane magnetic non-self-adjoint operator](candidates/Q-MODEL-402.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-MODEL-403 · Multiplier criteria for periodic Schauder bases](candidates/Q-MODEL-403.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-402 · Spectrum of a half-plane magnetic non-self-adjoint operator](candidates/Q-MODEL-402.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
+| [Q-MODEL-403 · Multiplier criteria for periodic Schauder bases](candidates/Q-MODEL-403.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-MODEL-404 · Finite-time spectral recovery for non-self-adjoint evolution](candidates/Q-MODEL-404.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-405 · Certified instability counts from spectral truncations](candidates/Q-MODEL-405.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
 | [Q-MODEL-406 · Trace-class endpoint for perturbed spectral distances](candidates/Q-MODEL-406.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
@@ -436,19 +510,19 @@ Read the source comparison before reusing these formulations.
 | [Q-MODEL-408 · Pseudomodes for discontinuous complex potentials](candidates/Q-MODEL-408.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Reported resolved |
 | [Q-MODEL-409 · Intersection-of-disks bound for indefinite tridiagonal pencils](candidates/Q-MODEL-409.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-410 · Schauder bases for periodic trigonometric Schrödinger potentials](candidates/Q-MODEL-410.md#literature-checks) | 2026-11-28 | Statement only | Corrected | Unverified |
-| [Q-MODEL-411 · Nonpolynomial complex potentials with almost entirely real spectra](candidates/Q-MODEL-411.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-MODEL-411 · Nonpolynomial complex potentials with almost entirely real spectra](candidates/Q-MODEL-411.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-MODEL-412 · Bounded complex perturbations of the harmonic-oscillator basis](candidates/Q-MODEL-412.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-413 · Projection enclosures respecting J-self-adjoint structure](candidates/Q-MODEL-413.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-414 · Distinguishing complex isoresonant potentials](candidates/Q-MODEL-414.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-415 · Semiclassical inverse spectra for non-self-adjoint symbols](candidates/Q-MODEL-415.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-416 · Critical versus subcritical heat-kernel decay](candidates/Q-MODEL-416.md#literature-checks) | 2026-11-26 | Statement only | Corrected | Unverified |
-| [Q-MODEL-417 · Multiplicity defect for complex periodic Schrödinger potentials](candidates/Q-MODEL-417.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
+| [Q-MODEL-417 · Multiplicity defect for complex periodic Schrödinger potentials](candidates/Q-MODEL-417.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 
 ## Theoretical chemistry and materials
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
-| [Q-MODEL-308 · Chemical recurrence for weakly reversible stochastic reaction networks](candidates/Q-MODEL-308.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-308 · Chemical recurrence for weakly reversible stochastic reaction networks](candidates/Q-MODEL-308.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-418 · Physical consequences of the Hohenberg–Kohn function-space gap](candidates/Q-MODEL-418.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-419 · Thermal counterpart of Hohenberg–Kohn domain restrictions](candidates/Q-MODEL-419.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-420 · Operational derivatives for conventional Kohn–Sham calculations](candidates/Q-MODEL-420.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
@@ -499,18 +573,22 @@ Read the source comparison before reusing these formulations.
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
+| [Q-MODEL-201 · Complete EFX for four additive goods agents](candidates/Q-MODEL-201.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-202 · Complete EFX for more than four common bi-valued chore agents](candidates/Q-MODEL-202.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-203 · Complete EFX for three additive chore agents](candidates/Q-MODEL-203.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-204 · EFX and Pareto optimality for personalized bi-valued goods](candidates/Q-MODEL-204.md#literature-checks) | 2026-10-20 | Statement and later literature | Matched | Source reports open |
-| [Q-MODEL-309 · Approximate equilibrium in quitting games with at least four players](candidates/Q-MODEL-309.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Source reports open |
-| [Q-MODEL-433 · Nonempty core in approval-based committee elections](candidates/Q-MODEL-433.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
-| [Q-MODEL-434 · Polynomial-time full justified representation](candidates/Q-MODEL-434.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Reported resolved |
-| [Q-MODEL-435 · Efficient proportional and Pareto-optimal committees](candidates/Q-MODEL-435.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
+| [Q-MODEL-309 · Approximate equilibrium in quitting games with at least four players](candidates/Q-MODEL-309.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MODEL-432 · Committee monotonicity compatible with EJR](candidates/Q-MODEL-432.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-433 · Nonempty core in approval-based committee elections](candidates/Q-MODEL-433.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
+| [Q-MODEL-434 · Polynomial-time full justified representation](candidates/Q-MODEL-434.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Reported resolved |
+| [Q-MODEL-435 · Efficient proportional and Pareto-optimal committees](candidates/Q-MODEL-435.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-436 · Proportionality degree of reverse sequential PAV](candidates/Q-MODEL-436.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-MODEL-437 · Priceability together with Pareto efficiency](candidates/Q-MODEL-437.md#literature-checks) | 2026-10-14 | Statement only | Matched | Unverified |
-| [Q-MODEL-438 · Core committee construction when the core exists](candidates/Q-MODEL-438.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
+| [Q-MODEL-437 · Priceability together with Pareto efficiency](candidates/Q-MODEL-437.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Source reports open |
+| [Q-MODEL-438 · Core committee construction when the core exists](candidates/Q-MODEL-438.md#literature-checks) | 2026-12-26 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-439 · Strategyproof proportional irresolute rules with weak efficiency](candidates/Q-MODEL-439.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-440 · Justified representation and support monotonicity](candidates/Q-MODEL-440.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-441 · Strong proportionality with candidate monotonicity](candidates/Q-MODEL-441.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-MODEL-442 · Parallel-universe tiebreaking in committee rules](candidates/Q-MODEL-442.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-MODEL-442 · Parallel-universe tiebreaking in committee rules](candidates/Q-MODEL-442.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-MODEL-443 · Reverse sequential PAV approximation factor](candidates/Q-MODEL-443.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-MODEL-444 · Winner computation on voter-interval approval domains](candidates/Q-MODEL-444.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
 | [Q-MODEL-445 · Parallel complexity of polynomial-time committee rules](candidates/Q-MODEL-445.md#literature-checks) | 2026-10-15 | Statement and later literature | Corrected | Reported resolved |
@@ -519,7 +597,7 @@ Read the source comparison before reusing these formulations.
 
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
-| [Q-FORMAL-104 · Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](candidates/Q-FORMAL-104.md#literature-checks) | 2026-11-05 | Statement and later literature | Matched | Source reports open |
+| [Q-FORMAL-104 · Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](candidates/Q-FORMAL-104.md#literature-checks) | 2026-12-26 | Statement and later literature | Corrected | Unverified |
 | [Q-MODEL-207 · Global synchronization of random cubic graphs](candidates/Q-MODEL-207.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Unverified |
 | [Q-CROSS-431 · Choosing spectral operators for higher-order networks](candidates/Q-CROSS-431.md#literature-checks) | 2026-11-26 | Statement only | Corrected | Source reports open |
 | [Q-CROSS-432 · Dynamics induced by higher-order representations](candidates/Q-CROSS-432.md#literature-checks) | 2026-11-26 | Statement only | Corrected | Source reports open |
@@ -532,23 +610,23 @@ Read the source comparison before reusing these formulations.
 | Question and evidence | Date | Coverage | Statement | Status |
 | --- | --- | --- | --- | --- |
 | [Q-CROSS-413 · Regional water-cycle transitions](candidates/Q-CROSS-413.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-CROSS-414 · Cold-region runoff under warming](candidates/Q-CROSS-414.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
-| [Q-CROSS-415 · Ephemeral rivers in changing drylands](candidates/Q-CROSS-415.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-CROSS-416 · Land disturbance and groundwater recharge](candidates/Q-CROSS-416.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-CROSS-417 · Spatial organization of catchment fluxes](candidates/Q-CROSS-417.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-CROSS-414 · Cold-region runoff under warming](candidates/Q-CROSS-414.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
+| [Q-CROSS-415 · Ephemeral rivers in changing drylands](candidates/Q-CROSS-415.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
+| [Q-CROSS-416 · Land disturbance and groundwater recharge](candidates/Q-CROSS-416.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
+| [Q-CROSS-417 · Spatial organization of catchment fluxes](candidates/Q-CROSS-417.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-418 · Catchment laws across scales](candidates/Q-CROSS-418.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-CROSS-419 · Preferential flow and critical-zone evolution](candidates/Q-CROSS-419.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-CROSS-420 · Rapid stream response with old water](candidates/Q-CROSS-420.md#literature-checks) | 2026-11-06 | Statement and later literature | Matched | Unverified |
 | [Q-CROSS-421 · Clustering of hydrological extremes](candidates/Q-CROSS-421.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-CROSS-422 · Unequal sensitivity of runoff extremes](candidates/Q-CROSS-422.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-CROSS-422 · Unequal sensitivity of runoff extremes](candidates/Q-CROSS-422.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-423 · Exceptional runoff from rain on snow](candidates/Q-CROSS-423.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Unverified |
-| [Q-CROSS-424 · Connectivity among hydrological compartments](candidates/Q-CROSS-424.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-CROSS-424 · Connectivity among hydrological compartments](candidates/Q-CROSS-424.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-425 · Groundwater exchange across boundaries](candidates/Q-CROSS-425.md#literature-checks) | 2026-11-28 | Statement and later literature | Matched | Unverified |
 | [Q-CROSS-426 · Persistence of water-quality sources](candidates/Q-CROSS-426.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-CROSS-427 · Information value of hydrological observations](candidates/Q-CROSS-427.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-CROSS-427 · Information value of hydrological observations](candidates/Q-CROSS-427.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-428 · Inferring coupled human-water models](candidates/Q-CROSS-428.md#literature-checks) | 2026-10-14 | Statement and later literature | Corrected | Unverified |
 | [Q-CROSS-429 · Hydrological prediction under changing conditions](candidates/Q-CROSS-429.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
-| [Q-CROSS-430 · Separating hydrological uncertainty sources](candidates/Q-CROSS-430.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
+| [Q-CROSS-430 · Attributing and reducing hydrological uncertainty](candidates/Q-CROSS-430.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 
 ## Astrophysics and cosmology theory
 
@@ -559,12 +637,12 @@ Read the source comparison before reusing these formulations.
 | [Q-MODEL-326 · Finiteness of planar six-body central configurations for fixed positive masses](candidates/Q-MODEL-326.md#literature-checks) | 2026-11-26 | Statement and later literature | Matched | Source reports open |
 | [Q-MODEL-446 · Exchange-orbit approach to the Hill-stability threshold](candidates/Q-MODEL-446.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-447 · Transit orbits throughout barbell Hill regions](candidates/Q-MODEL-447.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
-| [Q-MODEL-448 · Periodic three-body minimizers with prescribed winding numbers](candidates/Q-MODEL-448.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-MODEL-448 · Periodic three-body minimizers with prescribed winding numbers](candidates/Q-MODEL-448.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-MODEL-449 · Figure-eight minimality in the zero-winding class](candidates/Q-MODEL-449.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-450 · Equal masses forced by a Newtonian choreography](candidates/Q-MODEL-450.md#literature-checks) | 2026-11-06 | Statement and later literature | Needs clarification | Unverified |
 | [Q-MODEL-451 · Dynamically realizable n-body symmetry groups](candidates/Q-MODEL-451.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-452 · Four-body motions with uniformly nondegenerate tetrahedral volume](candidates/Q-MODEL-452.md#literature-checks) | 2026-10-14 | Statement and later literature | Needs clarification | Unverified |
-| [Q-MODEL-453 · Morse indices of spatial central configurations](candidates/Q-MODEL-453.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
+| [Q-MODEL-453 · Morse indices of spatial central configurations](candidates/Q-MODEL-453.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-MODEL-454 · The three-body direct-scattering relation](candidates/Q-MODEL-454.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 | [Q-MODEL-455 · Prograde three-body orbits for comparable unequal masses](candidates/Q-MODEL-455.md#literature-checks) | 2026-10-14 | Statement only | Needs clarification | Unverified |
 
@@ -574,15 +652,15 @@ Read the source comparison before reusing these formulations.
 | --- | --- | --- | --- | --- |
 | [Q-CROSS-401 · First-order representations of Markovian PDE behaviors](candidates/Q-CROSS-401.md#literature-checks) | 2026-10-15 | Statement and later literature | Matched | Disproved |
 | [Q-CROSS-402 · An algebraic test for time-controllability](candidates/Q-CROSS-402.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
-| [Q-CROSS-403 · Regular feedback implementability of behaviors](candidates/Q-CROSS-403.md#literature-checks) | 2026-10-14 | Statement and later literature | Corrected | Unverified |
+| [Q-CROSS-403 · Regular feedback implementability of behaviors](candidates/Q-CROSS-403.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-404 · Dwell-time dependence of switched-system gain](candidates/Q-CROSS-404.md#literature-checks) | 2026-11-28 | Statement and later literature | Corrected | Unverified |
 | [Q-CROSS-405 · Optimal reduced-order H-infinity approximation](candidates/Q-CROSS-405.md#literature-checks) | 2026-11-26 | Statement and later literature | Corrected | Unverified |
 | [Q-CROSS-406 · Exact optimal attenuation in general H-infinity control](candidates/Q-CROSS-406.md#literature-checks) | 2026-10-14 | Statement and later literature | Corrected | Unverified |
 | [Q-CROSS-407 · Strong stabilization of time-varying systems](candidates/Q-CROSS-407.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
 | [Q-CROSS-408 · A Lyapunov characterization of measurement-to-error stability](candidates/Q-CROSS-408.md#literature-checks) | 2026-11-06 | Statement only | Corrected | Unverified |
 | [Q-CROSS-409 · Computing the best achievable delay margin](candidates/Q-CROSS-409.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
-| [Q-CROSS-410 · Nilpotent bases for analytic control distributions](candidates/Q-CROSS-410.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
-| [Q-CROSS-411 · Unreachable states of the boundary-controlled Lame system](candidates/Q-CROSS-411.md#literature-checks) | 2026-10-14 | Statement and later literature | Matched | Unverified |
+| [Q-CROSS-410 · Nilpotent bases for analytic control distributions](candidates/Q-CROSS-410.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
+| [Q-CROSS-411 · The defect space of the boundary-controlled Lamé system](candidates/Q-CROSS-411.md#literature-checks) | 2026-12-26 | Statement only | Corrected | Unverified |
 | [Q-CROSS-412 · Time-optimal steering with bounded angular acceleration](candidates/Q-CROSS-412.md#literature-checks) | 2026-11-06 | Statement and later literature | Corrected | Unverified |
 
 ## Formal cognition and language

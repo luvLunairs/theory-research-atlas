@@ -10,26 +10,25 @@ Which underlying mass-generation mechanism explains the observed nonzero neutrin
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-26.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The PDG review describes several distinct ways to obtain neutrino masses. KATRIN's five-campaign tritium spectrum gives an upper bound on the effective electron-neutrino mass. This observable alone does not select a mass-generation model.
+**Status basis:** Rosenlyst presents a loop-induced mass model in §4. The first five KATRIN campaigns constrain the effective electron-antineutrino mass to below 0.45 eV at 90% confidence. The bound alone cannot distinguish the underlying mass-generation mechanisms.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The 2026-11-26 literature check identifies the publications, versions and limits covered.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Oscillation parameters and a direct kinematic mass bound constrain different quantities. Comparing mass-generation models requires stating their new fields, couplings and additional predicted observables.
+**Scope limits:** Separate a model-dependent mechanism for masses and mixing from the direct tritium-endpoint constraint.
 
 **Information still needed**
 
-- Specify two mass models, their parameter ranges and an observable on which their predictions can differ.
-- Check later experimental releases before using this five-campaign result as a numerical input.
+- The stated limit belongs to the five-campaign analysis. Other mass observables and model assumptions require separate interpretation.
 
 **Primary branch:** [Quantum field, particle and nuclear theory](../domains/phys.md#phys-field). **Related branches:** [Cosmology and gravitational astrophysics](../domains/astro.md#astro-cosmo).
 
 **Sources:** [Addressing Six Standard Model Problems with Technically Natural Higgs Models](../sources.md#src-model-311); [Neutrino Masses, Mixing, and Oscillations](../sources.md#src-model-312); [Direct neutrino-mass measurement based on 259 days of KATRIN data](../sources.md#src-phys-902).
 
-**Exact locator:** Rosenlyst, problem 2 and section 5. PDG chapter 14.2. KATRIN five-campaign analysis, abstract and Discussion.
+**Exact locator:** Rosenlyst, §1, problem 2 and §4.2. PDG, §14.2. KATRIN five-campaign analysis, abstract and Discussion.
 
 **Potential difficulty:** Frontier. Oscillation observables constrain combinations of parameters while many ultraviolet models remain degenerate.
 
@@ -46,6 +45,33 @@ Which underlying mass-generation mechanism explains the observed nonzero neutrin
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Rosenlyst presents a loop-induced mass model in §4. The first five KATRIN campaigns constrain the effective electron-antineutrino mass to below 0.45 eV at 90% confidence. The bound alone cannot distinguish the underlying mass-generation mechanisms.
+
+**Search scope:** Separate a model-dependent mechanism for masses and mixing from the direct tritium-endpoint constraint.
+
+**Inspected evidence**
+
+- [Addressing Six Standard Model Problems with Technically Natural Higgs Models](../sources.md#src-model-311) — §1, problem 2, and §4, especially §4.2. Rosenlyst develops loop-induced neutrino masses and mixing in §4. Section 5 treats vacuum stability.
+- [Direct neutrino-mass measurement based on 259 days of KATRIN data](../sources.md#src-phys-902) — Abstract, first five measurement campaigns. The five-campaign analysis gives a 90% confidence upper limit of 0.45 eV on the effective electron-antineutrino mass.
+
+**Limits and remaining work**
+
+- The stated limit belongs to the five-campaign analysis. Other mass observables and model assumptions require separate interpretation.
+
+<details>
+<summary>Search queries</summary>
+
+- KATRIN 2026 neutrino mass new results 0.45 limit direct beta decay December 2026
+
+
+</details>
 
 ### 2026-11-26
 

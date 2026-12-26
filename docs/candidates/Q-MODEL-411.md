@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MODEL-411%3A+Nonpolynomial+complex+potentials+with+almost+entirely+real+spectra&target=Q-MODEL-411) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MODEL-411%3A+Nonpolynomial+complex+potentials+with+almost+entirely+real+spectra&target=Q-MODEL-411)
 
-Does a non-self-adjoint, nonpolynomial Schrödinger potential on R or R+ have infinitely many real eigenvalues and only finitely many nonreal ones?
+Does there exist a nonpolynomial potential on R or R₊ for which the associated non-self-adjoint Schrödinger operator has infinitely many real eigenvalues and only finitely many nonreal ones?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.
 
-**Statement check:** Needs clarification. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Sources: SRC-MODEL-401: 2015. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** An operator-theoretic question under the stated domains and boundary conditions; it does not establish that the operator is an empirically adequate physical model.
 
@@ -27,7 +27,7 @@ Does a non-self-adjoint, nonpolynomial Schrödinger potential on R or R+ have in
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401).
+**Sources:** [Non-polynomial complex potentials](../sources.md#src-sheet-009); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §14.1, Kwang Shin
 
@@ -46,6 +46,32 @@ Does a non-self-adjoint, nonpolynomial Schrödinger potential on R or R+ have in
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+Shin asks for existence of an example.
+
+**Search scope:** Compared the indexed wording with 2015-24-AIM, problem statement and assumptions.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Does a non-self-adjoint, nonpolynomial Schrödinger potential on R or R+ have infinitely many real eigenvalues and only finitely many nonreal ones?
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Non-polynomial complex potentials](../sources.md#src-sheet-009) — 2015-24-AIM, problem statement and assumptions. Shin asks for existence of an example.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

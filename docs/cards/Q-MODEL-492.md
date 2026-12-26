@@ -17,7 +17,7 @@ How does a spinning black hole respond beyond first order to a steady surroundin
 | Primary field | [Gravitation and spacetime theory](../domains/phys.md#phys-grav) |
 | Related fields | [Mathematical physics](../domains/mphy.md) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-10-20 |
+| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -31,7 +31,7 @@ Determine the nonlinear stationary axisymmetric tidal response of four-dimension
 
 **Required output:** A controlled response calculation or theorem with explicit multipole coverage and identifiable coefficients.
 
-**Scope:** The literature gap is multipolar nonlinear response and EFT matching, not the already-studied linear Kerr response.
+**Scope:** The target combines nonlinear multipolar response in stationary axisymmetric Kerr with matching to a worldline effective field theory (EFT). The December results distinguish the absence of a decaying mode in a particular solution from the identification of nonlinear worldline coefficients.
 
 ### Assumptions
 
@@ -97,22 +97,23 @@ Determine the nonlinear stationary axisymmetric tidal response of four-dimension
 
 - Gauge-dependent tails can be mistaken for physical response.
 - Axisymmetry may conceal independent EFT operators.
-- All-orders language can exceed the calculation actually established.
+- An all-orders result for a specified family of distortions can leave other tidal channels and the relation to worldline coefficients undetermined.
 
 ### Checks still needed
 
-- Select a finite tidal order and multipole sector; this narrowing is Curator-proposed; pending review.
-- Check subsequent literature for that exact sector before claiming novelty.
+- Select a finite tidal order and multipole sector. This restriction is curator-proposed and awaits review.
+- Check whether the selected distortion belongs to the family treated by Ben Achour and Lupsasca. Compare its response prescription with the one in Kehagias and Riotto before claiming new coverage.
+- Check subsequent literature for a worldline matching calculation in that sector.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The review explicitly identifies the incomplete multipolar calculation and EFT matching. The October 2026 Kerr-Newman result concerns linear response. A targeted later-literature search found no closure of this specific gap.
+**Status basis:** Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.
 
 [Dated literature checks and remaining limits](../candidates/Q-MODEL-492.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** Rodríguez et al., section 6.3.2, PDF p.112; Gounis et al., section 5.1; Chakraborty et al., introduction and final discussion.
+**Exact problem / theorem locator:** Rodríguez et al., §6.3.2, p. 112. Gounis et al., §5.1. Ben Achour and Lupsasca, “Nonlinear Love symmetry”. Kehagias and Riotto, §7.
 
 ### Sources
 
@@ -125,11 +126,18 @@ Determine the nonlinear stationary axisymmetric tidal response of four-dimension
 - [Vanishing Love Numbers of Kerr-Newman Black Holes](../sources.md#src-phys-008). Sumanta Chakraborty; Takuya Katagiri; Paolo Pani; Jun-Xi Shi. 2026. [Read source](https://arxiv.org/html/2610.17179v1).
   - **Relevant sections:** Introduction, static perturbations and final discussion; arXiv:2610.17179v1, submitted 2026-10-12.
   - **Source limitations:** Recent preprint; its linear result is not a solution of the nonlinear Kerr target and has not been independently verified here.
+- [Nonlinear Love symmetry of the Kerr black hole](../sources.md#src-cur-087). Jibril Ben Achour; Alexandru Lupsasca. 2026. [Read source](https://arxiv.org/html/2612.29245v1).
+  - **Relevant sections:** Version 1, 17 December 2026, abstract, introduction and “Nonlinear Love symmetry”.
+  - **Source limitations:** The nonlinear construction uses an integrable subsector of twisting Weyl–Papapetrou solutions.
+- [Vanishing of the Kerr–Newman Love numbers at All Orders and the Role of Symmetries](../sources.md#src-cur-088). Alex Kehagias; Antonio Riotto. 2026. [Read source](https://arxiv.org/html/2612.33230v1).
+  - **Relevant sections:** Version 1, 20 December 2026, abstract and §7, especially the closing discussion of matching.
+  - **Source limitations:** The Harrison construction relates Kerr and Kerr–Newman solutions. The authors list a nonperturbative check with independent electromagnetic tides as a separate task.
 
 ### Known results and partial progress
 
-- Gounis et al. calculate an axisymmetric quadrupolar tidal tail and make a broader vanishing claim; the later review still identifies incomplete multipolar matching.
-- The October Kerr-Newman preprint reports a linear conservative Love matrix, leaving beyond-linear response separate.
+- Gounis, Kehagias and Riotto report a vanishing axisymmetric quadrupolar tidal tail for Kerr. Rodríguez, Santoni and Solomon identify the remaining multipolar calculation and EFT matching in §6.3.2.
+- Ben Achour and Lupsasca report that their finite-amplitude Kerr deformation produces no decaying multipole in the distortion potential. The nonlinear symmetry acts in a subsector of twisting Weyl–Papapetrou solutions.
+- Chakraborty et al. analyze the linear conservative Love matrix of Kerr–Newman. Kehagias and Riotto later report vanishing static response at all orders under their near-zone prescription for Kerr–Newman. Section 7 explicitly leaves the nonlinear worldline identification for further study.
 
 **Research value:** Response coefficients connect compact-object structure with inspiral modeling. The value of a bounded result depends on its new coverage and interpretation, not merely on another zero coefficient.
 
@@ -139,9 +147,9 @@ No formal dependency or equivalence is asserted.
 
 ### Scope of the status check
 
-**Finding:** The scoped gap remains supported by the inspected literature.
+**Finding:** Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.
 
-**Search limits:** Targeted search, not exhaustive citation tracking or an independent audit of the source proofs.
+**Search limits:** The results depend on the solution class and response prescription. Axisymmetry can leave independent worldline couplings indistinguishable. These theoretical claims do not establish observational constraints.
 
 <details>
 <summary>Literature references checked</summary>
@@ -153,19 +161,22 @@ No formal dependency or equivalence is asserted.
 - "Kerr" "nonlinear" "Love" "October" "2026"
 - "nonlinear" "Kerr Love" "2026"
 - "non-linear" "Kerr" "EFT" "2026"
+- 2026 nonlinear Kerr Love numbers matching response multipole stationary axisymmetric worldline December
 
 **Sources checked:**
 
 - [Love numbers of black holes and compact objects](../sources.md#src-phys-006)
 - [The Vanishing of the Non-linear Static Love Number of Kerr Black Holes and the Role of Symmetries](../sources.md#src-phys-007)
 - [Vanishing Love Numbers of Kerr-Newman Black Holes](../sources.md#src-phys-008)
+- [Nonlinear Love symmetry of the Kerr black hole](../sources.md#src-cur-087)
+- [Vanishing of the Kerr–Newman Love numbers at All Orders and the Role of Symmetries](../sources.md#src-cur-088)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- The source papers provide relevant calculations; no project research attempt has been run.
+- Ben Achour and Lupsasca use a symmetry of stationary axisymmetric solutions. Kehagias and Riotto use a Harrison transformation relating tidally deformed Kerr and Kerr–Newman solutions.
 
 </details>
 
@@ -181,7 +192,7 @@ No formal dependency or equivalence is asserted.
 - A. Kehagias
 - A. Riotto
 
-**Suggested citation:** Rodríguez, Santoni and Solomon (2026), arXiv:2604.08653v1, section 6.3.2; Gounis, Kehagias and Riotto, JCAP 03 (2025) 002. Credit each additional result used.
+**Suggested citation:** Rodríguez, Santoni and Solomon (2026), arXiv:2604.08653v1, §6.3.2. Gounis, Kehagias and Riotto, JCAP 03 (2025) 002. Chakraborty et al. (2026), arXiv:2610.17179v1. Jibril Ben Achour and Alexandru Lupsasca (2026), arXiv:2612.29245v1. Alex Kehagias and Antonio Riotto (2026), arXiv:2612.33230v1, §7.
 
 **Editorial credit:** Compiled for Theory Research Atlas with Codex assistance.
 
@@ -240,6 +251,15 @@ The reasons are given under [research value](#evidence).
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Distinguished the finite-amplitude Kerr construction and the Kerr–Newman near-zone result from nonlinear worldline matching. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

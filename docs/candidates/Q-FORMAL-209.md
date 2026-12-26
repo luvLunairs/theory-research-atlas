@@ -10,13 +10,13 @@ For a fixed alphabet, can one decide whether a complete deterministic n-state au
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 survey asks for an improvement over quadratic time. Its conditional lower bound for compressibility of a specified pair does not automatically settle the synchronization-decision question.
+**Status basis:** Szykuła asks for o(n²) recognition over a fixed alphabet. Proposition 14 addresses a specified pair under SETH and concerns O(n^(2−ε)) for fixed ε > 0. It does not settle the recognition question.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-201: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -28,7 +28,7 @@ For a fixed alphabet, can one decide whether a complete deterministic n-state au
 
 **Sources:** [Synchronizing Automata: Open Problems](../sources.md#src-formal-201).
 
-**Exact locator:** Szykuła, §2.6, Open Problem 13 and Proposition 14.
+**Exact locator:** Szykuła, §2.6, Open Problem 13 and Proposition 14, p. 7.
 
 **Potential difficulty:** Unknown. No separate difficulty review of this exact statement is recorded. Its origin or current status does not establish tractability.
 
@@ -41,6 +41,28 @@ For a fixed alphabet, can one decide whether a complete deterministic n-state au
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Proposition 14 treats a specified pair of states. Its exclusion of a fixed polynomial improvement under SETH would still allow smaller savings.
+
+**Search scope:** Compared the indexed wording with Szykuła, §2.6, Open Problem 13 and Proposition 14, p. 7.
+
+**Inspected evidence**
+
+- [Synchronizing Automata: Open Problems](../sources.md#src-formal-201) — Szykuła, §2.6, Open Problem 13 and Proposition 14, p. 7. Proposition 14 treats a specified pair of states. Its exclusion of a fixed polynomial improvement under SETH would still allow smaller savings.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 <details>
 <summary>Structured records</summary>

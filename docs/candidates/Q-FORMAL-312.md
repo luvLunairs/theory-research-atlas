@@ -10,13 +10,13 @@ Exhibit an explicit family of propositional tautologies whose shortest Frege pro
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 source describes strong proof-system lower bounds as unresolved; non-tautologies with no proofs do not qualify.
+**Status basis:** The general question appears in the abstract of Li, Tzameret and Wang. The later bounded-depth results do not give unrestricted Frege lower bounds. The indexed target asks for an explicit hard family.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-308: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -26,9 +26,9 @@ Exhibit an explicit family of propositional tautologies whose shortest Frege pro
 
 **Primary branch:** [Proof theory and constructive logic](../domains/logic.md#logic-proof). **Related branches:** [Computational complexity](../domains/cs.md#cs-complex).
 
-**Sources:** [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308).
+**Sources:** [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308); [Characterizing Propositional Proofs as Noncommutative Formulas](../sources.md#src-cur-001).
 
-**Exact locator:** Lu et al., sections 1.1–1.3.
+**Exact locator:** Li, Tzameret and Wang, abstract. Lu et al., §§1.1–1.3.
 
 **Potential difficulty:** Frontier. Frege supports reasoning beyond proof systems with established superpolynomial lower bounds.
 
@@ -41,6 +41,29 @@ Exhibit an explicit family of propositional tautologies whose shortest Frege pro
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The result for bounded-depth proofs concerns a restricted proof system.
+
+**Search scope:** Compared the indexed wording with Li, Tzameret and Wang, abstract. Lu et al., §§1.1–1.3.
+
+**Inspected evidence**
+
+- [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308) — Li, Tzameret and Wang, abstract. Lu et al., §§1.1–1.3. The result for bounded-depth proofs concerns a restricted proof system.
+- [Characterizing Propositional Proofs as Noncommutative Formulas](../sources.md#src-cur-001) — Abstract, opening question. The abstract asks whether all tautologies admit short Frege proofs.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 <details>
 <summary>Structured records</summary>

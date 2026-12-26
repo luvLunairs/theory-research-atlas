@@ -4380,5 +4380,813 @@
       "MATH.NUM.ANALYTIC"
     ],
     "mapping_basis": "Under Dirichlet GRH the author reports violations of hypothesis R even for many integers with numerous Goldbach representations."
+  },
+  {
+    "source_id": "SRC-EDITION-001",
+    "domain_ids": [
+      "MATH.ALG.REP",
+      "MATH.NUM",
+      "MATH.ALG",
+      "LOGIC.RECUR",
+      "LOGIC.MODEL"
+    ],
+    "mapping_basis": "This edition distinguishes solutions accepted by the editors from announcements awaiting confirmation. The numbered entries retain the original proposers."
+  },
+  {
+    "source_id": "SRC-EVENT-001",
+    "domain_ids": [
+      "MATH.TOP.LOW"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-005."
+  },
+  {
+    "source_id": "SRC-EVENT-002",
+    "domain_ids": [
+      "MATH.ALG",
+      "CS.ALG",
+      "MATH.NUM"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-006."
+  },
+  {
+    "source_id": "SRC-EVENT-003",
+    "domain_ids": [
+      "MATH.DYN",
+      "MATH.ANAL.PDE",
+      "MATH.GEOM.DIFF"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-007."
+  },
+  {
+    "source_id": "SRC-EVENT-004",
+    "domain_ids": [
+      "MATH.OPT",
+      "MATH.GEOM"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-008."
+  },
+  {
+    "source_id": "SRC-EVENT-005",
+    "domain_ids": [
+      "MATH.NUM",
+      "MATH.GEOM.ALG"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-009."
+  },
+  {
+    "source_id": "SRC-EVENT-006",
+    "domain_ids": [
+      "MATH.GEOM"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MATH-011."
+  },
+  {
+    "source_id": "SRC-EVENT-007",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MODEL-401."
+  },
+  {
+    "source_id": "SRC-EVENT-008",
+    "domain_ids": [
+      "ASTRO.DYN"
+    ],
+    "mapping_basis": "Identifies the AIM workshop associated with SRC-MODEL-404."
+  },
+  {
+    "source_id": "SRC-SHEET-001",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for completeness for slowly growing imaginary potentials."
+  },
+  {
+    "source_id": "SRC-SHEET-002",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for spectrum of a half-plane magnetic non-self-adjoint operator."
+  },
+  {
+    "source_id": "SRC-SHEET-003",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for multiplier criteria for periodic Schauder bases."
+  },
+  {
+    "source_id": "SRC-SHEET-004",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for finite-time spectral recovery for non-self-adjoint evolution."
+  },
+  {
+    "source_id": "SRC-SHEET-005",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for certified instability counts from spectral truncations."
+  },
+  {
+    "source_id": "SRC-SHEET-006",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for sharp semiclassical resolvent growth in higher dimensions."
+  },
+  {
+    "source_id": "SRC-SHEET-007",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for pseudomodes for discontinuous complex potentials."
+  },
+  {
+    "source_id": "SRC-SHEET-008",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for intersection-of-disks bound for indefinite tridiagonal pencils."
+  },
+  {
+    "source_id": "SRC-SHEET-009",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for nonpolynomial complex potentials with almost entirely real spectra."
+  },
+  {
+    "source_id": "SRC-SHEET-010",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for bounded complex perturbations of the harmonic-oscillator basis."
+  },
+  {
+    "source_id": "SRC-SHEET-011",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for projection enclosures respecting J-self-adjoint structure."
+  },
+  {
+    "source_id": "SRC-SHEET-012",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for distinguishing complex isoresonant potentials."
+  },
+  {
+    "source_id": "SRC-SHEET-013",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for semiclassical inverse spectra for non-self-adjoint symbols."
+  },
+  {
+    "source_id": "SRC-SHEET-014",
+    "domain_ids": [
+      "MPHY.SPECTRAL"
+    ],
+    "mapping_basis": "The author’s workshop sheet gives the formulation for multiplicity defect for complex periodic Schrödinger potentials."
+  },
+  {
+    "source_id": "SRC-CUR-001",
+    "domain_ids": [
+      "LOGIC.PROOF"
+    ],
+    "mapping_basis": "The abstract asks whether all tautologies admit short Frege proofs."
+  },
+  {
+    "source_id": "SRC-CUR-002",
+    "domain_ids": [
+      "CS.COMPLEX.CIRCUIT"
+    ],
+    "mapping_basis": "Read-four formulas are a restricted case of the circuit question."
+  },
+  {
+    "source_id": "SRC-CUR-003",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The reported upper bound falls from 61 in the first version to 60. The argument combines incidence counts, neighborhood restrictions and SAT refutations."
+  },
+  {
+    "source_id": "SRC-CUR-004",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The table credits Chung for the 50-vertex example and cites Tatarevic for the upper bound of 60."
+  },
+  {
+    "source_id": "SRC-CUR-005",
+    "domain_ids": [
+      "MATH.ALG.COMM"
+    ],
+    "mapping_basis": "The author reports exchange results for rank or corank at most five and quadratic generation for all 2^64 circuit-hyperplane relaxations of Larson’s matroid."
+  },
+  {
+    "source_id": "SRC-CUR-006",
+    "domain_ids": [
+      "MATH.ALG.REP"
+    ],
+    "mapping_basis": "The authors claim a single finite exponent for any profinite group in which each element has finite order."
+  },
+  {
+    "source_id": "SRC-CUR-007",
+    "domain_ids": [
+      "MATH.TOP.LOW"
+    ],
+    "mapping_basis": "The theorem states that V_K(x) = 1 implies that K is the unknot."
+  },
+  {
+    "source_id": "SRC-CUR-008",
+    "domain_ids": [
+      "MATH.TOP.LOW"
+    ],
+    "mapping_basis": "The authors give the 11/8 bound under the joint assumptions b₁ = 0 and |σ| ≤ 64."
+  },
+  {
+    "source_id": "SRC-CUR-009",
+    "domain_ids": [
+      "MATH.TOP"
+    ],
+    "mapping_basis": "The authors state a nullhomotopy theorem for maps from finite connected two-complexes with zero first rational homology into subcomplexes of contractible two-complexes. They deduce the general conjecture."
+  },
+  {
+    "source_id": "SRC-CUR-010",
+    "domain_ids": [
+      "MATH.ANAL.FUNC"
+    ],
+    "mapping_basis": "Garayev states that Theorem 3.1 was incorrect and withdraws the paper."
+  },
+  {
+    "source_id": "SRC-CUR-011",
+    "domain_ids": [
+      "MATH.ANAL.FUNC"
+    ],
+    "mapping_basis": "The authors claim a bounded operator on ℓ² whose only closed invariant subspaces are the zero space and the full space."
+  },
+  {
+    "source_id": "SRC-CUR-012",
+    "domain_ids": [
+      "MATH.ANAL.FUNC"
+    ],
+    "mapping_basis": "The authors report that every nonzero vector has dense orbit for their operator and for its adjoint. This property rules out a nonzero proper closed invariant subspace."
+  },
+  {
+    "source_id": "SRC-CUR-013",
+    "domain_ids": [
+      "MATH.DYN"
+    ],
+    "mapping_basis": "The author describes the Birkhoff question in terms of an inner annulus foliated by closed caustics."
+  },
+  {
+    "source_id": "SRC-CUR-014",
+    "domain_ids": [
+      "MATH.DYN"
+    ],
+    "mapping_basis": "The paper claims ellipse rigidity for a smooth boundary of positive curvature and a continuous collar of smooth closed convex caustics."
+  },
+  {
+    "source_id": "SRC-CUR-015",
+    "domain_ids": [
+      "MATH.DYN"
+    ],
+    "mapping_basis": "The authors derive an analytic collar from a continuous foliation of a full grazing annulus by individually invariant essential curves for a positively curved table."
+  },
+  {
+    "source_id": "SRC-CUR-016",
+    "domain_ids": [
+      "MATH.ANAL.HARM"
+    ],
+    "mapping_basis": "The author claims a uniform lower bound of (4/π² − o(1)) log N for the L¹ norm of every N-term integer idempotent sum."
+  },
+  {
+    "source_id": "SRC-CUR-017",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "For each fixed k ≥ 3 the manuscript reports r_k(N) ≤ C_k N exp(−c_k (log N)^ε_k) with positive constants depending on k."
+  },
+  {
+    "source_id": "SRC-CUR-018",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The paper reports a stretched-exponential upper bound for sets avoiding a four-point pattern specified by distinct scalars over a prime field of characteristic at least five."
+  },
+  {
+    "source_id": "SRC-CUR-019",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The authors distinguish partial sufficient conditions from the full conjecture, which they leave open."
+  },
+  {
+    "source_id": "SRC-CUR-020",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The authors report the conjectured lower bound for densities at least 1/4, including the ten-vertex pattern."
+  },
+  {
+    "source_id": "SRC-CUR-021",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The authors report a subpolynomial coloring theorem and cyclic examples with four-term progression densities below any fixed power for sufficiently small fixed densities. The page credits work of Deng, Tidor, Zhao, Shi and Dong."
+  },
+  {
+    "source_id": "SRC-CUR-022",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "For small fixed α the construction claims size ⌈αN⌉, centered U² norm tending to zero and a progression density with limit superior at most α^{c log log(1/α)} for a constant c > 0."
+  },
+  {
+    "source_id": "SRC-CUR-023",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The declarations record the coloring result and the density and uniformity conclusions."
+  },
+  {
+    "source_id": "SRC-CUR-024",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The project lists the declarations covered by its own verification run."
+  },
+  {
+    "source_id": "SRC-CUR-025",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The stated palette bound is exp(C₃ log N / log log N). Any nonconstant four-term progression has at most one unordered pair with equal colors."
+  },
+  {
+    "source_id": "SRC-CUR-026",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The authors report an infinite 2-automatic word on five integers with no adjacent blocks of equal length and sum."
+  },
+  {
+    "source_id": "SRC-CUR-027",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The authors report F(N) ≤ √N + 0.945 N^(1/4) + 0.447 using their diameter estimate."
+  },
+  {
+    "source_id": "SRC-CUR-028",
+    "domain_ids": [
+      "MATH.COMB.EXT"
+    ],
+    "mapping_basis": "The author reports F(N) ≤ √N + (2√2/3) N^(1/4) + 4/9 for every positive integer N."
+  },
+  {
+    "source_id": "SRC-CUR-029",
+    "domain_ids": [
+      "MATH.ALG"
+    ],
+    "mapping_basis": "The stated weight-one operator is injective with image [F,F] for every nonabelian free group F."
+  },
+  {
+    "source_id": "SRC-CUR-030",
+    "domain_ids": [
+      "MATH.ALG"
+    ],
+    "mapping_basis": "Gong reports a left brace with additive group Z² and multiplicative group free of countably infinite rank. This example addresses both parts of Problem 20.126."
+  },
+  {
+    "source_id": "SRC-CUR-031",
+    "domain_ids": [
+      "MATH.ALG"
+    ],
+    "mapping_basis": "For p = 7 the editors list an unverified AI claim of affirmative answers through n = 7 and negative answers from n = 8 onward."
+  },
+  {
+    "source_id": "SRC-CUR-032",
+    "domain_ids": [
+      "MATH.ALG"
+    ],
+    "mapping_basis": "The authors report a normal abelian subgroup of order 5^6 whenever a finite 5-group has an abelian subgroup of that order. If the given subgroup is elementary abelian, the normal one can be chosen elementary abelian."
+  },
+  {
+    "source_id": "SRC-CUR-033",
+    "domain_ids": [
+      "MATH.GEOM.ALG"
+    ],
+    "mapping_basis": "The authors state non-asphericity for the projectivized principal stratum in genus at least three and explain the implication for the unprojectivized space."
+  },
+  {
+    "source_id": "SRC-CUR-034",
+    "domain_ids": [
+      "NET.DYNAMICS"
+    ],
+    "mapping_basis": "Huang reports synchrony for (δ(G)+1)/n ≥ μ₀ and counterexamples approaching μ₀ = 0.69290770636958636… from below in δ(G)/(n−1)."
+  },
+  {
+    "source_id": "SRC-CUR-035",
+    "domain_ids": [
+      "NET.DYNAMICS"
+    ],
+    "mapping_basis": "O’Keeffe reports the same critical fraction for convergence from almost every initial phase configuration."
+  },
+  {
+    "source_id": "SRC-CUR-036",
+    "domain_ids": [
+      "STAT.CAUSAL"
+    ],
+    "mapping_basis": "The authors characterize front-door validity for disjoint observed sets in acyclic directed mixed graphs, including latent projections. Their formulation uses positive observational densities and almost-everywhere equality."
+  },
+  {
+    "source_id": "SRC-CUR-037",
+    "domain_ids": [
+      "MATH.OPT"
+    ],
+    "mapping_basis": "The paper reports matching bounds of order N^(−p) for the fixed-horizon gap with p = log₂(1+√2). Its lower bound permits predetermined real steps."
+  },
+  {
+    "source_id": "SRC-CUR-038",
+    "domain_ids": [
+      "MATH.OPT"
+    ],
+    "mapping_basis": "The authors report an anytime lower bound matching the known exponent 2p/(1+p) for predetermined nonnegative steps."
+  },
+  {
+    "source_id": "SRC-CUR-039",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "The stated result concerns two order-N groups supplied by their multiplication tables and claims a running time polynomial in N."
+  },
+  {
+    "source_id": "SRC-CUR-040",
+    "domain_ids": [
+      "MATH.OPT"
+    ],
+    "mapping_basis": "OpenAI reports deterministic strongly polynomial optimization and feasibility. Its rational RAM formalization assumes at least one variable and one constraint and bounds both instruction counts and stored bit lengths."
+  },
+  {
+    "source_id": "SRC-CUR-041",
+    "domain_ids": [
+      "MATH.OPT"
+    ],
+    "mapping_basis": "Li, Tang and Fang report a dimension-polynomial bound on arithmetic, comparison and control operations with polynomial intermediate bit lengths for rational data."
+  },
+  {
+    "source_id": "SRC-CUR-042",
+    "domain_ids": [
+      "MATH.OPT"
+    ],
+    "mapping_basis": "Friberg and Andersen explain the reduction from optimization to facial reduction in the proposed algorithm."
+  },
+  {
+    "source_id": "SRC-CUR-043",
+    "domain_ids": [
+      "LOGIC.PROOF"
+    ],
+    "mapping_basis": "The paper reports an explicit family of unsatisfiable CNFs of width at most three with exponential refutation lower bounds at every fixed depth for each prime p."
+  },
+  {
+    "source_id": "SRC-CUR-044",
+    "domain_ids": [
+      "LOGIC.MODEL"
+    ],
+    "mapping_basis": "The contributors report a transfer from the infinitary counterexample of Ackerman, Freer and Knight to elementary first-order logic."
+  },
+  {
+    "source_id": "SRC-CUR-045",
+    "domain_ids": [
+      "LOGIC.MODEL"
+    ],
+    "mapping_basis": "The authors describe a decidable complete graph theory with ℵ₁ countable models up to isomorphism and no nonempty perfect set of pairwise nonisomorphic models."
+  },
+  {
+    "source_id": "SRC-CUR-046",
+    "domain_ids": [
+      "LOGIC.MODEL"
+    ],
+    "mapping_basis": "The authors report exactly ℵ₁ isomorphism classes of countable models and no nonempty perfect set of pairwise nonisomorphic countable models."
+  },
+  {
+    "source_id": "SRC-CUR-047",
+    "domain_ids": [
+      "LOGIC.MODEL"
+    ],
+    "mapping_basis": "Knight describes the infinitary result, its relationship to CH and the accompanying Lean development."
+  },
+  {
+    "source_id": "SRC-CUR-048",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Modak and Saurabh claim the requested deterministic guarantee for nonnegative rational vertex weights."
+  },
+  {
+    "source_id": "SRC-CUR-049",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Ghorbani and Mnich report a factor-two algorithm combining linear and dynamic programming with running time O(n^701) times a polynomial in the weight encoding length."
+  },
+  {
+    "source_id": "SRC-CUR-050",
+    "domain_ids": [
+      "CS.GEOM"
+    ],
+    "mapping_basis": "Pedrosa and Silva record the O(√log n) approximation for arbitrary metric spaces in their account of earlier results."
+  },
+  {
+    "source_id": "SRC-CUR-051",
+    "domain_ids": [
+      "CS.GEOM"
+    ],
+    "mapping_basis": "Uljaj identifies the Lean statements for spanning paths with free and prescribed initial conditions and links the manuscript."
+  },
+  {
+    "source_id": "SRC-CUR-052",
+    "domain_ids": [
+      "STAT.INFER"
+    ],
+    "mapping_basis": "Zhang reports a characterization up to universal constants for every q, ε and error level δ ≤ 1/3. For ε < 1/2 the paper gives an explicit expression evaluable in linear time after sorting."
+  },
+  {
+    "source_id": "SRC-CUR-053",
+    "domain_ids": [
+      "INFO.SHANNON"
+    ],
+    "mapping_basis": "Ponniah withdrew the paper and stated that he no longer considered the claimed capacity characterization proved."
+  },
+  {
+    "source_id": "SRC-CUR-054",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Su reports a bound of n(n+1)/2−2 for any avoidable state in a complete deterministic automaton with n ≥ 3, without connectivity or synchronization assumptions."
+  },
+  {
+    "source_id": "SRC-CUR-055",
+    "domain_ids": [
+      "CS.COMPLEX"
+    ],
+    "mapping_basis": "Potapov reports the inequality for plateaued Boolean functions and gives a sharper constant for partially bent functions."
+  },
+  {
+    "source_id": "SRC-CUR-056",
+    "domain_ids": [
+      "CS.COMPLEX"
+    ],
+    "mapping_basis": "Shmalo reports a dimension-independent bound for all linear threshold functions with arbitrary weights and thresholds."
+  },
+  {
+    "source_id": "SRC-CUR-057",
+    "domain_ids": [
+      "CS.LEARN"
+    ],
+    "mapping_basis": "The contributors report (s/ε)^O(log(1/ε)) concentration for read-k DNFs with k ≤ s^(c/log log s) for each fixed c > 0."
+  },
+  {
+    "source_id": "SRC-CUR-058",
+    "domain_ids": [
+      "INFO.CODES"
+    ],
+    "mapping_basis": "Braun reports that a binary q-Fano plane could have at most 22 points at which the derived line spread is Desarguesian."
+  },
+  {
+    "source_id": "SRC-CUR-059",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Wang and Dong specify the missing boundary transitions and report μ(q₀) = 4p for the corrected n = 3p family with p ≥ 3."
+  },
+  {
+    "source_id": "SRC-CUR-060",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Wang and Dong report maxima min(n−|A|, 11) and min(n−|A|, 14) for reachable images missing four and five states respectively, with binary examples attaining both."
+  },
+  {
+    "source_id": "SRC-CUR-061",
+    "domain_ids": [
+      "CS.ALG"
+    ],
+    "mapping_basis": "Neuen reports time f(|F|) n^O(1) for isomorphism of F-free tournaments."
+  },
+  {
+    "source_id": "SRC-CUR-062",
+    "domain_ids": [
+      "STAT.LEARN"
+    ],
+    "mapping_basis": "The authors report size O(d² log² d) for all binary classes of VC dimension d."
+  },
+  {
+    "source_id": "SRC-CUR-063",
+    "domain_ids": [
+      "STAT.LEARN"
+    ],
+    "mapping_basis": "For a domain of n points, the authors report deterministic compression of size O(d ln(2+ln(n/d))) using labeled examples without side information."
+  },
+  {
+    "source_id": "SRC-CUR-064",
+    "domain_ids": [
+      "STAT.LEARN"
+    ],
+    "mapping_basis": "The authors report examples requiring Ω(d²) retained examples under stability while admitting ordinary labeled compression of total size O(d)."
+  },
+  {
+    "source_id": "SRC-CUR-065",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "For each d ≥ 3 the stated parameter interval gives NPT Werner states that remain undistillable under two-way LOCC for every finite number of copies."
+  },
+  {
+    "source_id": "SRC-CUR-066",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "Lu reports formalizing Faisal’s dimension-eight construction and extending the examples to lower dimensions, including a two-qutrit interval."
+  },
+  {
+    "source_id": "SRC-CUR-067",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "The authors credit Faisal and give a sufficient spectral condition for undistillability under every global unitary when both local dimensions are at least three."
+  },
+  {
+    "source_id": "SRC-CUR-068",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "The authors claim a maximum of three bases through a computation that excludes arbitrary complex quartets."
+  },
+  {
+    "source_id": "SRC-CUR-069",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "Jaswal reports independently implementing the OpenAI discretization argument and excluding four bases using integer and outward-rounded interval calculations."
+  },
+  {
+    "source_id": "SRC-CUR-070",
+    "domain_ids": [
+      "ECON.MECH"
+    ],
+    "mapping_basis": "Theorem 2 covers complete all-pairs EFX through ten goods. Equation (1) includes zero-valued goods. Theorem 1 covers a prescribed cycle without a size limit."
+  },
+  {
+    "source_id": "SRC-CUR-071",
+    "domain_ids": [
+      "ECON.MECH"
+    ],
+    "mapping_basis": "Section 6 lists existence above four agents among the open problems for common bi-valued chores. For ratios at most two, the paper gives a round-robin guarantee."
+  },
+  {
+    "source_id": "SRC-CUR-072",
+    "domain_ids": [
+      "ECON.MECH"
+    ],
+    "mapping_basis": "Zhang states a construction using O(m²) arithmetic operations and comparisons for rank at most two. Every owned chore enters the deletion test."
+  },
+  {
+    "source_id": "SRC-CUR-073",
+    "domain_ids": [
+      "CHEM.REACTION"
+    ],
+    "mapping_basis": "The authors claim nonexplosion from every initial state and positive recurrence on every closed communicating class, even for state-dependent rate factors bounded above and away from zero."
+  },
+  {
+    "source_id": "SRC-CUR-074",
+    "domain_ids": [
+      "CHEM.REACTION"
+    ],
+    "mapping_basis": "The authors state that each class is closed and nonexplosive. Nonabsorbing states have finite mean return time and absorbing states carry point-mass stationary distributions."
+  },
+  {
+    "source_id": "SRC-CUR-075",
+    "domain_ids": [
+      "ECON.GAME"
+    ],
+    "mapping_basis": "Otte reports ordinary approximate equilibria in periodic independent strategies for any finite number of players."
+  },
+  {
+    "source_id": "SRC-CUR-076",
+    "domain_ids": [
+      "ECON.GAME"
+    ],
+    "mapping_basis": "The stated result permits arbitrary payoffs for simultaneous quitting and perpetual continuation."
+  },
+  {
+    "source_id": "SRC-CUR-077",
+    "domain_ids": [
+      "ECON.GAME"
+    ],
+    "mapping_basis": "Proposition 2 credits Otte and Moustakas for ordinary equilibrium from the initial date. The five-player example has a pure Nash equilibrium."
+  },
+  {
+    "source_id": "SRC-CUR-078",
+    "domain_ids": [
+      "ECON.SOCIAL"
+    ],
+    "mapping_basis": "The introduction explicitly leaves prefix-EJR open. Theorem 3 rules out the conjunction of prefix-EJR and prefix weak Pareto optimality."
+  },
+  {
+    "source_id": "SRC-CUR-079",
+    "domain_ids": [
+      "ECON.SOCIAL"
+    ],
+    "mapping_basis": "The authors cite existence and efficient computation at the Hare quota. They report PLS-completeness for finding an exact Droop core+ committee."
+  },
+  {
+    "source_id": "SRC-CUR-080",
+    "domain_ids": [
+      "ECON.SOCIAL"
+    ],
+    "mapping_basis": "The authors give a polynomial construction of a partial committee whose every completion satisfies core+. Their lottery has a core committee at each outcome."
+  },
+  {
+    "source_id": "SRC-CUR-081",
+    "domain_ids": [
+      "ECON.SOCIAL"
+    ],
+    "mapping_basis": "Ai gives a descending-budget algorithm with separate candidate prices for Hare-FJR and Droop-FJR. Each version returns a committee of the prescribed size."
+  },
+  {
+    "source_id": "SRC-CUR-082",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors report a dense Gδ set of smooth complete two-ended vacuum data near fixed Kerr with 0 < a < M whose developments admit no future C¹ extension."
+  },
+  {
+    "source_id": "SRC-CUR-083",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "Near a fixed two-ended Kerr bridge with 0 < |a| < M, the authors report that the set of data admitting a continuous nondegenerate future extension with locally square-integrable weak connection is meagre."
+  },
+  {
+    "source_id": "SRC-CUR-084",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors report that the set of smooth vacuum data admitting a future C² extension is meagre near each fixed rotating subextremal Kerr bridge."
+  },
+  {
+    "source_id": "SRC-CUR-085",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "Under the stated exterior and boundary assumptions the authors report m² ≥ A/(16π) + Q²/2 + π(Q⁴ + 4J²)/A, with Q² the sum of squared electric and magnetic charges and J including the electromagnetic contribution."
+  },
+  {
+    "source_id": "SRC-CUR-086",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors identify the exterior as Kerr for a regular stationary vacuum spacetime with the stationary field nonzero somewhere on the bifurcation sphere and a maximal exterior slice."
+  },
+  {
+    "source_id": "SRC-CUR-087",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "A symmetry generates finite-amplitude stationary axisymmetric Kerr distortions without an independent decaying multipole in the distortion potential."
+  },
+  {
+    "source_id": "SRC-CUR-088",
+    "domain_ids": [
+      "PHYS.GRAV"
+    ],
+    "mapping_basis": "The authors report vanishing static response to all orders with their near-zone prescription and distinguish this from matching nonlinear worldline coefficients."
+  },
+  {
+    "source_id": "SRC-CUR-089",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "Hayden reports thermal stability without perturbations and perturbative stability at zero temperature for a variant of the code."
+  },
+  {
+    "source_id": "SRC-CUR-090",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "The lifetime claim uses thermal syndrome encoding specified by a decoder."
+  },
+  {
+    "source_id": "SRC-CUR-091",
+    "domain_ids": [
+      "INFO.QUANT"
+    ],
+    "mapping_basis": "The catalogue distinguishes the claimed self-correction result from passive initialization, which it lists as open."
   }
 ]

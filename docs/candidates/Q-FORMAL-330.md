@@ -10,23 +10,23 @@ Given a tournament with nonnegative rational vertex weights, find deterministica
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The September 2026 paper gives (2+ε) for each fixed ε>0 and explicitly leaves the exact deterministic factor-2 question.
+**Status basis:** Two December preprints report deterministic polynomial-time factor-two algorithms for weighted tournaments. Modak and Saurabh explicitly include nonnegative rational weights.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-321: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Deterministic factor two for minimum-weight feedback vertex sets in tournaments.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The approximation guarantees and polynomial bounds in the encoded input length await independent review.
 
 **Primary branch:** [Algorithms and data structures](../domains/cs.md#cs-alg). **Related branches:** [Optimization and operations research](../domains/math.md#math-opt).
 
-**Sources:** [A deterministic (2+ε)-approximation for directed feedback vertex sets in tournaments](../sources.md#src-formal-321).
+**Sources:** [A deterministic (2+ε)-approximation for directed feedback vertex sets in tournaments](../sources.md#src-formal-321); [A Deterministic 2-Approximation for Feedback Vertex Set in Tournaments](../sources.md#src-cur-048); [A deterministic 2-approximation via linear programming for directed feedback vertex sets in tournaments](../sources.md#src-cur-049).
 
 **Exact locator:** Ghorbani–Mnich, abstract, section 1.1 and section 2.
 
@@ -40,7 +40,38 @@ Given a tournament with nonnegative rational vertex weights, find deterministica
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Two December preprints report deterministic polynomial-time factor-two algorithms for weighted tournaments. Modak and Saurabh explicitly include nonnegative rational weights.
+
+**Search scope:** Deterministic factor two for minimum-weight feedback vertex sets in tournaments.
+
+**Inspected evidence**
+
+- [A Deterministic 2-Approximation for Feedback Vertex Set in Tournaments](../sources.md#src-cur-048) — Abstract. Modak and Saurabh claim the requested deterministic guarantee for nonnegative rational vertex weights.
+- [A deterministic 2-approximation via linear programming for directed feedback vertex sets in tournaments](../sources.md#src-cur-049) — Abstract. Ghorbani and Mnich report a factor-two algorithm combining linear and dynamic programming with running time O(n^701) times a polynomial in the weight encoding length.
+
+**Limits and remaining work**
+
+- The approximation guarantees and polynomial bounds in the encoded input length await independent review.
+
+<details>
+<summary>Search queries</summary>
+
+- deterministic polynomial time 2 approximation feedback vertex set tournaments 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

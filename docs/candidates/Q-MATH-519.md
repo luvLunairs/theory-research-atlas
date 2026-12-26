@@ -10,20 +10,19 @@ Does a compact complex surface admit at least three nonisomorphic structures as 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 author version of K3 presents the target at Problem 2.24 and remarks; N. Salter. The question is about holomorphic fibrations of one compact complex surface; smooth examples with many fibrations are not resolutions. The selected statement and local progress remarks were inspected on 2026-10-14; a complete later-literature review is not claimed.
+**Status basis:** K3 asks for three nonisomorphic surface bundle structures on the same complex surface. It does not explicitly require all bundle maps to be holomorphic. The remarks distinguish this question from examples on arbitrary smooth four-manifolds.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-303: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The source presents this target or its remaining general case as open; the scope of the check is the named entry. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
 
 **Information still needed**
 
-- No exhaustive independent literature search or proof audit was performed.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- Specify the notion of bundle isomorphism and which maps, if any, are required to be holomorphic.
 
 **Primary branch:** [Algebraic geometry](../domains/math.md#math-geom-alg). **Related branches:** None recorded.
 
@@ -46,6 +45,24 @@ Does a compact complex surface admit at least three nonisomorphic structures as 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Needs clarification.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Problem 2.24 asks for bundle structures on a complex surface. State separately if the maps are holomorphic.
+
+**Search scope:** Compared the indexed wording with Problem 2.24 and remarks; N. Salter.
+
+**Inspected evidence**
+
+- [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303) — Problem 2.24 and remarks; N. Salter. Problem 2.24 asks for bundle structures on a complex surface. State separately if the maps are holomorphic.
+
+**Limits and remaining work**
+
+- Specify the notion of bundle isomorphism and which maps, if any, are required to be holomorphic.
 
 ### 2026-10-14
 

@@ -10,23 +10,23 @@ Is there a universal C such that every Boolean f on the uniform discrete cube sa
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-13.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** A 2025 primary-paper revision still treats this as a conjecture. Search found bounds, not an inspected complete proof; current open status is not exhaustively certified.
+**Status basis:** The problem collection asks for a universal bound. New preprints cover plateaued functions and linear threshold functions. Neither establishes the inequality for all Boolean functions.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-005: 2012, SRC-FORMAL-013: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Uniform-cube Fourier entropy versus total influence, with attention to the classes of functions covered by recent results.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The class-specific estimates have not been independently checked. No general resolution was identified in the sources examined.
 
 **Primary branch:** [Computational complexity](../domains/cs.md#cs-complex). **Related branches:** [Entropy inequalities and information geometry](../domains/info.md#info-entropy), [Discrete probability and random structures](../domains/prob.md#prob-discrete).
 
-**Sources:** [Open Problems in Analysis of Boolean Functions](../sources.md#src-formal-005); [A new bound for the Fourier-Entropy-Influence conjecture](../sources.md#src-formal-013).
+**Sources:** [Open Problems in Analysis of Boolean Functions](../sources.md#src-formal-005); [A new bound for the Fourier-Entropy-Influence conjecture](../sources.md#src-formal-013); [On the Fourier Entropy-Influence Conjecture for Boolean Plateaued Functions](../sources.md#src-cur-055); [Fourier entropy of threshold functions and their compositions](../sources.md#src-cur-056).
 
 **Exact locator:** Named FEI entry in SRC-FORMAL-005; SRC-FORMAL-013 Section 1.1
 
@@ -41,6 +41,38 @@ Is there a universal C such that every Boolean f on the uniform discrete cube sa
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The problem collection asks for a universal bound. New preprints cover plateaued functions and linear threshold functions. Neither establishes the inequality for all Boolean functions.
+
+**Search scope:** Uniform-cube Fourier entropy versus total influence, with attention to the classes of functions covered by recent results.
+
+**Inspected evidence**
+
+- [Open Problems in Analysis of Boolean Functions](../sources.md#src-formal-005) — Fourier Entropy–Influence Conjecture. The conjecture asks for one constant independent of the dimension and the Boolean function.
+- [On the Fourier Entropy-Influence Conjecture for Boolean Plateaued Functions](../sources.md#src-cur-055) — Abstract. Potapov reports the inequality for plateaued Boolean functions and gives a sharper constant for partially bent functions.
+- [Fourier entropy of threshold functions and their compositions](../sources.md#src-cur-056) — Abstract. Shmalo reports a dimension-independent bound for all linear threshold functions with arbitrary weights and thresholds.
+
+**Limits and remaining work**
+
+- The class-specific estimates have not been independently checked. No general resolution was identified in the sources examined.
+
+<details>
+<summary>Search queries</summary>
+
+- Fourier entropy influence conjecture Boolean functions 2026 plateaued threshold
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

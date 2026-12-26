@@ -16,7 +16,7 @@ Let p(n) be the number of integer partitions of n. Is p(n) not a divisor of n! f
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -26,9 +26,9 @@ Let p(n) be the number of integer partitions of n. Is p(n) not a divisor of n! f
 
 **Primary branch:** [Number theory and arithmetic geometry](../domains/math.md#math-num). **Related branches:** [Enumerative and algebraic combinatorics](../domains/math.md#math-comb-enum).
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
 
-**Exact locator:** Kourovka Problem 21.89, p. 190; D. MacHale.
+**Exact locator:** October edition, Kourovka Problem 21.89, p. 190; D. MacHale.
 
 **Potential difficulty:** High. An elementary finite check becomes a universal arithmetic divisibility problem; no general bound is supplied by the source.
 

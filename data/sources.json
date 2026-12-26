@@ -391,7 +391,7 @@
       "Discrete mathematics"
     ],
     "locator": "Sections 2, 6 and 9.5; Definition 24; Lemma 27; Claims 31-32; Problems 2, 6, 7",
-    "accessed": "2026-10-13",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Records distinctions among entropic, almost-entropic and polymatroid vectors.",
@@ -767,7 +767,7 @@
       "American Institute of Mathematics"
     ],
     "year": null,
-    "url": "https://aimath.org/problemlists/",
+    "url": "https://aimath.org/problem-list/",
     "source_type": "institutional_source_directory",
     "domains": [
       "Algebra",
@@ -779,13 +779,13 @@
       "Dynamical systems",
       "Optimization"
     ],
-    "locator": "Discipline headings and their linked workshop lists",
-    "accessed": "2026-10-13",
+    "locator": "Problem Lists, directory heading.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Provides branch-specific entrances to workshop questions in pure and applied mathematics."
+      "AIM maintains a directory for workshop problems."
     ],
-    "limitations": "Directory-level coverage only. A linked list is not an extracted or status-checked set of problems; several historical lists contain resolved questions.",
+    "limitations": "The earlier directory at https://aimath.org/problemlists/ returned HTTP 404 on 26 December 2026. Individual lists may no longer be available from the current landing page.",
     "role": "research_entry"
   },
   {
@@ -811,7 +811,7 @@
       "Organizes topology by knots, surfaces, three-manifolds, four-manifolds, and higher-dimensional topics while encouraging cross-links.",
       "Describes a proposer/scribe, second reader, and chapter-editor review workflow."
     ],
-    "limitations": "Inspected report, not the complete K3 problem list. Publication year is not printed in the inspected report; no problem-level current statuses imported.",
+    "limitations": "Inspected report, not the complete K3 problem list. Publication year is not printed in the inspected report; no problem-level current statuses imported. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-001 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -836,7 +836,7 @@
       "Poses deterministic dense factorization over finite fields and sparse-trinomial root decision questions.",
       "Separates finite-field, rational, bivariate, and numerical factorization tasks."
     ],
-    "limitations": "Undated historical list. Named proposers are retained when supplied; modern algorithmic status has not been audited.",
+    "limitations": "Undated historical list. Named proposers are retained when supplied; modern algorithmic status has not been audited. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-002 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -860,7 +860,7 @@
     "supports": [
       "Connects Aubry–Mather theory, Hamiltonian dynamics, PDEs, currents, and homogenization."
     ],
-    "limitations": "Historical source; notation and subsequent solutions require checking individually. Problem 1's invariant-section identification needs clarification before formalization.",
+    "limitations": "Historical source; notation and subsequent solutions require checking individually. Problem 1's invariant-section identification needs clarification before formalization. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-003 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -885,7 +885,7 @@
       "Records questions on SOS certificates, semidefinite lifts, and the dimensions/degrees where convexity differs from SOS-convexity.",
       "Explicitly separates numerical solver limitations from algebraic representation questions."
     ],
-    "limitations": "Historical questions are not automatically still open; Q-MATH-007 is an example resolved by later literature.",
+    "limitations": "Historical questions are not automatically still open; Q-MATH-007 is an example resolved by later literature. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-004 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -908,7 +908,7 @@
     "supports": [
       "Records questions about rational curves through rational points on K3 surfaces, with individual speakers credited."
     ],
-    "limitations": "Date not established from the inspected PDF. Precise formulation and later status need an arithmetic geometer's review.",
+    "limitations": "Date not established from the inspected PDF. Precise formulation and later status need an arithmetic geometer's review. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-005 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -955,7 +955,7 @@
     "supports": [
       "Lists concrete construction, inequality, volume-product, and geometric tomography questions."
     ],
-    "limitations": "Old list; no claim that all questions remain open. Several statements require conventions from their cited texts.",
+    "limitations": "Old list; no claim that all questions remain open. Several statements require conventions from their cited texts. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-006 identifies the workshop only. The original access date is retained.",
     "role": "research_entry"
   },
   {
@@ -2252,7 +2252,7 @@
       "Combinatorics and discrete mathematics"
     ],
     "locator": "EPTCS 451, pp. 33–47; §§2.2–2.6; Conjectures 2 and 6, Open Problems 4 and 13.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Records unresolved avoiding, specified-state compression and decision-complexity questions.",
@@ -2370,7 +2370,7 @@
       "Optimization and operations research"
     ],
     "locator": "Definitions in §2; §3 game formulation; §§4.1–4.3, Theorems 4.1 and 4.5; §5.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Bounds the two-bin expected stretch between 7/6 and 5/4 against an oblivious adversary.",
@@ -2996,7 +2996,7 @@
       "Explains solved and unverified-solution markers.",
       "The additional indexed questions have individually recorded source locators; the collection has not been exhaustively indexed or checked against all subsequent literature."
     ],
-    "limitations": "The October 6 update is a dated editorial record, not a guarantee against subsequent results. Unmarked problems were checked individually; other problems in the collection have been solved.",
+    "limitations": "The October PDF returned HTTP 404 on 26 December 2026. The original references and page numbers remain here for attribution. See SRC-EDITION-001 for the December edition.",
     "role": "research_entry"
   },
   {
@@ -3015,7 +3015,7 @@
       "Discrete probability"
     ],
     "locator": "Problems 2, 39, 60, 61, 86; comments following Problem 83. Additional selected numbered passages are identified individually in the linked candidate records.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "States restricted-sum, covering, square-sumset, dispersion and Fourier-norm questions.",
@@ -3040,7 +3040,7 @@
       "Geometric topology"
     ],
     "locator": "Problems 1.1, 1.24(a), 1.50(a), 1.80, 4.15, 4.23, 5.11, 5.12. Additional selected numbered passages are identified individually in the linked candidate records.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "States the selected knot, four-manifold and two-complex questions.",
@@ -3218,12 +3218,12 @@
       "Number theory"
     ],
     "locator": "Abstract and submission history, February 12, 2026.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Records a claimed full solution, creating a status discrepancy with later open-problem accounts."
+      "Bradford describes an outline of a solution in the abstract. Dahan later continues to list the problem as open."
     ],
-    "limitations": "Only the author abstract and metadata were inspected. The proof has not been audited here and no independent acceptance was established.",
+    "limitations": "The title alone is insufficient evidence that the conjecture is settled.",
     "role": "research_entry"
   },
   {
@@ -3266,7 +3266,7 @@
     "supports": [
       "Claims a full positive solution of the Hilbert-space invariant and hyperinvariant subspace problems."
     ],
-    "limitations": "The claimed general argument has not been independently audited here. No authoritative acceptance or rejection was established in the bounded search.",
+    "limitations": "Garayev withdrew this version on 19 August 2026. The notice identifies Theorem 3.1 as incorrect. See the version history in the literature record for Q-MATH-324.",
     "role": "research_entry"
   },
   {
@@ -3461,8 +3461,8 @@
       "Proof complexity",
       "Algebraic complexity"
     ],
-    "locator": "Sections 1.1–1.3; Theorem 16.",
-    "accessed": "2026-10-14",
+    "locator": "Sections 1.1–1.3, Definition 13 and Theorem 16.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Strong proof-system lower bounds remain open; the new DNF family may be non-tautological."
@@ -4284,7 +4284,7 @@
       "Inverse problems and imaging theory"
     ],
     "locator": "Problems 2, 5, 9, 14, 18, 21, 27, 28, 59, 69, 75 and 86; individual authors are credited in candidate locators. The editor-hosted copy was inspected again for Problems 9, 14, 18 and 59 on 2026-11-06.",
-    "accessed": "2026-11-06",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Identifies the questions at the recorded locations and their status in the source."
@@ -4307,7 +4307,7 @@
       "Climate dynamics and reduced models"
     ],
     "locator": "Numbered questions 1–14 and 17–20; companion article: https://doi.org/10.1080/02626667.2019.1620507.",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Identifies the questions at the recorded locations and their status in the source."
@@ -4966,11 +4966,11 @@
     "domains": [
       "Computational geometry"
     ],
-    "locator": "Problem 28: Statement; Partial and Related Results",
-    "accessed": "2026-10-14",
+    "locator": "Problem 28, status and partial results, revision of 16 December 2026.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Explicit statement of the indexed research question."
+      "The page reports connectivity for at most eight points and identifies the case of nine or more points as open."
     ],
     "limitations": "Entry dates vary; an open label is not a comprehensive current-status review. Original attribution appears in the Origin and bibliography.",
     "role": "research_entry"
@@ -5035,13 +5035,13 @@
     "domains": [
       "Computational geometry"
     ],
-    "locator": "Problem 35: Statement, general-metric question",
-    "accessed": "2026-10-14",
+    "locator": "Problem 35, Status/Conjectures and [KLS05], revised 11 December 2026.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Explicit statement of the indexed research question."
+      "The editors mark the question solved and distinguish the O(√log n) guarantee in general metrics from the open constant-factor question."
     ],
-    "limitations": "Entry dates vary; an open label is not a comprehensive current-status review. Original attribution appears in the Origin and bibliography.",
+    "limitations": "A constant approximation factor in arbitrary metrics is a stronger objective.",
     "role": "research_entry"
   },
   {
@@ -5220,7 +5220,7 @@
       "Computational geometry"
     ],
     "locator": "Problem 53: Related Open Problems",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -5334,13 +5334,13 @@
     "domains": [
       "Computational geometry"
     ],
-    "locator": "Problem 68: Statement; Partial and Related Results",
-    "accessed": "2026-10-14",
+    "locator": "Problem 68, Status/Conjectures and Partial and Related Results, revised 11 December 2026.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Explicit statement of the indexed research question."
+      "The editors report NP-completeness for a free start and an upper-left start with free or prescribed orientation. They distinguish Hamiltonian cycles."
     ],
-    "limitations": "Entry dates vary; an open label is not a comprehensive current-status review. Original attribution appears in the Origin and bibliography.",
+    "limitations": "The Hamiltonian-cycle question remains separate.",
     "role": "research_entry"
   },
   {
@@ -5491,13 +5491,13 @@
     "domains": [
       "Statistical learning theory"
     ],
-    "locator": "Abstract",
-    "accessed": "2026-10-14",
+    "locator": "COLT 2025, §2, noisy observations, approximate equilibrium and Open Problem.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
     ],
-    "limitations": "The source poses the question; later literature is not comprehensively reviewed. The author-written abstract was inspected; detailed model extraction remains pending.",
+    "limitations": "Section 2 specifies the observation model and confidence guarantee. Later results have not been exhaustively checked.",
     "role": "research_entry"
   },
   {
@@ -5537,7 +5537,7 @@
       "Statistical learning theory"
     ],
     "locator": "Abstract",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -5646,7 +5646,7 @@
       "Information theory"
     ],
     "locator": "Oberwolfach Report 14/2022, pp. 689–699",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -5733,7 +5733,7 @@
       "Programming-language semantics and rewriting"
     ],
     "locator": "Problem 2 statement and remarks",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -6175,7 +6175,7 @@
       "Programming-language semantics and rewriting"
     ],
     "locator": "Problem 65 statement and remarks",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -6559,7 +6559,7 @@
       "Algorithms and constraint satisfaction"
     ],
     "locator": "Questions 1–3, 6, 8–9",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Explicit statement of the indexed research question."
@@ -6612,7 +6612,7 @@
     "supports": [
       "The cited sections explicitly formulate the indexed research questions."
     ],
-    "limitations": "Historical question statements; subsequent resolutions require checking. Individual proposers are identified in candidate locators. Direct retrieval of https://aimath.org/pastworkshops/nonselfadjointproblems.pdf returned HTTP 404 on 2026-11-06. No identical complete institutional copy was established. The institutional conference directory SRC-PHYS-808 supplies individual sheets, including SRC-PHYS-807. This access failure does not establish withdrawal; the earlier access date is retained.",
+    "limitations": "Historical question statements; subsequent resolutions require checking. Individual proposers are identified in candidate locators. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-007 identifies the workshop only. The original access date is retained. Individual problem sheets are indexed in SRC-PHYS-808.",
     "role": "research_entry"
   },
   {
@@ -6685,7 +6685,7 @@
     "supports": [
       "The cited sections support the indexed problem statements and their source-date status."
     ],
-    "limitations": "Historical targets require substantial status updating; solved existence examples and central-configuration finiteness already represented elsewhere are omitted. Direct retrieval of https://aimath.org/WWN/varcelest/varcelest.pdf returned HTTP 404 on 2026-11-06; this does not establish withdrawal. The earlier access date is retained. SRC-MODEL-615 supplies an accessible later statement and partial results for the equal-mass choreography question.",
+    "limitations": "Historical targets require substantial status updating; solved existence examples and central-configuration finiteness already represented elsewhere are omitted. The original link returned HTTP 404 on 26 December 2026. SRC-EVENT-008 identifies the workshop only. The original access date is retained. SRC-MODEL-615 gives later evidence for the equal-mass choreography question.",
     "role": "research_entry"
   },
   {
@@ -7727,8 +7727,8 @@
     "domains": [
       "Statistical learning theory"
     ],
-    "locator": "Section 1.1; Theorem 9 and discussion; Section 5",
-    "accessed": "2026-10-14",
+    "locator": "§1.1, Theorem 1, its restatement and the following paragraph in the proof. See also Theorem 9 and §5.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Separates the solved scalar mean case from higher-dimensional mean selection, and identifies the intermediate weighted linear-regression regime."
@@ -7798,7 +7798,7 @@
       "Rewriting systems and automated reasoning"
     ],
     "locator": "Introduction, first paragraph; publication metadata",
-    "accessed": "2026-10-14",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "The introduction explicitly states that the exact complexity of word equations is open, between NP-hardness and PSPACE."
@@ -9139,7 +9139,7 @@
       "Algorithms"
     ],
     "locator": "Chapter 2: definitions 2.2.1 and 2.2.6, theorem 2.2.8, conjecture 2.6.1 and theorem 2.6.3; computational model in appendix A.2.",
-    "accessed": "2026-10-20",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Rational encoding, formal degree and the distinction between compact arithmetic descriptions and bit-cost evaluation."
@@ -10487,8 +10487,8 @@
       "Spectral theory",
       "Mathematical physics"
     ],
-    "locator": "2015 AIM meeting entries, especially 2015-01-AIM and 2015-13-AIM; 2024 and 2026 meeting headings.",
-    "accessed": "2026-11-06",
+    "locator": "AIM 2015, numbered sheets 01–27 and links to subsequent publications.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Provides institutional problem sheets and selected follow-up references for the conference series."
@@ -10833,7 +10833,7 @@
     "supports": [
       "Claims a general capacity characterization using three relaying schemes."
     ],
-    "limitations": "The first version drew a published counterexample preprint. Whether revision 2 addresses that objection requires independent review.",
+    "limitations": "Historical claim. On 18 December 2026 Ponniah withdrew the paper, explaining that the proposed proof no longer convinced him. Shiu’s example targets the original proposal.",
     "role": "research_entry"
   },
   {
@@ -13220,6 +13220,2498 @@
       "Under Dirichlet GRH the author reports violations of hypothesis R even for many integers with numerous Goldbach representations."
     ],
     "limitations": "This AI-assisted preprint concerns R. The argument does not decide the alternative hypothesis S or the binary Goldbach conjecture.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EDITION-001",
+    "title": "The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2",
+    "authors": [
+      "E. I. Khukhro",
+      "V. D. Mazurov"
+    ],
+    "year": 2026,
+    "url": "https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/12/21tkt-2.pdf",
+    "source_type": "editor-maintained problem collection",
+    "domains": [
+      "Group theory",
+      "Representation theory",
+      "Number theory"
+    ],
+    "locator": "Preface, status symbols and numbered problems cited by the individual entries. See in particular 20.124 and 20.126 on pp. 181–183.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "This edition distinguishes solutions accepted by the editors from announcements awaiting confirmation. The numbered entries retain the original proposers."
+    ],
+    "limitations": "Use problem numbers across editions. An unmarked question may have more recent results.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-001",
+    "title": "K3: A new problem list in low-dimensional topology — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/kirbylist/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Topology",
+      "Knot theory",
+      "Differential geometry"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-005."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-002",
+    "title": "The computational complexity of polynomial factorization — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/polyfactor/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Algebra",
+      "Computer algebra",
+      "Theoretical computer science",
+      "Number theory"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-006."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-003",
+    "title": "New connections between dynamical systems and PDE's — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/dynpde/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Dynamical systems",
+      "Partial differential equations",
+      "Symplectic geometry"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-007."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-004",
+    "title": "Convex algebraic geometry, optimization and applications — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/convexalggeom/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Optimization",
+      "Real algebraic geometry",
+      "Functional analysis"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-008."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-005",
+    "title": "Rational and integral points on higher-dimensional varieties — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/ratlhigherdimvar/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Number theory",
+      "Arithmetic geometry",
+      "Algebraic geometry"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-009."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-006",
+    "title": "Mahler's conjecture and duality in convex geometry — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/mahlerduality/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Convex geometry",
+      "Geometric analysis",
+      "Probability"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MATH-011."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-007",
+    "title": "Mathematical aspects of physics with non-self-adjoint operators — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/nonselfadjoint/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Mathematical physics"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MODEL-401."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-EVENT-008",
+    "title": "Variational Methods in Celestial Mechanics — workshop",
+    "authors": [
+      "American Institute of Mathematics"
+    ],
+    "year": null,
+    "url": "https://aimath.org/workshops/varcelest/",
+    "source_type": "institutional_workshop_page",
+    "domains": [
+      "Celestial mechanics"
+    ],
+    "locator": "Workshop heading and event description.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Identifies the AIM workshop associated with SRC-MODEL-404."
+    ],
+    "limitations": "The event page does not reproduce the numbered problem list or establish current research status.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-001",
+    "title": "Completeness of eigenfunctions for Schrödinger operators with complex potentials",
+    "authors": [
+      "Y. Almog"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-01/2015-01_AIM_Almog_1.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-01-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for completeness for slowly growing imaginary potentials."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-002",
+    "title": "Magnetic Schrödinger operator",
+    "authors": [
+      "Y. Almog"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-02/2015-02_AIM_Almog_2.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-02-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for spectrum of a half-plane magnetic non-self-adjoint operator."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-003",
+    "title": "Schauder bases of periodic functions and multipliers",
+    "authors": [
+      "L. Boulton"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-03/2015-03_AIM_Boulton_1.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-03-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for multiplier criteria for periodic Schauder bases."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-004",
+    "title": "Non-self-adjoint inverse problems",
+    "authors": [
+      "A. Boumenir"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-05/2015-05_AIM_Boumenir.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-05-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for finite-time spectral recovery for non-self-adjoint evolution."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-005",
+    "title": "Computations of the instability index for non-self-adjoint operators",
+    "authors": [
+      "M. Chugunova"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-07/2015-07_AIM_Chugunova.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-07-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for certified instability counts from spectral truncations."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-006",
+    "title": "Upper bounds on the norm of the resolvent",
+    "authors": [
+      "M. Hitrik"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-14/2015-14_AIM_Hitrik_1.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-14-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for sharp semiclassical resolvent growth in higher dimensions."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-007",
+    "title": "Semiclassical pseudomodes of Schrödinger operators with discontinuous potentials",
+    "authors": [
+      "D. Krejčiřík"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-17/2015-17_AIM_Krejcirik_1.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-17-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for pseudomodes for discontinuous complex potentials."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-008",
+    "title": "Complex eigenvalues of indefinite pencil",
+    "authors": [
+      "M. Levitin"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-20/2015-20_AIM_Levitin_1.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-20-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for intersection-of-disks bound for indefinite tridiagonal pencils."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-009",
+    "title": "Non-polynomial complex potentials",
+    "authors": [
+      "K. Shin"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-24/2015-24_AIM_Shin.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-24-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for nonpolynomial complex potentials with almost entirely real spectra."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-010",
+    "title": "Riesz basis for Schrödinger operator with complex potential",
+    "authors": [
+      "P. Siegl"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-25/2015-25_AIM_Siegl.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-25-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for bounded complex perturbations of the harmonic-oscillator basis."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-011",
+    "title": "Numerical approximation of rigorous enclosures for the spectrum of J-self-adjoint operators",
+    "authors": [
+      "L. Boulton"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-04/2015-04_AIM_Boulton_2.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-04-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for projection enclosures respecting J-self-adjoint structure."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-012",
+    "title": "Isoresonant potentials",
+    "authors": [
+      "T. J. Christiansen"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-06/2015-06_AIM_Christiansen.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-06-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for distinguishing complex isoresonant potentials."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-013",
+    "title": "Inverse spectral problems for non-self-adjoint operators, especially in the semiclassical limit",
+    "authors": [
+      "M. Hitrik"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-15/2015-15_AIM_Hitrik_2.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-15-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for semiclassical inverse spectra for non-self-adjoint symbols."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-SHEET-014",
+    "title": "Open problem for complex-valued periodic potentials",
+    "authors": [
+      "R. Weikard"
+    ],
+    "year": 2015,
+    "url": "https://nsa.fjfi.cvut.cz/problems/04_AIM_2015/2015-27/2015-27_AIM_Weikard.pdf",
+    "source_type": "author_problem_sheet",
+    "domains": [
+      "Spectral theory and mathematical quantum mechanics"
+    ],
+    "locator": "2015-27-AIM, problem statement and assumptions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author’s workshop sheet gives the formulation for multiplicity defect for complex periodic Schrödinger potentials."
+    ],
+    "limitations": "This sheet documents the workshop question. Subsequent results are assessed separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-001",
+    "title": "Characterizing Propositional Proofs as Noncommutative Formulas",
+    "authors": [
+      "Fu Li",
+      "Iddo Tzameret",
+      "Zhengyu Wang"
+    ],
+    "year": 2018,
+    "url": "https://epubs.siam.org/doi/10.1137/16M1107632",
+    "source_type": "research_paper",
+    "domains": [
+      "Proof theory"
+    ],
+    "locator": "Abstract, opening question.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The abstract asks whether all tautologies admit short Frege proofs."
+    ],
+    "limitations": "The general lower-bound problem is distinct from its bounded-depth variants.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-002",
+    "title": "Polynomial Identity Testing for Read-4 Arithmetic Formulas",
+    "authors": [
+      "Nimrod Kaplan",
+      "Amir Shpilka"
+    ],
+    "year": 2026,
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2026.25",
+    "source_type": "research_paper",
+    "domains": [
+      "Algebraic complexity"
+    ],
+    "locator": "CCC 2026, Article 25, introduction and Theorems 1.1–1.2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Read-four formulas are a restricted case of the circuit question."
+    ],
+    "limitations": "Conference version of the work cited as SRC-IMPACT-011. The result does not cover general circuits.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-003",
+    "title": "An upper bound of 60 for the Ramsey number R(3,3,3,3)",
+    "authors": [
+      "Milos Tatarevic"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.36648v2",
+    "source_type": "preprint",
+    "domains": [
+      "Combinatorics"
+    ],
+    "locator": "Version 2, 6 November, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The reported upper bound falls from 61 in the first version to 60. The argument combines incidence counts, neighborhood restrictions and SAT refutations."
+    ],
+    "limitations": "The Lean work covers the reductions. Checking the SAT portion requires separate evidence.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-004",
+    "title": "R(3,3,3,3)",
+    "authors": [
+      "Ramsey Graph Repository"
+    ],
+    "year": 2026,
+    "url": "https://www.ramseygraphs.org/mcell/3-3-3-3",
+    "source_type": "author_maintained_database",
+    "domains": [
+      "Combinatorics"
+    ],
+    "locator": "Bounds table and coloring 3-3-3-3-50-1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The table credits Chung for the 50-vertex example and cites Tatarevic for the upper bound of 60."
+    ],
+    "limitations": "A maintained table can reflect a preprint before independent replication.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-005",
+    "title": "White's conjecture, exchange defects and sharp Gröbner bounds for matroids",
+    "authors": [
+      "Eren Ercan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02473",
+    "source_type": "preprint",
+    "domains": [
+      "Commutative algebra"
+    ],
+    "locator": "Abstract, first and third paragraphs.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author reports exchange results for rank or corank at most five and quadratic generation for all 2^64 circuit-hyperplane relaxations of Larson’s matroid."
+    ],
+    "limitations": "The relaxation family does not exhaust matroids.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-006",
+    "title": "Finite exponent for periodic profinite groups",
+    "authors": [
+      "Dekui Peng",
+      "Jiang Yang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17142",
+    "source_type": "preprint",
+    "domains": [
+      "Profinite group theory"
+    ],
+    "locator": "10 December, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim a single finite exponent for any profinite group in which each element has finite order."
+    ],
+    "limitations": "The editors flag the proposed solution as unverified.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-007",
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "authors": [
+      "Avishy Carmi",
+      "Eliahu Cohen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2606.22410",
+    "source_type": "preprint",
+    "domains": [
+      "Knot theory"
+    ],
+    "locator": "Version 1, 21 June, Theorem 6.9, p. 53.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The theorem states that V_K(x) = 1 implies that K is the unknot."
+    ],
+    "limitations": "The theorem is cited as a preprint claim.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-008",
+    "title": "Seiberg–Witten simple type and the geography of spin four-manifolds",
+    "authors": [
+      "Tianyue Liu",
+      "Yingdi Qin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.40427",
+    "source_type": "preprint",
+    "domains": [
+      "Four-manifold topology"
+    ],
+    "locator": "24 December, Corollary C, p. 4.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors give the 11/8 bound under the joint assumptions b₁ = 0 and |σ| ≤ 64."
+    ],
+    "limitations": "This corollary does not cover arbitrary first Betti number or signature.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-009",
+    "title": "On the Whitehead asphericity conjecture",
+    "authors": [
+      "Laurent Bartholdi",
+      "Vasily Ionin",
+      "Artem Kuzminskiy",
+      "Roman Mikhailov"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.22493",
+    "source_type": "preprint",
+    "domains": [
+      "Geometric topology"
+    ],
+    "locator": "14 December, abstract and §1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors state a nullhomotopy theorem for maps from finite connected two-complexes with zero first rational homology into subcomplexes of contractible two-complexes. They deduce the general conjecture."
+    ],
+    "limitations": "The argument depends on a separate result about equations over groups.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-010",
+    "title": "On the solution of Kim, Pearcy and Shields problem and its consequences",
+    "authors": [
+      "Mubariz T. Garayev"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.16373",
+    "source_type": "withdrawal record",
+    "domains": [
+      "Operator theory"
+    ],
+    "locator": "Version 2, 19 August, withdrawal notice and comments.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Garayev states that Theorem 3.1 was incorrect and withdraws the paper."
+    ],
+    "limitations": "The withdrawal removes the support offered by version 1. It does not decide the question.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-011",
+    "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
+    "authors": [
+      "Anthropic"
+    ],
+    "year": 2026,
+    "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+    "source_type": "preprint",
+    "domains": [
+      "Operator theory"
+    ],
+    "locator": "2 December, abstract and Theorem 1.1 listing.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim a bounded operator on ℓ² whose only closed invariant subspaces are the zero space and the full space."
+    ],
+    "limitations": "The listed Lean formalization has not been independently replayed here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-012",
+    "title": "A Hilbert space counterexample to the invariant subset problem",
+    "authors": [
+      "Catalin Badea",
+      "Francisco Calderaro",
+      "Waleed Noor",
+      "Lua Viana Reis"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17942",
+    "source_type": "preprint",
+    "domains": [
+      "Operator theory"
+    ],
+    "locator": "Version 2, 23 December, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report that every nonzero vector has dense orbit for their operator and for its adjoint. This property rules out a nonzero proper closed invariant subspace."
+    ],
+    "limitations": "The orbit claim is stronger than the requested counterexample and awaits review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-013",
+    "title": "On complex algebraic caustics in planar and projective billiards",
+    "authors": [
+      "Alexey Glutsyuk"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.11257",
+    "source_type": "preprint",
+    "domains": [
+      "Dynamical systems"
+    ],
+    "locator": "Abstract, opening formulation.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author describes the Birkhoff question in terms of an inner annulus foliated by closed caustics."
+    ],
+    "limitations": "The algebraic caustic results concern a restricted class.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-014",
+    "title": "Rigidity of Smooth Billiards with a Continuous Caustic Collar",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/build/sections/01-introduction.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Dynamical systems"
+    ],
+    "locator": "24 September, introduction, definitions of the table and continuous caustic collar, main theorem.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The paper claims ellipse rigidity for a smooth boundary of positive curvature and a continuous collar of smooth closed convex caustics."
+    ],
+    "limitations": "Strict convexity alone does not specify every curvature and leaf regularity condition in the theorem.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-015",
+    "title": "Continuous Phase Foliations Create Analytic Caustic Collars",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/build/main.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Dynamical systems"
+    ],
+    "locator": "24 September, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors derive an analytic collar from a continuous foliation of a full grazing annulus by individually invariant essential curves for a positively curved table."
+    ],
+    "limitations": "The input is a phase-space foliation. The ellipse conclusion invokes the companion paper.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-016",
+    "title": "A Proof of the Inverse and Strong Littlewood Conjectures",
+    "authors": [
+      "Abdulaziz E. Alsalem"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03970v2",
+    "source_type": "preprint",
+    "domains": [
+      "Harmonic analysis"
+    ],
+    "locator": "Version 2, 24 December, abstract and comments.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author claims a uniform lower bound of (4/π² − o(1)) log N for the L¹ norm of every N-term integer idempotent sum."
+    ],
+    "limitations": "The reported formalization has not been independently checked here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-017",
+    "title": "Quasipolynomial Bounds for Arithmetic Progressions",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+    "source_type": "preprint",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "23 September, p. 1, main bound.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For each fixed k ≥ 3 the manuscript reports r_k(N) ≤ C_k N exp(−c_k (log N)^ε_k) with positive constants depending on k."
+    ],
+    "limitations": "This is a manuscript claim. No proof audit is recorded here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-018",
+    "title": "A stretched-exponential bound for four points on a line",
+    "authors": [
+      "Mack Grenfell (contributor)",
+      "OpenAI Codex (arguments, text and checks)"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.05617v1",
+    "source_type": "preprint",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Version 1, 21 December, abstract and provenance.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The paper reports a stretched-exponential upper bound for sets avoiding a four-point pattern specified by distinct scalars over a prime field of characteristic at least five."
+    ],
+    "limitations": "The AI-generated argument has only limited checks and gives a weaker rate than the indexed bound.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-019",
+    "title": "Green 12 and the ten-vertex Möbius ladder",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (co-curator)"
+    ],
+    "year": 2026,
+    "url": "https://itsdavis.com/solved-conjectures/results/green-12-abelian-mobius-ladder/",
+    "source_type": "author_maintained_research_page",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "What Lean checks and the scope statement.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors distinguish partial sufficient conditions from the full conjecture, which they leave open."
+    ],
+    "limitations": "The posted verification covers only selected statements.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-020",
+    "title": "A quarter-density theorem for odd Möbius ladders",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (co-curator)"
+    ],
+    "year": 2026,
+    "url": "https://itsdavis.com/solved-conjectures/results/green-12-abelian-mobius-ladder/quarter/",
+    "source_type": "author_manuscript",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "12 December, theorem for biregular hosts.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report the conjectured lower bound for densities at least 1/4, including the ten-vertex pattern."
+    ],
+    "limitations": "The argument does not settle all smaller densities.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-021",
+    "title": "Ruzsa’s question on progressions in uniform sets",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (arguments and formalization)",
+      "Claude (Lean coloring contributions)"
+    ],
+    "year": 2026,
+    "url": "https://itsdavis.com/solved-conjectures/results/ruzsa-uniform-progressions/",
+    "source_type": "author_maintained_research_page",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "The two theorems, Lean verification and credits.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report a subpolynomial coloring theorem and cyclic examples with four-term progression densities below any fixed power for sufficiently small fixed densities. The page credits work of Deng, Tidor, Zhao, Shi and Dong."
+    ],
+    "limitations": "The project reports its own checks and discloses that the work lacks independent mathematical review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-022",
+    "title": "Uniform sets with fewer progressions than every fixed power",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (arguments and formalization)",
+      "Claude (Lean coloring contributions)"
+    ],
+    "year": 2026,
+    "url": "https://itsdavis.com/solved-conjectures/results/ruzsa-uniform-progressions/density/",
+    "source_type": "author_manuscript",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Density theorem, specialization to four-term progressions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For small fixed α the construction claims size ⌈αN⌉, centered U² norm tending to zero and a progression density with limit superior at most α^{c log log(1/α)} for a constant c > 0."
+    ],
+    "limitations": "The conclusion takes N to infinity at each fixed α. Independent review is outstanding.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-023",
+    "title": "RuzsaUniform.lean",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (arguments and formalization)",
+      "Claude (Lean coloring contributions)"
+    ],
+    "year": 2026,
+    "url": "https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/main/lean/Conjectures/RuzsaUniform.lean",
+    "source_type": "author_maintained_formalization",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Conjectures.Ruzsa.coloring, uniformProgressions and ruzsa.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The declarations record the coloring result and the density and uniformity conclusions."
+    ],
+    "limitations": "The declarations have not been independently replayed against an approved specification.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-024",
+    "title": "Ruzsa uniform progressions verification receipt",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (arguments and formalization)",
+      "Claude (Lean coloring contributions)"
+    ],
+    "year": 2026,
+    "url": "https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/main/docs/verification/ruzsa-uniform-20261213/receipt.json",
+    "source_type": "author_repository",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "13 December, root module and checked declarations.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The project lists the declarations covered by its own verification run."
+    ],
+    "limitations": "An author-provided receipt does not establish independent verification.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-025",
+    "title": "At most one repeated pair in a bounded arithmetic progression",
+    "authors": [
+      "Cinna Davis (project)",
+      "OpenAI Codex (arguments and formalization)",
+      "Claude (Lean coloring contributions)"
+    ],
+    "year": 2026,
+    "url": "https://itsdavis.com/solved-conjectures/results/ruzsa-uniform-progressions/coloring/",
+    "source_type": "author_manuscript",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Coloring theorem with H = 3.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The stated palette bound is exp(C₃ log N / log log N). Any nonconstant four-term progression has at most one unordered pair with equal colors."
+    ],
+    "limitations": "The result is an author-reported construction.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-026",
+    "title": "An additive-square-free word on five integers",
+    "authors": [
+      "Daniel Gabrić",
+      "Jeffrey Shallit"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2611.24441",
+    "source_type": "preprint",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Version 3, 12 December, Theorem 1, p. 2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report an infinite 2-automatic word on five integers with no adjacent blocks of equal length and sum."
+    ],
+    "limitations": "The construction and its certification have not been independently checked here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-027",
+    "title": "On the diameter and distribution of Sidon sets",
+    "authors": [
+      "Daniel Carter",
+      "Kevin O'Bryant",
+      "Terence Tao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.36207v2",
+    "source_type": "preprint",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "Version 2, 14 December, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report F(N) ≤ √N + 0.945 N^(1/4) + 0.447 using their diameter estimate."
+    ],
+    "limitations": "This is an upper bound on the maximum size.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-028",
+    "title": "An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers",
+    "authors": [
+      "Aleksei Voskresenskii"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.41028",
+    "source_type": "preprint",
+    "domains": [
+      "Additive combinatorics"
+    ],
+    "locator": "24 December, abstract, first result.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author reports F(N) ≤ √N + (2√2/3) N^(1/4) + 4/9 for every positive integer N."
+    ],
+    "limitations": "The claimed Lean verification has not been independently replayed here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-029",
+    "title": "An injective Rota–Baxter operator onto the derived subgroup of a free group",
+    "authors": [
+      "Kyrylo Muliarchyk"
+    ],
+    "year": 2026,
+    "url": "https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/12/20_124.pdf",
+    "source_type": "author_manuscript",
+    "domains": [
+      "Group theory"
+    ],
+    "locator": "Abstract, p. 1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The stated weight-one operator is injective with image [F,F] for every nonabelian free group F."
+    ],
+    "limitations": "The manuscript is linked by the editors. The statement alone does not supply an independent proof check.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-030",
+    "title": "A regular free action on the integral plane and a problem on left braces",
+    "authors": [
+      "Lü Gong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.14972",
+    "source_type": "preprint",
+    "domains": [
+      "Group theory"
+    ],
+    "locator": "11 November, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Gong reports a left brace with additive group Z² and multiplicative group free of countably infinite rank. This example addresses both parts of Problem 20.126."
+    ],
+    "limitations": "The construction answers existence questions. It does not prescribe the multiplicative group of every such brace.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-031",
+    "title": "December 2026 update-2 for the 21st edition of the Kourovka Notebook",
+    "authors": [
+      "E. I. Khukhro (editor)",
+      "V. D. Mazurov (editor)"
+    ],
+    "year": 2026,
+    "url": "https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/12/21upd-3.pdf",
+    "source_type": "editor-maintained problem collection",
+    "domains": [
+      "Group theory"
+    ],
+    "locator": "December update, p. 44, comments on Problem 21.51.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For p = 7 the editors list an unverified AI claim of affirmative answers through n = 7 and negative answers from n = 8 onward."
+    ],
+    "limitations": "The editors instruct readers to regard problems marked ♯ as unsolved pending independent confirmation.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-032",
+    "title": "Normal abelian subgroups of order 5^6 in finite 5-groups",
+    "authors": [
+      "Lü Gong",
+      "Jiaye Chen",
+      "Baojun Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.34205",
+    "source_type": "preprint",
+    "domains": [
+      "Group theory"
+    ],
+    "locator": "25 November, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report a normal abelian subgroup of order 5^6 whenever a finite 5-group has an abelian subgroup of that order. If the given subgroup is elementary abelian, the normal one can be chosen elementary abelian."
+    ],
+    "limitations": "These results concern p = 5 and n = 6.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-033",
+    "title": "Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory",
+    "authors": [
+      "Dawei Chen",
+      "Jingyin Huang",
+      "Yu Qiu",
+      "Fei Yu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.02401",
+    "source_type": "preprint",
+    "domains": [
+      "Algebraic geometry"
+    ],
+    "locator": "1 December, Theorem 1.1 and following paragraph, p. 2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors state non-asphericity for the projectivized principal stratum in genus at least three and explain the implication for the unprojectivized space."
+    ],
+    "limitations": "The reported obstruction for principal strata does not classify other strata.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-034",
+    "title": "A formally verified proof of the critical connectivity of Kuramoto networks",
+    "authors": [
+      "Ting-Chun Huang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29420",
+    "source_type": "preprint",
+    "domains": [
+      "Dynamics on networks and collective behavior"
+    ],
+    "locator": "Version 2, Theorem 1.1 and the lower panel of Table 1, p. 3.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Huang reports synchrony for (δ(G)+1)/n ≥ μ₀ and counterexamples approaching μ₀ = 0.69290770636958636… from below in δ(G)/(n−1)."
+    ],
+    "limitations": "The dynamical formalization assumes the Łojasiewicz gradient inequality and the limiting-secant theorem of Kurdyka, Mostowski and Parusiński. No independent replay is recorded.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-035",
+    "title": "The critical connectivity of Kuramoto networks is 0.6929077...",
+    "authors": [
+      "Kevin P. O’Keeffe"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.25900",
+    "source_type": "preprint",
+    "domains": [
+      "Dynamics on networks and collective behavior"
+    ],
+    "locator": "Version 2, Theorem 1(b), p. 7 and Appendix G.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "O’Keeffe reports the same critical fraction for convergence from almost every initial phase configuration."
+    ],
+    "limitations": "O’Keeffe reports a statement audit. The Lean result for dynamics assumes the Łojasiewicz inequality. No independent replay is recorded here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-036",
+    "title": "Necessary and sufficient graphical conditions for front-door identification of interventional distributions",
+    "authors": [
+      "Francesco Freni",
+      "Leonard Henckel",
+      "Sebastian Weichwald"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.17270",
+    "source_type": "preprint",
+    "domains": [
+      "Causal inference and identifiability"
+    ],
+    "locator": "§2, Definition 2.1, Proposition 4.8, Theorem 4.10 and Corollaries 4.11–4.12.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors characterize front-door validity for disjoint observed sets in acyclic directed mixed graphs, including latent projections. Their formulation uses positive observational densities and almost-everywhere equality."
+    ],
+    "limitations": "A criterion for this functional need not cover identification by other formulas. The necessity proof has not been independently assessed.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-037",
+    "title": "Silver rate is sharp for gradient descent",
+    "authors": [
+      "Yechan Jeong",
+      "Youngjoon Hong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.30100",
+    "source_type": "preprint",
+    "domains": [
+      "Optimization and operations research"
+    ],
+    "locator": "Version 2, abstract and Theorem 1.1. See also the discussion of anytime schedules.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The paper reports matching bounds of order N^(−p) for the fixed-horizon gap with p = log₂(1+√2). Its lower bound permits predetermined real steps."
+    ],
+    "limitations": "The fixed-horizon result does not settle a guarantee at every stopping time.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-038",
+    "title": "Silver Rate Is (Almost) Optimal for Gradient Descent",
+    "authors": [
+      "Yuhan Ye",
+      "Kaizhao Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2609.09152v3",
+    "source_type": "preprint",
+    "domains": [
+      "Optimization and operations research"
+    ],
+    "locator": "Version 3, Theorems 1.1 and 1.2 and conclusion.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report an anytime lower bound matching the known exponent 2p/(1+p) for predetermined nonnegative steps."
+    ],
+    "limitations": "The exponent comparison does not establish a constant-factor match or cover adaptive steps.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-039",
+    "title": "Testing isomorphism of finite groups in time polynomial in the group order",
+    "authors": [
+      "Youming Qiao",
+      "Chuanqi Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.33273",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms"
+    ],
+    "locator": "Abstract and Theorem 1.1, p. 5.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The stated result concerns two order-N groups supplied by their multiplication tables and claims a running time polynomial in N."
+    ],
+    "limitations": "The theorem statement does not explicitly specify determinism.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-040",
+    "title": "Strongly polynomial linear programming",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md",
+    "source_type": "author_repository",
+    "domains": [
+      "Optimization"
+    ],
+    "locator": "November 24 edition, result summary and Lean formalization.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "OpenAI reports deterministic strongly polynomial optimization and feasibility. Its rational RAM formalization assumes at least one variable and one constraint and bounds both instruction counts and stored bit lengths."
+    ],
+    "limitations": "The repository describes its own formalization. No independent replay is recorded.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-041",
+    "title": "Strongly Polynomial Linear Programming in O(nm² + m⁵⁰) Operations",
+    "authors": [
+      "Yanyi Li",
+      "Jinqi Tang",
+      "Cong Fang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.15390v1",
+    "source_type": "preprint",
+    "domains": [
+      "Optimization"
+    ],
+    "locator": "Theorem 1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Li, Tang and Fang report a dimension-polynomial bound on arithmetic, comparison and control operations with polynomial intermediate bit lengths for rational data."
+    ],
+    "limitations": "The proof and its dependencies await independent review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-042",
+    "title": "Unpacking OpenAI’s strongly polynomial linear programming method: from facial reduction to optimization",
+    "authors": [
+      "Henrik A. Friberg",
+      "Erling D. Andersen"
+    ],
+    "year": 2026,
+    "url": "https://docs.mosek.com/whitepapers/strong_poly_explain.pdf",
+    "source_type": "research_exposition",
+    "domains": [
+      "Optimization"
+    ],
+    "locator": "MOSEK TR-1-2026, abstract and introduction.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Friberg and Andersen explain the reduction from optimization to facial reduction in the proposed algorithm."
+    ],
+    "limitations": "The exposition does not verify the entire pricing argument.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-043",
+    "title": "Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas",
+    "authors": [
+      "Mingkun Xiao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.22450",
+    "source_type": "preprint",
+    "domains": [
+      "Proof theory"
+    ],
+    "locator": "Theorem 1.1 and Section 2.2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The paper reports an explicit family of unsatisfiable CNFs of width at most three with exponential refutation lower bounds at every fixed depth for each prime p."
+    ],
+    "limitations": "The reported Lean development covers the unit-charge setting. It has not been independently replayed.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-044",
+    "title": "Vaught’s conjecture is false",
+    "authors": [
+      "John Baldwin",
+      "Gabriel Conant",
+      "James Freitag",
+      "Matthew Harrison-Trainor",
+      "Caroline Terry"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.01919v2",
+    "source_type": "preprint",
+    "domains": [
+      "Model theory"
+    ],
+    "locator": "Version 2, abstract and provenance.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The contributors report a transfer from the infinitary counterexample of Ackerman, Freer and Knight to elementary first-order logic."
+    ],
+    "limitations": "The transfer depends on the infinitary result. The submission discloses AI assistance.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-045",
+    "title": "A short counterexample to the first-order Vaught conjecture",
+    "authors": [
+      "Nathanael L. Ackerman",
+      "Cameron E. Freer",
+      "Robin W. Knight"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/pdf/2612.02175v1",
+    "source_type": "preprint",
+    "domains": [
+      "Model theory"
+    ],
+    "locator": "Version 1, abstract, opening theorem and verification note.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors describe a decidable complete graph theory with ℵ₁ countable models up to isomorphism and no nonempty perfect set of pairwise nonisomorphic models."
+    ],
+    "limitations": "The submission discloses primarily AI-generated text. Its reported Lean work has not been independently replayed.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-046",
+    "title": "A counterexample to Vaught’s Conjecture for L_{ω₁,ω}",
+    "authors": [
+      "Nathanael L. Ackerman",
+      "Cameron E. Freer",
+      "Robin W. Knight"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.15217",
+    "source_type": "preprint",
+    "domains": [
+      "Model theory"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report exactly ℵ₁ isomorphism classes of countable models and no nonempty perfect set of pairwise nonisomorphic countable models."
+    ],
+    "limitations": "The cardinality counterexample requires a continuum larger than ℵ₁.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-047",
+    "title": "A Lean-verified counterexample to Vaught’s Conjecture for L_{ω₁,ω}",
+    "authors": [
+      "Robin Knight"
+    ],
+    "year": 2026,
+    "url": "https://www.maths.ox.ac.uk/node/86485",
+    "source_type": "institutional_record",
+    "domains": [
+      "Model theory"
+    ],
+    "locator": "Oxford Mathematical Institute, Advanced Class Logic seminar, 26 November 2026, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Knight describes the infinitary result, its relationship to CH and the accompanying Lean development."
+    ],
+    "limitations": "This is a seminar announcement by a coauthor.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-048",
+    "title": "A Deterministic 2-Approximation for Feedback Vertex Set in Tournaments",
+    "authors": [
+      "Sounak Modak",
+      "Saket Saurabh"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.13172",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Modak and Saurabh claim the requested deterministic guarantee for nonnegative rational vertex weights."
+    ],
+    "limitations": "The abstract identifies the target and claimed guarantee. It does not supply an independent proof check.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-049",
+    "title": "A deterministic 2-approximation via linear programming for directed feedback vertex sets in tournaments",
+    "authors": [
+      "Ebrahim Ghorbani",
+      "Matthias Mnich"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15472",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Ghorbani and Mnich report a factor-two algorithm combining linear and dynamic programming with running time O(n^701) times a polynomial in the weight encoding length."
+    ],
+    "limitations": "This asymptotic claim gives no practical performance estimate.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-050",
+    "title": "Freeze-Tag is Strongly NP-hard in 2D with Lₚ Distances",
+    "authors": [
+      "Lehilton Lelis Chaves Pedrosa",
+      "Lucas de Oliveira Silva"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/pdf/2509.14357",
+    "source_type": "preprint",
+    "domains": [
+      "Computational geometry and topology"
+    ],
+    "locator": "Version 4, July 2026, p. 2 and Table 1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Pedrosa and Silva record the O(√log n) approximation for arbitrary metric spaces in their account of earlier results."
+    ],
+    "limitations": "The new hardness result concerns the plane. The general metric guarantee is attributed to earlier work.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-051",
+    "title": "Checking the rolling-die reduction in Lean",
+    "authors": [
+      "Luka Uljaj"
+    ],
+    "year": 2026,
+    "url": "https://github.com/luljaj/rolling-die-np",
+    "source_type": "author_repository",
+    "domains": [
+      "Computational geometry and topology"
+    ],
+    "locator": "README, theorem statements and verification instructions.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Uljaj identifies the Lean statements for spanning paths with free and prescribed initial conditions and links the manuscript."
+    ],
+    "limitations": "The author discloses AI assistance and reports that the manuscript has not received human peer review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-052",
+    "title": "Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level",
+    "authors": [
+      "Xiaochuan Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.38951",
+    "source_type": "preprint",
+    "domains": [
+      "Statistical and learning theory"
+    ],
+    "locator": "Abstract, p. 2 and Section 1.6. Section 1.6, discussion on p. 23 and bibliography on p. 25.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Zhang reports a characterization up to universal constants for every q, ε and error level δ ≤ 1/3. For ε < 1/2 the paper gives an explicit expression evaluable in linear time after sorting.",
+      "Zhang identifies Y. Shmalo’s November preprint as addressing Question 2 and supplies DOI 10.5281/zenodo.24364640."
+    ],
+    "limitations": "The explicit computational bound for small distances should not be extrapolated to all ε. The manuscript cites concurrent claims.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-053",
+    "title": "The Capacity of the Relay Channel",
+    "authors": [
+      "Jonathan Ponniah"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.15709",
+    "source_type": "withdrawal_notice",
+    "domains": [
+      "Information theory"
+    ],
+    "locator": "Version 3, withdrawal notice and author comments, 18 December 2026.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Ponniah withdrew the paper and stated that he no longer considered the claimed capacity characterization proved."
+    ],
+    "limitations": "The withdrawal concerns the author’s proposed proof. It supplies no alternative formula.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-054",
+    "title": "Avoiding a state by counting suffix images",
+    "authors": [
+      "Xinping Su"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.02734v2",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms and data structures"
+    ],
+    "locator": "Version 2, 16 December 2026, abstract and provenance.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Su reports a bound of n(n+1)/2−2 for any avoidable state in a complete deterministic automaton with n ≥ 3, without connectivity or synchronization assumptions."
+    ],
+    "limitations": "Hexagon names Xinping Su as contributor and flags primarily AI-generated text. The reported Lean proof awaits independent review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-055",
+    "title": "On the Fourier Entropy-Influence Conjecture for Boolean Plateaued Functions",
+    "authors": [
+      "Vladimir N. Potapov"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.21563",
+    "source_type": "preprint",
+    "domains": [
+      "Computational complexity"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Potapov reports the inequality for plateaued Boolean functions and gives a sharper constant for partially bent functions."
+    ],
+    "limitations": "The estimate is restricted to the indicated classes.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-056",
+    "title": "Fourier entropy of threshold functions and their compositions",
+    "authors": [
+      "Yitzchak Shmalo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.16069",
+    "source_type": "preprint",
+    "domains": [
+      "Computational complexity"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Shmalo reports a dimension-independent bound for all linear threshold functions with arbitrary weights and thresholds."
+    ],
+    "limitations": "The results on combinations of threshold functions have additional dependencies.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-057",
+    "title": "Polynomial-Time Deterministic Approximate Counting and Improved Fourier Concentration for DNFs",
+    "authors": [
+      "Karthik Gajulapalli",
+      "Sidhant Saraogi"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.02266v1",
+    "source_type": "preprint",
+    "domains": [
+      "Learning theory"
+    ],
+    "locator": "Version 1, abstract, Fourier concentration.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The contributors report (s/ε)^O(log(1/ε)) concentration for read-k DNFs with k ≤ s^(c/log log s) for each fixed c > 0."
+    ],
+    "limitations": "Hexagon flags primarily AI-generated text. The variable-occurrence restriction remains essential to the reported result.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-058",
+    "title": "At most twenty-two alpha-points in a binary q-Fano plane",
+    "authors": [
+      "Michael Braun"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.20612",
+    "source_type": "preprint",
+    "domains": [
+      "Coding theory"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Braun reports that a binary q-Fano plane could have at most 22 points at which the derived line spread is Desarguesian."
+    ],
+    "limitations": "The bound is conditional on existence.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-059",
+    "title": "An exact compress-with-another threshold in a binary automaton family",
+    "authors": [
+      "Qichao Wang",
+      "Daoyu Dong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.07044",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms and data structures"
+    ],
+    "locator": "Version 2, abstract and revision comments.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Wang and Dong specify the missing boundary transitions and report μ(q₀) = 4p for the corrected n = 3p family with p ≥ 3."
+    ],
+    "limitations": "The threshold concerns a designated state of this family only.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-060",
+    "title": "Avoid-or-Compress Words for Reachable Images Missing Four or Five States",
+    "authors": [
+      "Qichao Wang",
+      "Daoyu Dong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.39833",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms and data structures"
+    ],
+    "locator": "Version 2, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Wang and Dong report maxima min(n−|A|, 11) and min(n−|A|, 14) for reachable images missing four and five states respectively, with binary examples attaining both."
+    ],
+    "limitations": "These sharp statements concern strongly connected synchronizing automata and reachable images.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-061",
+    "title": "FPT Isomorphism Test for F-Free Tournaments",
+    "authors": [
+      "Daniel Neuen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.24804",
+    "source_type": "preprint",
+    "domains": [
+      "Algorithms"
+    ],
+    "locator": "Version 2, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Neuen reports time f(|F|) n^O(1) for isomorphism of F-free tournaments."
+    ],
+    "limitations": "The prefactor depends on the size of the excluded tournament.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-062",
+    "title": "Near-Quadratic Sample Compression for All VC Classes",
+    "authors": [
+      "Yang Cai",
+      "Vineet Gupta",
+      "Yanchen Jiang",
+      "Christopher Liaw",
+      "Aranyak Mehta",
+      "Shay Moran",
+      "Grigoris Velegkas",
+      "Di Wang",
+      "Manfred K. Warmuth"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.25011",
+    "source_type": "preprint",
+    "domains": [
+      "Statistical learning theory"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report size O(d² log² d) for all binary classes of VC dimension d."
+    ],
+    "limitations": "The proposed bound addresses polynomial compression and leaves the stronger linear question open.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-063",
+    "title": "Length-Sensitive Sample Compression for Finite VC Classes",
+    "authors": [
+      "Jianghong Zhou",
+      "Hao Rong",
+      "Chen Lin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.25653",
+    "source_type": "preprint",
+    "domains": [
+      "Statistical learning theory"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For a domain of n points, the authors report deterministic compression of size O(d ln(2+ln(n/d))) using labeled examples without side information."
+    ],
+    "limitations": "The bound depends on domain size and permits improper reconstruction.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-064",
+    "title": "Refuting the RTD, NCTD, and Stable Sample Compression Conjectures",
+    "authors": [
+      "Steve Hanneke",
+      "Amirreza Shaeiri"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.23478",
+    "source_type": "preprint",
+    "domains": [
+      "Statistical learning theory"
+    ],
+    "locator": "Abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report examples requiring Ω(d²) retained examples under stability while admitting ordinary labeled compression of total size O(d)."
+    ],
+    "limitations": "The lower bound depends on the extra stability requirement.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-065",
+    "title": "Bound Entanglement with Negative Partial Transpose Exists in Every Local Dimension at Least Three",
+    "authors": [
+      "Islam Faisal"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2611.34921v2",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Version 2, 1 December 2026, Theorem 1 and Table I, pp. 2–3.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For each d ≥ 3 the stated parameter interval gives NPT Werner states that remain undistillable under two-way LOCC for every finite number of copies."
+    ],
+    "limitations": "Theorem 1 uses computer verification. The cited intervals cover only part of the NPT range.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-066",
+    "title": "NPTEnt: formalizing NPT bound entanglement",
+    "authors": [
+      "Sirui Lu"
+    ],
+    "year": 2026,
+    "url": "https://sirui-lu.com/projects/nptent/",
+    "source_type": "project_site",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Project announcements of 28–29 November 2026 and the NPTEnt project summary.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Lu reports formalizing Faisal’s dimension-eight construction and extending the examples to lower dimensions, including a two-qutrit interval."
+    ],
+    "limitations": "A project description records the author’s verification claim. Independent replay and statement review remain outstanding.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-067",
+    "title": "Entangled states that remain undistillable under every global unitary",
+    "authors": [
+      "Nathaniel Johnston",
+      "Benjamin Lovitz"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.34897v1",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Version 1, 21 December 2026, abstract and Theorem 5 with its discussion.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors credit Faisal and give a sufficient spectral condition for undistillability under every global unitary when both local dimensions are at least three."
+    ],
+    "limitations": "A follow-up preprint records scholarly uptake without providing a referee report on the original proof.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-068",
+    "title": "The maximum number of mutually unbiased bases in dimension six",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/build/paper.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "24 September 2026 manuscript, build/paper.tex, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim a maximum of three bases through a computation that excludes arbitrary complex quartets."
+    ],
+    "limitations": "The upper bound requires a complete run under the specified binary64 and compiler conditions.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-069",
+    "title": "An independent certified computation excluding four mutually unbiased bases in dimension six",
+    "authors": [
+      "Manvir Jaswal"
+    ],
+    "year": 2026,
+    "url": "https://manvirjaswal.github.io/papers/mub-dimension-6/",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Author’s preprint page, 13 October 2026, abstract and citation.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Jaswal reports independently implementing the OpenAI discretization argument and excluding four bases using integer and outward-rounded interval calculations."
+    ],
+    "limitations": "The stated arithmetic assumptions include correct binary64 execution by the processor, compiler and C library. The deposited code was not rerun.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-070",
+    "title": "EFX exists for four agents along a cycle or at most ten goods",
+    "authors": [
+      "Yaqiao Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.36871v1",
+    "source_type": "preprint",
+    "domains": [
+      "Mechanism design and fair allocation"
+    ],
+    "locator": "Version 1, 22 December 2026, §1, equation (1) and Theorems 1–2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Theorem 2 covers complete all-pairs EFX through ten goods. Equation (1) includes zero-valued goods. Theorem 1 covers a prescribed cycle without a size limit."
+    ],
+    "limitations": "Theorem 2 uses computation. The cycle result can leave one directed comparison unsatisfied.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-071",
+    "title": "EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence",
+    "authors": [
+      "Wentao He",
+      "Biaoshuai Tao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2606.08872v3",
+    "source_type": "preprint",
+    "domains": [
+      "Mechanism design and fair allocation"
+    ],
+    "locator": "Version 3, 30 November 2026, §§2, 5.7 and 6.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Section 6 lists existence above four agents among the open problems for common bi-valued chores. For ratios at most two, the paper gives a round-robin guarantee."
+    ],
+    "limitations": "The negative examples for three cost values and the Pareto incompatibility result concern different targets.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-072",
+    "title": "EFX Allocations of Chores for Three Agents with Cost Matrices of Rank at Most Two",
+    "authors": [
+      "Xinkai Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.30700v1",
+    "source_type": "preprint",
+    "domains": [
+      "Mechanism design and fair allocation"
+    ],
+    "locator": "Version 1, 18 December 2026, §1 and §1.1, definition preceding Theorem 1.1 and theorem statement.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Zhang states a construction using O(m²) arithmetic operations and comparisons for rank at most two. Every owned chore enters the deletion test."
+    ],
+    "limitations": "The rank hypothesis limits the theorem even when the number of chores is unrestricted.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-073",
+    "title": "Positive recurrence of weakly reversible stochastic reaction networks with mass-action kinetics",
+    "authors": [
+      "Daniele Cappelletti",
+      "Giulio Cuniberti"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2611.32819v2",
+    "source_type": "preprint",
+    "domains": [
+      "Stochastic reaction networks"
+    ],
+    "locator": "Version 2, 1 December 2026, §§2–3, Theorem 3.1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim nonexplosion from every initial state and positive recurrence on every closed communicating class, even for state-dependent rate factors bounded above and away from zero."
+    ],
+    "limitations": "The theorem counts absorbing states as positive recurrent by convention. The proof has not been independently assessed here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-074",
+    "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
+    "authors": [
+      "Sibo Peng",
+      "Chen Deng",
+      "Yuntao Zou",
+      "Ruixuan Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2611.36789v2",
+    "source_type": "preprint",
+    "domains": [
+      "Stochastic reaction networks"
+    ],
+    "locator": "Version 2, 3 December 2026, Conjecture 1.1 and Theorem 1.2(i)–(ii).",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors state that each class is closed and nonexplosive. Nonabsorbing states have finite mean return time and absorbing states carry point-mass stationary distributions."
+    ],
+    "limitations": "The statement assumes a finite weakly reversible network and positive rate constants. A second proof claim does not establish peer review.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-075",
+    "title": "Periodic approximate equilibria in n-player quitting games",
+    "authors": [
+      "Willem M. Otte"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.02039v1",
+    "source_type": "preprint",
+    "domains": [
+      "Game theory"
+    ],
+    "locator": "Hexagon version 1, 14 December 2026, abstract and author comments.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Otte reports ordinary approximate equilibria in periodic independent strategies for any finite number of players."
+    ],
+    "limitations": "The entry reports formalization of selected results. No replay is recorded here.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-076",
+    "title": "Approximate Nash equilibria in quitting games",
+    "authors": [
+      "Dimitris Moustakas"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2612.02177v1",
+    "source_type": "preprint",
+    "domains": [
+      "Game theory"
+    ],
+    "locator": "Hexagon version 1, 15 December 2026, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The stated result permits arbitrary payoffs for simultaneous quitting and perpetual continuation."
+    ],
+    "limitations": "Additional hypotheses concern a common deadline across perpetual payoffs, a stronger requirement.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-077",
+    "title": "Subgame perfect equilibria in finite quitting games",
+    "authors": [
+      "Marcos Cardozo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.27767v1",
+    "source_type": "preprint",
+    "domains": [
+      "Game theory"
+    ],
+    "locator": "Version 1, 17 December 2026, §1 and Appendix B, Proposition 2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Proposition 2 credits Otte and Moustakas for ordinary equilibrium from the initial date. The five-player example has a pure Nash equilibrium."
+    ],
+    "limitations": "The four-player boundary concerns incentives after every history.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-078",
+    "title": "Efficient and Proportional Approval Ranking",
+    "authors": [
+      "Patrick Becker",
+      "Fabian Frank"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.35194v1",
+    "source_type": "preprint",
+    "domains": [
+      "Approval-based social choice"
+    ],
+    "locator": "Version 1, 21 December 2026, §1 and Theorem 3.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The introduction explicitly leaves prefix-EJR open. Theorem 3 rules out the conjunction of prefix-EJR and prefix weak Pareto optimality."
+    ],
+    "limitations": "A counterexample to the conjunction does not exclude prefix-EJR by itself.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-079",
+    "title": "On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting",
+    "authors": [
+      "Tzeh Yuan Neoh",
+      "Nicholas Teh"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.20810v1",
+    "source_type": "preprint",
+    "domains": [
+      "Approval-based social choice"
+    ],
+    "locator": "Version 1, 13 December 2026, abstract, §1 and Theorem 5.1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors cite existence and efficient computation at the Hare quota. They report PLS-completeness for finding an exact Droop core+ committee."
+    ],
+    "limitations": "The hardness result concerns the stronger Droop core+ requirement. It gives no unconditional lower bound against polynomial time.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-080",
+    "title": "Core Anchors and Their Completions: Fair Lotteries and Anchored Rules",
+    "authors": [
+      "Haris Aziz",
+      "Jeremy Vollen"
+    ],
+    "year": null,
+    "url": "https://cgi.cse.unsw.edu.au/~haziz/grp-core.pdf",
+    "source_type": "preprint",
+    "domains": [
+      "Approval-based social choice"
+    ],
+    "locator": "Author-hosted manuscript, related work, Theorems 1–2 and Remark 1, pp. 3 and 6–7.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors give a polynomial construction of a partial committee whose every completion satisfies core+. Their lottery has a core committee at each outcome."
+    ],
+    "limitations": "The manuscript uses the harmonic entropy argument. Its public copy has no stated publication date.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-081",
+    "title": "Full Justified Representation under Hare and Droop Quotas in Polynomial Time",
+    "authors": [
+      "Yizhou Ai"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2608.05417v2",
+    "source_type": "preprint",
+    "domains": [
+      "Approval-based social choice"
+    ],
+    "locator": "Version 2, 28 September 2026, abstract and §§5.2–5.3, Theorems 5.8 and 5.10.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Ai gives a descending-budget algorithm with separate candidate prices for Hare-FJR and Droop-FJR. Each version returns a committee of the prescribed size."
+    ],
+    "limitations": "The computational guarantee assumes explicit approval profiles. It applies to construction.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-082",
+    "title": "Generic C¹ Future Inextendibility Near Rotating Subextremal Kerr Spacetimes",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/Generic-C1-Future-Inextendibility-Near-Rotating-Subextremal-Kerr-Spacetimes-September-23-2026/build/main.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "23 September 2026 manuscript, build/main.tex, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report a dense Gδ set of smooth complete two-ended vacuum data near fixed Kerr with 0 < a < M whose developments admit no future C¹ extension."
+    ],
+    "limitations": "Genericity uses a weighted smooth topology. The ambient extension need not solve the vacuum equations.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-083",
+    "title": "Generic Future Inextendibility with Square-Integrable Connection Near a Fixed Kerr Spacetime",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/build/main.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "23 September 2026 manuscript, build/main.tex, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Near a fixed two-ended Kerr bridge with 0 < |a| < M, the authors report that the set of data admitting a continuous nondegenerate future extension with locally square-integrable weak connection is meagre."
+    ],
+    "limitations": "The neighborhood bounds the tenth weighted seminorm. The topology tests all finite orders. The extension metric must be continuous with weak first derivatives locally in L².",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-084",
+    "title": "Quantitative Near-Kerr Evolution and Generic C² Future Inextendibility",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026/build/main.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "23 September 2026 manuscript, build/main.tex, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report that the set of smooth vacuum data admitting a future C² extension is meagre near each fixed rotating subextremal Kerr bridge."
+    ],
+    "limitations": "One finite-order seminorm defines the neighborhood. The topology allows symbol-bounded asymptotically flat tails without a symmetry restriction.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-085",
+    "title": "The Kerr–Newman Penrose Inequality for Axisymmetric Electrovacuum Exteriors",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-Kerr-Newman-Penrose-Inequality-for-Axisymmetric-Electrovacuum-Exteriors-October-5-2026/build/main.tex",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "5 October 2026 manuscript, abstract and “Geometric setting and main theorem”, area hypothesis and theorem on the Penrose inequality and nondegenerate rigidity.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Under the stated exterior and boundary assumptions the authors report m² ≥ A/(16π) + Q²/2 + π(Q⁴ + 4J²)/A, with Q² the sum of squared electric and magnetic charges and J including the electromagnetic contribution."
+    ],
+    "limitations": "The authors assume A ≥ 4π√(Q⁴ + 4J²), Coulomb asymptotics and zero ADM momentum. Rigidity is claimed only for strict area inequality.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-086",
+    "title": "The uniqueness of smooth stationary black holes",
+    "authors": [
+      "Yishen Huang",
+      "Jiongyue Li",
+      "Junbin Li",
+      "Xi-Ping Zhu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2611.16853v1",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Version 1, 12 November 2026, regularity assumptions (1)–(4), Theorem 1.1 and Remarks 1.1–1.2.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors identify the exterior as Kerr for a regular stationary vacuum spacetime with the stationary field nonzero somewhere on the bifurcation sphere and a maximal exterior slice."
+    ],
+    "limitations": "The hypotheses include asymptotic flatness, a globally hyperbolic exterior with complete stationary orbits, a smooth bifurcation sphere and horizon tangency. The claimed uniqueness concerns the exterior.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-087",
+    "title": "Nonlinear Love symmetry of the Kerr black hole",
+    "authors": [
+      "Jibril Ben Achour",
+      "Alexandru Lupsasca"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.29245v1",
+    "source_type": "preprint",
+    "domains": [
+      "Gravitation and spacetime theory"
+    ],
+    "locator": "Version 1, 17 December 2026, abstract, introduction and “Nonlinear Love symmetry”.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "A symmetry generates finite-amplitude stationary axisymmetric Kerr distortions without an independent decaying multipole in the distortion potential."
+    ],
+    "limitations": "The nonlinear construction uses an integrable subsector of twisting Weyl–Papapetrou solutions.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-088",
+    "title": "Vanishing of the Kerr–Newman Love numbers at All Orders and the Role of Symmetries",
+    "authors": [
+      "Alex Kehagias",
+      "Antonio Riotto"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.33230v1",
+    "source_type": "preprint",
+    "domains": [
+      "Gravitation and spacetime theory"
+    ],
+    "locator": "Version 1, 20 December 2026, abstract and §7, especially the closing discussion of matching.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report vanishing static response to all orders with their near-zone prescription and distinguish this from matching nonlinear worldline coefficients."
+    ],
+    "limitations": "The Harrison construction relates Kerr and Kerr–Newman solutions. The authors list a nonperturbative check with independent electromagnetic tides as a separate task.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-089",
+    "title": "Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability",
+    "authors": [
+      "Patrick Hayden"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.21749",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Version 1, 16 November 2026, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Hayden reports thermal stability without perturbations and perturbative stability at zero temperature for a variant of the code."
+    ],
+    "limitations": "The two regimes are separate. The abstract gives no efficient initialization procedure for the original family.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-090",
+    "title": "Almost optimal self-correcting quantum memories in D ≥ 3 dimensions",
+    "authors": [
+      "Andrew C. Yuan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/pdf/2612.02133v1",
+    "source_type": "preprint",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "Version 1, 1 December 2026, p. 5, Theorem 11 and preceding paragraph, Appendix C, equation (C3).",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The lifetime claim uses thermal syndrome encoding specified by a decoder."
+    ],
+    "limitations": "The memory-time estimate starts from an encoding. It does not bound the cost of preparing the original random-embedding memory.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-CUR-091",
+    "title": "B16 · Self-correcting quantum memory in three dimensions",
+    "authors": [
+      "Jean-Philippe Bruneton (catalogue maintainer)"
+    ],
+    "year": null,
+    "url": "https://openquantumproblems.com/p/B16",
+    "source_type": "author_maintained_database",
+    "domains": [
+      "Quantum information"
+    ],
+    "locator": "B16, “Why this status” and notes on the original claim.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The catalogue distinguishes the claimed self-correction result from passive initialization, which it lists as open."
+    ],
+    "limitations": "The catalogue summarizes literature under maintainer supervision. It provides no independent proof certification.",
     "role": "research_entry"
   }
 ]

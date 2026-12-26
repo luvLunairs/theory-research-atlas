@@ -6,7 +6,7 @@ Formal models of allocation, incentives, strategic behavior and institutions.
 
 **Boundary:** Model theorems do not establish behavioral or policy validity.
 
-**Research sources: 26 · Primary tasks: 22 · Full cards: 4 · Cross-linked tasks: 0.**
+**Research sources: 36 · Primary tasks: 22 · Full cards: 4 · Cross-linked tasks: 0.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -25,13 +25,13 @@ Formal models of allocation, incentives, strategic behavior and institutions.
 | [EFX and Pareto optimality for personalized bi-valued goods](../cards/Q-MODEL-204.md) | High | Literature-origin question | Source reports open | Full card · Q-MODEL-204 |
 | [Exact EFX for common three-value additive goods](../candidates/Q-MODEL-206.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MODEL-206 |
 | [Complete EFX for binary submodular chore costs](../candidates/Q-MODEL-208.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MODEL-208 |
-| [Approximate equilibrium in quitting games with at least four players](../candidates/Q-MODEL-309.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-309 |
+| [Approximate equilibrium in quitting games with at least four players](../candidates/Q-MODEL-309.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MODEL-309 |
 | [Committee monotonicity compatible with EJR](../candidates/Q-MODEL-432.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-432 |
 | [Nonempty core in approval-based committee elections](../candidates/Q-MODEL-433.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-433 |
 | [Polynomial-time full justified representation](../candidates/Q-MODEL-434.md) | High | Literature-origin question | Reported resolved | Outline · Q-MODEL-434 |
 | [Efficient proportional and Pareto-optimal committees](../candidates/Q-MODEL-435.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-435 |
 | [Proportionality degree of reverse sequential PAV](../candidates/Q-MODEL-436.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-436 |
-| [Priceability together with Pareto efficiency](../candidates/Q-MODEL-437.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-437 |
+| [Priceability together with Pareto efficiency](../candidates/Q-MODEL-437.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-437 |
 | [Core committee construction when the core exists](../candidates/Q-MODEL-438.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-438 |
 | [Strategyproof proportional irresolute rules with weak efficiency](../candidates/Q-MODEL-439.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-439 |
 | [Justified representation and support monotonicity](../candidates/Q-MODEL-440.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-440 |
@@ -77,6 +77,16 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences](../sources.md#src-model-805) | Research entry | 2026 |
 | [Polynomial-Time Algorithm for Thiele Voting Rules on Voter Interval Domain](../sources.md#src-model-806) | Research entry | 2026 |
 | [Multiplayer Stopping Games with a Conditionally Atomless Filtration](../sources.md#src-model-921) | Research entry | 2026 |
+| [EFX exists for four agents along a cycle or at most ten goods](../sources.md#src-cur-070) | Research entry | 2026 |
+| [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071) | Research entry | 2026 |
+| [EFX Allocations of Chores for Three Agents with Cost Matrices of Rank at Most Two](../sources.md#src-cur-072) | Research entry | 2026 |
+| [Periodic approximate equilibria in n-player quitting games](../sources.md#src-cur-075) | Research entry | 2026 |
+| [Approximate Nash equilibria in quitting games](../sources.md#src-cur-076) | Research entry | 2026 |
+| [Subgame perfect equilibria in finite quitting games](../sources.md#src-cur-077) | Research entry | 2026 |
+| [Efficient and Proportional Approval Ranking](../sources.md#src-cur-078) | Research entry | 2026 |
+| [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079) | Research entry | 2026 |
+| [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080) | Research entry | Not verified |
+| [Full Justified Representation under Hare and Droop Quotas in Polynomial Time](../sources.md#src-cur-081) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -140,7 +150,7 @@ Strategic interactions and equilibrium concepts.
 
 **Representative objects:** finite games, repeated games, equilibria.
 
-**Direct source entries:** [Ariel Rubinstein: Books](../sources.md#src-base-012), [Finding Nash Equilibria of Two-Player Games](../sources.md#src-model-007), [Solved and unsolved problems: Equilibrium in Quitting Games](../sources.md#src-model-305), [The APS approach for undiscounted quitting games](../sources.md#src-model-306), [Multiplayer Stopping Games with a Conditionally Atomless Filtration](../sources.md#src-model-921).
+**Direct source entries:** [Ariel Rubinstein: Books](../sources.md#src-base-012), [Finding Nash Equilibria of Two-Player Games](../sources.md#src-model-007), [Solved and unsolved problems: Equilibrium in Quitting Games](../sources.md#src-model-305), [The APS approach for undiscounted quitting games](../sources.md#src-model-306), [Multiplayer Stopping Games with a Conditionally Atomless Filtration](../sources.md#src-model-921), [Periodic approximate equilibria in n-player quitting games](../sources.md#src-cur-075), [Approximate Nash equilibria in quitting games](../sources.md#src-cur-076), [Subgame perfect equilibria in finite quitting games](../sources.md#src-cur-077).
 
 **Primary tasks in this branch and its descendants**
 
@@ -180,7 +190,7 @@ Rules for incentives and resource allocation.
 
 **Representative objects:** auctions, matching, fair division.
 
-**Direct source entries:** [Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods](../sources.md#src-model-201), [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202), [EFX Allocations for Three Agents and Seven or Eight Chores](../sources.md#src-model-203), [On Pareto-Optimal and Fair Allocations with Personalized Bi-Valued Utilities](../sources.md#src-model-204), [Pushing the Frontier on Approximate EFX Allocations](../sources.md#src-model-205), [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206), [EFX Allocations Exist on Multi-Graphs](../sources.md#src-model-207), [Nine chores for three agents: complete EFX existence with an exact computational certificate](../sources.md#src-model-208), [Non-Existence of EFX Chore Allocations for Monotone Cost Functions with Binary Marginals](../sources.md#src-model-209), [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403), [When Maximum Nash Welfare Becomes Strongly Fair: Bi-valued Goods](../sources.md#src-impact-004).
+**Direct source entries:** [Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods](../sources.md#src-model-201), [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202), [EFX Allocations for Three Agents and Seven or Eight Chores](../sources.md#src-model-203), [On Pareto-Optimal and Fair Allocations with Personalized Bi-Valued Utilities](../sources.md#src-model-204), [Pushing the Frontier on Approximate EFX Allocations](../sources.md#src-model-205), [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206), [EFX Allocations Exist on Multi-Graphs](../sources.md#src-model-207), [Nine chores for three agents: complete EFX existence with an exact computational certificate](../sources.md#src-model-208), [Non-Existence of EFX Chore Allocations for Monotone Cost Functions with Binary Marginals](../sources.md#src-model-209), [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403), [When Maximum Nash Welfare Becomes Strongly Fair: Bi-valued Goods](../sources.md#src-impact-004), [EFX exists for four agents along a cycle or at most ten goods](../sources.md#src-cur-070), [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071), [EFX Allocations of Chores for Three Agents with Cost Matrices of Rank at Most Two](../sources.md#src-cur-072).
 
 **Primary tasks in this branch and its descendants**
 
@@ -224,7 +234,7 @@ Aggregation of preferences under stated axioms.
 
 **Representative objects:** voting rules, preference profiles, judgment aggregation.
 
-**Direct source entries:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403), [Proportional Aggregation of Preferences for Sequential Decision Making](../sources.md#src-model-412), [A Polynomial-Time Rule Satisfying Full Justified Representation](../sources.md#src-model-601), [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602), [Jointly Satisfying Pareto Optimality and Justified Representation is NP-Hard in Approval-Based Multiwinner Voting](../sources.md#src-model-603), [Reverse Sequential Proportional Approval Voting Rule: Proportionality and Approximation Guarantees](../sources.md#src-model-604), [On the Parallelizability of Approval-Based Committee Rules](../sources.md#src-model-605), [Ties in Multiwinner Approval Voting](../sources.md#src-model-606), [Strengthening Full Justified Representation: Efficient Verification and Computation](../sources.md#src-model-706), [Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences](../sources.md#src-model-805), [Polynomial-Time Algorithm for Thiele Voting Rules on Voter Interval Domain](../sources.md#src-model-806).
+**Direct source entries:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403), [Proportional Aggregation of Preferences for Sequential Decision Making](../sources.md#src-model-412), [A Polynomial-Time Rule Satisfying Full Justified Representation](../sources.md#src-model-601), [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602), [Jointly Satisfying Pareto Optimality and Justified Representation is NP-Hard in Approval-Based Multiwinner Voting](../sources.md#src-model-603), [Reverse Sequential Proportional Approval Voting Rule: Proportionality and Approximation Guarantees](../sources.md#src-model-604), [On the Parallelizability of Approval-Based Committee Rules](../sources.md#src-model-605), [Ties in Multiwinner Approval Voting](../sources.md#src-model-606), [Strengthening Full Justified Representation: Efficient Verification and Computation](../sources.md#src-model-706), [Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences](../sources.md#src-model-805), [Polynomial-Time Algorithm for Thiele Voting Rules on Voter Interval Domain](../sources.md#src-model-806), [Efficient and Proportional Approval Ranking](../sources.md#src-cur-078), [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079), [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080), [Full Justified Representation under Hare and Droop Quotas in Polynomial Time](../sources.md#src-cur-081).
 
 **Primary tasks in this branch and its descendants**
 

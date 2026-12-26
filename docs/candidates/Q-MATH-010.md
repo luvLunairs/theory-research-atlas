@@ -25,10 +25,11 @@ Let M be a compact smooth manifold with a Riemannian metric and smooth vector fi
 - A current higher-dimensional status check is still needed.
 - The historical source's zero-section notation must not be used as an unexamined tangent-bundle identity.
 - The mathematical proof or counterexample, if proposed, still requires expert review.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Dynamical systems and ergodic theory](../domains/math.md#math-dyn). **Related branches:** [Differential equations and variational analysis](../domains/math.md#math-anal-pde), [Differential and symplectic geometry](../domains/math.md#math-geom-diff).
 
-**Sources:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007); [On the Hausdorff Dimension of the Mather Quotient](../sources.md#src-math-613).
+**Sources:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007); [On the Hausdorff Dimension of the Mather Quotient](../sources.md#src-math-613); [New connections between dynamical systems and PDE's — workshop](../sources.md#src-event-003).
 
 **Exact locator:** Chapter A, problem 1, attributed to Albert Fathi; printed page 3.
 

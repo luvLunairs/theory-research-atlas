@@ -28,15 +28,13 @@
     "problem_id": "Q-MATH-003",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-MATH-001: 2026, SRC-MATH-013: 2004, SRC-MATH-014: 2023. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Inspect Chung's original lower-bound construction and obtain a corrected machine-readable witness.",
-      "Audit the full upper-bound paper and available code before adopting its implementation.",
-      "Perform a focused citation-forward review after April 2026 in addition to this web search.",
-      "Select a genuinely bounded research subproblem only after expert review; do not treat the full question as the first cheap AI trial.",
-      "Estimate computation and proof-checker storage only after selecting a method."
+      "Compare the repository coloring with Chung’s original construction and check the artifact independently before using it as a benchmark.",
+      "Audit the correspondence between the Lean reductions and the SAT instances for version 2. Identify which refutations can be independently replayed.",
+      "A four-coloring of K_51 without a monochromatic triangle would raise the lower bound to 52. Proving that every four-coloring of K_59 has a monochromatic triangle would lower the reported upper bound to 59. Check for newer results before claiming either improvement."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Four-color triangle Ramsey bounds, including the November revision and the current construction table."
   },
   {
     "problem_id": "Q-MATH-004",
@@ -51,21 +49,23 @@
   },
   {
     "problem_id": "Q-MATH-005",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-006: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 check concerns access to the original document only.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
   {
     "problem_id": "Q-MATH-006",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-006: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 check concerns access to the original document only.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
@@ -75,27 +75,30 @@
     "status_check": "source_report_only",
     "source_date_note": "Recorded source years: SRC-MATH-008: date unverified, SRC-MATH-012: 2013. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
   {
     "problem_id": "Q-MATH-008",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-009: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 check concerns access to the original document only.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
   {
     "problem_id": "Q-MATH-009",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-011: 2010. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 check concerns access to the original document only.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
@@ -107,7 +110,8 @@
     "missing_information": [
       "A current higher-dimensional status check is still needed.",
       "The historical source's zero-section notation must not be used as an unexamined tangent-bundle identity.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The mathematical proof or counterexample, if proposed, still requires expert review.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "The projected formulation agrees with Fathi–Figalli–Rifford's later statement. Their Theorem 1.6 settles smooth compact connected manifolds of dimensions at most three. The arbitrary-dimensional question and any more recent general results remain unverified. The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
   },
@@ -148,7 +152,7 @@
     "problem_id": "Q-FORMAL-004",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-004: 2025, SRC-FORMAL-016: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -167,22 +171,22 @@
   {
     "problem_id": "Q-FORMAL-006",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-005: 2012, SRC-FORMAL-013: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The class-specific estimates have not been independently checked. No general resolution was identified in the sources examined."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Uniform-cube Fourier entropy versus total influence, with attention to the classes of functions covered by recent results."
   },
   {
     "problem_id": "Q-FORMAL-007",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-005: 2012, SRC-FORMAL-013: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The read-k result retains a dependence on 1/ε in the base. It matches the requested form for inverse-polynomial or larger ε within the stated class."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Strong Fourier concentration for s-term DNFs across the full error range, distinguishing bounds for restricted variable occurrences."
   },
   {
     "problem_id": "Q-FORMAL-008",
@@ -198,18 +202,17 @@
     "problem_id": "Q-FORMAL-009",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The dated literature check records the exact source versions inspected on 2026-11-06.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Any symmetry-based nonexistence search must state its restricted scope; it cannot exclude designs outside that scope.",
-      "Select a concrete search or proof task and document resources and an independent exact checker."
+      "The alpha-point estimate assumes a plane exists. It supplies neither a construction nor a nonexistence proof."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Existence of a binary q-Fano plane and a recent restriction on its derived line spreads."
   },
   {
     "problem_id": "Q-FORMAL-010",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Survey from 2014; 2026 conference papers and the September 2026 depth-four note inspected on 20 October 2026. Computational conventions checked against the 2013 thesis and the 2023 Theory of Computing paper.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "A focused current-status check for any chosen restricted class, including the suggested read-five specialization.",
       "Independent review of source proofs and any later proposed algorithm."
@@ -287,12 +290,12 @@
     "problem_id": "Q-MODEL-005",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The dated literature check records the exact source versions inspected on 2026-11-06.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A single fixed NPT state must satisfy the undistillability condition for every finite copy count.",
-      "Independent evaluation of finite-copy claims does not by itself settle the all-copy target."
+      "The full Werner parameter range, including t = 1/2, is a separate question.",
+      "The project has not replayed the formalization or audited the numerical certificates."
     ],
-    "scope_note": "The target requires one fixed NPT state to remain undistillable for every finite copy number. Q-MODEL-493 records a three-copy endpoint question; proving it would not resolve the all-copy target."
+    "scope_note": "Distinguish one state that works for all copy counts from a family chosen separately for each count."
   },
   {
     "problem_id": "Q-MODEL-006",
@@ -309,11 +312,11 @@
     "problem_id": "Q-MODEL-007",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The dated literature check records the exact source versions inspected on 2026-11-06.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Assess the new claim and its complete domain coverage; inspect independent responses and computational certificates."
+      "The discretization computations rely on floating-point and compilation assumptions. A second implementation shares the underlying argument."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Four arbitrary complex orthonormal bases in dimension six. Compare the two proof methods and the provenance of the computational checks."
   },
   {
     "problem_id": "Q-MODEL-008",
@@ -424,14 +427,14 @@
   {
     "problem_id": "Q-MATH-104",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-104: 2026, SRC-MATH-105: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A current specialist literature review is still needed before committing to an unrestricted attempt; no exhaustive proof of open status is possible from this check.",
-      "Original White (1980) and the cited results on special classes have not been directly inspected here.",
-      "Recent preprints and their computational artifacts need independent review before their stronger-variant results are treated as settled atlas facts."
+      "Check the hypotheses and proofs of Ercan’s exchange and relaxation results before using them to exclude a search region.",
+      "For a proposed counterexample, compare its move set with Larson’s Conjecture 1.1(3) and independently check that every allowed replacement was included.",
+      "Consult White’s original paper and subsequent work on the selected matroid class before making a novelty claim. The original attribution here comes through later papers."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Quadratic generation for matroid base ideals, symmetric exchanges and Gröbner bases."
   },
   {
     "problem_id": "Q-MATH-105",
@@ -501,13 +504,14 @@
     "problem_id": "Q-FORMAL-104",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Primary passages from 2021, August 2026 and October 2026 were compared on 2026-11-05; see LC-Q-FORMAL-104-20261105 for scope and limits.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
+      "Compare both December statements, their analytic assumptions and the certificates used in the upper bounds.",
+      "Check that the obstruction sequence has the claimed limiting degree and a basin of positive measure in each example.",
       "Establish whether a proposed finite family or density has already been classified.",
-      "Determine nonlinear behavior separately whenever the reduced Jacobian is singular.",
-      "Compare proposed improvements with SRC-FORMAL-620 and subsequent work; independently review its proof and obtain the supporting scripts before claiming a reproduction."
+      "Determine nonlinear behavior separately whenever the reduced Jacobian is singular."
     ],
-    "scope_note": "The original almost-everywhere dynamical target is unchanged. A result about local minima alone does not resolve it."
+    "scope_note": "Critical minimum degree for almost-everywhere convergence of identical Kuramoto oscillators on finite simple graphs."
   },
   {
     "problem_id": "Q-FORMAL-105",
@@ -726,33 +730,34 @@
   {
     "problem_id": "Q-MATH-208",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-205: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The active-constraint hypothesis has not been established for every optimum."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The lower bound on critical triples in optimal unit-square configurations across two versions of the paper."
   },
   {
     "problem_id": "Q-FORMAL-201",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-210: 2016, SRC-FORMAL-202: 2021, SRC-FORMAL-201: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
       "Confirm that any proposed sample family lies outside published classifications and later exhaustive checks.",
-      "The 2026 survey wording differs from the original by omitting strong connectivity; the original hypothesis governs this card."
+      "The 2026 survey wording differs from the original by omitting strong connectivity; the original hypothesis governs this card.",
+      "Check the revised suffix-image argument and its formal statement before relying on the new quadratic bound. Its n ≥ 3 assumption excludes the two-state case."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Avoidance of a specified state in strongly connected synchronizing automata and recent bounds for the broader avoidable-state problem."
   },
   {
     "problem_id": "Q-FORMAL-202",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-201: 2026, SRC-FORMAL-204: 2026, SRC-FORMAL-205: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Use the revised boundary transitions. The exact family result cannot establish a uniform upper bound for arbitrary automata."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Merging a specified state with a freely chosen partner and the corrected Dżyga family."
   },
   {
     "problem_id": "Q-FORMAL-203",
@@ -781,14 +786,14 @@
   {
     "problem_id": "Q-FORMAL-205",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-107: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Check whether later work on functional equivalence already supplies a complete criterion.",
-      "Clarify any desired restriction on treatment, mediator or outcome sets before extending the initial single-variable milestone.",
-      "Verify that any proposed new graph pattern lies outside the paper's full sufficient theorem and equivalent known criteria."
+      "Check that the positive discrete formulation agrees with the paper’s density and almost-everywhere conventions.",
+      "Determine whether the necessity argument supplies countermodels in the discrete class for each fixed latent DAG. Keep the binary pilot separate.",
+      "Compare any new pattern with both the Wu–Robeva conditions and the December criteria."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Validity of the unadjusted front-door functional under latent projection, including positivity and the quantifier over compatible models."
   },
   {
     "problem_id": "Q-FORMAL-206",
@@ -813,18 +818,18 @@
   {
     "problem_id": "Q-FORMAL-208",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-201: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The reported computer-assisted argument has not been independently replayed. The known |S| = 2, |A| = 1 case is also excluded from new targets."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Tight avoid-or-compress lengths, separating arbitrary subsets from reachable images of specified size."
   },
   {
     "problem_id": "Q-FORMAL-209",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-201: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -834,7 +839,7 @@
     "problem_id": "Q-FORMAL-210",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-206: 2024, SRC-FORMAL-209: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -843,36 +848,36 @@
   {
     "problem_id": "Q-MODEL-201",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MODEL-201: 2026, SRC-MODEL-202: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Assess the novelty and usefulness of a proposed ten-good region before running it.",
-      "Independently inspect the recent m≤9 certificate and any later version before relying on its detailed reductions.",
-      "Refresh the all-m four-agent status before any claimed solution."
+      "Compare any proposed extension with Li’s all-pairs theorem and prescribed-cycle theorem.",
+      "Check the computational evidence for the nine- and ten-good results before relying on their reductions.",
+      "Check for later work on the unrestricted four-agent problem before claiming a resolution."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Compare complete all-pairs EFX with restricted comparison graphs and bounded numbers of goods."
   },
   {
     "problem_id": "Q-MODEL-202",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MODEL-202: 2026, SRC-MODEL-206: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
       "Check whether the proposed n=5,m=11,r=3 pilot is already covered by a known special-case theorem.",
       "Review the four-agent insertion lemmas before applying them to five agents.",
       "Refresh common bi-valued status and compare any proposed counterexample with existing public records."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Common costs 1 and r with r > 2, at least five agents and no efficiency requirement."
   },
   {
     "problem_id": "Q-MODEL-203",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MODEL-202: 2026, SRC-MODEL-203: 2026, SRC-MODEL-208: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The rank bound does not cover all rank-three instances. The earlier nine-chore release remains a separate computational claim."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Compare the rank condition with results that restrict the number of chores."
   },
   {
     "problem_id": "Q-MODEL-204",
@@ -1020,7 +1025,7 @@
     "problem_id": "Q-MATH-301",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1030,7 +1035,7 @@
     "problem_id": "Q-MATH-302",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1039,18 +1044,18 @@
   {
     "problem_id": "Q-MATH-303",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The editorial marker records a proposal. Independent confirmation is still needed."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The finite-exponent question for periodic profinite groups and the editors’ assessment of the proposed solution."
   },
   {
     "problem_id": "Q-MATH-304",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1060,7 +1065,7 @@
     "problem_id": "Q-MATH-305",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1070,7 +1075,7 @@
     "problem_id": "Q-MATH-306",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1139,12 +1144,12 @@
   {
     "problem_id": "Q-MATH-313",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-303: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The proof of Theorem 6.9 and its supporting lemmas still require expert review."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Unknot detection by the ordinary normalized Jones polynomial, including the June claim and subsequent notices."
   },
   {
     "problem_id": "Q-MATH-314",
@@ -1169,12 +1174,12 @@
   {
     "problem_id": "Q-MATH-316",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-303: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The result is a preprint claim and covers only the stated range."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The spin 11/8 conjecture and the signature range covered by the December result."
   },
   {
     "problem_id": "Q-MATH-317",
@@ -1189,12 +1194,12 @@
   {
     "problem_id": "Q-MATH-318",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-303: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The reduction and its input on systems of equations require independent review."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The general subcomplex conjecture, its contractible case and the group-theoretic input of the December paper."
   },
   {
     "problem_id": "Q-MATH-319",
@@ -1210,7 +1215,7 @@
     "problem_id": "Q-MATH-320",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-310: 2026, SRC-MATH-311: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1249,32 +1254,32 @@
   {
     "problem_id": "Q-MATH-324",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-307: 2025, SRC-MATH-313: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The manuscripts and the reported formalization have not been independently verified here."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The complex Hilbert-space question, the withdrawal of the July claim and two proposed counterexamples."
   },
   {
     "problem_id": "Q-MATH-325",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-308: 2025, SRC-MATH-309: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Whether the indexed assumptions imply the precise collar conditions is unconfirmed. The two manuscripts also require proof review."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Birkhoff rigidity near the boundary, distinguishing a collar in the billiard table from a foliation in phase space."
   },
   {
     "problem_id": "Q-MATH-326",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-302: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "A reported Lean formalization alone does not establish that the checked statement has the required uniformity."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The strong Littlewood inequality for all finite subsets of the integers, distinct from inverse statements about near minimizers."
   },
   {
     "problem_id": "Q-FORMAL-301",
@@ -1349,22 +1354,22 @@
   {
     "problem_id": "Q-FORMAL-308",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-304: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The reported parameterized bound leaves the unrestricted running time unresolved."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Deterministic tournament isomorphism for unrestricted inputs versus classes defined by a forbidden tournament."
   },
   {
     "problem_id": "Q-FORMAL-309",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-304: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Confirm determinism and the claimed worst-case running time before changing the classification."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Published claim for finite groups presented by complete multiplication tables."
   },
   {
     "problem_id": "Q-FORMAL-310",
@@ -1379,18 +1384,18 @@
   {
     "problem_id": "Q-FORMAL-311",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-307: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Check the computation model, feasibility and unboundedness certificates and the correspondence between the Lean statements and the full problem."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Dimension-dependent operation counts and polynomial intermediate bit lengths for explicitly specified rational linear programs."
   },
   {
     "problem_id": "Q-FORMAL-312",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-308: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1400,18 +1405,17 @@
     "problem_id": "Q-FORMAL-313",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "ITCS 2026; Braun arXiv v1: 19 September 2026, manuscript revision 2; Conneryd v1: 29 October 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Independent assessment of both recent preprints and the claimed formalization.",
-      "Check tautologicity, explicit constructibility and the exact Frege rule set for any proposed family."
+      "Check the size measure, the passage from refutations to tautologies and the scope of the formalized result."
     ],
-    "scope_note": "Compared the fixed depth of proof-line circuits with derivation depth, and distinguished an explicit family from a high-probability random-family result. Fragment lower bounds do not automatically transfer to stronger Frege systems."
+    "scope_note": "Parity-Frege lower bounds and the correspondence between refuting an unsatisfiable formula and proving its negation."
   },
   {
     "problem_id": "Q-FORMAL-314",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-308: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
     ],
@@ -1440,12 +1444,12 @@
   {
     "problem_id": "Q-FORMAL-317",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-310: 2025, SRC-FORMAL-311: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "Compare side-information costs and reconstruction conventions before combining bounds. The stable lower bound cannot rule out ordinary linear compression."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Exact realizable sample compression for binary classes, distinguishing domain dependence and the extra stability requirement."
   },
   {
     "problem_id": "Q-FORMAL-318",
@@ -1491,21 +1495,21 @@
     "problem_id": "Q-FORMAL-322",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The June 2026 Scott-analysis paper predates Kurilić's September 2026 preprint.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A general resolution or a counterexample outside the classes covered by existing theorems."
+      "The transfer argument and the direct construction need independent assessment. A reported formalization alone does not establish agreement with the indexed statement."
     ],
-    "scope_note": "The lexicographic sum is indexed by a finite partial order. Each summand is a finite direct product of rooted trees. The trees themselves may be infinite."
+    "scope_note": "Complete first-order theories in countable languages, distinguishing the cardinality dichotomy from the perfect-set assertion."
   },
   {
     "problem_id": "Q-FORMAL-323",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-314: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The seminar describes the authors’ formalization. Independent review of its statement and proof remains pending."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The infinitary Vaught conjecture for a single L_{ω₁,ω} sentence, including the role of the continuum hypothesis."
   },
   {
     "problem_id": "Q-FORMAL-324",
@@ -1573,12 +1577,12 @@
   {
     "problem_id": "Q-FORMAL-330",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-FORMAL-321: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The approximation guarantees and polynomial bounds in the encoded input length await independent review."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Deterministic factor two for minimum-weight feedback vertex sets in tournaments."
   },
   {
     "problem_id": "Q-MODEL-301",
@@ -1655,22 +1659,21 @@
     "problem_id": "Q-MODEL-308",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The 2026-11-06 literature check identifies the versions and passages inspected; original publication dates and earlier checks remain relevant.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Locate the full two-dimensional manuscript and check its exact assumptions before using the announced result as a theorem.",
-      "For a new target, specify species number, communicating classes, well-posedness and nonexplosion; finite truncations cannot establish recurrence."
+      "These statements concern stochastic mass-action kinetics. Absorbing states form singleton classes. No global irreducibility is assumed."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The minimal continuous-time chain, with arbitrary finite species count. The class containing a given starting state can be smaller than the whole count space."
   },
   {
     "problem_id": "Q-MODEL-309",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Eilon Solan, EMS Magazine, Problem 251*. Simon, Solan and Tomkowicz, November 2026, Theorems 2.11–2.12.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "The two theorems do not establish equilibrium in every ordinary quitting game with at least four players. A reduction would have to preserve the players’ information."
+      "The two Hexagon records disclose AI assistance. Cardozo supplies a further preprint argument. Formal claims and proofs have not been independently checked here."
     ],
-    "scope_note": "The November stopping-game paper gives ε-equilibria with arbitrarily many players under a conditionally atomless filtration, and for three players with any filtration. The ordinary four-or-more-player quitting game allows no extra public randomness. The article leaves unrestricted stopping games with more than three players open."
+    "scope_note": "Ordinary equilibrium from the initial date, for every ε > 0, with no public randomization."
   },
   {
     "problem_id": "Q-MODEL-310",
@@ -1756,12 +1759,11 @@
     "problem_id": "Q-MODEL-318",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The 2026-11-26 literature check identifies the publications, versions and limits covered.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify two mass models, their parameter ranges and an observable on which their predictions can differ.",
-      "Check later experimental releases before using this five-campaign result as a numerical input."
+      "The stated limit belongs to the five-campaign analysis. Other mass observables and model assumptions require separate interpretation."
     ],
-    "scope_note": "Oscillation parameters and a direct kinematic mass bound constrain different quantities. Comparing mass-generation models requires stating their new fields, couplings and additional predicted observables."
+    "scope_note": "Separate a model-dependent mechanism for masses and mixing from the direct tritium-endpoint constraint."
   },
   {
     "problem_id": "Q-MODEL-319",
@@ -1872,7 +1874,7 @@
     "problem_id": "Q-CROSS-403",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-401: 2002; SRC-CROSS-602: 2010. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Determine whether later work gives a complete test for the desired projected behavior under partial interconnection.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -1948,7 +1950,7 @@
     "problem_id": "Q-CROSS-410",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-401: 2002. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Review local geometric obstruction results; specify rank regularity, neighborhood and analytic equivalence.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -1959,12 +1961,12 @@
     "problem_id": "Q-CROSS-411",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-401: 2002. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Match later elastic-wave theorems to boundary access, coefficients, geometry and the specified observation time.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
     ],
-    "scope_note": "The target is the pre-filling-time defect subspace for the source boundary-controlled Lame system. General controllability after a sufficiently large time does not characterize this subspace."
+    "scope_note": "The target is the orthogonal defect before the shear-wave filling time. Later controllability does not determine that subspace."
   },
   {
     "problem_id": "Q-CROSS-412",
@@ -1992,7 +1994,7 @@
     "problem_id": "Q-CROSS-414",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019; SRC-CROSS-609: 2026. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify glacier and permafrost regimes, groundwater observables and an independent validation period.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2003,7 +2005,7 @@
     "problem_id": "Q-CROSS-415",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Separate climate effects from abstraction, and identify dryland river and aquifer boundary conditions.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2014,7 +2016,7 @@
     "problem_id": "Q-CROSS-416",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify land-cover interventions, soil disturbances and recharge estimation with an explicit causal design.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2025,7 +2027,7 @@
     "problem_id": "Q-CROSS-417",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Select fluxes, spatial support and environmental controls before testing an explanation.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2081,7 +2083,7 @@
     "problem_id": "Q-CROSS-422",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Specify comparable catchments, disturbance magnitude and confounder controls.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2103,7 +2105,7 @@
     "problem_id": "Q-CROSS-424",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019; SRC-CROSS-609: 2026. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Define a measurable connection between compartments, its timescale and the transport process.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2135,7 +2137,7 @@
     "problem_id": "Q-CROSS-427",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019; SRC-CROSS-609: 2026. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Choose an information metric and prediction target; test whether spatial substitution changes assumptions.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2168,7 +2170,7 @@
     "problem_id": "Q-CROSS-430",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-CROSS-402: 2019; SRC-CROSS-609: 2026. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Define the uncertainty decomposition and account for interactions and observational error.",
       "Specialist assessment of the exact formulation and remaining novelty is pending."
@@ -2374,7 +2376,7 @@
     "problem_id": "Q-MATH-401",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "The additional search did not provide a checked primary resolution; absence of such a result is not evidence proving openness.",
       "The mathematical proof or counterexample, if proposed, still requires expert review."
@@ -2385,7 +2387,7 @@
     "problem_id": "Q-MATH-402",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2397,7 +2399,7 @@
     "problem_id": "Q-MATH-403",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2409,7 +2411,7 @@
     "problem_id": "Q-MATH-404",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2421,7 +2423,7 @@
     "problem_id": "Q-MATH-405",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2433,7 +2435,7 @@
     "problem_id": "Q-MATH-406",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2445,7 +2447,7 @@
     "problem_id": "Q-MATH-407",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -2457,7 +2459,7 @@
     "problem_id": "Q-MATH-408",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "The additional search did not provide a checked primary resolution; absence of such a result is not evidence proving openness.",
       "The mathematical proof or counterexample, if proposed, still requires expert review."
@@ -2468,18 +2470,17 @@
     "problem_id": "Q-MATH-409",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026, SRC-MATH-601: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "This targeted search and scope comparison is not exhaustive and does not independently verify the follow-up proofs.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The linked manuscript was inaccessible. The editor’s notice alone does not establish the proposed answer."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. A source-stated decision or definability question is indexed with its input promises; finite tests do not determine decidability."
+    "scope_note": "Effective coherence of a fixed finitely generated free-by-cyclic group, distinguished from the membership problem."
   },
   {
     "problem_id": "Q-MATH-410",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026, SRC-MATH-601: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "This targeted search and scope comparison is not exhaustive and does not independently verify the follow-up proofs.",
       "The mathematical proof or counterexample, if proposed, still requires expert review."
@@ -2711,7 +2712,7 @@
     "problem_id": "Q-MATH-431",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "No exhaustive later-literature search or proof audit was performed for this record.",
       "The mathematical proof or counterexample, if proposed, still requires expert review."
@@ -2722,67 +2723,61 @@
     "problem_id": "Q-MATH-432",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025, SRC-MATH-611: 2023. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "The search is not exhaustive and the later proof was not independently verified.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The claim concerns fixed k. The manuscript has not been independently verified here."
     ],
-    "scope_note": "The source question asks for a fixed power of log N saving. The inspected Leng–Sah–Sawhney theorem improves the bound but has a weaker denominator. Green's December 2025 update still reports the stronger target as open; the targeted search does not supply a later settlement. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Bounds for progression-free subsets of an integer interval, with the length fixed at five."
   },
   {
     "problem_id": "Q-MATH-433",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "No exhaustive later-literature search or proof audit was performed for this record.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "Only version 1 was inspected. The verification statement covers limited checks."
     ],
-    "scope_note": "The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "The four-term progression problem over F₅ and bounds for fixed four-point patterns on a line."
   },
   {
     "problem_id": "Q-MATH-434",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "No exhaustive later-literature search or proof audit was performed for this record.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The posted Lean checks cover spectral and moment hypotheses. They do not cover the quarter-density theorem."
     ],
-    "scope_note": "The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "The ten-variable inequality in Green’s Problem 12, the quarter-density threshold and the scope of the accompanying formalization."
   },
   {
     "problem_id": "Q-MATH-435",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025, SRC-MATH-610: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "The search is not exhaustive and the later proof was not independently verified.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The proof and the correspondence of the Lean declarations to the cyclic formulation call for independent checks."
     ],
-    "scope_note": "Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Green’s density-power bound for four-term progressions, including the cardinality and uniformity assumptions of the proposed examples."
   },
   {
     "problem_id": "Q-MATH-436",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025, SRC-MATH-610: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "The search is not exhaustive and the later proof was not independently verified.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The argument and its Lean evidence come from the same project. No independent replay is recorded here."
     ],
-    "scope_note": "Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "The symmetric four-term coloring question over an interval and the stronger restriction on the number of repeated color pairs."
   },
   {
     "problem_id": "Q-MATH-437",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "No exhaustive later-literature search or proof audit was performed for this record.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The five-letter claim suffices for this question. The separate four-letter announcement was not assessed."
     ],
-    "scope_note": "The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Green’s graph problem and the equivalent infinite-word formulation."
   },
   {
     "problem_id": "Q-MATH-438",
@@ -2957,13 +2952,12 @@
   {
     "problem_id": "Q-MATH-454",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "No exhaustive later-literature search or proof audit was performed for this record.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The claimed all-N bound and formalization await independent verification. The cited estimates do not supply matching lower bounds."
     ],
-    "scope_note": "The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Explicit upper bounds for the size of Sidon subsets of [1,N] and the distinction between improved constants and a second-order asymptotic."
   },
   {
     "problem_id": "Q-MATH-455",
@@ -3024,7 +3018,7 @@
     "problem_id": "Q-MATH-460",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "No exhaustive later-literature search or proof audit was performed for this record.",
       "The mathematical proof or counterexample, if proposed, still requires expert review."
@@ -3089,44 +3083,38 @@
   {
     "problem_id": "Q-MATH-466",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Searches outside the collection were not performed for this entry.",
-      "The source's absence of a solution annotation is not a proof of current openness.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The status follows the editors’ decision. The construction has not been independently audited here."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "The editorial disposition of Problem 20.124 and the stated image of the constructed operator."
   },
   {
     "problem_id": "Q-MATH-467",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Searches outside the collection were not performed for this entry.",
-      "The source's absence of a solution annotation is not a proof of current openness.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The status follows the editors’ assessment of the example. There is no independent proof audit here."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. Kourovka Problem 20.126(a). A positive answer to the free-subgroup variant Q-MATH-468 would also give a positive answer here; the source asks both variants separately."
+    "scope_note": "Existence of a left brace with finitely generated additive group whose multiplicative group is nonsolvable."
   },
   {
     "problem_id": "Q-MATH-468",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Searches outside the collection were not performed for this entry.",
-      "The source's absence of a solution annotation is not a proof of current openness.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The status follows the editors’ assessment of the example. There is no independent proof audit here."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. Kourovka Problem 20.126(b), a stronger source-stated variant of Q-MATH-467. A nonabelian free subgroup forces the multiplicative group to be nonsolvable."
+    "scope_note": "Existence of a left brace with finitely generated additive group whose multiplicative group contains a nonabelian free subgroup."
   },
   {
     "problem_id": "Q-MATH-469",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3138,7 +3126,7 @@
     "problem_id": "Q-MATH-470",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3150,7 +3138,7 @@
     "problem_id": "Q-MATH-471",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The research preprint was revised in October 2024. The November 2026 Notebook retains the question.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "A general result extending the soluble-subgroup bound beyond the established families."
     ],
@@ -3160,7 +3148,7 @@
     "problem_id": "Q-MATH-472",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3172,7 +3160,7 @@
     "problem_id": "Q-MATH-473",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The problem statement and references listed in the 28 November 2026 literature check were inspected.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Check the input group-algebra theorem, the embedding into a finitely generated Hopfian group and the induced endomorphism together."
     ],
@@ -3182,7 +3170,7 @@
     "problem_id": "Q-MATH-474",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The problem statement and references listed in the 28 November 2026 literature check were inspected.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Determine which specific lengths and families have subsequently been classified. A nonchordal graph need only contain a cycle of some length."
     ],
@@ -3192,7 +3180,7 @@
     "problem_id": "Q-MATH-475",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The problem statement and references listed in the 28 November 2026 literature check were inspected.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Check the exclusions for the remaining simple families and whether independent mathematical review of Theorem 1.1 has appeared."
     ],
@@ -3202,7 +3190,7 @@
     "problem_id": "Q-MATH-476",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3214,7 +3202,7 @@
     "problem_id": "Q-MATH-477",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3226,7 +3214,7 @@
     "problem_id": "Q-MATH-478",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3238,7 +3226,7 @@
     "problem_id": "Q-MATH-479",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The article appeared in 2025. The November 2026 Notebook cites its equality example.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "A proof for all transitive actions or an example with a smaller proportion."
     ],
@@ -3248,7 +3236,7 @@
     "problem_id": "Q-MATH-480",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3260,7 +3248,7 @@
     "problem_id": "Q-MATH-481",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3272,7 +3260,7 @@
     "problem_id": "Q-MATH-482",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3284,7 +3272,7 @@
     "problem_id": "Q-MATH-483",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3296,7 +3284,7 @@
     "problem_id": "Q-MATH-484",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3308,7 +3296,7 @@
     "problem_id": "Q-MATH-485",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3320,7 +3308,7 @@
     "problem_id": "Q-MATH-486",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3332,7 +3320,7 @@
     "problem_id": "Q-MATH-487",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3344,7 +3332,7 @@
     "problem_id": "Q-MATH-488",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3356,7 +3344,7 @@
     "problem_id": "Q-MATH-489",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3367,32 +3355,28 @@
   {
     "problem_id": "Q-MATH-490",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Searches outside the collection were not performed for this entry.",
-      "The source's absence of a solution annotation is not a proof of current openness.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The editorial notice does not validate the proposed threshold for p = 7. Neither prime addresses the full classification."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Normal abelian subgroups of the prescribed order in finite p-groups, including the cases p = 5 and p = 7."
   },
   {
     "problem_id": "Q-MATH-491",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Searches outside the collection were not performed for this entry.",
-      "The source's absence of a solution annotation is not a proof of current openness.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The editorial notice does not validate the proposed threshold for p = 7. Neither prime addresses the full classification."
     ],
-    "scope_note": "The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "Normal elementary abelian subgroups of the prescribed order in finite p-groups, including the cases p = 5 and p = 7."
   },
   {
     "problem_id": "Q-MATH-492",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3404,7 +3388,7 @@
     "problem_id": "Q-MATH-493",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Kourovka v50 was issued on 2 November. Di Siena's manuscript was posted on 10 November 2026.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Independent assessment of Theorem 1.1 and any subsequent editorial decision."
     ],
@@ -3414,7 +3398,7 @@
     "problem_id": "Q-MATH-494",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3426,7 +3410,7 @@
     "problem_id": "Q-MATH-495",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The November 2026 Notebook identifies a proposed counterexample submitted in October.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "An independent check of the proposed example and any later change to the editorial marker."
     ],
@@ -3436,7 +3420,7 @@
     "problem_id": "Q-MATH-496",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3448,7 +3432,7 @@
     "problem_id": "Q-MATH-497",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.",
     "missing_information": [
       "Searches outside the collection were not performed for this entry.",
       "The source's absence of a solution annotation is not a proof of current openness.",
@@ -3688,12 +3672,11 @@
   },
   {
     "problem_id": "Q-MATH-519",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Inspected source years: SRC-MATH-303: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "No exhaustive independent literature search or proof audit was performed.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "Specify the notion of bundle isomorphism and which maps, if any, are required to be holomorphic."
     ],
     "scope_note": "The source presents this target or its remaining general case as open; the scope of the check is the named entry. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
   },
@@ -3712,12 +3695,11 @@
     "problem_id": "Q-MATH-521",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-303: 2026, SRC-MATH-608: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "This targeted search and scope comparison is not exhaustive and does not independently verify the follow-up proofs.",
-      "The mathematical proof or counterexample, if proposed, still requires expert review."
+      "The proposed obstruction needs independent review. A counterexample to the universal assertion would not classify all components."
     ],
-    "scope_note": "The source presents this target or its remaining general case as open; the scope of the check is the named entry. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records."
+    "scope_note": "The orbifold K(π,1) question for components of strata and the principal-stratum counterexamples."
   },
   {
     "problem_id": "Q-MATH-522",
@@ -3909,7 +3891,7 @@
     "problem_id": "Q-FORMAL-415",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "TOPP revision: 22 December 2008; Khoury version 1: 13 September 2026; Benway version 2: 19 October 2026.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Independent assessment of Khoury's eight-point result and any later revisions.",
       "Further results for arbitrary finite Euclidean point sets, beyond the inspected small-cardinality case."
@@ -3920,11 +3902,11 @@
     "problem_id": "Q-FORMAL-416",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The directory records updates through September 2007. The inspected research texts date from 2005 and 2012.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A later resolution for arbitrary convex three-dimensional polytopes without additional vertices."
+      "The degree-four result is reported by the editors. The cited preprint was not separately assessed."
     ],
-    "scope_note": "A tetrahedron is adjacent to another when they share a face. The requested tetrahedralization may be chosen freely and must use only vertices of the polytope."
+    "scope_note": "Hamiltonian tetrahedralizations of convex three-dimensional polytopes using only existing vertices."
   },
   {
     "problem_id": "Q-FORMAL-417",
@@ -3940,12 +3922,12 @@
   {
     "problem_id": "Q-FORMAL-418",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Latest displayed substantive revision: 2001.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Later approximation ratios and travel conventions."
+      "The classification follows the problem editors and the later survey of bounds. The original 2005 argument was not independently checked."
     ],
-    "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
+    "scope_note": "Approximation ratios for freeze-tag in arbitrary finite metrics with a single initially active robot."
   },
   {
     "problem_id": "Q-FORMAL-419",
@@ -4033,7 +4015,7 @@
     "problem_id": "Q-FORMAL-427",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Latest displayed substantive revision: 2023.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "The source alternates between cycle-cover and tour wording; confirm the intended tour convention in the cited paper."
     ],
@@ -4082,12 +4064,12 @@
   {
     "problem_id": "Q-FORMAL-432",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Latest displayed substantive revision: 2012.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Later classification for fully labelled rectangles without free or blocked cells."
+      "This classification follows the editors. The author’s Lean development has not been independently replayed here."
     ],
-    "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
+    "scope_note": "A Hamiltonian path of a standard die on a fully labeled rectangle, with the starting conditions specified separately."
   },
   {
     "problem_id": "Q-FORMAL-433",
@@ -4125,7 +4107,7 @@
     "problem_id": "Q-FORMAL-436",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "COLT 2025 problem note.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Check later literature for an exact d-dimensional ratio and retain the source's multiplicity convention when constructing instances."
     ],
@@ -4165,12 +4147,11 @@
   },
   {
     "problem_id": "Q-FORMAL-440",
-    "statement_check": "needs_clarification",
+    "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "COLT 2025 problem note.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Noise, accuracy and confidence conventions and later bounds need verification.",
-      "Inspect the full problem note before selecting a concrete research task."
+      "Compare later results under the same noise model and distinguish fixed-confidence asymptotics from finite-sample bounds."
     ],
     "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
   },
@@ -4198,7 +4179,7 @@
     "problem_id": "Q-FORMAL-443",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "COLT 2026 problem note.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "The tensor regularity assumptions, initialization law and precise ALS update need extraction; later status is unchecked.",
       "Inspect the full problem note before selecting a concrete research task."
@@ -4219,22 +4200,21 @@
     "problem_id": "Q-FORMAL-445",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "COLT 2024 problem note; later keyword search on 6 November 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Adopt a precise class of admissible succinct functionals before claiming a negative result or a complete characterization.",
-      "A source establishing the present resolution status of Question 1 remains missing."
+      "Check the large-distance regime, empty alternative sets and the other manuscripts cited by Zhang before classifying the question as settled."
     ],
-    "scope_note": "The target is sample complexity at the same epsilon, not merely the optimal separation radius up to constants or worst-case complexity over all reference distributions. Question 3 is a separate proof repair."
+    "scope_note": "Canonne’s first question on a succinct characterization for each reference distribution at the actual distance parameter."
   },
   {
     "problem_id": "Q-FORMAL-446",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "COLT 2024 problem note; later keyword search on 6 November 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A later direct analytic proof and its exact truncation parameters and constants were not established."
+      "The lead is DOI 10.5281/zenodo.24364640. Check the exact truncations, constants and directness of the argument against equations (1) and (3)."
     ],
-    "scope_note": "Keep the source's truncation conventions and epsilon arguments in inequalities (1) and (3). A proof of Question 3 does not by itself answer this question."
+    "scope_note": "Direct analytic comparison of the two functionals in Canonne’s second question, distinct from the sample-complexity characterization."
   },
   {
     "problem_id": "Q-FORMAL-447",
@@ -4270,9 +4250,9 @@
     "problem_id": "Q-FORMAL-450",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "The source dates from 2022.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Specify the leakage normalization and coding model from the subsequent paper."
+      "Fix the distortion measure, rate constraint and leakage normalization before comparing achievable regions."
     ],
     "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
   },
@@ -4300,9 +4280,9 @@
     "problem_id": "Q-FORMAL-453",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "The source dates from 2022.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Specify interaction rounds, rate accounting, observation model and Type-I constraint."
+      "Specify the joint laws and whether the rate limits hold in expectation or for every transcript."
     ],
     "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
   },
@@ -4341,11 +4321,11 @@
     "problem_id": "Q-FORMAL-457",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The tutorial dates to 2011. The September 2026 rebuttal appeared between versions 1 and 2 of the proposed formula.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "A comparison of the revised scheme definitions against Shiu's example and independent assessment."
+      "The withdrawal supersedes the September claim. Shiu’s preprint predates version 2 and does not independently adjudicate that revision."
     ],
-    "scope_note": "The target uses a strictly causal relay in a discrete memoryless channel. The dated objection addresses the proposed characterization, not the underlying capacity question."
+    "scope_note": "Version history of the proposed general relay-channel characterization and the scope of Shiu’s counterexample."
   },
   {
     "problem_id": "Q-FORMAL-458",
@@ -4372,7 +4352,7 @@
     "problem_id": "Q-FORMAL-460",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "The entry was first dated 1991; later references on the page do not constitute a current-status audit.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "State the quotient and permitted infinitary reductions precisely; compare later spectrum theorems."
     ],
@@ -4580,11 +4560,11 @@
   },
   {
     "problem_id": "Q-FORMAL-481",
-    "statement_check": "source_located",
+    "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "The entry was first dated 1993; later references on the page do not constitute a current-status audit.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Recover the exact original rules; the related system whose termination is cited on the page is not automatically identical."
+      "The RTA page identifies the paper but does not reproduce the rules. Verify the exact rule list in the original chapter before using an implementation."
     ],
     "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
   },
@@ -4682,7 +4662,7 @@
     "problem_id": "Q-FORMAL-491",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The entry was first dated 1998; later references on the page do not constitute a current-status audit.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "A complete post-September-2025 complexity literature review remains outstanding."
     ],
@@ -4791,11 +4771,11 @@
   },
   {
     "problem_id": "Q-FORMAL-502",
-    "statement_check": "needs_clarification",
+    "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "The workshop source is dated July 2024.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Transcribe the target graph's edges and loops from the diagram before implementation."
+      "Check later classifications for this exact target, including all three loops."
     ],
     "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
   },
@@ -4844,7 +4824,7 @@
     "problem_id": "Q-MODEL-402",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-401: 2015. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "The intermediate-c regime and precise domain require specialist review; asymptotic small/large |c| results are not a general answer.",
       "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
@@ -4853,9 +4833,9 @@
   },
   {
     "problem_id": "Q-MODEL-403",
-    "statement_check": "needs_clarification",
+    "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Sources: SRC-MODEL-401: 2015; SRC-MODEL-608: 2016. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Compare the precise p-range, function class and basis ordering with the later trigonometric-polynomial results."
     ],
@@ -4937,9 +4917,9 @@
   },
   {
     "problem_id": "Q-MODEL-411",
-    "statement_check": "needs_clarification",
+    "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-401: 2015. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Admissible growth, boundary conditions and existing PT-symmetric examples require checking before selecting a target.",
       "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
@@ -5004,7 +4984,7 @@
     "problem_id": "Q-MODEL-417",
     "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-401: 2015. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Retain the minima over shifted Dirichlet and Neumann spectra; later Floquet-theoretic results are unreviewed.",
       "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
@@ -5168,42 +5148,41 @@
     "problem_id": "Q-MODEL-432",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "The 2022 question is explicitly discussed as open in the February 2026 paper, Appendix B.2, accessed 2026-10-14.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Resolute versus irresolute conventions must match the chapter; known weak monotonicity results are insufficient.",
-      "Check publications after the February 2026 article before treating the status as current beyond that date."
+      "The paper also studies weaker forms of representation. The positive result with weak Pareto optimality concerns JR."
     ],
-    "scope_note": "A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately."
+    "scope_note": "Unrestricted approval profiles and a nested choice of committees across all sizes."
   },
   {
     "problem_id": "Q-MODEL-433",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "2022 book and arXiv:2609.11912v2, 3 November 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Independently check the formal target and the proof for the stated Hare model."
+      "The later papers extend the original work. They do not provide a project review of the argument or the Lean specification."
     ],
-    "scope_note": "There are n voters and k seats. Blocking the Hare committee requires an affordable deviation that gives every coalition member strictly more approved winners."
+    "scope_note": "Ordinary Hare quota, strictly preferred proportional deviations and a committee of the requested size."
   },
   {
     "problem_id": "Q-MODEL-434",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Historical question: 2022. Frank-Peters preprint: August 2026; Teh v1: 11 August 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specialist review of the algorithms and any subsequent publication versions remains to be recorded."
+      "The resolution records independent constructions and scholarly uptake. It does not certify implementations or imply that FJR verification is tractable."
     ],
-    "scope_note": "The target is efficient construction of an FJR committee on unrestricted approval profiles, not efficient verification of arbitrary committees. The latter is a different computational question."
+    "scope_note": "Computing a size-k FJR committee on explicitly represented approval profiles, as distinct from testing FJR of a supplied committee."
   },
   {
     "problem_id": "Q-MODEL-435",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Book question, 2022 chapter; Dong arXiv v1, 8 September 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Independent acceptance or a specialist audit of the full search-hardness reduction."
+      "The later citation does not independently verify the reduction. The complexity conclusion remains conditional on P ≠ NP."
     ],
-    "scope_note": "Do not conflate constructing a committee, checking Pareto optimality of a supplied committee, and existence of a compatible committee. Restricted-domain positive results do not settle the unrestricted target."
+    "scope_note": "Unrestricted approval profiles. The obstruction concerns finding a committee efficiently, even though suitable committees exist."
   },
   {
     "problem_id": "Q-MODEL-436",
@@ -5218,23 +5197,22 @@
   {
     "problem_id": "Q-MODEL-437",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-403: 2022. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Use standard priceability, not stable priceability; later existence or impossibility results need review.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "The counterexample excludes one rule. Fractional Pareto optimality is a separate, stronger requirement."
     ],
-    "scope_note": "A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately."
+    "scope_note": "Joint existence for ordinary integral committees with the Peters–Skowron priceability definition."
   },
   {
     "problem_id": "Q-MODEL-438",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "2022 book and arXiv:2609.11912v2, 3 November 2026.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Check the rational linear programs and their size in the search algorithm. The reported Hare existence formalization does not certify the runtime."
+      "Theorem 7.2 depends on the reciprocal of the gap above n/(k+1). The ordinary Droop core has a separate integrality argument. The preprint proofs remain unreviewed here."
     ],
-    "scope_note": "At the Hare quota q = n/k, delta = n/[k(k+1)] is positive. Finding one core committee and deciding whether a supplied committee belongs to the core are different tasks."
+    "scope_note": "Construction of an ordinary Hare-core committee on the promised domain. Distinguish the stronger Droop core+ endpoint from both ordinary cores."
   },
   {
     "problem_id": "Q-MODEL-439",
@@ -5273,9 +5251,9 @@
     "problem_id": "Q-MODEL-442",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Sources: SRC-MODEL-403: 2022; SRC-MODEL-606: 2023. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
-      "Specify candidate-membership, committee-membership, uniqueness or counting. The inspected hardness results concern the latter two."
+      "Compare each rule and its completion convention with later results for the specified-committee decision problem."
     ],
     "scope_note": "A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately."
   },
@@ -5317,7 +5295,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "Masses, normalization and attainable limiting orbit families need specification; later scattering results are unreviewed.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5328,7 +5307,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "Specify primary mass ratio and exact barbell regime; small-neck existence is already stated in the source.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5336,10 +5316,11 @@
     "problem_id": "Q-MODEL-448",
     "statement_check": "needs_clarification",
     "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "The original source already classifies some nonzero winding cases; identify remaining zero-entry cases and fix the period and admissible collisions.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5350,7 +5331,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "Normalization and admissibility must exclude inappropriate degenerate or escaping loops. Marchal's choreography-continuation conjecture is a different target.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5362,7 +5344,8 @@
     "missing_information": [
       "For a concrete target, fix n, collision exclusion, the configuration-span rank and equal time spacing.",
       "Theorem 1.2 covers rank n−1, rank n−2, and odd n with rank n−3; distinguish these from the unresolved target.",
-      "Check later literature and possible degenerate cases before asserting novelty."
+      "Check later literature and possible degenerate cases before asserting novelty.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5373,7 +5356,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "Specify potential, masses, dimension and collision convention; classifications of planar choreographic symmetries may settle subclasses.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5383,18 +5367,20 @@
     "status_check": "later_literature_checked",
     "source_date_note": "Sources: SRC-MODEL-404: 2003; SRC-MODEL-616: 2018. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
-      "Do not add bounded pair distances or zero angular momentum to the volume-only question; the later theorem requires both."
+      "Do not add bounded pair distances or zero angular momentum to the volume-only question; the later theorem requires both.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations. Volume bounds do not imply bounds on all pair distances; zero angular momentum is not part of this target."
   },
   {
     "problem_id": "Q-MODEL-453",
-    "statement_check": "needs_clarification",
+    "statement_check": "source_located",
     "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.",
     "missing_information": [
       "Fix translation, rotation and scaling quotients and mass hypotheses; existing index bounds and exceptional configurations require review.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5405,7 +5391,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "Collision handling, asymptotic phases and fixed conserved quantities must be specified; this is not arbitrary endpoint reachability.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5416,7 +5403,8 @@
     "source_date_note": "Sources: SRC-MODEL-404: 2003. The 2026-10-14 check covers the scope recorded in the linked literature check.",
     "missing_information": [
       "The intended prograde family and comparable-mass range need clarification; perturbative and equal-mass cases are already known.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.",
+      "The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy."
     ],
     "scope_note": "A question within Newtonian point-mass dynamics. Mathematical orbit existence or stability is separate from applicability to finite-size astronomical bodies, dissipative effects and observations."
   },
@@ -5434,34 +5422,34 @@
     "problem_id": "Q-MODEL-457",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data."
+      "The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data.",
+      "These are local results in the space of initial data. They do not cover arbitrary vacuum data, compact Cauchy surfaces or all extension classes.",
+      "The reported exclusions impose more regularity than continuity of the extension metric alone."
     ],
-    "scope_note": "Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question."
+    "scope_note": "Compare local extensions across a Cauchy horizon with future extensions of the full maximal globally hyperbolic development. Extension regularity, initial-data topology and decay assumptions matter. Observational applicability requires separate evidence."
   },
   {
     "problem_id": "Q-MODEL-458",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "The dated literature check records the exact source versions inspected on 2026-11-06.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify ADM energy versus invariant mass, spacetime dimension, matter/energy assumptions and enclosing area versus horizon area.",
-      "Compare the hypotheses of each recent claim and seek independent evaluation.",
-      "The broader OpenAI claim cited by Bray et al. was not independently inspected in this check."
+      "The electrovacuum result requires specific asymptotic decay and a physical area branch. Its equality classification excludes the extremal endpoint."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "Compare the mass convention, area of the enclosing boundary, topology, charges and angular momentum. The claims concern the stated spacetime models. Their observational applicability is a separate question."
   },
   {
     "problem_id": "Q-MODEL-459",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "The dated literature check records the exact source versions inspected on 2026-11-06.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Specify vacuum versus electrovacuum, dimension, horizon conditions, regularity and asymptotics.",
-      "Check global smooth rigidity separately from uniqueness after axisymmetry is assumed."
+      "Theorem 1.1 assumes a maximal exterior portion of the initial slice. Remark 1.1 discusses how to obtain it.",
+      "The theorem does not cover arbitrary matter, multiple horizons or degenerate horizons."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "Compare the smooth stationary vacuum theorem with the earlier analytic vacuum result and the separate electrovacuum problem. The claims concern the stated spacetime models. Their observational applicability is a separate question."
   },
   {
     "problem_id": "Q-MODEL-460",
@@ -5826,12 +5814,13 @@
     "problem_id": "Q-MODEL-492",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Sources and relevant later publications were inspected on 2026-10-20; this is a bounded literature check.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Select a finite tidal order and multipole sector; this narrowing is Curator-proposed; pending review.",
-      "Check subsequent literature for that exact sector before claiming novelty."
+      "Select a finite tidal order and multipole sector. This restriction is curator-proposed and awaits review.",
+      "Check whether the selected distortion belongs to the family treated by Ben Achour and Lupsasca. Compare its response prescription with the one in Kehagias and Riotto before claiming new coverage.",
+      "Check subsequent literature for a worldline matching calculation in that sector."
     ],
-    "scope_note": "The literature gap is multipolar nonlinear response and EFT matching, not the already-studied linear Kerr response."
+    "scope_note": "Four-dimensional stationary axisymmetric response beyond linear order. Distinguish a tail in a chosen potential from coefficients extracted by worldline effective field theory matching."
   },
   {
     "problem_id": "Q-MODEL-495",
@@ -5859,24 +5848,24 @@
     "problem_id": "Q-MODEL-496",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Balasubramanian, Davydova and Lin, Section 1.3, item 2; later classical result, abstract and Section 1. Source versions and dates appear in the source catalog.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
       "Choose a precise efficiency target and permitted controls.",
       "Audit dependencies in the memory theorem before using them.",
-      "Search for subsequent initialization results and compare their models."
+      "Check whether later results actually prepare the target state for the original random embedding. Compare the initial syndrome distribution, decoder and bath assumptions before applying a storage bound."
     ],
-    "scope_note": "The logical-zero preparation route explicitly discussed in the source. The open direction does not prescribe a unique efficiency threshold. Define input preparation, allowed controls and an error metric before an attempt; preparing arbitrary unknown logical states is a further claim."
+    "scope_note": "Preparing the logical-zero thermal state of the specified random-embedding memory from an accessible input, as distinct from protecting a state already prepared."
   },
   {
     "problem_id": "Q-FORMAL-510",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Versions and date limitations are recorded in the source catalog. Relevant passages were opened on 2026-10-20.",
+    "source_date_note": "The literature record for 26 December 2026 lists the sources and editions compared.",
     "missing_information": [
-      "Independent audit of the latest lower-bound proof.",
-      "Refresh later literature for the exact setting before making a novelty claim."
+      "Check the fixed-horizon lower bound and the extension of the upper bound from silver terminal lengths to arbitrary N.",
+      "Check whether later work removes the subpolynomial discrepancy for anytime schedules under the same positivity and normalization conventions."
     ],
-    "scope_note": "Two related rates are recorded together to prevent conflation. A known-horizon schedule may depend on N; an anytime schedule cannot depend on its future stopping time. Quadratic-only or stochastic-gradient results answer different questions."
+    "scope_note": "Worst-case last-iterate gaps for smooth convex gradient descent with predetermined steps, separating a known horizon from one schedule for all stopping times."
   },
   {
     "problem_id": "Q-FORMAL-511",

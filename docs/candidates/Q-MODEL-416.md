@@ -27,7 +27,7 @@ On a connected open set Ω in Euclidean space, let H₊ and H₀ be self-adjoint
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Large-time behavior of the heat equation: subcriticality versus criticality](../sources.md#src-phys-908); [The large-time behaviour of the heat kernel: subcriticality versus criticality](../sources.md#src-phys-909).
+**Sources:** [Large-time behavior of the heat equation: subcriticality versus criticality](../sources.md#src-phys-908); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [The large-time behaviour of the heat kernel: subcriticality versus criticality](../sources.md#src-phys-909); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** Krejčiřík's 2015 AIM sheet, Conjecture 2 and preceding hypotheses. His 2010 workshop sheet, Theorem 1.
 

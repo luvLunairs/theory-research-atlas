@@ -10,25 +10,25 @@ Does every approval election admit a size-k committee unblocked by every coaliti
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-26.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The revised preprint retains the ordinary Hare-core existence claim and also gives existence for Droop core+. Its report of formalization specifically covers Hare-quota core existence. The atlas has not independently checked that formalization.
+**Status basis:** Becker, Greger and Peters report existence for the ordinary Hare core and even for Droop core+. Neoh and Teh use that result, and Aziz and Vollen give a related construction whose every completion is in the core. The original authors also report a Lean proof of Hare-core existence.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** 2022 book and arXiv:2609.11912v2, 3 November 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** There are n voters and k seats. Blocking the Hare committee requires an affordable deviation that gives every coalition member strictly more approved winners.
+**Scope limits:** Ordinary Hare quota, strictly preferred proportional deviations and a committee of the requested size.
 
 **Information still needed**
 
-- Independently check the formal target and the proof for the stated Hare model.
+- The later papers extend the original work. They do not provide a project review of the argument or the Lean specification.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602); [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079); [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080).
 
-**Exact locator:** Lackner and Skowron, Chapter 7, Q3; Becker, Greger and Peters v2, Sections 2–3, 6 and 8.
+**Exact locator:** Lackner and Skowron, Q3. Becker, Greger and Peters, Theorems 6.5 and 8.1. Aziz and Vollen, Theorems 1–2. Neoh and Teh, §1.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -45,6 +45,35 @@ Does every approval election admit a size-k committee unblocked by every coaliti
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+Becker, Greger and Peters report existence for the ordinary Hare core and even for Droop core+. Neoh and Teh use that result, and Aziz and Vollen give a related construction whose every completion is in the core. The original authors also report a Lean proof of Hare-core existence.
+
+**Search scope:** Ordinary Hare quota, strictly preferred proportional deviations and a committee of the requested size.
+
+**Inspected evidence**
+
+- [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403) — §7.1, Q3. The question asks whether some approval rule always returns a committee in the core.
+- [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602) — Introduction, Theorem 6.5 and Theorem 8.1. The authors report core+ at the Hare quota and its extension to the Droop endpoint. Their formalization claim concerns ordinary Hare-core existence.
+- [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079) — Version 1, 13 December 2026, abstract, §1 and Theorem 5.1. The authors cite existence and efficient computation at the Hare quota. They report PLS-completeness for finding an exact Droop core+ committee.
+- [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080) — Author-hosted manuscript, related work, Theorems 1–2 and Remark 1, pp. 3 and 6–7. The authors give a polynomial construction of a partial committee whose every completion satisfies core+. Their lottery has a core committee at each outcome.
+
+**Limits and remaining work**
+
+- The later papers extend the original work. They do not provide a project review of the argument or the Lean specification.
+
+<details>
+<summary>Search queries</summary>
+
+- Becker Greger Peters core existence approval 2026 formalized polynomial peer review
+
+
+</details>
 
 ### 2026-11-26
 

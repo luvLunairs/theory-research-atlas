@@ -6,29 +6,29 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MODEL-442%3A+Parallel-universe+tiebreaking+in+committee+rules&target=Q-MODEL-442) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MODEL-442%3A+Parallel-universe+tiebreaking+in+committee+rules&target=Q-MODEL-442)
 
-Determine winner-decision complexity when sequential Thiele, Phragmén or equal-share rules return committees obtainable under some tiebreaking order.
+Given an approval election, a committee size and a proposed committee, can some tiebreaking order make that committee win under the selected sequential Thiele, sequential Phragmén or Method of Equal Shares rule? Determine the complexity for each rule.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Later results settle important neighboring formulations, but the candidate's unspecified winner-decision variant prevents a full resolution judgment.
+**Status basis:** The book separates the question of whether a given committee can win from the question of whether some winning committee contains a specified candidate. Results for one variant need separate examination before being applied to the other.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-403: 2022; SRC-MODEL-606: 2023. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately.
 
 **Information still needed**
 
-- Specify candidate-membership, committee-membership, uniqueness or counting. The inspected hardness results concern the latter two.
+- Compare each rule and its completion convention with later results for the specified-committee decision problem.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
 **Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Ties in Multiwinner Approval Voting](../sources.md#src-model-606).
 
-**Exact locator:** §7.2, Q15
+**Exact locator:** Lackner and Skowron, §7.2, Q15 and Q16.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -45,6 +45,32 @@ Determine winner-decision complexity when sequential Thiele, Phragmén or equal-
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+Q15 defines winning committees across tie orders. Q16 instead asks about a particular candidate.
+
+**Search scope:** Compared the indexed wording with Lackner and Skowron, §7.2, Q15 and Q16.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine winner-decision complexity when sequential Thiele, Phragmén or equal-share rules return committees obtainable under some tiebreaking order.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403) — Lackner and Skowron, §7.2, Q15 and Q16. Q15 defines winning committees across tie orders. Q16 instead asks about a particular candidate.
+
+**Limits and remaining work**
+
+- Compare each rule and its completion convention with later results for the specified-committee decision problem.
 
 ### 2026-10-14
 

@@ -10,27 +10,27 @@ Characterize causal DAGs, allowing latent variables, and disjoint observed varia
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The April 2026 primary preprint explicitly leaves a necessary-and-sufficient graphical criterion open and gives examples outside its sufficient criterion. A scoped subsequent-literature search found no complete resolution; latent-variable and positivity conventions still require specialist review.
+**Status basis:** Freni, Henckel and Weichwald report a necessary and sufficient criterion for the specific front-door formula. Its correspondence to every positive discrete model on a fixed latent DAG needs review.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-107: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Use the full card for assumptions and validation limits.
+**Scope limits:** Validity of the unadjusted front-door functional under latent projection, including positivity and the quantifier over compatible models.
 
 **Information still needed**
 
-- Check whether later work on functional equivalence already supplies a complete criterion.
-- Clarify any desired restriction on treatment, mediator or outcome sets before extending the initial single-variable milestone.
-- Verify that any proposed new graph pattern lies outside the paper's full sufficient theorem and equivalent known criteria.
+- Check that the positive discrete formulation agrees with the paper’s density and almost-everywhere conventions.
+- Determine whether the necessity argument supplies countermodels in the discrete class for each fixed latent DAG. Keep the binary pilot separate.
+- Compare any new pattern with both the Wu–Robeva conditions and the December criteria.
 
 **Primary branch:** [Causal inference and identifiability](../domains/stat.md#stat-causal). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Generalization of Pearl's Front-Door Criterion](../sources.md#src-formal-107).
+**Sources:** [Generalization of Pearl's Front-Door Criterion](../sources.md#src-formal-107); [Necessary and sufficient graphical conditions for front-door identification of interventional distributions](../sources.md#src-cur-036).
 
-**Exact locator:** Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6.
+**Exact locator:** Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6. Freni, Henckel and Weichwald, Theorem 4.10 and Corollaries 4.11–4.12.
 
 **Potential difficulty:** High. Small models are tractable, but complete graphical criteria require substantial causal theory.
 
@@ -40,9 +40,39 @@ Characterize causal DAGs, allowing latent variables, and disjoint observed varia
 
 **Resource expectations:** Experiment: No experiment is needed to prove a statement about a supplied causal model. Establishing that a real system satisfies the graph is a separate empirical task. Data: Synthetic rational conditional tables and explicit graphs only; observational data alone does not establish the assumed causal graph. Computation: With at most five binary nodes, a single full joint table has at most 32 assignments. Symbolic expression growth can still be substantial. Proposed ceilings are 200 graphs, 100 rational parameter assignments per graph, 50,000 expanded polynomial terms per identity, 1 GiB memory and four elapsed hours. Stop at the first ceiling and retain an unresolved label. No runtime or cost has been measured.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** The open question is based on a recent preprint and may overlap specialized functional-equivalence results. The bounded graph class may be completely covered by existing methods; no novelty or AI success is assumed.
+**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** The December criterion may cover the full target. The scope of its necessity argument for strictly positive discrete models needs review. Small binary tests may reproduce known examples.
 
 [Read the full card](../cards/Q-FORMAL-205.md). **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Freni, Henckel and Weichwald report a necessary and sufficient criterion for the specific front-door formula. Its correspondence to every positive discrete model on a fixed latent DAG needs review.
+
+**Search scope:** Validity of the unadjusted front-door functional under latent projection, including positivity and the quantifier over compatible models.
+
+**Inspected evidence**
+
+- [Necessary and sufficient graphical conditions for front-door identification of interventional distributions](../sources.md#src-cur-036) — §2, Definition 2.1, Proposition 4.8, Theorem 4.10 and Corollaries 4.11–4.12. The authors characterize front-door validity for disjoint observed sets in acyclic directed mixed graphs, including latent projections. Their formulation uses positive observational densities and almost-everywhere equality.
+
+**Limits and remaining work**
+
+- Check how the almost-everywhere formulation and the countermodels for necessity apply to the stated discrete DAG class.
+
+<details>
+<summary>Search queries</summary>
+
+- front-door graphical criterion necessary sufficient Wu Robeva 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

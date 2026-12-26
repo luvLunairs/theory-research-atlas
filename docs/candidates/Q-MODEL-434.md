@@ -10,25 +10,25 @@ Is full justified representation achievable by a polynomial-time approval-based 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Reported resolved. **Last checked:** 2026-11-06.
+**Current status:** Reported resolved. **Last checked:** 2026-12-26.
 
-**Status basis:** A polynomial-time FJR rule is given by Frank and Peters. Teh subsequently treats that result as established and supplies a polynomial-time rule for the stronger FJR+ axiom. This independent scholarly uptake and matching construction support a sourced resolution of the historical existence question; journal acceptance and project proof certification are not asserted.
+**Status basis:** Frank and Peters give a polynomial-time FJR rule. Ai independently gives polynomial-time rules at both Hare and Droop quotas. Becker, Greger and Peters credit both approaches, and Teh gives a polynomial-time rule for the stronger FJR+ axiom. These matching results and subsequent use support the historical resolution.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Historical question: 2022. Frank-Peters preprint: August 2026; Teh v1: 11 August 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The target is efficient construction of an FJR committee on unrestricted approval profiles, not efficient verification of arbitrary committees. The latter is a different computational question.
+**Scope limits:** Computing a size-k FJR committee on explicitly represented approval profiles, as distinct from testing FJR of a supplied committee.
 
 **Information still needed**
 
-- Specialist review of the algorithms and any subsequent publication versions remains to be recorded.
+- The resolution records independent constructions and scholarly uptake. It does not certify implementations or imply that FJR verification is tractable.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [A Polynomial-Time Rule Satisfying Full Justified Representation](../sources.md#src-model-601); [Strengthening Full Justified Representation: Efficient Verification and Computation](../sources.md#src-model-706).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [A Polynomial-Time Rule Satisfying Full Justified Representation](../sources.md#src-model-601); [Strengthening Full Justified Representation: Efficient Verification and Computation](../sources.md#src-model-706); [Full Justified Representation under Hare and Droop Quotas in Polynomial Time](../sources.md#src-cur-081); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602).
 
-**Exact locator:** Lackner-Skowron, Section 7.1 Q5 and Definition 4.7; Frank-Peters, Theorem 1; Teh, Theorem 3.5 and Corollary 3.6.
+**Exact locator:** Lackner and Skowron, Q5 and Definition 4.7. Frank and Peters, Theorem 1. Teh, Theorem 3.5 and Corollary 3.6. Ai, Theorems 5.8 and 5.10.
 
 **Potential difficulty:** High. The historical algorithm-existence question has a sourced affirmative resolution; it should no longer be presented as an untouched research target.
 
@@ -45,6 +45,33 @@ Is full justified representation achievable by a polynomial-time approval-based 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Reported resolved → Reported resolved.
+
+Frank and Peters give a polynomial-time FJR rule. Ai independently gives polynomial-time rules at both Hare and Droop quotas. Becker, Greger and Peters credit both approaches, and Teh gives a polynomial-time rule for the stronger FJR+ axiom. These matching results and subsequent use support the historical resolution.
+
+**Search scope:** Computing a size-k FJR committee on explicitly represented approval profiles, as distinct from testing FJR of a supplied committee.
+
+**Inspected evidence**
+
+- [Full Justified Representation under Hare and Droop Quotas in Polynomial Time](../sources.md#src-cur-081) — Version 2, 28 September 2026, abstract and §§5.2–5.3, Theorems 5.8 and 5.10. Ai gives a descending-budget algorithm with separate candidate prices for Hare-FJR and Droop-FJR. Each version returns a committee of the prescribed size.
+- [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602) — §1, related work on FJR. The paper credits Frank and Peters and Ai with independent polynomial-time FJR constructions and distinguishes Teh’s stronger FJR+ guarantee.
+
+**Limits and remaining work**
+
+- The resolution records independent constructions and scholarly uptake. It does not certify implementations or imply that FJR verification is tractable.
+
+<details>
+<summary>Search queries</summary>
+
+- "Full Justified Representation" Ai 2026 polynomial Ai arxiv
+
+
+</details>
 
 ### 2026-11-06
 

@@ -423,7 +423,7 @@ These retain their primary record in another domain and are not added to this do
 | [Certify deficiency-zero hypotheses for small reaction networks](../cards/Q-MODEL-002.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-MODEL-002 |
 | [Separate finite SIS absorption from approximate endemic equilibria](../candidates/Q-MODEL-009.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-009 |
 | [Reproduce a product-form stationary distribution on a conserved reaction class](../candidates/Q-MODEL-012.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-012 |
-| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-308 |
+| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MODEL-308 |
 | [Random chemistry-like networks with prescribed constraints](../candidates/Q-MODEL-488.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-488 |
 | [Chemically constrained graph realizations of reaction networks](../candidates/Q-MODEL-489.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-489 |
 | [Conservation and thermodynamic soundness for infinite reaction networks](../candidates/Q-MODEL-490.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-490 |

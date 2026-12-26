@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-004%3A+Classify+entropic+and+almost-entropic+extremal+rays+of+the+five-variable+Shannon+cone&target=Q-FORMAL-004) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-004%3A+Classify+entropic+and+almost-entropic+extremal+rays+of+the+five-variable+Shannon+cone&target=Q-FORMAL-004)
 
-Determine which extremal rays of the five-variable Shannon cone contain entropic points and which are almost entropic; preserve the distinction between membership and closure.
+Which extremal rays of the five-variable Shannon cone contain a nonzero entropy vector? Which contain a nonzero point in the closure of the entropic region?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-13.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
 **Status basis:** The 2025 survey poses it and the inspected 2026 paper still identifies unresolved rays. No exhaustive post-March-2026 resolution check.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-004: 2025, SRC-FORMAL-016: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -41,6 +41,36 @@ Determine which extremal rays of the five-variable Shannon cone contain entropic
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Excluding the origin distinguishes realizability on a ray from the trivial zero vector shared by all rays.
+
+**Search scope:** Compared the indexed wording with SRC-FORMAL-004, Section 9.5 Problem 2; SRC-FORMAL-016, Introduction.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine which extremal rays of the five-variable Shannon cone contain entropic points and which are almost entropic; preserve the distinction between membership and closure.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Exploring the entropic region](../sources.md#src-formal-004) — SRC-FORMAL-004, Section 9.5 Problem 2; SRC-FORMAL-016, Introduction. Excluding the origin distinguishes realizability on a ray from the trivial zero vector shared by all rays.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 <details>
 <summary>Structured records</summary>

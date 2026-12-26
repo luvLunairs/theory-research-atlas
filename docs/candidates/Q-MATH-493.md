@@ -16,7 +16,7 @@ For q a power of prime p, let mn(q) be the largest p-length among p-solvable sub
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Kourovka v50 was issued on 2 November. Di Siena's manuscript was posted on 10 November 2026.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The field size q is fixed as dimension tends to infinity. For p = 2 or 3 the manuscript reports limit log_3(2). Its Fermat-prime bounds for p >= 5 rule out one without identifying an exact limit.
 
@@ -26,7 +26,7 @@ For q a power of prime p, let mn(q) be the largest p-length among p-solvable sub
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [The p-length of finite linear groups and Kourovka Problem 21.55](../sources.md#src-math-901).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [The p-length of finite linear groups and Kourovka Problem 21.55](../sources.md#src-math-901).
 
 **Exact locator:** Kourovka Problem 21.55 and Di Siena, Theorem 1.1
 

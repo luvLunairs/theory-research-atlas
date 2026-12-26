@@ -16,7 +16,7 @@ Does every finite nonabelian simple transitive permutation group have at least a
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The article appeared in 2025. The November 2026 Notebook cites its equality example.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The sharp example fixes the greatest possible universal lower bound if the conjecture holds. The theorem proves that lower bound on a restricted class of actions.
 
@@ -26,7 +26,7 @@ Does every finite nonabelian simple transitive permutation group have at least a
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [On derangements in simple permutation groups](../sources.md#src-math-903).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [On derangements in simple permutation groups](../sources.md#src-math-903).
 
 **Exact locator:** Kourovka Problem 21.28 and Burness–Fusari, Theorem B and Remark 1.3
 

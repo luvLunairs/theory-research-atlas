@@ -17,7 +17,7 @@ A memory is useful only if information can be loaded into its protected state. T
 | Primary field | [Quantum information theory](../domains/info.md#info-quant) |
 | Related fields | [Statistical and nonequilibrium physics](../domains/phys.md#phys-stat), [Coding theory](../domains/info.md#info-codes) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-20 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Exploratory](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -102,17 +102,17 @@ For the main three-dimensional stabilizer-memory family with random embedding of
 
 - Choose a precise efficiency target and permitted controls.
 - Audit dependencies in the memory theorem before using them.
-- Search for subsequent initialization results and compare their models.
+- Check whether later results actually prepare the target state for the original random embedding. Compare the initial syndrome distribution, decoder and bath assumptions before applying a storage bound.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** Section 1.3 explicitly leaves efficient initialization untreated. The later two-dimensional classical stability result addresses a different task. A focused search found no solution for the stated quantum construction; this is not an exhaustive status determination.
+**Status basis:** The original authors leave efficient passive initialization open. Hayden studies stability of a variant, and Yuan assumes a decoder-defined thermal encoding for the lifetime bound. The B16 catalogue continues to list passive initialization as unresolved.
 
 [Dated literature checks and remaining limits](../candidates/Q-MODEL-496.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** Balasubramanian, Davydova and Lin, Section 1.3, item 2; later classical result, abstract and Section 1.
+**Exact problem / theorem locator:** Balasubramanian, Davydova and Lin, §1.3, item 2. Hayden, Part I, abstract. Yuan, p. 5 and Appendix C, equation (C3). Open Quantum Problems, B16.
 
 ### Sources
 
@@ -122,13 +122,23 @@ For the main three-dimensional stabilizer-memory family with random embedding of
 - [A thermally and perturbatively stable classical spin model in two dimensions](../sources.md#src-phys-014). Shankar Balasubramanian; Margarita Davydova; Ting-Chun Lin; Ryan Thorngren. 2026. [Read source](https://arxiv.org/html/2610.22548v1).
   - **Relevant sections:** arXiv:2610.22548v1, submitted 2026-10-15; abstract and Section 1.
   - **Source limitations:** This is not a solution of efficient initialization for the three-dimensional quantum memory. Statement and scope inspected; proof not independently verified.
+- [Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability](../sources.md#src-cur-089). Patrick Hayden. 2026. [Read source](https://arxiv.org/abs/2611.21749).
+  - **Relevant sections:** Version 1, 16 November 2026, abstract.
+  - **Source limitations:** The two regimes are separate. The abstract gives no efficient initialization procedure for the original family.
+- [Almost optimal self-correcting quantum memories in D ≥ 3 dimensions](../sources.md#src-cur-090). Andrew C. Yuan. 2026. [Read source](https://arxiv.org/pdf/2612.02133v1).
+  - **Relevant sections:** Version 1, 1 December 2026, p. 5, Theorem 11 and preceding paragraph, Appendix C, equation (C3).
+  - **Source limitations:** The memory-time estimate starts from an encoding. It does not bound the cost of preparing the original random-embedding memory.
+- [B16 · Self-correcting quantum memory in three dimensions](../sources.md#src-cur-091). Jean-Philippe Bruneton (catalogue maintainer). Year not verified. [Read source](https://openquantumproblems.com/p/B16).
+  - **Relevant sections:** B16, “Why this status” and notes on the original claim.
+  - **Source limitations:** The catalogue summarizes literature under maintainer supervision. It provides no independent proof certification.
 
 ### Known results and partial progress
 
-- The source reports a storage theorem for its main random-embedding construction using thermal encoding. Efficient initialization is left open.
-- Its suggested within-sector route may encounter energetic bottlenecks; a cited rapid-initialization argument has an unmet LDPC metacheck assumption.
-- The October follow-up treats two-dimensional classical stability, not this initialization problem.
+- Balasubramanian, Davydova and Lin analyze storage starting from a thermal encoding of the main random-embedding family. Section 1.3 leaves efficient passive initialization open.
+- The authors identify possible energetic bottlenecks. The rapid-initialization result cited in their footnote requires a low-density parity-check (LDPC) metacheck matrix, which this construction lacks.
 - The separate explicit-embedding construction in Sections 1.2.4 and 6 does not yet have the complete exponential-lifetime proof in this paper; its preparation cannot simply inherit the main construction's guarantee.
+- The October follow-up concerns two-dimensional classical stability. Hayden’s Part I studies a variant of the three-dimensional quantum memory in two regimes, thermal stability without perturbations and perturbative stability at zero temperature.
+- Yuan’s Theorem 11 uses a decoder-defined thermal encoding for its lifetime estimate. Neither this estimate nor the stability results give a preparation time for the original memory. The B16 catalogue lists passive initialization as open.
 
 **Research value:** Initialization connects a theoretical storage construction to a usable information-processing procedure. A rigorous obstruction would also clarify what the construction requires.
 
@@ -138,9 +148,9 @@ No formal dependency or equivalence is asserted.
 
 ### Scope of the status check
 
-**Finding:** Section 1.3 explicitly leaves efficient initialization untreated. The later two-dimensional classical stability result addresses a different task. A focused search found no solution for the stated quantum construction; this is not an exhaustive status determination.
+**Finding:** The original authors leave efficient passive initialization open. Hayden studies stability of a variant, and Yuan assumes a decoder-defined thermal encoding for the lifetime bound. The B16 catalogue continues to list passive initialization as unresolved.
 
-**Search limits:** Focused later-work searches do not exclude unpublished or newly posted results. The underlying construction was not independently proved.
+**Search limits:** Lifetime bounds and static stability do not supply a preparation procedure or its mixing time. The cited results concern models of encoded systems.
 
 <details>
 <summary>Literature references checked</summary>
@@ -152,18 +162,22 @@ No formal dependency or equivalence is asserted.
 - "2605.10943" "initialization" "proof"
 - "passive" "memory" "initialization" "Balasubramanian" 2026
 - "self-correcting" "initialization" quantum memory September October 2026
+- self-correcting quantum memory passive initialization Balasubramanian Davydova Lin Hayden Yuan thermal encoding
 
 **Sources checked:**
 
 - [A passive self-correcting quantum memory in three dimensions](../sources.md#src-phys-013)
 - [A thermally and perturbatively stable classical spin model in two dimensions](../sources.md#src-phys-014)
+- [Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability](../sources.md#src-cur-089)
+- [Almost optimal self-correcting quantum memories in D ≥ 3 dimensions](../sources.md#src-cur-090)
+- [B16 · Self-correcting quantum memory in three dimensions](../sources.md#src-cur-091)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- The original outlook proposes a possible preparation route and describes obstacles; no project attempt has been run.
+- Balasubramanian, Davydova and Lin suggest starting from an all-zero product state, measuring X stabilizers and allowing thermal relaxation within the logical sector. They separately ask about starting with both syndrome registers empty.
 
 </details>
 
@@ -176,7 +190,7 @@ No formal dependency or equivalence is asserted.
 - Margarita Davydova
 - Ting-Chun Lin
 
-**Suggested citation:** Balasubramanian, Davydova and Lin (2026), arXiv:2605.10943v1, Section 1.3. The later scope comparison uses Balasubramanian, Davydova, Lin and Thorngren (2026), arXiv:2610.22548v1.
+**Suggested citation:** Balasubramanian, Davydova and Lin (2026), arXiv:2605.10943v1, §1.3, item 2. Balasubramanian, Davydova, Lin and Thorngren (2026), arXiv:2610.22548v1. Patrick Hayden (2026), arXiv:2611.21749v1, Part I. Andrew C. Yuan (2026), arXiv:2612.02133v1, p. 5 and Appendix C, equation (C3). Open Quantum Problems, B16, maintained by Jean-Philippe Bruneton.
 
 **Editorial credit:** Compiled for Theory Research Atlas with Codex assistance.
 
@@ -235,6 +249,15 @@ Preparation determines whether the theoretical protected state is operationally 
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Separated the proposed initialization route from later stability and memory-lifetime results that assume an encoding. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

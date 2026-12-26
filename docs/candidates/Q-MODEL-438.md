@@ -10,25 +10,25 @@ Can a committee in the approval-election core be found in polynomial time on ins
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-26.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The revised preprint reports a polynomial-time construction at the ordinary Hare quota. Theorem 7.2 has polynomial dependence on the input size and 1/delta, where delta = q - n/(k+1). Its bound does not cover the Droop core+ endpoint delta = 0.
+**Status basis:** Becker, Greger and Peters report a polynomial-time algorithm at the ordinary Hare quota. Aziz and Vollen give a related polynomial construction. Neoh and Teh distinguish this from exact Droop core+ search, which they report is PLS-complete.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** 2022 book and arXiv:2609.11912v2, 3 November 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** At the Hare quota q = n/k, delta = n/[k(k+1)] is positive. Finding one core committee and deciding whether a supplied committee belongs to the core are different tasks.
+**Scope limits:** Construction of an ordinary Hare-core committee on the promised domain. Distinguish the stronger Droop core+ endpoint from both ordinary cores.
 
 **Information still needed**
 
-- Check the rational linear programs and their size in the search algorithm. The reported Hare existence formalization does not certify the runtime.
+- Theorem 7.2 depends on the reciprocal of the gap above n/(k+1). The ordinary Droop core has a separate integrality argument. The preprint proofs remain unreviewed here.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602); [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079); [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080).
 
-**Exact locator:** Lackner and Skowron, Chapter 7, Q11; Becker, Greger and Peters v2, Sections 7–8, Theorem 7.2.
+**Exact locator:** Lackner and Skowron, Q11. Becker, Greger and Peters, Theorem 7.2 and §8. Aziz and Vollen, Theorem 2. Neoh and Teh, §1 and Theorem 5.1.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -45,6 +45,34 @@ Can a committee in the approval-election core be found in polynomial time on ins
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+Becker, Greger and Peters report a polynomial-time algorithm at the ordinary Hare quota. Aziz and Vollen give a related polynomial construction. Neoh and Teh distinguish this from exact Droop core+ search, which they report is PLS-complete.
+
+**Search scope:** Construction of an ordinary Hare-core committee on the promised domain. Distinguish the stronger Droop core+ endpoint from both ordinary cores.
+
+**Inspected evidence**
+
+- [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602) — Theorem 7.2 and §8, discussion following Theorem 8.1. The running time is polynomial in the input size and 1/δ for δ = q − n/(k+1) > 0, covering the Hare quota. Section 8 treats the ordinary Droop core separately.
+- [On the Complexity of the Droop Core+ and Local Search Proportional Approval Voting](../sources.md#src-cur-079) — Version 1, 13 December 2026, abstract, §1 and Theorem 5.1. The authors cite existence and efficient computation at the Hare quota. They report PLS-completeness for finding an exact Droop core+ committee.
+- [Core Anchors and Their Completions: Fair Lotteries and Anchored Rules](../sources.md#src-cur-080) — Author-hosted manuscript, related work, Theorems 1–2 and Remark 1, pp. 3 and 6–7. The authors give a polynomial construction of a partial committee whose every completion satisfies core+. Their lottery has a core committee at each outcome.
+
+**Limits and remaining work**
+
+- Theorem 7.2 depends on the reciprocal of the gap above n/(k+1). The ordinary Droop core has a separate integrality argument. The preprint proofs remain unreviewed here.
+
+<details>
+<summary>Search queries</summary>
+
+- "Existence of the Core" Approval "Becker" Lean Github
+
+
+</details>
 
 ### 2026-11-26
 

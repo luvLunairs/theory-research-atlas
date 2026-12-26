@@ -10,25 +10,23 @@ Establish an appropriate ADM-mass versus horizon-area Penrose inequality for asy
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Xu v5 explicitly narrows the earlier unconditional claim. Bray et al. give a theorem for maximally parameterized data, with additional completion and asymptotic hypotheses. Neither inspected statement establishes the unrestricted target; its precise area and mass conventions still need clarification.
+**Status basis:** A reported Kerr–Newman inequality covers one-ended axisymmetric electrovacuum exteriors with zero ADM momentum, a connected outermost and outer-area-minimizing future marginally outer trapped boundary, and an explicit area bound. Xu’s revised claim and the maximally parameterized result of Bray et al. also carry restrictions. The unrestricted spacetime inequality remains unverified.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** The dated literature check records the exact source versions inspected on 2026-11-06.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate.
+**Scope limits:** Compare the mass convention, area of the enclosing boundary, topology, charges and angular momentum. The claims concern the stated spacetime models. Their observational applicability is a separate question.
 
 **Information still needed**
 
-- Specify ADM energy versus invariant mass, spacetime dimension, matter/energy assumptions and enclosing area versus horizon area.
-- Compare the hypotheses of each recent claim and seek independent evaluation.
-- The broader OpenAI claim cited by Bray et al. was not independently inspected in this check.
+- The electrovacuum result requires specific asymptotic decay and a physical area branch. Its equality classification excludes the extremal endpoint.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Proof the Spacetime Penrose Inequality](../sources.md#src-model-613); [The Spacetime Penrose Inequality: Conditional Results for Stable MOTS and General Trapped Surfaces](../sources.md#src-phys-701); [Proof of the Penrose Conjecture for Maximally Parameterized Initial Data Sets](../sources.md#src-phys-708).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Proof the Spacetime Penrose Inequality](../sources.md#src-model-613); [The Spacetime Penrose Inequality: Conditional Results for Stable MOTS and General Trapped Surfaces](../sources.md#src-phys-701); [Proof of the Penrose Conjecture for Maximally Parameterized Initial Data Sets](../sources.md#src-phys-708); [The Kerr–Newman Penrose Inequality for Axisymmetric Electrovacuum Exteriors](../sources.md#src-cur-085).
 
 **Exact locator:** Coley, The Penrose inequality, printed p.10; Xu v1 abstract and v5 Theorems 2.54-2.55; Bray et al., Conjecture 1.1 and Theorem 1.2.
 
@@ -47,6 +45,33 @@ Establish an appropriate ADM-mass versus horizon-area Penrose inequality for asy
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+A reported Kerr–Newman inequality covers one-ended axisymmetric electrovacuum exteriors with zero ADM momentum, a connected outermost and outer-area-minimizing future marginally outer trapped boundary, and an explicit area bound. Xu’s revised claim and the maximally parameterized result of Bray et al. also carry restrictions. The unrestricted spacetime inequality remains unverified.
+
+**Search scope:** Compare the mass convention, area of the enclosing boundary, topology, charges and angular momentum. The claims concern the stated spacetime models. Their observational applicability is a separate question.
+
+**Inspected evidence**
+
+- [The Kerr–Newman Penrose Inequality for Axisymmetric Electrovacuum Exteriors](../sources.md#src-cur-085) — 5 October 2026 manuscript, abstract and “Geometric setting and main theorem”, area hypothesis and theorem on the Penrose inequality and nondegenerate rigidity. Under the stated exterior and boundary assumptions the authors report m² ≥ A/(16π) + Q²/2 + π(Q⁴ + 4J²)/A, with Q² the sum of squared electric and magnetic charges and J including the electromagnetic contribution.
+- [Proof of the Penrose Conjecture for Maximally Parameterized Initial Data Sets](../sources.md#src-phys-708) — Abstract and Theorem 1.2. The result of Bray et al. addresses maximally parameterized initial data with additional completion and asymptotic hypotheses.
+
+**Limits and remaining work**
+
+- The electrovacuum result requires specific asymptotic decay and a physical area branch. Its equality classification excludes the extremal endpoint.
+
+<details>
+<summary>Search queries</summary>
+
+- "The Kerr-Newman Penrose Inequality" erratum 2026 OpenAI
+
+
+</details>
 
 ### 2026-11-06
 

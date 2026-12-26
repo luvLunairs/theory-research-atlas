@@ -10,24 +10,23 @@ Does there exist c>0 such that every subset of F5^n without a four-term arithmet
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** Green's author-maintained collection, last updated December 2025, poses this target at Problem 9(iii). The ambient characteristic is five and the four terms have nonzero common difference; the cap-set three-term theorem is insufficient. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.
+**Status basis:** Green asks for exponential decay of the density in the dimension. Grenfell reports stretched-exponential decay for four distinct scalars in characteristic at least five, including the progression pattern over F₅. The reported rate falls short of the target.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** The four-term progression problem over F₅ and bounds for fixed four-point patterns on a line.
 
 **Information still needed**
 
-- No exhaustive later-literature search or proof audit was performed for this record.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- Only version 1 was inspected. The verification statement covers limited checks.
 
 **Primary branch:** [Extremal and Ramsey theory](../domains/math.md#math-comb-ext). **Related branches:** None recorded.
 
-**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302).
+**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [A stretched-exponential bound for four points on a line](../sources.md#src-cur-018).
 
 **Exact locator:** Problem 9(iii).
 
@@ -46,6 +45,34 @@ Does there exist c>0 such that every subset of F5^n without a four-term arithmet
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Green asks for exponential decay of the density in the dimension. Grenfell reports stretched-exponential decay for four distinct scalars in characteristic at least five, including the progression pattern over F₅. The reported rate falls short of the target.
+
+**Search scope:** The four-term progression problem over F₅ and bounds for fixed four-point patterns on a line.
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Problem 9(iii). The proposed bound saves a fixed positive fraction of the exponent of 5.
+- [A stretched-exponential bound for four points on a line](../sources.md#src-cur-018) — Version 1, 21 December, abstract and provenance. The paper reports a stretched-exponential upper bound for sets avoiding a four-point pattern specified by distinct scalars over a prime field of characteristic at least five.
+
+**Limits and remaining work**
+
+- Only version 1 was inspected. The verification statement covers limited checks.
+
+<details>
+<summary>Search queries</summary>
+
+- Green Problem 9 F5 four term progression
+- Grenfell stretched exponential four points on a line
+
+
+</details>
 
 ### 2026-10-14
 

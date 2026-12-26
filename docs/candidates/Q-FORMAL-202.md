@@ -10,23 +10,23 @@ Does an absolute constant C exist such that every complete strongly connected sy
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The general conjecture is recorded in the 2026 survey. The October paper resolves the corrected Figure 3 family only; that family is therefore excluded as an open subtask.
+**Status basis:** The survey asks for a uniform linear bound. Wang and Dong report an exact 4n/3 threshold at one state of a corrected binary family, leaving the general upper bound open in these sources.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-201: 2026, SRC-FORMAL-204: 2026, SRC-FORMAL-205: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Merging a specified state with a freely chosen partner and the corrected Dżyga family.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- Use the revised boundary transitions. The exact family result cannot establish a uniform upper bound for arbitrary automata.
 
 **Primary branch:** [Algorithms and data structures](../domains/cs.md#cs-alg). **Related branches:** [Combinatorics and discrete mathematics](../domains/math.md#math-comb).
 
-**Sources:** [Synchronizing Automata: Open Problems](../sources.md#src-formal-201); [The triple rendezvous time of a synchronizing automaton can be floor(4n/3)](../sources.md#src-formal-204); [The compress-with-another threshold of Szykuła's Figure 3 family](../sources.md#src-formal-205).
+**Sources:** [Synchronizing Automata: Open Problems](../sources.md#src-formal-201); [The triple rendezvous time of a synchronizing automaton can be floor(4n/3)](../sources.md#src-formal-204); [The compress-with-another threshold of Szykuła's Figure 3 family](../sources.md#src-formal-205); [An exact compress-with-another threshold in a binary automaton family](../sources.md#src-cur-059).
 
 **Exact locator:** Szykuła, §2.3, Conjecture 6; Zhang, §6; Wang, Theorem 2.
 
@@ -41,6 +41,37 @@ Does an absolute constant C exist such that every complete strongly connected sy
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated on this target; AI usefulness and success probability remain unmeasured.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The survey asks for a uniform linear bound. Wang and Dong report an exact 4n/3 threshold at one state of a corrected binary family, leaving the general upper bound open in these sources.
+
+**Search scope:** Merging a specified state with a freely chosen partner and the corrected Dżyga family.
+
+**Inspected evidence**
+
+- [Synchronizing Automata: Open Problems](../sources.md#src-formal-201) — Section 2.3, Conjecture 6 and Figure 3. The partner may be any state distinct from the specified state. The question asks for a linear bound independent of the automaton.
+- [An exact compress-with-another threshold in a binary automaton family](../sources.md#src-cur-059) — Version 2, abstract and revision comments. Wang and Dong specify the missing boundary transitions and report μ(q₀) = 4p for the corrected n = 3p family with p ≥ 3.
+
+**Limits and remaining work**
+
+- Use the revised boundary transitions. The exact family result cannot establish a uniform upper bound for arbitrary automata.
+
+<details>
+<summary>Search queries</summary>
+
+- compress with another state Szykuła Dżyga automata 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

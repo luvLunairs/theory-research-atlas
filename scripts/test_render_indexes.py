@@ -31,6 +31,17 @@ class IndexRenderingTests(unittest.TestCase):
             for support in source['supports']:
                 self.assertIn(support, page, source['id'])
 
+    def test_source_notes_keep_distinct_mapping_evidence_once(self):
+        page = self.pages['docs/sources.md']
+        self.assertEqual(page.count('](../data/sources.json)'), 1)
+        for mapping in self.dataset['source_map']:
+            anchor = f'<a id="{mapping["source_id"].lower()}"></a>'
+            section = page.split(anchor, 1)[1].split('</details>', 1)[0]
+            basis = mapping['mapping_basis']
+            self.assertIn(basis, section)
+            if '**Subject mapping:**' in section:
+                self.assertNotIn(basis, section.split('**Subject mapping:**', 1)[0])
+
     def test_sources_link_back_to_cards_that_checked_them(self):
         page = self.pages['docs/sources.md']
         for card in self.dataset['cards']:

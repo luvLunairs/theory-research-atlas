@@ -10,24 +10,23 @@ For fixed density alpha, suppose A subset Z/NZ has every Fourier coefficient of 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit.
+**Status basis:** Davis’s project reports Fourier-uniform cyclic sets whose four-term progression density falls below every fixed power of the density for sufficiently small fixed densities. This would refute the proposed absolute lower bound. The accompanying Lean work awaits independent review.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-302: 2025, SRC-MATH-610: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Green's target remains beyond the bounds in Shi–Dong's 2026 follow-up. The new coloring exponent is positive, and the improved Fourier-uniform upper exponent does not by itself refute the proposed exponent-100 lower bound. Status records the source-reported gap, without an independent proof audit. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** Green’s density-power bound for four-term progressions, including the cardinality and uniformity assumptions of the proposed examples.
 
 **Information still needed**
 
-- The search is not exhaustive and the later proof was not independently verified.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The proof and the correspondence of the Lean declarations to the cyclic formulation call for independent checks.
 
 **Primary branch:** [Extremal and Ramsey theory](../domains/math.md#math-comb-ext). **Related branches:** None recorded.
 
-**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [An Improved Upper Bound for Colorings Without Symmetrically Colored k-Term Arithmetic Progressions](../sources.md#src-math-610).
+**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [An Improved Upper Bound for Colorings Without Symmetrically Colored k-Term Arithmetic Progressions](../sources.md#src-math-610); [Ruzsa’s question on progressions in uniform sets](../sources.md#src-cur-021); [Uniform sets with fewer progressions than every fixed power](../sources.md#src-cur-022); [RuzsaUniform.lean](../sources.md#src-cur-023); [Ruzsa uniform progressions verification receipt](../sources.md#src-cur-024).
 
 **Exact locator:** Problem 13 and comments.
 
@@ -41,11 +40,42 @@ For fixed density alpha, suppose A subset Z/NZ has every Fourier coefficient of 
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Current resolution status, practical resource needs and AI usefulness remain unmeasured. The precise uniformity quantifiers and error term must be fixed before a proof attempt.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Davis’s project reports Fourier-uniform cyclic sets whose four-term progression density falls below every fixed power of the density for sufficiently small fixed densities. This would refute the proposed absolute lower bound. The accompanying Lean work awaits independent review.
+
+**Search scope:** Green’s density-power bound for four-term progressions, including the cardinality and uniformity assumptions of the proposed examples.
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Problem 13. The proposed lower bound uses the hundredth power of the density for Fourier-uniform sets.
+- [Ruzsa’s question on progressions in uniform sets](../sources.md#src-cur-021) — The two theorems, Lean verification and credits. The authors report a subpolynomial coloring theorem and cyclic examples with four-term progression densities below any fixed power for sufficiently small fixed densities. The page credits work of Deng, Tidor, Zhao, Shi and Dong.
+- [Uniform sets with fewer progressions than every fixed power](../sources.md#src-cur-022) — Density theorem, specialization to four-term progressions. For small fixed α the construction claims size ⌈αN⌉, centered U² norm tending to zero and a progression density with limit superior at most α^{c log log(1/α)} for a constant c > 0.
+- [RuzsaUniform.lean](../sources.md#src-cur-023) — Conjectures.Ruzsa.coloring, uniformProgressions and ruzsa. The declarations record the coloring result and the density and uniformity conclusions.
+- [Ruzsa uniform progressions verification receipt](../sources.md#src-cur-024) — 13 December, root module and checked declarations. The project lists the declarations covered by its own verification run.
+
+**Limits and remaining work**
+
+- The proof and the correspondence of the Lean declarations to the cyclic formulation call for independent checks.
+
+<details>
+<summary>Search queries</summary>
+
+- Ruzsa problem 3.2 Green 13 uniform four term progressions
+- uniform sets fewer progressions every fixed power Lean Ruzsa
+
+
+</details>
 
 ### 2026-10-14
 

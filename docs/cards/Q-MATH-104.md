@@ -17,7 +17,7 @@ Ask whether every algebraic relation among matroid bases can be built from relat
 | Primary field | [Commutative and homological algebra](../domains/math.md#math-alg-comm) |
 | Related fields | [Enumerative and algebraic combinatorics](../domains/math.md#math-comb-enum), [Algebraic geometry](../domains/math.md#math-geom-alg) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-14 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -92,29 +92,31 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 
 **Proposed methods:**
 
-- Compare equivalent fiber and ideal formulations
-- Exact enumeration under explicitly declared limits
-- Binomial ideal-membership certificates
-- Investigate selected matroid classes and structural reductions
+- Compare connectivity under all two-basis replacements with connectivity under symmetric exchanges.
+- Enumerate a specified fiber exactly and record the rank, ground-set size, degree and element counts.
+- Check ideal membership or nonmembership using an exact algebraic certificate.
+- Compare a proposed matroid family with Ercan’s stated classes before treating it as a new case.
 
 **Expected obstacles:**
 
-- The same name is used for inequivalent conjectures, including variants already reported false.
-- Enumerating only symmetric exchanges is insufficient for this question.
-- Testing one degree or finitely many matroids cannot prove the universal statement.
-- A numerical or heuristic solver report is not a certificate of ideal nonmembership.
+- A fiber disconnected under symmetric exchanges may become connected when all quadratic replacements are allowed.
+- Failure of a quadratic Gröbner basis does not exclude generation by quadratics.
+- The reported 2^64 relaxations concern one family. The count does not represent that many distinct isomorphism classes.
+- Calculations in selected degrees cannot prove the unrestricted conjecture. A failed search for a representation is insufficient to certify nonmembership.
 
 ### Checks still needed
 
-- A current specialist literature review is still needed before committing to an unrestricted attempt; no exhaustive proof of open status is possible from this check.
-- Original White (1980) and the cited results on special classes have not been directly inspected here.
-- Recent preprints and their computational artifacts need independent review before their stronger-variant results are treated as settled atlas facts.
+- Check the hypotheses and proofs of Ercan’s exchange and relaxation results before using them to exclude a search region.
+- For a proposed counterexample, compare its move set with Larson’s Conjecture 1.1(3) and independently check that every allowed replacement was included.
+- Consult White’s original paper and subsequent work on the selected matroid class before making a novelty claim. The original attribution here comes through later papers.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The June 2026 source explicitly states quadratic generation as a conjecture. The July 2026 source separates it from the symmetric-exchange version it disproves and reports no counterexample to this weak version. A targeted update search found no later resolution, which is not proof of global open status.
+**Status basis:** Larson separates generation by arbitrary quadratics from generation by symmetric exchanges. Ercan reports further positive cases, including all relaxations in a family based on Larson’s example. The unrestricted quadratic-generation question remains open in these sources.
+
+[Dated literature checks and remaining limits](../candidates/Q-MATH-104.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
 **Exact problem / theorem locator:** SRC-MATH-104, Conjecture 1.1(3) and its toric-ideal interpretation; SRC-MATH-105, Conjecture 1.1.
 
@@ -126,11 +128,15 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 - [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105). Spencer Backman; Nathan Cheung; Michał Lasoń; Gaku Liu; Mateusz Michałek. 2026. [Read source](https://arxiv.org/html/2606.13960v1).
   - **Relevant sections:** Introduction, Conjecture 1.1 and Question 1.2; Sections 3 and 4.1, including the formal statements and cvc5 discussion. arXiv v1, submitted June 11, 2026; manuscript dated June 12, 2026.
   - **Source limitations:** The proof artifacts and solver certificate have not been rerun or independently checked here. A source-reported negative result is not a new atlas result.
+- [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005). Eren Ercan. 2026. [Read source](https://arxiv.org/abs/2612.02473).
+  - **Relevant sections:** Abstract, first and third paragraphs.
+  - **Source limitations:** The relaxation family does not exhaust matroids.
 
 ### Known results and partial progress
 
-- The inspected June 2026 paper states quadratic generation as Conjecture 1.1 and distinguishes it from the quadratic-Gröbner question.
-- Larson's July 2026 Conjecture 1.1 separates arbitrary quadratic moves from symmetric exchanges; Theorem 1.5 refutes the latter restriction, not the weak version targeted here.
+- Backman and coauthors state quadratic generation as Conjecture 1.1. Their Fano example concerns the stronger quadratic Gröbner basis property.
+- Larson’s Theorem 1.5 gives a counterexample to the symmetric-exchange condition in Conjecture 1.1(2). Part (3) allows every quadratic move preserving element multiplicities.
+- Ercan reports indexed basis exchange for matroids of rank or corank at most five, among other classes. He also reports quadratic generation for all 2^64 circuit-hyperplane relaxations of Larson’s matroid, despite an obstruction to symmetric exchanges.
 
 **Research value:** The question links combinatorial exchange structure to the algebra of matroid base configurations. A resolution would clarify what survives after stronger exchange and Gröbner-basis claims fail.
 
@@ -140,25 +146,32 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 
 ### Scope of the status check
 
-**Finding:** The inspected June and July 2026 preprints distinguish the weak conjecture from stronger claims they discuss or refute. Targeted searches for subsequent resolution or correction found no reliable later resolution of the weak form.
+**Finding:** Larson separates generation by arbitrary quadratics from generation by symmetric exchanges. Ercan reports further positive cases, including all relaxations in a family based on Larson’s example. The unrestricted quadratic-generation question remains open in these sources.
 
-**Search limits:** A scoped web and preprint check cannot establish absence of all later work. The conservative source_reports_open status is retained; recent stronger-variant proofs were not independently reproduced.
+**Search limits:** The new results are preprint claims. A restriction on which quadratics can generate the ideal changes the problem.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- White matroid toric ideal arbitrary quadratic generation Larson
+- Ercan exchange defects rank corank five relaxations
 
 **Sources checked:**
 
 - [Counterexamples to two conjectures about matroids](../sources.md#src-math-104)
 - [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105)
+- [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- Larson reports searching for but not obtaining a counterexample to Conjecture 1.1(3). This source report is not a benchmark of the present task.
-- Backman and coauthors report a Fano obstruction for the stronger Gröbner-basis property.
+- Larson reports looking for a counterexample to the arbitrary-quadratic version without finding one.
+- Backman and coauthors test the stronger Gröbner basis condition on the Fano matroid.
+- Ercan studies the difference between symmetric exchanges and all quadratic moves in relaxations of Larson’s example. The preprint reports quadratic generation even when the exchange obstruction persists.
 
 </details>
 
@@ -174,8 +187,9 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 - Michał Lasoń
 - Gaku Liu
 - Mateusz Michałek
+- Eren Ercan
 
-**Suggested citation:** White's 1980 conjecture, as formulated in Larson (2026), Counterexamples to two conjectures about matroids, arXiv:2607.02208v1, Conjecture 1.1(3); compare Backman et al. (2026), arXiv:2606.13960v1, Conjecture 1.1. The original paper is credited through these inspected sources.
+**Suggested citation:** For White’s 1980 conjecture, see Larson, Counterexamples to two conjectures about matroids, arXiv:2607.02208v1, Conjecture 1.1(3), and Backman et al., arXiv:2606.13960v1, Conjecture 1.1. For the exchange and relaxation results, see Ercan, White’s conjecture, exchange defects and sharp Gröbner bounds for matroids, arXiv:2612.02473, abstract.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -234,6 +248,15 @@ A resolution would settle a central structural question about matroid toric idea
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Add Ercan’s reported exchange and quadratic-generation results and distinguish their scope from the unrestricted weak White conjecture. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

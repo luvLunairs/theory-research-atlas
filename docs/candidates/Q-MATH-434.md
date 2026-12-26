@@ -10,24 +10,23 @@ For every finite abelian G of size N and A subset G of density alpha, are there 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** Green's author-maintained collection, last updated December 2025, poses this target at Problem 12. The cyclic indices specify the fifteen required sums; the target counts ordered ten-tuples. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.
+**Status basis:** Davis’s project reports the desired inequality for biregular hosts of density at least 1/4 and gives separate sufficient conditions at lower densities. It explicitly leaves the general question open.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** The ten-variable inequality in Green’s Problem 12, the quarter-density threshold and the scope of the accompanying formalization.
 
 **Information still needed**
 
-- No exhaustive later-literature search or proof audit was performed for this record.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The posted Lean checks cover spectral and moment hypotheses. They do not cover the quarter-density theorem.
 
 **Primary branch:** [Extremal and Ramsey theory](../domains/math.md#math-comb-ext). **Related branches:** None recorded.
 
-**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302).
+**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [Green 12 and the ten-vertex Möbius ladder](../sources.md#src-cur-019); [A quarter-density theorem for odd Möbius ladders](../sources.md#src-cur-020).
 
 **Exact locator:** Problem 12.
 
@@ -46,6 +45,35 @@ For every finite abelian G of size N and A subset G of density alpha, are there 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Davis’s project reports the desired inequality for biregular hosts of density at least 1/4 and gives separate sufficient conditions at lower densities. It explicitly leaves the general question open.
+
+**Search scope:** The ten-variable inequality in Green’s Problem 12, the quarter-density threshold and the scope of the accompanying formalization.
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Problem 12. The proposed bound counts assignments of ten variables subject to fifteen cyclic incidence conditions.
+- [Green 12 and the ten-vertex Möbius ladder](../sources.md#src-cur-019) — What Lean checks and the scope statement. The authors distinguish partial sufficient conditions from the full conjecture, which they leave open.
+- [A quarter-density theorem for odd Möbius ladders](../sources.md#src-cur-020) — 12 December, theorem for biregular hosts. The authors report the conjectured lower bound for densities at least 1/4, including the ten-vertex pattern.
+
+**Limits and remaining work**
+
+- The posted Lean checks cover spectral and moment hypotheses. They do not cover the quarter-density theorem.
+
+<details>
+<summary>Search queries</summary>
+
+- Green 12 ten vertex Möbius ladder abelian
+- quarter density odd Möbius ladders biregular hosts
+
+
+</details>
 
 ### 2026-10-14
 

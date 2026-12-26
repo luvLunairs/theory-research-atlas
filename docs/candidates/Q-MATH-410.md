@@ -16,7 +16,7 @@ For each fixed G=Fn semidirect Z, does an algorithm decide, from words w,h1,...,
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-301: 2026, SRC-MATH-601: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. A source-stated decision or definability question is indexed with its input promises; finite tests do not determine decidability.
 
@@ -27,7 +27,7 @@ For each fixed G=Fn semidirect Z, does an algorithm decide, from words w,h1,...,
 
 **Primary branch:** [Computability and degree theory](../domains/logic.md#logic-recur). **Related branches:** [Algebra](../domains/math.md#math-alg).
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601).
 
 **Exact locator:** Problem 21.62, I. Kapovich.
 

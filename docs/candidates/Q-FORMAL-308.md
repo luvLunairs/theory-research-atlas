@@ -10,23 +10,23 @@ Can isomorphism of arbitrary finite tournaments be decided deterministically in 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 paper solves bounded-VC and bounded-chromatic tournament classes, while retaining the unrestricted target.
+**Status basis:** The earlier source retains arbitrary tournaments as an open target. Neuen reports a fixed-parameter algorithm for tournaments excluding a fixed tournament F. Its dependence on |F| prevents a uniform polynomial conclusion.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-304: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Deterministic tournament isomorphism for unrestricted inputs versus classes defined by a forbidden tournament.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The reported parameterized bound leaves the unrestricted running time unresolved.
 
 **Primary branch:** [Algorithms and data structures](../domains/cs.md#cs-alg). **Related branches:** [Computational complexity](../domains/cs.md#cs-complex).
 
-**Sources:** [Isomorphism of tournaments with bounded VC dimension](../sources.md#src-formal-304).
+**Sources:** [Isomorphism of tournaments with bounded VC dimension](../sources.md#src-formal-304); [FPT Isomorphism Test for F-Free Tournaments](../sources.md#src-cur-061).
 
 **Exact locator:** Raßmann–Schweitzer, abstract and introduction, paragraph beginning 'Nevertheless'.
 
@@ -41,6 +41,37 @@ Can isomorphism of arbitrary finite tournaments be decided deterministically in 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The earlier source retains arbitrary tournaments as an open target. Neuen reports a fixed-parameter algorithm for tournaments excluding a fixed tournament F. Its dependence on |F| prevents a uniform polynomial conclusion.
+
+**Search scope:** Deterministic tournament isomorphism for unrestricted inputs versus classes defined by a forbidden tournament.
+
+**Inspected evidence**
+
+- [Isomorphism of tournaments with bounded VC dimension](../sources.md#src-formal-304) — Introduction, discussion of tournament isomorphism. The earlier paper treats bounded VC dimension and bounded chromatic number as restricted cases.
+- [FPT Isomorphism Test for F-Free Tournaments](../sources.md#src-cur-061) — Version 2, abstract. Neuen reports time f(|F|) n^O(1) for isomorphism of F-free tournaments.
+
+**Limits and remaining work**
+
+- The reported parameterized bound leaves the unrestricted running time unresolved.
+
+<details>
+<summary>Search queries</summary>
+
+- tournament isomorphism polynomial F free tournaments 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

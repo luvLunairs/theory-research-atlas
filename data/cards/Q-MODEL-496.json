@@ -10,12 +10,15 @@
   "statement": "For the main three-dimensional stabilizer-memory family with random embedding of Balasubramanian, Davydova and Lin, can the logical-zero thermal state |0><0|_L tensor rho_beta be initialized efficiently from an accessible state by the within-sector thermalization route in Section 1.3? Specify allowed initial controls, bath dynamics, temperature, preparation error, logical error and system-size scaling.",
   "source_ids": [
     "SRC-PHYS-013",
-    "SRC-PHYS-014"
+    "SRC-PHYS-014",
+    "SRC-CUR-089",
+    "SRC-CUR-090",
+    "SRC-CUR-091"
   ],
-  "source_locator": "Balasubramanian, Davydova and Lin, Section 1.3, item 2; later classical result, abstract and Section 1.",
+  "source_locator": "Balasubramanian, Davydova and Lin, §1.3, item 2. Hayden, Part I, abstract. Yuan, p. 5 and Appendix C, equation (C3). Open Quantum Problems, B16.",
   "status": "source_reports_open",
-  "status_basis": "Section 1.3 explicitly leaves efficient initialization untreated. The later two-dimensional classical stability result addresses a different task. A focused search found no solution for the stated quantum construction; this is not an exhaustive status determination.",
-  "last_checked": "2026-10-20",
+  "status_basis": "The original authors leave efficient passive initialization open. Hayden studies stability of a variant, and Yuan assumes a decoder-defined thermal encoding for the lifetime bound. The B16 catalogue continues to list passive initialization as unresolved.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "three-dimensional-passive-quantum-memory-thermal-initialization-bdl2026",
   "proposed_card": true,
@@ -26,7 +29,12 @@
   ],
   "curation_level": "C",
   "human_review_status": "pending",
-  "revision_history": [],
+  "revision_history": [
+    {
+      "date": "2026-12-26",
+      "change": "Separated the proposed initialization route from later stability and memory-lifetime results that assume an encoding."
+    }
+  ],
   "plain_summary": "A memory is useful only if information can be loaded into its protected state. This asks whether the proposed passive memory can be initialized without preparation taking prohibitively long.",
   "assumptions": [
     "Use the main random-embedding family in Sections 1.2.2 and 3, with the storage analysis in Section 5, and its thermal encoding. Specify the construction parameters and any probability statement over embeddings.",
@@ -42,10 +50,11 @@
     "Limit any obstruction to the protocols and parameter regime actually proved."
   ],
   "known_results": [
-    "The source reports a storage theorem for its main random-embedding construction using thermal encoding. Efficient initialization is left open.",
-    "Its suggested within-sector route may encounter energetic bottlenecks; a cited rapid-initialization argument has an unmet LDPC metacheck assumption.",
-    "The October follow-up treats two-dimensional classical stability, not this initialization problem.",
-    "The separate explicit-embedding construction in Sections 1.2.4 and 6 does not yet have the complete exponential-lifetime proof in this paper; its preparation cannot simply inherit the main construction's guarantee."
+    "Balasubramanian, Davydova and Lin analyze storage starting from a thermal encoding of the main random-embedding family. Section 1.3 leaves efficient passive initialization open.",
+    "The authors identify possible energetic bottlenecks. The rapid-initialization result cited in their footnote requires a low-density parity-check (LDPC) metacheck matrix, which this construction lacks.",
+    "The separate explicit-embedding construction in Sections 1.2.4 and 6 does not yet have the complete exponential-lifetime proof in this paper; its preparation cannot simply inherit the main construction's guarantee.",
+    "The October follow-up concerns two-dimensional classical stability. Hayden’s Part I studies a variant of the three-dimensional quantum memory in two regimes, thermal stability without perturbations and perturbative stability at zero temperature.",
+    "Yuan’s Theorem 11 uses a decoder-defined thermal encoding for its lifetime estimate. Neither this estimate nor the stability results give a preparation time for the original memory. The B16 catalogue lists passive initialization as open."
   ],
   "prerequisites": [
     "Stabilizer codes, syndrome sectors and Gibbs states.",
@@ -134,12 +143,12 @@
     "statement_alignment": "Ground-space encoding, mixed thermal encoding, active preparation and passive within-sector relaxation are distinct tasks."
   },
   "known_attempts": [
-    "The original outlook proposes a possible preparation route and describes obstacles; no project attempt has been run."
+    "Balasubramanian, Davydova and Lin suggest starting from an all-zero product state, measuring X stabilizers and allowing thermal relaxation within the logical sector. They separately ask about starting with both syndrome registers empty."
   ],
   "unresolved_checks": [
     "Choose a precise efficiency target and permitted controls.",
     "Audit dependencies in the memory theorem before using them.",
-    "Search for subsequent initialization results and compare their models."
+    "Check whether later results actually prepare the target state for the original random embedding. Compare the initial syndrome distribution, decoder and bath assumptions before applying a storage bound."
   ],
   "epistemic_layers": {
     "formal_validity": "A theorem applies only to its stated Hamiltonian and dynamics. Source inspection is not independent validation of the construction.",
@@ -151,7 +160,7 @@
       "Margarita Davydova",
       "Ting-Chun Lin"
     ],
-    "citation": "Balasubramanian, Davydova and Lin (2026), arXiv:2605.10943v1, Section 1.3. The later scope comparison uses Balasubramanian, Davydova, Lin and Thorngren (2026), arXiv:2610.22548v1.",
+    "citation": "Balasubramanian, Davydova and Lin (2026), arXiv:2605.10943v1, §1.3, item 2. Balasubramanian, Davydova, Lin and Thorngren (2026), arXiv:2610.22548v1. Patrick Hayden (2026), arXiv:2611.21749v1, Part I. Andrew C. Yuan (2026), arXiv:2612.02133v1, p. 5 and Appendix C, equation (C3). Open Quantum Problems, B16, maintained by Jean-Philippe Bruneton.",
     "curator_credit": "Compiled for Theory Research Atlas with Codex assistance."
   },
   "judgments": {
@@ -179,13 +188,17 @@
       "\"self-correcting quantum memory\" \"initialization\" 2026",
       "\"2605.10943\" \"initialization\" \"proof\"",
       "\"passive\" \"memory\" \"initialization\" \"Balasubramanian\" 2026",
-      "\"self-correcting\" \"initialization\" quantum memory September October 2026"
+      "\"self-correcting\" \"initialization\" quantum memory September October 2026",
+      "self-correcting quantum memory passive initialization Balasubramanian Davydova Lin Hayden Yuan thermal encoding"
     ],
     "checked_sources": [
       "SRC-PHYS-013",
-      "SRC-PHYS-014"
+      "SRC-PHYS-014",
+      "SRC-CUR-089",
+      "SRC-CUR-090",
+      "SRC-CUR-091"
     ],
-    "result": "Section 1.3 explicitly leaves efficient initialization untreated. The later two-dimensional classical stability result addresses a different task. A focused search found no solution for the stated quantum construction; this is not an exhaustive status determination.",
-    "limitations": "Focused later-work searches do not exclude unpublished or newly posted results. The underlying construction was not independently proved."
+    "result": "The original authors leave efficient passive initialization open. Hayden studies stability of a variant, and Yuan assumes a decoder-defined thermal encoding for the lifetime bound. The B16 catalogue continues to list passive initialization as unresolved.",
+    "limitations": "Lifetime bounds and static stability do not supply a preparation procedure or its mixing time. The cited results concern models of encoded systems."
   }
 }

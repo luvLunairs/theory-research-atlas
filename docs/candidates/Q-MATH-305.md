@@ -16,7 +16,7 @@ For every finite group G and prime p, is sum_{φ∈IBr_p(G)} φ(1)^2 ≥ |G|_{p'
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -26,9 +26,9 @@ For every finite group G and prime p, is sum_{φ∈IBr_p(G)} φ(1)^2 ≥ |G|_{p'
 
 **Primary branch:** [Groups and representation theory](../domains/math.md#math-alg-rep). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
 
-**Exact locator:** Kourovka Problem 21.91, p. 190; conjecture W. Willems, proposer G. Malle.
+**Exact locator:** October edition, Kourovka Problem 21.91, p. 190; conjecture W. Willems, proposer G. Malle.
 
 **Potential difficulty:** High. The p=2 theorem does not cover arbitrary modular characteristic; specialized character theory is essential.
 

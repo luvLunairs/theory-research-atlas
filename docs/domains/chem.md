@@ -6,7 +6,7 @@ Models of molecular structure, reactions and material behavior.
 
 **Boundary:** A model calculation cannot certify a real compound or reaction without evidence.
 
-**Research sources: 18 · Primary tasks: 22 · Full cards: 1 · Cross-linked tasks: 2.**
+**Research sources: 20 · Primary tasks: 22 · Full cards: 1 · Cross-linked tasks: 2.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -22,7 +22,7 @@ Models of molecular structure, reactions and material behavior.
 | [Audit uniform coordinate scaling in an exchange functional](../candidates/Q-MODEL-008.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-008 |
 | [Reproduce a product-form stationary distribution on a conserved reaction class](../candidates/Q-MODEL-012.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-012 |
 | [Verify equilibrium for an overdamped quartic potential](../candidates/Q-MODEL-106.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-106 |
-| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-308 |
+| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MODEL-308 |
 | [Physical consequences of the Hohenberg–Kohn function-space gap](../candidates/Q-MODEL-418.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-418 |
 | [Thermal counterpart of Hohenberg–Kohn domain restrictions](../candidates/Q-MODEL-419.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-419 |
 | [Operational derivatives for conventional Kohn–Sham calculations](../candidates/Q-MODEL-420.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-420 |
@@ -68,6 +68,8 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [Perspective on Moreau–Yosida regularization in density-functional theory](../sources.md#src-phys-907) | Research entry | 2026 |
 | [Global fixed point proof of time-dependent density-functional theory](../sources.md#src-phys-925) | Research entry | 2010 |
 | [V-Representability Beyond Singular Times in Time-Dependent Density Functional Theory: The Hubbard Dimer Case](../sources.md#src-phys-926) | Research entry | 2026 |
+| [Positive recurrence of weakly reversible stochastic reaction networks with mass-action kinetics](../sources.md#src-cur-073) | Research entry | 2026 |
+| [Weakly reversible stochastic mass-action systems are positive recurrent](../sources.md#src-cur-074) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -181,7 +183,7 @@ Mathematical structure of chemical reaction systems.
 
 **Representative objects:** mass-action ODEs, stoichiometry, detailed balance.
 
-**Direct source entries:** [Chemical Reaction Network Theory](../sources.md#src-model-005), [Network Theory Part 24](../sources.md#src-model-006), [Product-form stationary distributions for deficiency zero chemical reaction networks](../sources.md#src-model-016), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Stochastically modeled weakly reversible reaction networks with a single linkage class](../sources.md#src-model-303), [Solving the chemical recurrence conjecture in two dimensions](../sources.md#src-model-304), [What makes a reaction network chemical?](../sources.md#src-model-410), [Results and publications — ConStRAINeD](../sources.md#src-phys-802).
+**Direct source entries:** [Chemical Reaction Network Theory](../sources.md#src-model-005), [Network Theory Part 24](../sources.md#src-model-006), [Product-form stationary distributions for deficiency zero chemical reaction networks](../sources.md#src-model-016), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Stochastically modeled weakly reversible reaction networks with a single linkage class](../sources.md#src-model-303), [Solving the chemical recurrence conjecture in two dimensions](../sources.md#src-model-304), [What makes a reaction network chemical?](../sources.md#src-model-410), [Results and publications — ConStRAINeD](../sources.md#src-phys-802), [Positive recurrence of weakly reversible stochastic reaction networks with mass-action kinetics](../sources.md#src-cur-073), [Weakly reversible stochastic mass-action systems are positive recurrent](../sources.md#src-cur-074).
 
 **Primary tasks in this branch and its descendants**
 

@@ -10,25 +10,25 @@ Does the arithmetic term-rewriting system in Cohen and Watson's 1991 paper termi
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** The entry was first dated 1993; later references on the page do not constitute a current-status audit.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
 
 **Information still needed**
 
-- Recover the exact original rules; the related system whose termination is cited on the page is not automatically identical.
+- The RTA page identifies the paper but does not reproduce the rules. Verify the exact rule list in the original chapter before using an implementation.
 
 **Primary branch:** [Programming languages and verification theory](../domains/cs.md#cs-semantics). **Related branches:** None recorded.
 
 **Sources:** [RTA Problem 65: Termination of Cohen–Watson arithmetic](../sources.md#src-formal-470).
 
-**Exact locator:** Problem 65
+**Exact locator:** RTA Problem 65, [CW91]. D. Cohen and Phil Watson, An efficient representation of arithmetic for term rewriting, RTA 1991, LNCS 488, pp. 240–251.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
@@ -45,6 +45,24 @@ Does the arithmetic term-rewriting system in Cohen and Watson's 1991 paper termi
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+The cited termination theorem concerns a related system. A proof for the original rules requires a direct comparison.
+
+**Search scope:** Compared the indexed wording with RTA Problem 65, [CW91]. D. Cohen and Phil Watson, An efficient representation of arithmetic for term rewriting, RTA 1991, LNCS 488, pp. 240–251.
+
+**Inspected evidence**
+
+- [RTA Problem 65: Termination of Cohen–Watson arithmetic](../sources.md#src-formal-470) — RTA Problem 65, [CW91]. D. Cohen and Phil Watson, An efficient representation of arithmetic for term rewriting, RTA 1991, LNCS 488, pp. 240–251. The cited termination theorem concerns a related system. A proof for the original rules requires a direct comparison.
+
+**Limits and remaining work**
+
+- The RTA page identifies the paper but does not reproduce the rules. Verify the exact rule list in the original chapter before using an implementation.
 
 ### 2026-10-14
 

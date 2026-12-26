@@ -17,7 +17,7 @@ A compact algebraic expression may expand into too many terms to list. Can one a
 | Primary field | [Circuit and algebraic complexity](../domains/cs.md#cs-complex-circuit) |
 | Related fields | [Algorithms and data structures](../domains/cs.md#cs-alg), [Algebra](../domains/math.md#math-alg) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-20 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [No trial priority assigned](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -115,7 +115,7 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 
 [Dated literature checks and remaining limits](../candidates/Q-FORMAL-010.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** SRC-FORMAL-007 introduction and section 5; SRC-IMPACT-011 introduction, theorems 1.1-1.2 and definitions 2.1-2.2; SRC-IMPACT-012 corollary 2.7; SRC-IMPACT-013 introduction and theorem 1. SRC-IMPACT-014 definitions 2.2.1 and 2.2.6, theorem 2.2.8 and section 2.6; SRC-IMPACT-015 section 1.1.
+**Exact problem / theorem locator:** Circuit definitions and the bit cost of rational constants in SRC-IMPACT-014, Definitions 2.2.1 and 2.2.6 and the following paragraph. The polynomial formal-degree restriction specifies the atlas version. See also SRC-FORMAL-007, introduction and §5, Kaplan and Shpilka, Theorems 1.1–1.2, SRC-IMPACT-012, Corollary 2.7, SRC-IMPACT-013, Theorem 1, and SRC-IMPACT-015, §1.1.
 
 ### Sources
 
@@ -137,6 +137,9 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 - [Near-Optimal Bootstrapping of Hitting Sets for Algebraic Models](../sources.md#src-impact-015). Mrinal Kumar; Ramprasad Saptharishi; Anamay Tengse. 2023. [Read source](https://theoryofcomputing.org/articles/v019a012/v019a012.pdf).
   - **Relevant sections:** Theory of Computing 19(12), 1-30; published 31 December 2023; section 1.1 and footnotes 2-3.
   - **Source limitations:** Used for problem formulation; bootstrapping proofs were not independently checked and the paper is not a 2026 status survey.
+- [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-cur-002). Nimrod Kaplan; Amir Shpilka. 2026. [Read source](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2026.25).
+  - **Relevant sections:** CCC 2026, Article 25, introduction and Theorems 1.1–1.2.
+  - **Source limitations:** Conference version of the work cited as SRC-IMPACT-011. The result does not cover general circuits.
 
 ### Known results and partial progress
 
@@ -178,6 +181,7 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 - [Homomorphism Indistinguishability, Multiplicity Automata Equivalence, and Polynomial Identity Testing](../sources.md#src-impact-013)
 - [Independence in Algebraic Complexity Theory](../sources.md#src-impact-014)
 - [Near-Optimal Bootstrapping of Hitting Sets for Algebraic Models](../sources.md#src-impact-015)
+- [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-cur-002)
 
 </details>
 
@@ -270,6 +274,7 @@ No project attempts or human reviews have been recorded.
 | Date | Change |
 | --- | --- |
 | 2026-10-20 | Specified polynomial bit complexity, rational input encoding and formal degree; recorded restricted-model results with their exact scope. |
+| 2026-12-26 | Clarified the rational encoding and degree assumptions and linked the CCC proceedings. |
 
 </details>
 

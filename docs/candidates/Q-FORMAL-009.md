@@ -10,24 +10,23 @@ Does there exist a set of 3-dimensional subspaces of F_2^7 such that every 2-dim
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-06.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** Kurz (2025), Section 6, retains the binary q-Fano plane as unknown. The surviving automorphism restriction allows order two; the stronger 2017 trivial-automorphism claim was withdrawn. This scoped search did not establish a later resolution.
+**Status basis:** Kurz records existence as unknown and allows automorphisms of order two. The stronger trivial-automorphism claim was withdrawn. Braun now reports an upper bound of 22 alpha-points in any such plane.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The dated literature check records the exact source versions inspected on 2026-11-06.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Existence of a binary q-Fano plane and a recent restriction on its derived line spreads.
 
 **Information still needed**
 
-- Any symmetry-based nonexistence search must state its restricted scope; it cannot exclude designs outside that scope.
-- Select a concrete search or proof task and document resources and an independent exact checker.
+- The alpha-point estimate assumes a plane exists. It supplies neither a construction nor a nonexistence proof.
 
 **Primary branch:** [Coding theory](../domains/info.md#info-codes). **Related branches:** [Geometry](../domains/math.md#math-geom), [Combinatorics and discrete mathematics](../domains/math.md#math-comb).
 
-**Sources:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008); [Constructions and bounds for subspace codes](../sources.md#src-phys-702); [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703); [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704).
+**Sources:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008); [Constructions and bounds for subspace codes](../sources.md#src-phys-702); [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703); [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704); [At most twenty-two alpha-points in a binary q-Fano plane](../sources.md#src-cur-058).
 
 **Exact locator:** Etzion, Research problem 36; Kurz, Section 6 and Theorem 6.2; Kiermaier et al., Theorem 1; Bamberg et al., v2 withdrawal notice.
 
@@ -46,6 +45,32 @@ Does there exist a set of 3-dimensional subspaces of F_2^7 such that every 2-dim
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Kurz records existence as unknown and allows automorphisms of order two. The stronger trivial-automorphism claim was withdrawn. Braun now reports an upper bound of 22 alpha-points in any such plane.
+
+**Search scope:** Existence of a binary q-Fano plane and a recent restriction on its derived line spreads.
+
+**Inspected evidence**
+
+- [At most twenty-two alpha-points in a binary q-Fano plane](../sources.md#src-cur-058) — Abstract. Braun reports that a binary q-Fano plane could have at most 22 points at which the derived line spread is Desarguesian.
+
+**Limits and remaining work**
+
+- The alpha-point estimate assumes a plane exists. It supplies neither a construction nor a nonexistence proof.
+
+<details>
+<summary>Search queries</summary>
+
+- binary q-Fano plane existence alpha points 2026
+
+
+</details>
 
 ### 2026-11-06
 

@@ -2,7 +2,7 @@
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
-How dense must a network be to make identical phase oscillators synchronize from almost all starting phases? The historical target is whether three quarters is sharp for this dynamical guarantee. A weaker condition, absence of nonsynchronous local minima, must be assessed separately.
+How dense must a network be for identical phase oscillators to synchronize from almost every starting configuration? Two December preprints report a sharp threshold near 0.692908, below the historical proposal of 3/4. The key issue is how degenerate equilibria affect the dynamics.
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-104%3A+Determine+the+sharp+connectivity+threshold+for+homogeneous+Kuramoto+synchronization&target=Q-FORMAL-104) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-104%3A+Determine+the+sharp+connectivity+threshold+for+homogeneous+Kuramoto+synchronization&target=Q-FORMAL-104)
 
@@ -17,7 +17,7 @@ How dense must a network be to make identical phase oscillators synchronize from
 | Primary field | [Dynamics on networks and collective behavior](../domains/net.md#net-dynamics) |
 | Related fields | [Dynamical systems and ergodic theory](../domains/math.md#math-dyn), [Extremal and Ramsey theory](../domains/math.md#math-comb-ext) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-11-05 |
+| Current status | [Needs further verification](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -27,11 +27,11 @@ How dense must a network be to make identical phase oscillators synchronize from
 
 ### Precise statement
 
-For finite simple undirected graphs with identical natural frequencies and unit positive edge coupling, let mu_c be the infimum of thresholds guaranteeing convergence to the all-in-phase state from almost every initial phase configuration whenever minimum degree/(n-1) exceeds the threshold. Determine whether mu_c = 3/4. This concerns nonlinear almost-everywhere global synchronization, not merely the absence of positive eigenvalues at selected equilibria.
+For finite simple undirected graphs with identical natural frequencies and unit positive edge coupling, let mu_c be the infimum of thresholds guaranteeing convergence to the all-in-phase state from almost every initial phase configuration whenever minimum degree/(n-1) exceeds the threshold. Determine the exact value of mu_c. The historical conjecture proposed 3/4. This concerns nonlinear almost-everywhere global synchronization, not merely the absence of positive eigenvalues at selected equilibria.
 
-**Required output:** Develop a proof of sharpness or a stronger universal synchronization theorem. A bounded first deliverable is a fully checkable stable nonsynchronized equilibrium certificate or a precisely delimited list of inconclusive or unstable cases.
+**Required output:** Assess the claimed threshold by checking the upper bound on almost-everywhere convergence and the sequence of obstructions approaching it from below. For the finite pilot, provide a certified obstruction or a list of classified and unresolved cases.
 
-**Scope:** The literature target ranges over all finite graphs. A curator-proposed first milestone explores connected circulants with 8≤n≤32 and twisted equilibria theta_j=2pi qj/n, 1≤q&lt;n. At most 1,000 declared (graph,q) pairs are considered. This family and cap are not asserted novel or sufficient to settle the threshold.
+**Scope:** The threshold ranges over all finite simple graphs. The curator-proposed pilot, pending review, covers at most 1,000 pairs of connected circulants with 8 ≤ n ≤ 32 and twists θⱼ = 2πqj/n, 1 ≤ q &lt; n. It tests finite stability certificates. It cannot certify sharpness or reproduce the large limiting constructions.
 
 ### Assumptions
 
@@ -45,7 +45,7 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 1. Record the graph, connectivity, degree, phase pattern and exact equilibrium equations.
 2. To certify a useful local obstruction, prove the Jacobian is strictly negative definite on the complement of the uniform-rotation vector. Explain why this gives an open basin and defeats almost-everywhere synchronization.
 3. If any additional eigenvalue is zero, report nonlinear stability as unresolved unless a separate nonlinear argument is supplied.
-4. Report the achieved degree density exactly and compare it with prior constructions. A finite example or failed search does not establish mu_c=3/4.
+4. For the full threshold, match the upper and lower bounds in the same degree convention. Explain how exceptional initial conditions are controlled. A single finite obstruction gives a lower bound only.
 
 ### Background needed
 
@@ -71,12 +71,14 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 
 ### Verification steps
 
-1. Reconstruct A from the saved edge list, verify simplicity, symmetry and connectivity, and compute delta(G)/(n−1) exactly.
-2. Check every equilibrium residual using exact trigonometric identities; floating-point cancellation is insufficient.
-3. Construct J_ij=A_ij cos(theta_j−theta_i) off diagonal and J_ii=−sum_(j≠i)J_ij independently from the search routine.
-4. Verify the rotation zero mode and exact strict negativity on its orthogonal complement with a separate algebraic or certified-interval implementation.
-5. Explain the nonlinear implication of strict reduced stability, and have a dynamics specialist audit any extra-zero case.
-6. Compare any claimed density improvement or graph family against the cited constructions and later literature before naming it new.
+1. Compare the two degree normalizations, including strict versus weak inequalities, for every claimed upper bound and limiting family.
+2. For the dynamics, identify where each analytic hypothesis enters and verify the measure-zero claim for the full exceptional set.
+3. Reconstruct A from the saved edge list, verify simplicity, symmetry and connectivity, and compute delta(G)/(n−1) exactly.
+4. Check every equilibrium residual using exact trigonometric identities; floating-point cancellation is insufficient.
+5. Construct J_ij=A_ij cos(theta_j−theta_i) off diagonal and J_ii=−sum_(j≠i)J_ij independently from the search routine.
+6. Verify the rotation zero mode and exact strict negativity on its orthogonal complement with a separate algebraic or certified-interval implementation.
+7. Explain the nonlinear implication of strict reduced stability, and have a dynamics specialist audit any extra-zero case.
+8. Compare any claimed density improvement or graph family against the cited constructions and later literature before naming it new.
 
 **Statement alignment:** Retain unit symmetric coupling, identical frequencies, density divided by n−1 and almost-everywhere convergence. Stable nonuniform equilibria are sufficient obstructions; marginal critical points alone are not.
 
@@ -102,22 +104,24 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 - Absence of positive Jacobian eigenvalues does not establish nonlinear attraction when additional zero eigenvalues occur.
 - A few stable examples cannot prove sharpness without a sequence approaching the threshold.
 - A theorem about local minima needs careful comparison with the dynamical almost-everywhere definition.
+- A formal statement may assume analytic results. Their applicability to the phase dynamics requires a separate check.
 
 ### Checks still needed
 
+- Compare both December statements, their analytic assumptions and the certificates used in the upper bounds.
+- Check that the obstruction sequence has the claimed limiting degree and a basin of positive measure in each example.
 - Establish whether a proposed finite family or density has already been classified.
 - Determine nonlinear behavior separately whenever the reduced Jacobian is singular.
-- Compare proposed improvements with SRC-FORMAL-620 and subsequent work; independently review its proof and obtain the supporting scripts before claiming a reproduction.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The dynamical 3/4 conjecture remains source-reported open. Later papers distinguish it from a local-minimum conjecture and report new bounds; see the dated literature check. These preprint claims have not received independent review here.
+**Status basis:** Huang and O’Keeffe report a threshold of about 0.6929077064 for almost-everywhere synchrony. Both claims address the dynamics. The earlier 3/4 proposal is above even the previously reported upper bound.
 
 [Dated literature checks and remaining limits](../candidates/Q-FORMAL-104.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
-**Exact problem / theorem locator:** Kassabov et al., abstract and Sections I, VI; McRae (2026 v2), Section 3.4.3; Lepsveridze and Zhang (2026), Theorem 1, footnote 1 and Remark 1; O'Keeffe (2026), Section I, footnotes 1–2 and Theorem 1
+**Exact problem / theorem locator:** Kassabov et al., abstract and Sections I, VI; McRae (2026 v2), Section 3.4.3; Lepsveridze and Zhang (2026), Theorem 1, footnote 1 and Remark 1; O'Keeffe (2026), Section I, footnotes 1–2 and Theorem 1. Huang, Theorem 1.1 and Table 1. O’Keeffe, December revision, Theorem 1(b).
 
 ### Sources
 
@@ -136,14 +140,21 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 - [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620). Kevin P. O'Keeffe. 2026. [Read source](https://arxiv.org/html/2610.21271v1).
   - **Relevant sections:** 15 October 2026; Section I, equations (2)–(3), footnotes 1–2; Section V, Theorem 1, Proposition 1 and Lemmas 1–2
   - **Source limitations:** Proofs and interval certificates were not independently checked; the cited scripts were not obtained or run.
+- [A formally verified proof of the critical connectivity of Kuramoto networks](../sources.md#src-cur-034). Ting-Chun Huang. 2026. [Read source](https://arxiv.org/abs/2612.29420).
+  - **Relevant sections:** Version 2, Theorem 1.1 and the lower panel of Table 1, p. 3.
+  - **Source limitations:** The dynamical formalization assumes the Łojasiewicz gradient inequality and the limiting-secant theorem of Kurdyka, Mostowski and Parusiński. No independent replay is recorded.
+- [The critical connectivity of Kuramoto networks is 0.6929077...](../sources.md#src-cur-035). Kevin P. O’Keeffe. 2026. [Read source](https://arxiv.org/abs/2612.25900).
+  - **Relevant sections:** Version 2, Theorem 1(b), p. 7 and Appendix G.
+  - **Source limitations:** O’Keeffe reports a statement audit. The Lean result for dynamics assumes the Łojasiewicz inequality. No independent replay is recorded here.
 
 ### Known results and partial progress
 
-- Kassabov, Strogatz and Townsend prove the sufficient 3/4 density threshold.
-- McRae's August 2026 Section 3.4.3 records the historical sharpness conjecture; later sources below distinguish its formulations.
+- Kassabov, Strogatz and Townsend gave a 3/4 bound for stable equilibria. McRae records the historical conjecture about almost-everywhere synchronization in Section 3.4.3.
 - Townsend, Stillman and Strogatz provide explicit circulant constructions and spectra. Examples approaching 3/4 with marginal second-order conditions are not automatically stable nonlinear obstructions.
 - Lepsveridze and Zhang (SRC-FORMAL-619) report a strict upper bound below 3/4 for the local-minimum threshold, refuting that version of the conjecture. Their normalization is (delta+1)/n; Remark 1 leaves the dynamical extension unfinished.
-- O'Keeffe (SRC-FORMAL-620) reports a lower bound mu_0=(4+2q*)/(7+q*)=0.6929077063... for both thresholds. Here q* is the unique root in (0,1) of 9q^8+72q^7+288q^6+448q^5+470q^4+88q^3−208q^2−128q−15. Section I retains 3/4 as the dynamical upper bound.
+- O'Keeffe (SRC-FORMAL-620) reports a lower bound mu_0=(4+2q*)/(7+q*)=0.6929077063... for both thresholds. Here q* is the unique root in (0,1) of 9q^8+72q^7+288q^6+448q^5+470q^4+88q^3−208q^2−128q−15. This was a lower-bound construction.
+- Huang’s Table 1 records a later dynamical upper bound of 0.717 by O’Keeffe. In December, Huang and O’Keeffe each reported equality of the local-minimum and dynamical thresholds at μ₀ ≈ 0.6929077064.
+- Huang’s Theorem 1.1 uses (δ(G)+1)/n ≥ μ₀ for the upper guarantee. The lower-bound examples approach μ₀ from below in δ(G)/(n−1). The two degree fractions differ at finite n.
 
 **Research value:** A sharp threshold would connect graph density with a global nonlinear property. Small certified constructions can guide a structural argument, but duplicating a known family does not improve the bound.
 
@@ -154,9 +165,9 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 
 ### Scope of the status check
 
-**Finding:** The scoped update supports retaining the exact dynamical question. It does not certify any new proof or establish an exhaustive current status.
+**Finding:** Huang and O’Keeffe report a threshold of about 0.6929077064 for almost-everywhere synchrony. Both claims address the dynamics. The earlier 3/4 proposal is above even the previously reported upper bound.
 
-**Search limits:** Checked identified primary passages and targeted update searches. No independent proof audit, certificate replay or exhaustive novelty review was performed.
+**Search limits:** Check the degree normalization, exceptional initial conditions and analytic inputs before treating the claimed sharp value as settled.
 
 <details>
 <summary>Literature references checked</summary>
@@ -166,6 +177,7 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 - Kuramoto "dynamical" "3/4" "2026"
 - "2608.20010" correction OR dynamical OR synchronization
 - "2610.21271" correction OR synchronization
+- Kuramoto networks critical connectivity almost every synchronization December 2026
 
 **Sources checked:**
 
@@ -173,6 +185,9 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 - [Benign landscapes for synchronization on spheres via normalized Laplacian matrices](../sources.md#src-formal-106)
 - [Graphs with connectivity 3/4 - epsilon are globally synchronizing](../sources.md#src-formal-619)
 - [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620)
+- [Dense networks that do not synchronize and sparse ones that do](../sources.md#src-formal-104)
+- [A formally verified proof of the critical connectivity of Kuramoto networks](../sources.md#src-cur-034)
+- [The critical connectivity of Kuramoto networks is 0.6929077...](../sources.md#src-cur-035)
 
 </details>
 
@@ -181,6 +196,7 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 
 - The 2020 circulant constructions, the 2021 density theorem and the 2026 normalized-Laplacian analysis are external records. No project search or simulation has been run.
 - The 2026 preprints SRC-FORMAL-619 and SRC-FORMAL-620 supply later external results. O'Keeffe reports AI-assisted research; its proofs and computations have not been reproduced here.
+- Huang and O’Keeffe describe Lean developments. Huang lists the Łojasiewicz gradient inequality and a limiting-secant theorem as hypotheses for the dynamics. O’Keeffe reports a statement audit and takes the Łojasiewicz inequality as a hypothesis in part (b). Neither development has been replayed by the Atlas.
 
 </details>
 
@@ -197,8 +213,9 @@ For finite simple undirected graphs with identical natural frequencies and unit 
 - Saba Lepsveridze
 - Sam Zhang
 - Kevin P. O'Keeffe
+- Ting-Chun Huang
 
-**Suggested citation:** Townsend, Stillman and Strogatz (2020), arXiv:1906.10627v4; Kassabov, Strogatz and Townsend (2021), arXiv:2105.11406v1; McRae (2026 revision), arXiv:2503.18801v2, Sections 3.4.3–3.4.4. The capped circulant pilot is curator-proposed. Later results: Lepsveridze and Zhang (20 August 2026), arXiv:2608.20010v1; O'Keeffe (15 October 2026), arXiv:2610.21271v1.
+**Suggested citation:** Townsend, Stillman and Strogatz (2020), arXiv:1906.10627v4; Kassabov, Strogatz and Townsend (2021), arXiv:2105.11406v1; McRae (2026 revision), arXiv:2503.18801v2, Sections 3.4.3–3.4.4. The capped circulant pilot is curator-proposed. Later results: Lepsveridze and Zhang (20 August 2026), arXiv:2608.20010v1; O'Keeffe (15 October 2026), arXiv:2610.21271v1. For the claimed exact threshold, see Huang, arXiv:2612.29420v2, Theorem 1.1 and Table 1, and O’Keeffe, arXiv:2612.25900v2, Theorem 1 and Appendix G.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -235,14 +252,14 @@ The literature supports the question; no project answer has been submitted for r
 
 **Novelty:** Requires future literature review.
 
-The exact dynamical target is retained. Novelty of any proposed family, obstruction or improvement requires comparison with the later sources and subsequent work.
+Two December preprints claim the same sharp value. Compare any proposed argument or family with both and identify what it adds.
 
 <details>
 <summary>Difficulty and significance</summary>
 
 **Difficulty:** High.
 
-The historical dynamical sharpness question is still source-reported open. A bounded search does not establish its all-graph statement.
+The proposed threshold combines an all-graph upper bound, counterexamples approaching the same density and control of the basins of degenerate equilibria.
 
 **Evidence type:** Editorial estimate not measured.
 
@@ -264,6 +281,7 @@ No project attempts or human reviews have been recorded.
 | Date | Change |
 | --- | --- |
 | 2026-11-05 | Added later sources and clarified their distinct threshold definitions; preserved the original dynamical statement and pending human review. |
+| 2026-12-26 | Recorded the December threshold claims and separated the dynamical argument from local stability and finite tests. |
 
 </details>
 
@@ -279,7 +297,7 @@ No project attempts or human reviews have been recorded.
 | Primary domain ID | `NET.DYNAMICS` |
 | Cross-domain IDs | `MATH.DYN`, `MATH.COMB.EXT` |
 | Origin code | `literature_open` |
-| Status code | `source_reports_open` |
+| Status code | `unverified` |
 | Curator-designed scope | No |
 | Detailed entry | Yes |
 | Record level | `C` |

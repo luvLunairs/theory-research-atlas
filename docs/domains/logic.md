@@ -6,7 +6,7 @@ Formal reasoning, definability and foundational systems.
 
 **Boundary:** Metamathematical claims specify their ambient logic and axioms.
 
-**Research sources: 24 · Primary tasks: 24 · Full cards: 1 · Cross-linked tasks: 8.**
+**Research sources: 31 · Primary tasks: 24 · Full cards: 1 · Cross-linked tasks: 8.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -21,12 +21,12 @@ Formal reasoning, definability and foundational systems.
 | [Reconstruct the stable Ramsey omega-model separation](../candidates/Q-FORMAL-011.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-FORMAL-011 |
 | [Exact finite satisfiability for a small monadic fragment](../cards/Q-MATH-101.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-MATH-101 |
 | [Superpolynomial lower bounds for unrestricted Frege proofs](../candidates/Q-FORMAL-312.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-312 |
-| [Superpolynomial AC0[2]-Frege lower bounds for known tautologies](../candidates/Q-FORMAL-313.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-313 |
+| [Superpolynomial AC0[2]-Frege lower bounds for known tautologies](../candidates/Q-FORMAL-313.md) | Frontier | Literature-origin question | Unverified | Outline · Q-FORMAL-313 |
 | [Constant-depth IPS lower bounds for unsatisfiable CNF families](../candidates/Q-FORMAL-314.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-314 |
 | [Existence of a p-optimal propositional proof system](../candidates/Q-FORMAL-315.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-315 |
 | [Existence of a p-optimal proof system for true quantified Boolean formulas](../candidates/Q-FORMAL-316.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-316 |
-| [Vaught's conjecture for complete first-order theories](../candidates/Q-FORMAL-322.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-322 |
-| [The infinitary Vaught conjecture](../candidates/Q-FORMAL-323.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-323 |
+| [Vaught's conjecture for complete first-order theories](../candidates/Q-FORMAL-322.md) | Frontier | Literature-origin question | Unverified | Outline · Q-FORMAL-322 |
+| [The infinitary Vaught conjecture](../candidates/Q-FORMAL-323.md) | Frontier | Literature-origin question | Unverified | Outline · Q-FORMAL-323 |
 | [Martin's conjecture, part 1, under determinacy](../candidates/Q-FORMAL-324.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-324 |
 | [Martin's conjecture, part 2, under determinacy](../candidates/Q-FORMAL-325.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-325 |
 | [Sacks's degree-invariant intermediate c.e. operator question](../candidates/Q-FORMAL-326.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-326 |
@@ -38,7 +38,7 @@ Formal reasoning, definability and foundational systems.
 | [Universal expressibility of one group word from others](../candidates/Q-MATH-406.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-406 |
 | [Expressibility over all finite groups](../candidates/Q-MATH-407.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-407 |
 | [Computability of primitive length in a free group](../candidates/Q-MATH-408.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-408 |
-| [Effective coherence of free-by-cyclic groups](../candidates/Q-MATH-409.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-409 |
+| [Effective coherence of free-by-cyclic groups](../candidates/Q-MATH-409.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-409 |
 | [Uniform subgroup membership in a fixed free-by-cyclic group](../candidates/Q-MATH-410.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-410 |
 | [Decidability of mapping-class-group first-order theories](../candidates/Q-MATH-411.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-411 |
 | [Solvability of equations and inequations in mapping class and braid groups](../candidates/Q-MATH-412.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-412 |
@@ -79,6 +79,13 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](../sources.md#src-land-906) | Research entry | 2026 |
 | [Vaught's Conjecture for Sums of Products of Rooted Trees](../sources.md#src-math-910) | Research entry | 2026 |
 | [Optimal Proof Systems for Complex Sets are Hard to Find](../sources.md#src-math-927) | Research entry | 2024 |
+| [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001) | Research entry | 2026 |
+| [Characterizing Propositional Proofs as Noncommutative Formulas](../sources.md#src-cur-001) | Research entry | 2018 |
+| [Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas](../sources.md#src-cur-043) | Research entry | 2026 |
+| [Vaught’s conjecture is false](../sources.md#src-cur-044) | Research entry | 2026 |
+| [A short counterexample to the first-order Vaught conjecture](../sources.md#src-cur-045) | Research entry | 2026 |
+| [A counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-046) | Research entry | 2026 |
+| [A Lean-verified counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-047) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -187,7 +194,7 @@ Structures defined by formal theories.
 
 **Representative objects:** definability, stability, valued fields.
 
-**Direct source entries:** [Trakhtenbrot's Theorem in Coq: Finite Model Theory through the Constructive Lens](../sources.md#src-math-101), [Mathematics Subject Classification 2020: classification list](../sources.md#src-base-015), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [Scott Analysis below the Vaught Ordinal](../sources.md#src-formal-314), [Vaught's Conjecture for Sums of Products of Rooted Trees](../sources.md#src-math-910).
+**Direct source entries:** [Trakhtenbrot's Theorem in Coq: Finite Model Theory through the Constructive Lens](../sources.md#src-math-101), [Mathematics Subject Classification 2020: classification list](../sources.md#src-base-015), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [Scott Analysis below the Vaught Ordinal](../sources.md#src-formal-314), [Vaught's Conjecture for Sums of Products of Rooted Trees](../sources.md#src-math-910), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001), [Vaught’s conjecture is false](../sources.md#src-cur-044), [A short counterexample to the first-order Vaught conjecture](../sources.md#src-cur-045), [A counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-046), [A Lean-verified counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-047).
 
 **Primary tasks in this branch and its descendants**
 
@@ -230,7 +237,7 @@ Proof systems and their strength or computational content.
 
 **Representative objects:** sequent calculi, ordinal analyses, constructive proofs.
 
-**Direct source entries:** [Reverse Mathematics](../sources.md#src-formal-009), [SRT^2_2 does not imply RT^2_2 in omega-models](../sources.md#src-formal-011), [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308), [The SPARSE-Relativization Framework and Applications to Optimal Proof Systems](../sources.md#src-formal-309), [An exponential lower bound for the bit pigeonhole principle in resolution over parities](../sources.md#src-math-805), [Random (log n)-CNF Formulas Are Hard for Depth-2 Frege with Modular Gates](../sources.md#src-math-806), [Optimal Proof Systems for Complex Sets are Hard to Find](../sources.md#src-math-927).
+**Direct source entries:** [Reverse Mathematics](../sources.md#src-formal-009), [SRT^2_2 does not imply RT^2_2 in omega-models](../sources.md#src-formal-011), [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308), [The SPARSE-Relativization Framework and Applications to Optimal Proof Systems](../sources.md#src-formal-309), [An exponential lower bound for the bit pigeonhole principle in resolution over parities](../sources.md#src-math-805), [Random (log n)-CNF Formulas Are Hard for Depth-2 Frege with Modular Gates](../sources.md#src-math-806), [Optimal Proof Systems for Complex Sets are Hard to Find](../sources.md#src-math-927), [Characterizing Propositional Proofs as Noncommutative Formulas](../sources.md#src-cur-001), [Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas](../sources.md#src-cur-043).
 
 **Primary tasks in this branch and its descendants**
 
@@ -324,7 +331,7 @@ Computable sets, reductions and undecidability.
 
 **Representative objects:** Turing degrees, reducibilities, randomness.
 
-**Direct source entries:** [Reverse Mathematics](../sources.md#src-formal-009), [SRT^2_2 does not imply RT^2_2 in omega-models](../sources.md#src-formal-011), [Trakhtenbrot's Theorem in Coq: Finite Model Theory through the Constructive Lens](../sources.md#src-math-101), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Part 1 of Martin's Conjecture for order-preserving and measure-preserving functions](../sources.md#src-formal-315), [Computable learning of natural hypothesis classes](../sources.md#src-formal-316), [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601), [Martin's Conjecture — Open Problems in Mathematical Logic](../sources.md#src-math-807), [Order-preserving maps of the Turing degrees: regularity and consistency strength](../sources.md#src-math-808).
+**Direct source entries:** [Reverse Mathematics](../sources.md#src-formal-009), [SRT^2_2 does not imply RT^2_2 in omega-models](../sources.md#src-formal-011), [Trakhtenbrot's Theorem in Coq: Finite Model Theory through the Constructive Lens](../sources.md#src-math-101), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Part 1 of Martin's Conjecture for order-preserving and measure-preserving functions](../sources.md#src-formal-315), [Computable learning of natural hypothesis classes](../sources.md#src-formal-316), [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601), [Martin's Conjecture — Open Problems in Mathematical Logic](../sources.md#src-math-807), [Order-preserving maps of the Turing degrees: regularity and consistency strength](../sources.md#src-math-808), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001).
 
 **Primary tasks in this branch and its descendants**
 

@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MODEL-402%3A+Spectrum+of+a+half-plane+magnetic+non-self-adjoint+operator&target=Q-MODEL-402) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MODEL-402%3A+Spectrum+of+a+half-plane+magnetic+non-self-adjoint+operator&target=Q-MODEL-402)
 
-Is the spectrum nonempty for A=−∂x²−(∂y−ix²/2)²+icy on y>0 with the domain specified in §1.2, for all nonzero real c?
+On the half-plane y > 0 let A = −∂x² − (∂y − ix²/2)² + icy with domain H¹₀ ∩ {u : Au ∈ L²}. Is its spectrum nonempty for every nonzero real c?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.
+**Status basis:** Almog reports nonempty spectrum for sufficiently small and sufficiently large |c|. The question asks for all nonzero c.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Sources: SRC-MODEL-401: 2015. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** An operator-theoretic question under the stated domains and boundary conditions; it does not establish that the operator is an empirically adequate physical model.
 
@@ -27,7 +27,7 @@ Is the spectrum nonempty for A=−∂x²−(∂y−ix²/2)²+icy on y>0 with the
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401).
+**Sources:** [Magnetic Schrödinger operator](../sources.md#src-sheet-002); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §1.2, Yaniv Almog
 
@@ -46,6 +46,32 @@ Is the spectrum nonempty for A=−∂x²−(∂y−ix²/2)²+icy on y>0 with the
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+Almog specifies the operator domain and identifies small and large |c| as known regimes.
+
+**Search scope:** Compared the indexed wording with 2015-02-AIM, problem statement and assumptions.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Is the spectrum nonempty for A=−∂x²−(∂y−ix²/2)²+icy on y>0 with the domain specified in §1.2, for all nonzero real c?
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Magnetic Schrödinger operator](../sources.md#src-sheet-002) — 2015-02-AIM, problem statement and assumptions. Almog specifies the operator domain and identifies small and large |c| as known regimes.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

@@ -2,7 +2,7 @@
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
-How many vertices force a same-colored triangle when every pair is assigned one of four colors? Existing constructive and universal bounds leave a gap.
+How many vertices force a monochromatic triangle in every four-coloring of the edges of a complete graph? A coloring on 50 vertices gives a lower bound of 51. A recent preprint reports an upper bound of 60.
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MATH-003%3A+Determine+the+four-color+triangle+Ramsey+number+R%283%2C3%2C3%2C3%29&target=Q-MATH-003) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MATH-003%3A+Determine+the+four-color+triangle+Ramsey+number+R%283%2C3%2C3%2C3%29&target=Q-MATH-003)
 
@@ -17,7 +17,7 @@ How many vertices force a same-colored triangle when every pair is assigned one 
 | Primary field | [Extremal and Ramsey theory](../domains/math.md#math-comb-ext) |
 | Related fields | [Algorithms and data structures](../domains/cs.md#cs-alg), [Optimization and operations research](../domains/math.md#math-opt) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-10-13 |
+| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -29,7 +29,7 @@ How many vertices force a same-colored triangle when every pair is assigned one 
 
 Determine the least positive integer N such that every map from the unordered pairs of {1,...,N} to {1,2,3,4} gives some three distinct vertices whose three pair colors are equal.
 
-**Required output:** Find an exact integer N and establish both a triangle-free four-coloring of K_(N-1) and a proof that no such coloring of K_N exists.
+**Required output:** Find the least N that forces a monochromatic triangle. Give a four-coloring of K_(N−1) with no monochromatic triangle and prove that every four-coloring of K_N contains one.
 
 **Scope:** The unrestricted finite threshold. A restricted construction class or a single improved bound is valuable partial progress but does not determine the exact number.
 
@@ -42,11 +42,10 @@ Determine the least positive integer N such that every map from the unordered pa
 
 ### Success criteria
 
-1. For a lower bound, serialize a complete coloring and independently test all vertex triples.
-2. For an upper bound, supply a complete mathematical proof or a complete encoding with a independently checkable unsatisfiability proof and justified symmetry reductions.
-3. For exact determination, the certified lower and upper bounds must coincide.
-4. Document theorem assumptions, source versions, computation artifacts, reviewer scope, and unresolved gaps.
-5. A certified improvement alone is labeled partial progress, not resolution.
+1. For a lower bound, supply a complete edge coloring and independently check every triple of distinct vertices.
+2. For an upper bound, give a mathematical proof or a complete reduction with independently checkable certificates for all infeasible cases. Justify each symmetry restriction.
+3. An exact value requires matching lower and upper bounds. A certified improvement on one side is partial progress.
+4. Preserve the assumptions, source versions, computational artifacts and scope of review.
 
 ### Background needed
 
@@ -61,28 +60,27 @@ Determine the least positive integer N such that every map from the unordered pa
 
 ### Resource requirements
 
-**Computing:** Unassessed and potentially substantial. The naive space at N vertices is 4^(N*(N-1)/2). Structural restrictions, solver complexity, certificate storage, and checking cost require separate planning. No hardware, runtime, fee, or affordable-solution promise is made.
+**Computing:** A supplied coloring requires one test per vertex triple. An unrestricted search on N vertices has 4^(N(N−1)/2) assignments before reductions. Estimate the time and storage for generating, solving and checking each instance separately.
 
-**Data:** Public papers and, for a future attempt, existing lower-bound colorings with checked provenance. No empirical dataset required.
+**Data:** The Ramsey Graph Repository lists a 50-vertex coloring attributed to Chung. For an upper-bound audit, obtain the exact reductions, generated formulas and proof artifacts for the version under review.
 
-**Experiments:** None; a mathematical finite-coloring problem.
+**Experiments:** None. The objects are finite edge colorings.
 
-**Theory and model requirements:** Ordinary finite combinatorics. Every symmetry breaking or restricted construction must have its scope proved. Approximate SDP output is not by itself an upper-bound certificate.
+**Theory and model requirements:** Ordinary finite combinatorics. Prove that each symmetry reduction preserves coverage. Approximate semidefinite bounds require exact certification.
 
 **Validation modes:** Proof, Exact computation.
 
 ### Verification steps
 
-1. Specialist verifies current scope and rechecks recent literature before a future attempt.
-2. Verify a lower-bound artifact on every triple with a separately authored exact checker.
-3. For upper bounds, audit reduction from the mathematical statement to constraints, including both directions and all symmetry assumptions.
-4. Check any solver proof with an independently maintained checker and preserve environment, hashes, and logs.
-5. Human reviewers separate correctness, novelty, and significance; perform a fresh novelty/status search before announcing progress.
-6. If formalized, review the correspondence between the formal finite coloring theorem and the unrestricted source question.
+1. Fix the vertex set and check that the four color classes partition all unordered pairs. Use a separate checker to test every triple.
+2. For an upper bound, verify that every possible counterexample survives the reductions and appears in at least one case.
+3. Match each generated SAT formula to its mathematical case. Check the refutation independently and retain the input, certificate, hashes and checker version.
+4. For a formal proof, compare the exact theorem and its assumptions with the unrestricted coloring question. Identify any external computations it relies on.
+5. Check subsequent bounds and assess correctness, novelty and significance separately.
 
-**Statement alignment:** Four available colors, unordered edges, and monochromatic triangles are essential. Proving an asymptotic density theorem or impossibility inside one construction family does not solve the threshold problem.
+**Statement alignment:** All unordered pairs receive one of four colors. The forbidden configuration is a monochromatic triangle on distinct vertices. Density estimates and restrictions on the coloring family answer different questions.
 
-**Human review difficulty:** High for universal upper bounds; low for a supplied finite lower-bound witness after its complete encoding is established.
+**Human review difficulty:** A complete coloring is straightforward to check. Upper bounds require careful review of case coverage, reductions and computational evidence.
 
 ### Formal validity and empirical support
 
@@ -104,28 +102,26 @@ Determine the least positive integer N such that every map from the unordered pa
 
 **Expected obstacles:**
 
-- Search space grows exponentially in the number of edges.
-- Failure to find a coloring is not nonexistence.
-- Restricted cyclic/group constructions may have known limitations.
-- The source notes a typo in a displayed historical lower-bound matrix; reconstructing from the paper without checking is unsafe.
-- Ramsey multiplicity, Ramsey thresholds, and unrelated Rado-number notation can be confused in searches.
-- Old source lists and unreviewed online claims can disagree.
+- The survey warns of an error in a printed lower-bound matrix. Check the actual coloring used in any experiment.
+- Unsuccessful searches within a cyclic or other restricted family give no general upper bound.
+- The new upper bound relies on both a mathematical reduction and SAT computations. A missing case or a mismatched formula can invalidate the conclusion.
+- An improvement must go beyond the current evidence. A second derivation of 60 would help verify the claim without narrowing the reported interval.
 
 ### Checks still needed
 
-- Inspect Chung's original lower-bound construction and obtain a corrected machine-readable witness.
-- Audit the full upper-bound paper and available code before adopting its implementation.
-- Perform a focused citation-forward review after April 2026 in addition to this web search.
-- Select a genuinely bounded research subproblem only after expert review; do not treat the full question as the first cheap AI trial.
-- Estimate computation and proof-checker storage only after selecting a method.
+- Compare the repository coloring with Chung’s original construction and check the artifact independently before using it as a benchmark.
+- Audit the correspondence between the Lean reductions and the SAT instances for version 2. Identify which refutations can be independently replayed.
+- A four-coloring of K_51 without a monochromatic triangle would raise the lower bound to 52. Proving that every four-coloring of K_59 has a monochromatic triangle would lower the reported upper bound to 59. Check for newer results before claiming either improvement.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The April 2026 author-maintained survey explicitly calls this open and states 51 &lt;= N &lt;= 62. Targeted October 2026 searches found no source establishing an exact value; the inspected recent-sounding multiplicity paper addresses a different quantity. This is a scoped literature check, not proof that no solution exists.
+**Status basis:** Chung’s coloring gives a lower bound of 51. Tatarevic reports an upper bound of 60 in version 2, which the Ramsey Graph Repository now lists. The sources checked give no exact value.
 
-**Exact problem / theorem locator:** DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2.
+[Dated literature checks and remaining limits](../candidates/Q-MATH-003.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
+
+**Exact problem / theorem locator:** DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2. Tatarevic, version 2, abstract and comments. Ramsey Graph Repository, record 3-3-3-3-50-1.
 
 ### Sources
 
@@ -138,12 +134,19 @@ Determine the least positive integer N such that every map from the unordered pa
 - [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014). Aldo Kiem; Sebastian Pokutta; Christoph Spiegel. 2023. [Read source](https://arxiv.org/pdf/2312.08049).
   - **Relevant sections:** arXiv:2312.08049v1; abstract, Theorem 1.1, section 2 definitions
   - **Source limitations:** Only relevant definitions and theorem scope inspected. This result must not be mistaken for an exact finite Ramsey threshold or for this project's AI evidence.
+- [An upper bound of 60 for the Ramsey number R(3,3,3,3)](../sources.md#src-cur-003). Milos Tatarevic. 2026. [Read source](https://arxiv.org/abs/2610.36648v2).
+  - **Relevant sections:** Version 2, 6 November, abstract.
+  - **Source limitations:** The Lean work covers the reductions. Checking the SAT portion requires separate evidence.
+- [R(3,3,3,3)](../sources.md#src-cur-004). Ramsey Graph Repository. 2026. [Read source](https://www.ramseygraphs.org/mcell/3-3-3-3).
+  - **Relevant sections:** Bounds table and coloring 3-3-3-3-50-1.
+  - **Source limitations:** A maintained table can reflect a preprint before independent replication.
 
 ### Known results and partial progress
 
-- The April 2026 dynamic survey gives 51 &lt;= R(3,3,3,3) &lt;= 62 and explicitly calls the exact value open.
-- Fettes, Kramer, and Radziszowski establish the upper bound 62 (2004).
-- The Kiem–Pokutta–Spiegel asymptotic multiplicity theorem concerns triangle density, not this finite threshold.
+- Chung’s 50-vertex coloring gives R(3,3,3,3) ≥ 51. The Ramsey Graph Repository lists the coloring as 3-3-3-3-50-1.
+- Fettes, Kramer and Radziszowski established the upper bound of 62 in 2004. Radziszowski’s April 2026 survey records the interval from 51 to 62.
+- In version 2 (6 November 2026), Tatarevic reports an upper bound of 60, improving the first version’s 61. The repository cites the same preprint for 60.
+- Kiem, Pokutta and Spiegel study the asymptotic density of monochromatic triangles. Their result leaves the exact finite threshold undetermined.
 
 **Research value:** A concrete unresolved finite parameter connects extremal constructions, structural graph theory, and computational proof. Its apparent simplicity does not make its search space tractable.
 
@@ -154,27 +157,34 @@ Determine the least positive integer N such that every map from the unordered pa
 
 ### Scope of the status check
 
-**Finding:** Current opened author survey explicitly reports open. Inspected primary upper-bound metadata supports 62; the relevant multiplicity paper does not settle this threshold. No exact solution was found in the scoped search.
+**Finding:** Chung’s coloring gives a lower bound of 51. Tatarevic reports an upper bound of 60 in version 2, which the Ramsey Graph Repository now lists. The sources checked give no exact value.
 
-**Search limits:** No exhaustive database/citation search and no private or unpublished results checked. The 2026 journal publication of the multiplicity paper was not independently opened; the inspected author preprint is dated 2023.
+**Search limits:** The repository cites the same upper-bound paper. The SAT refutations and Lean reductions have not been independently replayed here.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- R(3,3,3,3) upper bound 60 Tatarevic SAT
+- Ramsey Graph Repository 3 3 3 3 K50
 
 **Sources checked:**
 
 - [Small Ramsey Numbers, Dynamic Survey DS1, revision 18](../sources.md#src-math-001)
 - [An Upper Bound of 62 on the Classical Ramsey Number R(3,3,3,3)](../sources.md#src-math-013)
 - [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014)
+- [An upper bound of 60 for the Ramsey number R(3,3,3,3)](../sources.md#src-cur-003)
+- [R(3,3,3,3)](../sources.md#src-cur-004)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- Published computer-assisted upper-bound work: Fettes, Kramer, Radziszowski (2004).
-- The dynamic survey attributes the lower bound to Chung and warns about an error in a displayed matrix; the original construction was not independently inspected.
-- No attempt or model test by this project.
+- Fettes, Kramer and Radziszowski used a computer-assisted argument for 62.
+- Tatarevic combines incidence counting and neighborhood classifications with SAT. He reports formalizing the mathematical reductions in Lean and refuting each resulting formula with two SAT solvers.
+- The Ramsey Graph Repository labels the 50-vertex coloring machine-checked. The Atlas has not replayed that check or the upper-bound computations.
 
 </details>
 
@@ -188,8 +198,10 @@ Determine the least positive integer N such that every map from the unordered pa
 - Richard L. Kramer
 - Stanisław P. Radziszowski (upper-bound paper)
 - Fan Chung (lower bound, credited in survey; original paper not yet inspected)
+- Milos Tatarevic (2026 upper-bound preprint)
+- Ramsey Graph Repository (coloring record and bounds table)
 
-**Suggested citation:** Radziszowski, Small Ramsey Numbers, Electronic Journal of Combinatorics DS1, revision 18 (24 April 2026), section 6.1.1; Fettes, Kramer, Radziszowski, Ars Combinatoria 72 (2004), 41–63, institutional record https://repository.rit.edu/article/667/. Cite original construction after direct inspection.
+**Suggested citation:** Radziszowski, Small Ramsey Numbers, DS1, revision 18 (24 April 2026), §6.1.1. Fettes, Kramer and Radziszowski, Ars Combinatoria 72 (2004), 41–63 (https://repository.rit.edu/article/667/). Tatarevic, An upper bound of 60 for the Ramsey number R(3,3,3,3), arXiv:2610.36648v2. For Chung’s coloring, cite the Ramsey Graph Repository, record 3-3-3-3-50-1, and identify the artifact used.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -248,6 +260,15 @@ The reasons are given under [research value](#evidence).
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Record the reported upper bound of 60 and Chung’s indexed coloring. Distinguish the Lean reductions from the SAT checks and update the targets for improving either bound. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

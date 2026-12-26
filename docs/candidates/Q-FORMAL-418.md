@@ -10,41 +10,68 @@ For sleeping robots in a finite metric space and one awake robot, can the minimu
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Reported resolved. **Last checked:** 2026-12-26.
 
-**Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
+**Status basis:** The Open Problems Project credits Könemann, Levin and Sinha with an O(√log n) approximation in arbitrary metric spaces. This answers the sublogarithmic question. A constant factor remains a separate open target.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Latest displayed substantive revision: 2001.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
+**Scope limits:** Approximation ratios for freeze-tag in arbitrary finite metrics with a single initially active robot.
 
 **Information still needed**
 
-- Later approximation ratios and travel conventions.
+- The classification follows the problem editors and the later survey of bounds. The original 2005 argument was not independently checked.
 
 **Primary branch:** [Computational geometry and topology](../domains/cs.md#cs-geom). **Related branches:** None recorded.
 
-**Sources:** [The Open Problems Project: Problem 35](../sources.md#src-formal-418).
+**Sources:** [The Open Problems Project: Problem 35](../sources.md#src-formal-418); [Freeze-Tag is Strongly NP-hard in 2D with Lₚ Distances](../sources.md#src-cur-050).
 
-**Exact locator:** TOPP Problem 35: Statement, general-metric question
+**Exact locator:** TOPP Problem 35: Statement, general-metric question. Current Status/Conjectures, arbitrary metrics.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
-**Possible AI role:** After the computational model and current status are checked, generate small geometric instances, inspect exact witnesses and assist with combinatorial or algebraic lemmas. Finite tests do not establish asymptotic complexity or universal existence.
+**Possible AI role:** Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.
 
 **Verification burden:** High. Review geometric degeneracies, exact arithmetic, admissible constructions and model-dependent running time; floating-point drawings alone are not certificates.
 
 **Resource expectations:** No physical experiment or external dataset is intrinsic. Exact geometry and combinatorial enumeration may be expensive; useful instance sizes remain unestimated.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No model has been tested. Current status, useful subcases and feasible computational scale require further review.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded.
 
-**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+**Further work:** examine the cited result or develop a clearly labeled reproduction. Any new variant needs its own statement and relation to this record. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Reported resolved.
+
+The Open Problems Project credits Könemann, Levin and Sinha with an O(√log n) approximation in arbitrary metric spaces. This answers the sublogarithmic question. A constant factor remains a separate open target.
+
+**Search scope:** Approximation ratios for freeze-tag in arbitrary finite metrics with a single initially active robot.
+
+**Inspected evidence**
+
+- [The Open Problems Project: Problem 35](../sources.md#src-formal-418) — Problem 35, Status/Conjectures and [KLS05], revised 11 December 2026. The editors mark the question solved and distinguish the O(√log n) guarantee in general metrics from the open constant-factor question.
+- [Freeze-Tag is Strongly NP-hard in 2D with Lₚ Distances](../sources.md#src-cur-050) — Version 4, July 2026, p. 2 and Table 1. Pedrosa and Silva record the O(√log n) approximation for arbitrary metric spaces in their account of earlier results.
+
+**Limits and remaining work**
+
+- The classification follows the problem editors and the later survey of bounds. The original 2005 argument was not independently checked.
+
+<details>
+<summary>Search queries</summary>
+
+- freeze tag general metric approximation Könemann Levin Sinha TOPP 35
+
+
+</details>
 
 ### 2026-10-14
 

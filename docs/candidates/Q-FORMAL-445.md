@@ -10,24 +10,23 @@ For a known probability distribution q on a finite domain and epsilon in (0,1], 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The COLT 2024 source poses this fixed-q, fixed-epsilon sample-complexity target. Its warning about constant changes to epsilon is essential: existing bounds can differ by arbitrarily large multiplicative factors. The scoped search did not establish a solution to Question 1; a located 2026 claim addresses only the different lower-bound repair in Question 3.
+**Status basis:** Zhang reports a constant-factor characterization for every reference distribution and distance, including the required error level. The form and cost of evaluating the proposed expression across the full distance range need review.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** COLT 2024 problem note; later keyword search on 6 November 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The target is sample complexity at the same epsilon, not merely the optimal separation radius up to constants or worst-case complexity over all reference distributions. Question 3 is a separate proof repair.
+**Scope limits:** Canonne’s first question on a succinct characterization for each reference distribution at the actual distance parameter.
 
 **Information still needed**
 
-- Adopt a precise class of admissible succinct functionals before claiming a negative result or a complete characterization.
-- A source establishing the present resolution status of Question 1 remains missing.
+- Check the large-distance regime, empty alternative sets and the other manuscripts cited by Zhang before classifying the question as settled.
 
 **Primary branch:** [Inference and decision theory](../domains/stat.md#stat-infer). **Related branches:** None recorded.
 
-**Sources:** [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442).
+**Sources:** [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442); [Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level](../sources.md#src-cur-052).
 
 **Exact locator:** Canonne (2024), Section 1; Sections 2-3, epsilon-dependent gaps; Section 5, Open Question 1.
 
@@ -46,6 +45,33 @@ For a known probability distribution q on a finite domain and epsilon in (0,1], 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+Zhang reports a constant-factor characterization for every reference distribution and distance, including the required error level. The form and cost of evaluating the proposed expression across the full distance range need review.
+
+**Search scope:** Canonne’s first question on a succinct characterization for each reference distribution at the actual distance parameter.
+
+**Inspected evidence**
+
+- [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442) — COLT 2024 abstract and linked paper, Open Question 1. Canonne asks for a tight instance-dependent characterization without rescaling the distance parameter.
+- [Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level](../sources.md#src-cur-052) — Abstract, p. 2 and Section 1.6. Zhang reports a characterization up to universal constants for every q, ε and error level δ ≤ 1/3. For ε < 1/2 the paper gives an explicit expression evaluable in linear time after sorting.
+
+**Limits and remaining work**
+
+- Check the large-distance regime, empty alternative sets and the other manuscripts cited by Zhang before classifying the question as settled.
+
+<details>
+<summary>Search queries</summary>
+
+- Canonne 2024 instance optimal identity testing every distance confidence 2026
+
+
+</details>
 
 ### 2026-11-06
 

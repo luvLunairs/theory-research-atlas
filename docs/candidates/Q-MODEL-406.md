@@ -27,7 +27,7 @@ Let A be bounded and self-adjoint on a Hilbert space, and let K be an arbitrary 
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Variation of discrete spectra for non-selfadjoint perturbations of selfadjoint operators](../sources.md#src-phys-801); [Tensor trick for perturbed operators](../sources.md#src-phys-807).
+**Sources:** [Tensor trick for perturbed operators](../sources.md#src-phys-807); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Variation of discrete spectra for non-selfadjoint perturbations of selfadjoint operators](../sources.md#src-phys-801); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** Hansmann, Tensor trick for perturbed operators (2015), one-page problem; Hansmann (2013), Introduction and Corollary 1.
 

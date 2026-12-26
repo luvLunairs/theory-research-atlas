@@ -16,7 +16,7 @@ If G is finite almost simple and finite H has the same multiset of irreducible c
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
 
@@ -28,7 +28,7 @@ If G is finite almost simple and finite H has the same multiset of irreducible c
 
 **Primary branch:** [Groups and representation theory](../domains/math.md#math-alg-rep). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
 
 **Exact locator:** Problem 21.59(a); A. Iranmanesh, F. Shirjian.
 

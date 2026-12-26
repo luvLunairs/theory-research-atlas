@@ -10,23 +10,23 @@ Does every smooth closed connected oriented spin four-manifold X satisfy b₂(X)
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 K3 author version retains this question; scoped searches did not establish a general resolution. This is source-reported open status.
+**Status basis:** Liu and Qin report the 11/8 inequality for smooth closed spin four-manifolds with b₁ = 0 and |σ| ≤ 64. The full conjecture in the problem list has neither restriction.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-303: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** The spin 11/8 conjecture and the signature range covered by the December result.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The result is a preprint claim and covers only the stated range.
 
 **Primary branch:** [Low-dimensional topology](../domains/math.md#math-top-low). **Related branches:** [Differential and symplectic geometry](../domains/math.md#math-geom-diff).
 
-**Sources:** [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303).
+**Sources:** [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303); [Seiberg–Witten simple type and the geography of spin four-manifolds](../sources.md#src-cur-008).
 
 **Exact locator:** K3 Problem 4.15; PDF p. 202.
 
@@ -41,6 +41,38 @@ Does every smooth closed connected oriented spin four-manifold X satisfy b₂(X)
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Closedness, smoothness and the spin hypothesis are essential; topological realizability does not certify smooth examples.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Liu and Qin report the 11/8 inequality for smooth closed spin four-manifolds with b₁ = 0 and |σ| ≤ 64. The full conjecture in the problem list has neither restriction.
+
+**Search scope:** The spin 11/8 conjecture and the signature range covered by the December result.
+
+**Inspected evidence**
+
+- [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303) — Problem 4.15, p. 202. The conjecture bounds the second Betti number below by 11/8 times the absolute signature.
+- [Seiberg–Witten simple type and the geography of spin four-manifolds](../sources.md#src-cur-008) — 24 December, Corollary C, p. 4. The authors give the 11/8 bound under the joint assumptions b₁ = 0 and |σ| ≤ 64.
+
+**Limits and remaining work**
+
+- The result is a preprint claim and covers only the stated range.
+
+<details>
+<summary>Search queries</summary>
+
+- spin four-manifold 11/8 conjecture Liu Qin
+- Seiberg Witten simple type spin geography signature 64
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>
