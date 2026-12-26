@@ -16,7 +16,7 @@ Let X be a nonempty class of finite odd-order groups closed under subgroups, quo
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The November 2026 Notebook identifies a proposed counterexample submitted in October.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The reported counterexample concerns X-maximality after intersection with a normal subgroup. The problem concerns extension-closed classes of odd-order groups.
 
@@ -26,9 +26,9 @@ Let X be a nonempty class of finite odd-order groups closed under subgroups, quo
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900).
 
-**Exact locator:** Kourovka Problem 21.57, November edition, printed p. 187
+**Exact locator:** October edition, Kourovka Problem 21.57, November edition, printed p. 187
 
 **Potential difficulty:** Unknown. The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.
 

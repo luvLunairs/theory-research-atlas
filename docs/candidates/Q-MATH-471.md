@@ -16,7 +16,7 @@ If a finite group G has trivial solvable radical and H1,...,H5 are solvable subg
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The research preprint was revised in October 2024. The November 2026 Notebook retains the question.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** Each of the five solvable subgroups may be different. The ambient group may be any finite group with trivial solvable radical.
 
@@ -26,7 +26,7 @@ If a finite group G has trivial solvable radical and H1,...,H5 are solvable subg
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [On the regularity number of a finite group and other base-related invariants](../sources.md#src-math-902).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [On the regularity number of a finite group and other base-related invariants](../sources.md#src-math-902).
 
 **Exact locator:** Kourovka Problem 21.4 and Anagnostopoulou-Merkouri–Burness, Conjecture 1(iii)
 

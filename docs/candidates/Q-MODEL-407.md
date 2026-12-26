@@ -27,7 +27,7 @@ For the semiclassical Weyl operators described in §9.1, is the exp(O(h^−n)) r
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401).
+**Sources:** [Upper bounds on the norm of the resolvent](../sources.md#src-sheet-006); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §9.1, Michael Hitrik
 

@@ -10,26 +10,25 @@ For every finite weakly reversible reaction network with stochastic mass-action 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The institutional project report explicitly leaves arbitrary dimension open and announces a two-species proof by Agazzi, Anderson, Cappelletti, Laurence and Mattingly. Its publication list still marks that manuscript as in preparation.
+**Status basis:** Two December revisions report nonexplosion and positive recurrence on each communicating class of any finite weakly reversible stochastic mass-action network with positive rates. Both extend beyond the earlier two-species announcement. The proofs await independent assessment here.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The 2026-11-06 literature check identifies the versions and passages inspected; original publication dates and earlier checks remain relevant.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** The minimal continuous-time chain, with arbitrary finite species count. The class containing a given starting state can be smaller than the whole count space.
 
 **Information still needed**
 
-- Locate the full two-dimensional manuscript and check its exact assumptions before using the announced result as a theorem.
-- For a new target, specify species number, communicating classes, well-posedness and nonexplosion; finite truncations cannot establish recurrence.
+- These statements concern stochastic mass-action kinetics. Absorbing states form singleton classes. No global irreducibility is assumed.
 
 **Primary branch:** [Reaction-network and kinetics theory](../domains/chem.md#chem-reaction). **Related branches:** [Systems biology and biological networks](../domains/bio.md#bio-systems), [Stochastic processes and stochastic analysis](../domains/prob.md#prob-process).
 
-**Sources:** [Stochastically modeled weakly reversible reaction networks with a single linkage class](../sources.md#src-model-303); [Solving the chemical recurrence conjecture in two dimensions](../sources.md#src-model-304); [Results and publications — ConStRAINeD](../sources.md#src-phys-802).
+**Sources:** [Stochastically modeled weakly reversible reaction networks with a single linkage class](../sources.md#src-model-303); [Solving the chemical recurrence conjecture in two dimensions](../sources.md#src-model-304); [Results and publications — ConStRAINeD](../sources.md#src-phys-802); [Positive recurrence of weakly reversible stochastic reaction networks with mass-action kinetics](../sources.md#src-cur-073); [Weakly reversible stochastic mass-action systems are positive recurrent](../sources.md#src-cur-074).
 
-**Exact locator:** Original conjecture and 2023 talk; ConStRAINeD Objective 1 and publication-list item 16.
+**Exact locator:** ConStRAINeD, Objective 1. Cappelletti and Cuniberti, Theorem 3.1. Peng et al., Conjecture 1.1 and Theorem 1.2.
 
 **Potential difficulty:** Frontier. An infinite count space and boundary effects obstruct direct finite-state reasoning.
 
@@ -39,13 +38,40 @@ For every finite weakly reversible reaction network with stochastic mass-action 
 
 **Resource expectations:** Experiment: none for the stated mathematical model. Data: public definitions and any generated certificates. Computation: small examples may fit ordinary hardware; the general proof has no defensible runtime or cost estimate. Mathematical validity would not establish empirical adequacy. Large state-space truncations may consume substantial memory and introduce uncontrolled boundary artifacts.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** The two-species claim is an announcement with a manuscript still listed as in preparation. The arbitrary-dimensional target remains source-reported open; proof availability and later progress require rechecking.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** Two groups report the general result. Neither proof has received an independent atlas review.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Two December revisions report nonexplosion and positive recurrence on each communicating class of any finite weakly reversible stochastic mass-action network with positive rates. Both extend beyond the earlier two-species announcement. The proofs await independent assessment here.
+
+**Search scope:** The minimal continuous-time chain, with arbitrary finite species count. The class containing a given starting state can be smaller than the whole count space.
+
+**Inspected evidence**
+
+- [Positive recurrence of weakly reversible stochastic reaction networks with mass-action kinetics](../sources.md#src-cur-073) — Version 2, 1 December 2026, §§2–3, Theorem 3.1. The authors claim nonexplosion from every initial state and positive recurrence on every closed communicating class, even for state-dependent rate factors bounded above and away from zero.
+- [Weakly reversible stochastic mass-action systems are positive recurrent](../sources.md#src-cur-074) — Version 2, 3 December 2026, Conjecture 1.1 and Theorem 1.2(i)–(ii). The authors state that each class is closed and nonexplosive. Nonabsorbing states have finite mean return time and absorbing states carry point-mass stationary distributions.
+
+**Limits and remaining work**
+
+- These statements concern stochastic mass-action kinetics. Absorbing states form singleton classes. No global irreducibility is assumed.
+
+<details>
+<summary>Search queries</summary>
+
+- "positive recurrence" "Cappelletti" weakly reversible stochastic reaction networks correction 2026
+
+
+</details>
 
 ### 2026-11-06
 

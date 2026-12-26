@@ -16,7 +16,7 @@ Does every finitely presented group with one defining relator have a decidable c
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-301: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
 
@@ -26,9 +26,9 @@ Does every finitely presented group with one defining relator have a decidable c
 
 **Primary branch:** [Groups and representation theory](../domains/math.md#math-alg-rep). **Related branches:** [Computability and degree theory](../domains/logic.md#logic-recur).
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
 
-**Exact locator:** Kourovka Problem 3.34, p. 10; D. I. Moldavanskii.
+**Exact locator:** October edition, Kourovka Problem 3.34, p. 10; D. I. Moldavanskii.
 
 **Potential difficulty:** Frontier. The single-relator condition is highly structured, yet a general decision theorem remains a long-standing challenge.
 

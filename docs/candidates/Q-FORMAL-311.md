@@ -10,23 +10,23 @@ Does rational linear programming admit an algorithm with a number of arithmetic 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The survey explicitly reports the general problem open. Later searches found strongly polynomial restricted LP/MDP results, not the general algorithm.
+**Status basis:** OpenAI reports a strongly polynomial algorithm and a Lean development for rational linear programs. Li, Tang and Fang report a further bound. Independent verification of the algorithms and formal statements remains pending.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-307: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** Dimension-dependent operation counts and polynomial intermediate bit lengths for explicitly specified rational linear programs.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- Check the computation model, feasibility and unboundedness certificates and the correspondence between the Lean statements and the full problem.
 
 **Primary branch:** [Optimization and operations research](../domains/math.md#math-opt). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [The Probably Approximately Correct Learning Model in Computational Learning Theory](../sources.md#src-formal-307).
+**Sources:** [The Probably Approximately Correct Learning Model in Computational Learning Theory](../sources.md#src-formal-307); [Strongly polynomial linear programming](../sources.md#src-cur-040); [Strongly Polynomial Linear Programming in O(nm² + m⁵⁰) Operations](../sources.md#src-cur-041); [Unpacking OpenAI’s strongly polynomial linear programming method: from facial reduction to optimization](../sources.md#src-cur-042).
 
 **Exact locator:** Servedio, section 3.1 footnote 3.
 
@@ -40,7 +40,39 @@ Does rational linear programming admit an algorithm with a number of arithmetic 
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+OpenAI reports a strongly polynomial algorithm and a Lean development for rational linear programs. Li, Tang and Fang report a further bound. Independent verification of the algorithms and formal statements remains pending.
+
+**Search scope:** Dimension-dependent operation counts and polynomial intermediate bit lengths for explicitly specified rational linear programs.
+
+**Inspected evidence**
+
+- [Strongly polynomial linear programming](../sources.md#src-cur-040) — November 24 edition, result summary and Lean formalization. OpenAI reports deterministic strongly polynomial optimization and feasibility. Its rational RAM formalization assumes at least one variable and one constraint and bounds both instruction counts and stored bit lengths.
+- [Strongly Polynomial Linear Programming in O(nm² + m⁵⁰) Operations](../sources.md#src-cur-041) — Theorem 1. Li, Tang and Fang report a dimension-polynomial bound on arithmetic, comparison and control operations with polynomial intermediate bit lengths for rational data.
+- [Unpacking OpenAI’s strongly polynomial linear programming method: from facial reduction to optimization](../sources.md#src-cur-042) — MOSEK TR-1-2026, abstract and introduction. Friberg and Andersen explain the reduction from optimization to facial reduction in the proposed algorithm.
+
+**Limits and remaining work**
+
+- Check the computation model, feasibility and unboundedness certificates and the correspondence between the Lean statements and the full problem.
+
+<details>
+<summary>Search queries</summary>
+
+- strongly polynomial linear programming Smale ninth 2026 Lean rational bit complexity
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

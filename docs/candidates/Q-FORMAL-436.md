@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-436%3A+Data+selection+for+mean+estimation&target=Q-FORMAL-436) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-436%3A+Data+selection+for+mean+estimation&target=Q-FORMAL-436)
 
-Determine the worst-case mean-selection loss ratio sup_D L_D^*(n)/L_D^* for finite multisets D in R^d, where L_D is average squared Euclidean loss and L_D^*(n) is the best full-data loss attained by the mean of n selected points, using the source's multiplicity and zero-denominator conventions. The exact scalar ratio is known; the remaining question includes finite d>1 and n>1.
+For a finite multiset D in R^d let L_D be average squared Euclidean loss and L* its minimum. Let L*(n) be the least full-data loss of the mean of n points chosen from the support of D with repetition allowed, as in §1.1. Determine sup_D L*(n)/L* for d > 1 and n > 1. Use 1 for 0/0 and infinity for a positive numerator over zero.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2025 primary paper solves the scalar case and explicitly leaves the exact finite higher-dimensional ratio open in Section 5. Both the known case and unresolved part are retained within the original mean-selection question; later resolution status is unchecked.
+**Status basis:** Theorem 1 of Data Selection for ERMs gives the scalar ratio 2n/(2n−1). The finite higher-dimensional case appears in §5.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** COLT 2025 problem note.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
 
@@ -28,7 +28,7 @@ Determine the worst-case mean-selection loss ratio sup_D L_D^*(n)/L_D^* for fini
 
 **Sources:** [Open Problem: Data Selection for Regression Tasks](../sources.md#src-formal-435); [Data Selection for ERMs](../sources.md#src-formal-610).
 
-**Exact locator:** Abstract, mean-estimation instance
+**Exact locator:** Data Selection for ERMs, §1.1, Theorem 1 and §5.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
@@ -45,6 +45,32 @@ Determine the worst-case mean-selection loss ratio sup_D L_D^*(n)/L_D^* for fini
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Theorem 1 states the scalar ratio 2n/(2n−1) and the zero-loss convention. Section 5 asks about higher dimensions.
+
+**Search scope:** Compared the indexed wording with Data Selection for ERMs, §1.1, Theorem 1 and §5.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine the worst-case mean-selection loss ratio sup_D L_D^*(n)/L_D^* for finite multisets D in R^d, where L_D is average squared Euclidean loss and L_D^*(n) is the best full-data loss attained by the mean of n selected points, using the source's multiplicity and zero-denominator conventions. The exact scalar ratio is known; the remaining question includes finite d>1 and n>1.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Data Selection for ERMs](../sources.md#src-formal-610) — Data Selection for ERMs, §1.1, Theorem 1 and §5. Theorem 1 states the scalar ratio 2n/(2n−1) and the zero-loss convention. Section 5 asks about higher dimensions.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

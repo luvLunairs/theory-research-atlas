@@ -14,12 +14,13 @@
     "SRC-IMPACT-012",
     "SRC-IMPACT-013",
     "SRC-IMPACT-014",
-    "SRC-IMPACT-015"
+    "SRC-IMPACT-015",
+    "SRC-CUR-002"
   ],
-  "source_locator": "SRC-FORMAL-007 introduction and section 5; SRC-IMPACT-011 introduction, theorems 1.1-1.2 and definitions 2.1-2.2; SRC-IMPACT-012 corollary 2.7; SRC-IMPACT-013 introduction and theorem 1. SRC-IMPACT-014 definitions 2.2.1 and 2.2.6, theorem 2.2.8 and section 2.6; SRC-IMPACT-015 section 1.1.",
+  "source_locator": "Circuit definitions and the bit cost of rational constants in SRC-IMPACT-014, Definitions 2.2.1 and 2.2.6 and the following paragraph. The polynomial formal-degree restriction specifies the atlas version. See also SRC-FORMAL-007, introduction and §5, Kaplan and Shpilka, Theorems 1.1–1.2, SRC-IMPACT-012, Corollary 2.7, SRC-IMPACT-013, Theorem 1, and SRC-IMPACT-015, §1.1.",
   "status": "source_reports_open",
   "status_basis": "The 2026 bounded-read paper identifies general deterministic PIT as open. The cited complexity references specify the formal-degree and bit-encoding conventions used here. Later restricted-model improvements were inspected; no resolution of this polynomial-formal-degree, commutative bit-complexity target was located in the scoped search.",
-  "last_checked": "2026-10-20",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "deterministic-polynomial-time-identity-testing-for-general-arithmetic-circuits",
   "proposed_card": true,
@@ -189,7 +190,8 @@
       "SRC-IMPACT-012",
       "SRC-IMPACT-013",
       "SRC-IMPACT-014",
-      "SRC-IMPACT-015"
+      "SRC-IMPACT-015",
+      "SRC-CUR-002"
     ],
     "result": "Source-reported open status retained for general commutative PIT. Recent restricted results were recorded without extending their scope.",
     "limitations": "Targeted web and primary-source checks are not an exhaustive literature review. No independent proof verification or complete read-five status review was performed."
@@ -221,6 +223,10 @@
     {
       "date": "2026-10-20",
       "change": "Specified polynomial bit complexity, rational input encoding and formal degree; recorded restricted-model results with their exact scope."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Clarified the rational encoding and degree assumptions and linked the CCC proceedings."
     }
   ]
 }

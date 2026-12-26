@@ -6,29 +6,29 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-450%3A+Source+coding+with+information+masking&target=Q-FORMAL-450) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-450%3A+Source+coding+with+information+masking&target=Q-FORMAL-450)
 
-Characterize achievable distortion when the source's obfuscation requirement is relaxed to bounded mutual-information leakage.
+For a memoryless source Xⁿ jointly distributed with sensitive attributes Sⁿ, characterize the attainable distortion of lossy coding when the encoder output Uⁿ may reveal a bounded amount of mutual information I(Uⁿ; Sⁿ). Specify whether the bound is per block or per symbol.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
 
 **Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** The source dates from 2022.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
 
 **Information still needed**
 
-- Specify the leakage normalization and coding model from the subsequent paper.
+- Fix the distortion measure, rate constraint and leakage normalization before comparing achievable regions.
 
 **Primary branch:** [Classical information theory](../domains/info.md#info-shannon). **Related branches:** None recorded.
 
 **Sources:** [New Mathematical Techniques in Information Theory](../sources.md#src-formal-445).
 
-**Exact locator:** p. 690, Ligong Wang and Gregory Wornell
+**Exact locator:** Wang and Wornell, Source Coding with Information Obfuscation, p. 690, open problem 1.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
@@ -45,6 +45,32 @@ Characterize achievable distortion when the source's obfuscation requirement is 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+The workshop allows leakage between the two sequences. It gives no numerical budget or normalization.
+
+**Search scope:** Compared the indexed wording with Wang and Wornell, Source Coding with Information Obfuscation, p. 690, open problem 1.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Characterize achievable distortion when the source's obfuscation requirement is relaxed to bounded mutual-information leakage.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [New Mathematical Techniques in Information Theory](../sources.md#src-formal-445) — Wang and Wornell, Source Coding with Information Obfuscation, p. 690, open problem 1. The workshop allows leakage between the two sequences. It gives no numerical budget or normalization.
+
+**Limits and remaining work**
+
+- Fix the distortion measure, rate constraint and leakage normalization before comparing achievable regions.
 
 ### 2026-10-14
 

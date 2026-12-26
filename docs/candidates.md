@@ -30,11 +30,11 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Deterministic polynomial-time identity testing for general arithmetic circuits](#q-formal-010) | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | Unknown | Source reports open | [Full card](cards/Q-FORMAL-010.md) |
 | [Characterize admissible e-processes](#q-formal-012) | [Inference and decision theory](domains/stat.md#stat-infer) | Unknown | Source reports open | Outline |
 | [Yang-Mills existence and a mass gap in four dimensions](#q-model-004) | [Constructive and axiomatic field theory](domains/mphy.md#mphy-qft) | Frontier | Source reports open | Outline |
-| [NPT bound entanglement](#q-model-005) | [Quantum information theory](domains/info.md#info-quant) | Unknown | Source reports open | Outline |
+| [NPT bound entanglement](#q-model-005) | [Quantum information theory](domains/info.md#info-quant) | Unknown | Unverified | Outline |
 | [Two-copy distillability of the two-ququart Werner boundary state](#q-model-006) | [Quantum information theory](domains/info.md#info-quant) | Unknown | Unverified | Outline |
 | [Four mutually unbiased bases in dimension six](#q-model-007) | [Quantum information theory](domains/info.md#info-quant) | Unknown | Unverified | Outline |
 | [Quadratic generation of matroid toric ideals: the weak White conjecture](#q-math-104) | [Commutative and homological algebra](domains/math.md#math-alg-comm) | High | Source reports open | [Full card](cards/Q-MATH-104.md) |
-| [Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](#q-formal-104) | [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | High | Source reports open | [Full card](cards/Q-FORMAL-104.md) |
+| [Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](#q-formal-104) | [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | High | Unverified | [Full card](cards/Q-FORMAL-104.md) |
 | [Binary length-12 covering codes of radius three](#q-code-201) | [Coding theory](domains/info.md#info-codes) | High | Source reports open | [Full card](cards/Q-CODE-201.md) |
 | [Ternary length-seven covering codes of radius two](#q-code-202) | [Coding theory](domains/info.md#info-codes) | High | Source reports open | [Full card](cards/Q-CODE-202.md) |
 | [Quaternary length-six covering codes of radius two](#q-code-203) | [Coding theory](domains/info.md#info-codes) | High | Source reports open | [Full card](cards/Q-CODE-203.md) |
@@ -46,11 +46,11 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Determine R(3,11) within the verified interval 47 to 50](#q-math-205) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Determine R(3,12) within the verified interval 53 to 59](#q-math-206) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Lower bounds on the number of critical Heilbronn triangles](#q-math-208) | [Geometry](domains/math.md#math-geom) | Unknown | Source reports open | Outline |
-| [A linear bound for avoiding a specified automaton state](#q-formal-201) | [Algorithms and data structures](domains/cs.md#cs-alg) | High | Source reports open | [Full card](cards/Q-FORMAL-201.md) |
+| [Avoiding a specified automaton state in at most 2n−2 steps](#q-formal-201) | [Algorithms and data structures](domains/cs.md#cs-alg) | High | Source reports open | [Full card](cards/Q-FORMAL-201.md) |
 | [A linear bound for merging a specified state with some other state](#q-formal-202) | [Algorithms and data structures](domains/cs.md#cs-alg) | Unknown | Source reports open | Outline |
 | [The sharp triple rendezvous bound for binary synchronizing automata](#q-formal-203) | [Algorithms and data structures](domains/cs.md#cs-alg) | High | Source reports open | [Full card](cards/Q-FORMAL-203.md) |
 | [The optimal randomized stretch for two online bins](#q-formal-204) | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | High | Source reports open | [Full card](cards/Q-FORMAL-204.md) |
-| [A complete graphical criterion for the front-door formula](#q-formal-205) | [Causal inference and identifiability](domains/stat.md#stat-causal) | High | Source reports open | [Full card](cards/Q-FORMAL-205.md) |
+| [A complete graphical criterion for the front-door formula](#q-formal-205) | [Causal inference and identifiability](domains/stat.md#stat-causal) | High | Unverified | [Full card](cards/Q-FORMAL-205.md) |
 | [The optimal deterministic stretch for three online bins](#q-formal-206) | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | Unknown | Source reports open | Outline |
 | [The optimal deterministic stretch for four online bins](#q-formal-207) | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | Unknown | Source reports open | Outline |
 | [Sharp bounds for avoiding or compressing a subset](#q-formal-208) | [Algorithms and data structures](domains/cs.md#cs-alg) | Unknown | Source reports open | Outline |
@@ -75,7 +75,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Resolvent degree of the general octic polynomial](#q-land-310) | [Algebra](domains/math.md#math-alg) | Frontier | Source reports open | Outline |
 | [Zero divisors in integral group rings of torsion-free groups](#q-math-301) | [Groups and representation theory](domains/math.md#math-alg-rep) | Frontier | Source reports open | Outline |
 | [The conjugacy problem for one-relator groups](#q-math-302) | [Groups and representation theory](domains/math.md#math-alg-rep) | Frontier | Source reports open | Outline |
-| [Finite exponent for profinite torsion groups](#q-math-303) | [Groups and representation theory](domains/math.md#math-alg-rep) | Frontier | Source reports open | Outline |
+| [Finite exponent for profinite torsion groups](#q-math-303) | [Groups and representation theory](domains/math.md#math-alg-rep) | Frontier | Unverified | Outline |
 | [Partition numbers dividing factorials beyond 39](#q-math-304) | [Number theory and arithmetic geometry](domains/math.md#math-num) | High | Source reports open | Outline |
 | [Willems's lower bound for Brauer character degrees](#q-math-305) | [Groups and representation theory](domains/math.md#math-alg-rep) | High | Source reports open | Outline |
 | [Herzog–Schönheim coset-partition conjecture](#q-math-306) | [Groups and representation theory](domains/math.md#math-alg-rep) | Frontier | Source reports open | Outline |
@@ -85,20 +85,20 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Size of an additive basis for the first n squares](#q-math-310) | [Number theory and arithmetic geometry](domains/math.md#math-num) | High | Source reports open | Outline |
 | [Komlós–Ruzsa dispersion of integer dilates on the circle](#q-math-311) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Source reports open | Outline |
 | [Additivity of knot crossing number](#q-math-312) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
-| [Does the Jones polynomial detect the unknot?](#q-math-313) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
+| [Does the Jones polynomial detect the unknot?](#q-math-313) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Unverified | Outline |
 | [The smooth slice–ribbon conjecture](#q-math-314) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
 | [Computability of the unknotting number](#q-math-315) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
 | [The 11/8 conjecture for smooth spin four-manifolds](#q-math-316) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Source reports open | Outline |
 | [Smooth four-dimensional Schoenflies conjecture](#q-math-317) | [Low-dimensional topology](domains/math.md#math-top-low) | Frontier | Open after scoped check | Outline |
-| [Whitehead's asphericity conjecture](#q-math-318) | [Topology](domains/math.md#math-top) | Frontier | Source reports open | Outline |
+| [Whitehead's asphericity conjecture](#q-math-318) | [Topology](domains/math.md#math-top) | Frontier | Unverified | Outline |
 | [Zeeman's collapsibility conjecture](#q-math-319) | [Topology](domains/math.md#math-top) | Frontier | Source reports open | Outline |
 | [The Erdős–Straus conjecture](#q-math-320) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Conflicting evidence | Outline |
 | [Existence of odd perfect numbers](#q-math-321) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Source reports open | Outline |
 | [Lehmer's gap problem for Mahler measure](#q-math-322) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Frontier | Source reports open | Outline |
 | [Littlewood's simultaneous Diophantine approximation conjecture](#q-math-323) | [Analytic number theory](domains/math.md#math-num-analytic) | Frontier | Source reports open | Outline |
-| [The invariant subspace problem on complex Hilbert space](#q-math-324) | [Functional and operator analysis](domains/math.md#math-anal-func) | Frontier | Conflicting evidence | Outline |
-| [The Birkhoff caustic-integrability conjecture](#q-math-325) | [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | Frontier | Source reports open | Outline |
-| [The sharp asymptotic Littlewood inequality for exponential sums](#q-math-326) | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | Frontier | Source reports open | Outline |
+| [The invariant subspace problem on complex Hilbert space](#q-math-324) | [Functional and operator analysis](domains/math.md#math-anal-func) | Frontier | Unverified | Outline |
+| [The Birkhoff caustic-integrability conjecture](#q-math-325) | [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | Frontier | Unverified | Outline |
+| [The sharp asymptotic Littlewood inequality for exponential sums](#q-math-326) | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | Frontier | Unverified | Outline |
 | [Unconditional polynomial-time derandomization: BPP versus P](#q-formal-301) | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | Frontier | Source reports open | Outline |
 | [Deterministic logarithmic space for directed reachability: L versus NL](#q-formal-302) | [Computational complexity](domains/cs.md#cs-complex) | Frontier | Source reports open | Outline |
 | [Superpolynomial Boolean circuit lower bounds for NP](#q-formal-303) | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | Frontier | Source reports open | Outline |
@@ -107,11 +107,11 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Valiant's VP versus VNP over the rational numbers](#q-formal-306) | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | Frontier | Source reports open | Outline |
 | [Polynomial-time graph isomorphism](#q-formal-307) | [Algorithms and data structures](domains/cs.md#cs-alg) | Frontier | Source reports open | Outline |
 | [Polynomial-time tournament isomorphism](#q-formal-308) | [Algorithms and data structures](domains/cs.md#cs-alg) | Frontier | Source reports open | Outline |
-| [Polynomial-time isomorphism for multiplication-table groups](#q-formal-309) | [Algorithms and data structures](domains/cs.md#cs-alg) | Frontier | Source reports open | Outline |
+| [Polynomial-time isomorphism for multiplication-table groups](#q-formal-309) | [Algorithms and data structures](domains/cs.md#cs-alg) | Frontier | Unverified | Outline |
 | [NP-completeness of ordinary MCSP under deterministic many-one reductions](#q-formal-310) | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | Frontier | Source reports open | Outline |
-| [A strongly polynomial algorithm for general linear programming](#q-formal-311) | [Optimization and operations research](domains/math.md#math-opt) | Frontier | Source reports open | Outline |
+| [A strongly polynomial algorithm for general linear programming](#q-formal-311) | [Optimization and operations research](domains/math.md#math-opt) | Frontier | Unverified | Outline |
 | [Superpolynomial lower bounds for unrestricted Frege proofs](#q-formal-312) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Source reports open | Outline |
-| [Superpolynomial AC0[2]-Frege lower bounds for known tautologies](#q-formal-313) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Source reports open | Outline |
+| [Superpolynomial AC0[2]-Frege lower bounds for known tautologies](#q-formal-313) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Unverified | Outline |
 | [Constant-depth IPS lower bounds for unsatisfiable CNF families](#q-formal-314) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Source reports open | Outline |
 | [Existence of a p-optimal propositional proof system](#q-formal-315) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Source reports open | Outline |
 | [Existence of a p-optimal proof system for true quantified Boolean formulas](#q-formal-316) | [Proof theory and constructive logic](domains/logic.md#logic-proof) | Frontier | Source reports open | Outline |
@@ -120,15 +120,15 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Distribution-free polynomial-time improper PAC learning of decision trees](#q-formal-319) | [Computational learning theory](domains/cs.md#cs-learn) | Frontier | Source reports open | Outline |
 | [Polynomial-time uniform-example learning of logarithmic juntas](#q-formal-320) | [Computational learning theory](domains/cs.md#cs-learn) | Frontier | Source reports open | Outline |
 | [Polynomial-time learning parity with constant random classification noise](#q-formal-321) | [Computational learning theory](domains/cs.md#cs-learn) | Frontier | Source reports open | Outline |
-| [Vaught's conjecture for complete first-order theories](#q-formal-322) | [Model theory](domains/logic.md#logic-model) | Frontier | Source reports open | Outline |
-| [The infinitary Vaught conjecture](#q-formal-323) | [Model theory](domains/logic.md#logic-model) | Frontier | Source reports open | Outline |
+| [Vaught's conjecture for complete first-order theories](#q-formal-322) | [Model theory](domains/logic.md#logic-model) | Frontier | Unverified | Outline |
+| [The infinitary Vaught conjecture](#q-formal-323) | [Model theory](domains/logic.md#logic-model) | Frontier | Unverified | Outline |
 | [Martin's conjecture, part 1, under determinacy](#q-formal-324) | [Computability and degree theory](domains/logic.md#logic-recur) | Frontier | Source reports open | Outline |
 | [Martin's conjecture, part 2, under determinacy](#q-formal-325) | [Computability and degree theory](domains/logic.md#logic-recur) | Frontier | Source reports open | Outline |
 | [Sacks's degree-invariant intermediate c.e. operator question](#q-formal-326) | [Computability and degree theory](domains/logic.md#logic-recur) | Frontier | Source reports open | Outline |
 | [A complete description of the four-variable almost-entropic cone](#q-formal-327) | [Entropy inequalities and information geometry](domains/info.md#info-entropy) | Frontier | Source reports open | Outline |
 | [Exact capacity of the independent binary deletion channel](#q-formal-328) | [Classical information theory](domains/info.md#info-shannon) | High | Source reports open | [Full card](cards/Q-FORMAL-328.md) |
 | [The deterministic communication log-rank conjecture](#q-formal-329) | [Communication complexity and distributed information](domains/info.md#info-complex) | Frontier | Source reports open | Outline |
-| [A deterministic factor-2 approximation for tournament feedback vertex set](#q-formal-330) | [Algorithms and data structures](domains/cs.md#cs-alg) | High | Source reports open | Outline |
+| [A deterministic factor-2 approximation for tournament feedback vertex set](#q-formal-330) | [Algorithms and data structures](domains/cs.md#cs-alg) | High | Unverified | Outline |
 | [Exact birth–death diversity time on star graphs](#q-model-301) | [Evolution, population genetics and phylogenetics](domains/bio.md#bio-evol) | High | Source reports open | Outline |
 | [Largest neutral birth–death diversity time on undirected graphs](#q-model-302) | [Evolution, population genetics and phylogenetics](domains/bio.md#bio-evol) | High | Source reports open | Outline |
 | [Smallest neutral birth–death diversity time on undirected graphs](#q-model-303) | [Evolution, population genetics and phylogenetics](domains/bio.md#bio-evol) | High | Source reports open | Outline |
@@ -136,8 +136,8 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Slow-evolution global stability in the autonomous evolutionary Ricker model](#q-model-305) | [Ecology and population dynamics](domains/bio.md#bio-eco) | High | Source reports open | Outline |
 | [Local-to-global stability for periodic evolutionary Ricker dynamics](#q-model-306) | [Ecology and population dynamics](domains/bio.md#bio-eco) | High | Source reports open | Outline |
 | [Bifurcations of the periodically forced evolutionary Ricker model](#q-model-307) | [Ecology and population dynamics](domains/bio.md#bio-eco) | High | Source reports open | Outline |
-| [Chemical recurrence for weakly reversible stochastic reaction networks](#q-model-308) | [Reaction-network and kinetics theory](domains/chem.md#chem-reaction) | Frontier | Source reports open | Outline |
-| [Approximate equilibrium in quitting games with at least four players](#q-model-309) | [Game and equilibrium theory](domains/econ.md#econ-game) | Frontier | Source reports open | Outline |
+| [Chemical recurrence for weakly reversible stochastic reaction networks](#q-model-308) | [Reaction-network and kinetics theory](domains/chem.md#chem-reaction) | Frontier | Unverified | Outline |
+| [Approximate equilibrium in quitting games with at least four players](#q-model-309) | [Game and equilibrium theory](domains/econ.md#econ-game) | Frontier | Unverified | Outline |
 | [A finite-energy-density many-body localized phase in the random-field XXZ chain](#q-model-310) | [Condensed matter and materials theory](domains/phys.md#phys-cond) | Frontier | Source reports open | Outline |
 | [Does failure of thermalization imply local integrals of motion?](#q-model-311) | [Condensed matter and materials theory](domains/phys.md#phys-cond) | Frontier | Source reports open | Outline |
 | [Coexistence of eigenstate thermalization and asymptotic subdiffusion](#q-model-312) | [Statistical and nonequilibrium physics](domains/phys.md#phys-stat) | Frontier | Source reports open | Outline |
@@ -165,7 +165,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [A Lyapunov characterization of measurement-to-error stability](#q-cross-408) | [Control, estimation and systems theory](domains/eng.md#eng-control) | High | Unverified | Outline |
 | [Computing the best achievable delay margin](#q-cross-409) | [Robust design and verification](domains/eng.md#eng-robust) | High | Unverified | Outline |
 | [Nilpotent bases for analytic control distributions](#q-cross-410) | [Control, estimation and systems theory](domains/eng.md#eng-control) | High | Unverified | Outline |
-| [Unreachable states of the boundary-controlled Lame system](#q-cross-411) | [Inverse problems and imaging theory](domains/eng.md#eng-inverse) | High | Unverified | Outline |
+| [The defect space of the boundary-controlled Lamé system](#q-cross-411) | [Inverse problems and imaging theory](domains/eng.md#eng-inverse) | High | Unverified | Outline |
 | [Time-optimal steering with bounded angular acceleration](#q-cross-412) | [Control, estimation and systems theory](domains/eng.md#eng-control) | High | Unverified | Outline |
 | [Regional water-cycle transitions](#q-cross-413) | [Climate dynamics and reduced models](domains/earth.md#earth-climate) | High | Unverified | Outline |
 | [Cold-region runoff under warming](#q-cross-414) | [Environmental systems and resource models](domains/earth.md#earth-env) | High | Unverified | Outline |
@@ -184,7 +184,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Information value of hydrological observations](#q-cross-427) | [Environmental systems and resource models](domains/earth.md#earth-env) | High | Unverified | Outline |
 | [Inferring coupled human-water models](#q-cross-428) | [Environmental systems and resource models](domains/earth.md#earth-env) | High | Unverified | Outline |
 | [Hydrological prediction under changing conditions](#q-cross-429) | [Climate dynamics and reduced models](domains/earth.md#earth-climate) | High | Unverified | Outline |
-| [Separating hydrological uncertainty sources](#q-cross-430) | [Environmental systems and resource models](domains/earth.md#earth-env) | High | Unverified | Outline |
+| [Attributing and reducing hydrological uncertainty](#q-cross-430) | [Environmental systems and resource models](domains/earth.md#earth-env) | High | Unverified | Outline |
 | [Choosing spectral operators for higher-order networks](#q-cross-431) | [Network structure and random networks](domains/net.md#net-struct) | High | Source reports open | Outline |
 | [Dynamics induced by higher-order representations](#q-cross-432) | [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | High | Source reports open | Outline |
 | [Separating interaction order from coupling nonlinearity](#q-cross-433) | [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | High | Source reports open | Outline |
@@ -211,7 +211,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Universal expressibility of one group word from others](#q-math-406) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
 | [Expressibility over all finite groups](#q-math-407) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
 | [Computability of primitive length in a free group](#q-math-408) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
-| [Effective coherence of free-by-cyclic groups](#q-math-409) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
+| [Effective coherence of free-by-cyclic groups](#q-math-409) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Unverified | Outline |
 | [Uniform subgroup membership in a fixed free-by-cyclic group](#q-math-410) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
 | [Decidability of mapping-class-group first-order theories](#q-math-411) | [Model theory](domains/logic.md#logic-model) | Unknown | Source reports open | Outline |
 | [Solvability of equations and inequations in mapping class and braid groups](#q-math-412) | [Computability and degree theory](domains/logic.md#logic-recur) | Unknown | Source reports open | Outline |
@@ -233,13 +233,13 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Positive density of the classical Ulam sequence](#q-math-428) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Unknown | Unverified | Outline |
 | [Eventual periodicity in Dickson's greedy sum-avoiding sequence](#q-math-429) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Unknown | Source reports open | Outline |
 | [Eventual periodicity in Queneau's greedy sequence](#q-math-430) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Unknown | Source reports open | Outline |
-| [Sharp quantitative arithmetic removal](#q-math-431) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
-| [A logarithmic saving for five-term-progression-free sets](#q-math-432) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Source reports open | Outline |
+| [Quantitative bounds for arithmetic removal](#q-math-431) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
+| [A logarithmic saving for five-term-progression-free sets](#q-math-432) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Unverified | Outline |
 | [Exponential density decay for four-term progressions over F5](#q-math-433) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | High | Source reports open | Outline |
 | [A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](#q-math-434) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
-| [Four-term progressions in Fourier-uniform sets](#q-math-435) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
-| [Subpolynomial colorings avoiding symmetric four-term progressions](#q-math-436) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
-| [A Lipschitz integer graph without three-term progressions](#q-math-437) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
+| [Four-term progressions in Fourier-uniform sets](#q-math-435) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Unverified | Outline |
+| [Subpolynomial colorings avoiding symmetric four-term progressions](#q-math-436) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Unverified | Outline |
+| [A Lipschitz integer graph without three-term progressions](#q-math-437) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Unverified | Outline |
 | [Avoiding four-distinct-variable solutions to x+3y=2z+2w](#q-math-438) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Exponential threshold for restricted-difference progressions in F3](#q-math-439) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [A counting lemma for restricted-difference progressions](#q-math-440) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
@@ -255,21 +255,21 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Color thresholds for large unions of restricted sumsets](#q-math-451) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Small sets with no uniquely represented sum modulo a prime](#q-math-452) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Polynomial control of small powers inside an approximate group](#q-math-453) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
-| [The second-order extremal size of Sidon subsets of an interval](#q-math-454) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
+| [Sharper bounds for Sidon subsets of an interval](#q-math-454) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Asymptotically optimal Sidon sets in every prime cyclic group](#q-math-455) | [Number theory and arithmetic geometry](domains/math.md#math-num) | Unknown | Source reports open | Outline |
 | [Sidon subsets of the binary integer cube](#q-math-456) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Large empty intervals after dilating a square-root-size set](#q-math-457) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Nearly counting-optimal two-sum bases in cyclic groups](#q-math-458) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Unbounded representations in an asymptotic additive basis](#q-math-459) | [Number theory and arithmetic geometry](domains/math.md#math-num) | High | Source reports open | Outline |
-| [Minimum norms of a nonnegative autoconvolution](#q-math-460) | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | Unknown | Source reports open | Outline |
+| [Bounds for norms of nonnegative autoconvolutions](#q-math-460) | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | Unknown | Source reports open | Outline |
 | [Dense simultaneous sumset encodings for matrix multiplication](#q-math-461) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
 | [Polynomially many rotations for the pyjama covering](#q-math-462) | [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | Unknown | Source reports open | Outline |
 | [Sharp Cohn–Elkies bounds for planar circle packing](#q-math-463) | [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | High | Unverified | Outline |
 | [Carbery's large-rectangle problem](#q-math-464) | [Analysis](domains/math.md#math-anal) | Unknown | Source reports open | Outline |
 | [The three-dimensional box-free grid problem](#q-math-465) | [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | Unknown | Source reports open | Outline |
-| [Rota–Baxter image equal to a free-group commutator subgroup](#q-math-466) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
-| [A brace with finitely generated additive group and nonsolvable multiplicative group](#q-math-467) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
-| [A brace of finite additive rank containing a multiplicative free subgroup](#q-math-468) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
+| [Rota–Baxter image equal to a free-group commutator subgroup](#q-math-466) | [Algebra](domains/math.md#math-alg) | Unknown | Reported resolved | Outline |
+| [A brace with finitely generated additive group and nonsolvable multiplicative group](#q-math-467) | [Algebra](domains/math.md#math-alg) | Unknown | Reported resolved | Outline |
+| [A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](#q-math-468) | [Algebra](domains/math.md#math-alg) | Unknown | Reported resolved | Outline |
 | [Simplicity from a bijection comparing element orders](#q-math-469) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
 | [Disjoint conjugates of solvable permutation subgroups from degree 21](#q-math-470) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
 | [Five solvable subgroups with trivial conjugate intersection](#q-math-471) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
@@ -322,7 +322,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Negatively curved surface bundles over surfaces](#q-math-518) | [Differential and symplectic geometry](domains/math.md#math-geom-diff) | Unknown | Source reports open | Outline |
 | [Three distinct surface-bundle structures on a complex surface](#q-math-519) | [Algebraic geometry](domains/math.md#math-geom-alg) | Unknown | Source reports open | Outline |
 | [Multisections of surface bundles with injective monodromy](#q-math-520) | [Low-dimensional topology](domains/math.md#math-top-low) | Unknown | Source reports open | Outline |
-| [Asphericity of strata of abelian differentials](#q-math-521) | [Algebraic geometry](domains/math.md#math-geom-alg) | Unknown | Source reports open | Outline |
+| [Asphericity of strata of abelian differentials](#q-math-521) | [Algebraic geometry](domains/math.md#math-geom-alg) | Unknown | Unverified | Outline |
 | [Artin groups embedding in mapping class groups](#q-math-522) | [Algebra](domains/math.md#math-alg) | Unknown | Source reports open | Outline |
 | [Closed hyperbolic surface subgroups in right-angled Artin groups](#q-math-523) | [Low-dimensional topology](domains/math.md#math-top-low) | Unknown | Source reports open | Outline |
 | [Rational stable commutator length in closed surface groups](#q-math-524) | [Low-dimensional topology](domains/math.md#math-top-low) | Unknown | Source reports open | Outline |
@@ -344,7 +344,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Connectivity of geometric tetrahedralization flip graphs](#q-formal-415) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Source reports open | Outline |
 | [Hamiltonian tetrahedralizations of convex polytopes](#q-formal-416) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Source reports open | Outline |
 | [Polynomial separation bounds for sums of square roots](#q-formal-417) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Open after scoped check | Outline |
-| [Sublogarithmic approximation for metric freeze-tag](#q-formal-418) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
+| [Sublogarithmic approximation for metric freeze-tag](#q-formal-418) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Reported resolved | Outline |
 | [Compatible triangulations of equal-size planar point sets](#q-formal-419) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
 | [Quadratic-time sorting of pairwise sums](#q-formal-420) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
 | [Vertex unfolding of nonsimplicial polyhedra](#q-formal-421) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Source reports open | Outline |
@@ -358,7 +358,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Complexity of pallet loading with a compact input](#q-formal-429) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
 | [Logarithmic-time fully dynamic planar nearest neighbors](#q-formal-430) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Source reports open | Outline |
 | [Edge unfolding of genus-zero polycubes](#q-formal-431) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
-| [Complexity of rolling a die across a fully labelled rectangle](#q-formal-432) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
+| [Complexity of rolling a die across a fully labelled rectangle](#q-formal-432) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Reported resolved | Outline |
 | [Possibly crossing isosceles drawings of triangulations](#q-formal-433) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Unverified | Outline |
 | [Zipper unfoldings of convex polyhedra](#q-formal-434) | [Computational geometry and topology](domains/cs.md#cs-geom) | Unknown | Source reports open | Outline |
 | [Structure-agnostic minimax risk in the partial linear model](#q-formal-435) | [Causal inference and identifiability](domains/stat.md#stat-causal) | Unknown | Unverified | Outline |
@@ -383,7 +383,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Mismatch-capacity formula](#q-formal-454) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Source reports open | Outline |
 | [Channel reliability function](#q-formal-455) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Source reports open | Outline |
 | [General broadcast-channel capacity](#q-formal-456) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Source reports open | Outline |
-| [General relay-channel capacity](#q-formal-457) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Conflicting evidence | Outline |
+| [General relay-channel capacity](#q-formal-457) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Unverified | Outline |
 | [Exact Gaussian interference-channel capacity](#q-formal-458) | [Classical information theory](domains/info.md#info-shannon) | Unknown | Unverified | Outline |
 | [Direct lambda definability](#q-formal-459) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
 | [Reduction spectra of orthogonal rewriting](#q-formal-460) | [Programming languages and verification theory](domains/cs.md#cs-semantics) | Unknown | Unverified | Outline |
@@ -468,7 +468,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Polynomial-time full justified representation](#q-model-434) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Reported resolved | Outline |
 | [Efficient proportional and Pareto-optimal committees](#q-model-435) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
 | [Proportionality degree of reverse sequential PAV](#q-model-436) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
-| [Priceability together with Pareto efficiency](#q-model-437) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
+| [Priceability together with Pareto efficiency](#q-model-437) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Source reports open | Outline |
 | [Core committee construction when the core exists](#q-model-438) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
 | [Strategyproof proportional irresolute rules with weak efficiency](#q-model-439) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
 | [Justified representation and support monotonicity](#q-model-440) | [Social choice and collective decisions](domains/econ.md#econ-social) | High | Unverified | Outline |
@@ -528,7 +528,7 @@ Use this index to compare targets and their evidence status. **552 records inclu
 | [Predictive mixed longitudinal-transverse intermittency exponents](#q-model-495) | [Fluid and plasma theory](domains/phys.md#phys-fluid) | High | Open after scoped check | [Full card](cards/Q-MODEL-495.md) |
 | [Three-copy undistillability of the Werner endpoint](#q-model-493) | [Quantum information theory](domains/info.md#info-quant) | High | Unverified | [Full card](cards/Q-MODEL-493.md) |
 | [Efficient passive initialization of a three-dimensional quantum memory](#q-model-496) | [Quantum information theory](domains/info.md#info-quant) | High | Source reports open | [Full card](cards/Q-MODEL-496.md) |
-| [Optimal acceleration from predetermined gradient-descent stepsizes](#q-formal-510) | [Optimization and operations research](domains/math.md#math-opt) | High | Source reports open | [Full card](cards/Q-FORMAL-510.md) |
+| [Optimal acceleration from predetermined gradient-descent stepsizes](#q-formal-510) | [Optimization and operations research](domains/math.md#math-opt) | High | Unverified | [Full card](cards/Q-FORMAL-510.md) |
 | [A rank-47 decomposition for 4x4 matrix multiplication in characteristic zero](#q-formal-511) | [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | High | Source reports open | [Full card](cards/Q-FORMAL-511.md) |
 
 <a id="curator-proposed"></a>
@@ -691,7 +691,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-model-005"></a>
 
-[Q-MODEL-005 · NPT bound entanglement](candidates/Q-MODEL-005.md) — Source reports open.
+[Q-MODEL-005 · NPT bound entanglement](candidates/Q-MODEL-005.md) — Unverified.
 
 <a id="q-model-006"></a>
 
@@ -771,7 +771,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-104"></a>
 
-[Q-FORMAL-104 · Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](candidates/Q-FORMAL-104.md) — Source reports open.
+[Q-FORMAL-104 · Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](candidates/Q-FORMAL-104.md) — Unverified.
 
 <a id="q-formal-105"></a>
 
@@ -859,7 +859,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-201"></a>
 
-[Q-FORMAL-201 · A linear bound for avoiding a specified automaton state](candidates/Q-FORMAL-201.md) — Source reports open.
+[Q-FORMAL-201 · Avoiding a specified automaton state in at most 2n−2 steps](candidates/Q-FORMAL-201.md) — Source reports open.
 
 <a id="q-formal-202"></a>
 
@@ -875,7 +875,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-205"></a>
 
-[Q-FORMAL-205 · A complete graphical criterion for the front-door formula](candidates/Q-FORMAL-205.md) — Source reports open.
+[Q-FORMAL-205 · A complete graphical criterion for the front-door formula](candidates/Q-FORMAL-205.md) — Unverified.
 
 <a id="q-formal-206"></a>
 
@@ -975,7 +975,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-303"></a>
 
-[Q-MATH-303 · Finite exponent for profinite torsion groups](candidates/Q-MATH-303.md) — Source reports open.
+[Q-MATH-303 · Finite exponent for profinite torsion groups](candidates/Q-MATH-303.md) — Unverified.
 
 <a id="q-math-304"></a>
 
@@ -1015,7 +1015,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-313"></a>
 
-[Q-MATH-313 · Does the Jones polynomial detect the unknot?](candidates/Q-MATH-313.md) — Source reports open.
+[Q-MATH-313 · Does the Jones polynomial detect the unknot?](candidates/Q-MATH-313.md) — Unverified.
 
 <a id="q-math-314"></a>
 
@@ -1035,7 +1035,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-318"></a>
 
-[Q-MATH-318 · Whitehead's asphericity conjecture](candidates/Q-MATH-318.md) — Source reports open.
+[Q-MATH-318 · Whitehead's asphericity conjecture](candidates/Q-MATH-318.md) — Unverified.
 
 <a id="q-math-319"></a>
 
@@ -1059,15 +1059,15 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-324"></a>
 
-[Q-MATH-324 · The invariant subspace problem on complex Hilbert space](candidates/Q-MATH-324.md) — Conflicting evidence.
+[Q-MATH-324 · The invariant subspace problem on complex Hilbert space](candidates/Q-MATH-324.md) — Unverified.
 
 <a id="q-math-325"></a>
 
-[Q-MATH-325 · The Birkhoff caustic-integrability conjecture](candidates/Q-MATH-325.md) — Source reports open.
+[Q-MATH-325 · The Birkhoff caustic-integrability conjecture](candidates/Q-MATH-325.md) — Unverified.
 
 <a id="q-math-326"></a>
 
-[Q-MATH-326 · The sharp asymptotic Littlewood inequality for exponential sums](candidates/Q-MATH-326.md) — Source reports open.
+[Q-MATH-326 · The sharp asymptotic Littlewood inequality for exponential sums](candidates/Q-MATH-326.md) — Unverified.
 
 <a id="q-formal-301"></a>
 
@@ -1103,7 +1103,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-309"></a>
 
-[Q-FORMAL-309 · Polynomial-time isomorphism for multiplication-table groups](candidates/Q-FORMAL-309.md) — Source reports open.
+[Q-FORMAL-309 · Polynomial-time isomorphism for multiplication-table groups](candidates/Q-FORMAL-309.md) — Unverified.
 
 <a id="q-formal-310"></a>
 
@@ -1111,7 +1111,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-311"></a>
 
-[Q-FORMAL-311 · A strongly polynomial algorithm for general linear programming](candidates/Q-FORMAL-311.md) — Source reports open.
+[Q-FORMAL-311 · A strongly polynomial algorithm for general linear programming](candidates/Q-FORMAL-311.md) — Unverified.
 
 <a id="q-formal-312"></a>
 
@@ -1119,7 +1119,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-313"></a>
 
-[Q-FORMAL-313 · Superpolynomial AC0[2]-Frege lower bounds for known tautologies](candidates/Q-FORMAL-313.md) — Source reports open.
+[Q-FORMAL-313 · Superpolynomial AC0[2]-Frege lower bounds for known tautologies](candidates/Q-FORMAL-313.md) — Unverified.
 
 <a id="q-formal-314"></a>
 
@@ -1155,11 +1155,11 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-322"></a>
 
-[Q-FORMAL-322 · Vaught's conjecture for complete first-order theories](candidates/Q-FORMAL-322.md) — Source reports open.
+[Q-FORMAL-322 · Vaught's conjecture for complete first-order theories](candidates/Q-FORMAL-322.md) — Unverified.
 
 <a id="q-formal-323"></a>
 
-[Q-FORMAL-323 · The infinitary Vaught conjecture](candidates/Q-FORMAL-323.md) — Source reports open.
+[Q-FORMAL-323 · The infinitary Vaught conjecture](candidates/Q-FORMAL-323.md) — Unverified.
 
 <a id="q-formal-324"></a>
 
@@ -1187,7 +1187,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-330"></a>
 
-[Q-FORMAL-330 · A deterministic factor-2 approximation for tournament feedback vertex set](candidates/Q-FORMAL-330.md) — Source reports open.
+[Q-FORMAL-330 · A deterministic factor-2 approximation for tournament feedback vertex set](candidates/Q-FORMAL-330.md) — Unverified.
 
 <a id="q-model-301"></a>
 
@@ -1219,11 +1219,11 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-model-308"></a>
 
-[Q-MODEL-308 · Chemical recurrence for weakly reversible stochastic reaction networks](candidates/Q-MODEL-308.md) — Source reports open.
+[Q-MODEL-308 · Chemical recurrence for weakly reversible stochastic reaction networks](candidates/Q-MODEL-308.md) — Unverified.
 
 <a id="q-model-309"></a>
 
-[Q-MODEL-309 · Approximate equilibrium in quitting games with at least four players](candidates/Q-MODEL-309.md) — Source reports open.
+[Q-MODEL-309 · Approximate equilibrium in quitting games with at least four players](candidates/Q-MODEL-309.md) — Unverified.
 
 <a id="q-model-310"></a>
 
@@ -1335,7 +1335,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-cross-411"></a>
 
-[Q-CROSS-411 · Unreachable states of the boundary-controlled Lame system](candidates/Q-CROSS-411.md) — Unverified.
+[Q-CROSS-411 · The defect space of the boundary-controlled Lamé system](candidates/Q-CROSS-411.md) — Unverified.
 
 <a id="q-cross-412"></a>
 
@@ -1411,7 +1411,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-cross-430"></a>
 
-[Q-CROSS-430 · Separating hydrological uncertainty sources](candidates/Q-CROSS-430.md) — Unverified.
+[Q-CROSS-430 · Attributing and reducing hydrological uncertainty](candidates/Q-CROSS-430.md) — Unverified.
 
 <a id="q-cross-431"></a>
 
@@ -1519,7 +1519,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-409"></a>
 
-[Q-MATH-409 · Effective coherence of free-by-cyclic groups](candidates/Q-MATH-409.md) — Source reports open.
+[Q-MATH-409 · Effective coherence of free-by-cyclic groups](candidates/Q-MATH-409.md) — Unverified.
 
 <a id="q-math-410"></a>
 
@@ -1607,11 +1607,11 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-431"></a>
 
-[Q-MATH-431 · Sharp quantitative arithmetic removal](candidates/Q-MATH-431.md) — Source reports open.
+[Q-MATH-431 · Quantitative bounds for arithmetic removal](candidates/Q-MATH-431.md) — Source reports open.
 
 <a id="q-math-432"></a>
 
-[Q-MATH-432 · A logarithmic saving for five-term-progression-free sets](candidates/Q-MATH-432.md) — Source reports open.
+[Q-MATH-432 · A logarithmic saving for five-term-progression-free sets](candidates/Q-MATH-432.md) — Unverified.
 
 <a id="q-math-433"></a>
 
@@ -1623,15 +1623,15 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-435"></a>
 
-[Q-MATH-435 · Four-term progressions in Fourier-uniform sets](candidates/Q-MATH-435.md) — Source reports open.
+[Q-MATH-435 · Four-term progressions in Fourier-uniform sets](candidates/Q-MATH-435.md) — Unverified.
 
 <a id="q-math-436"></a>
 
-[Q-MATH-436 · Subpolynomial colorings avoiding symmetric four-term progressions](candidates/Q-MATH-436.md) — Source reports open.
+[Q-MATH-436 · Subpolynomial colorings avoiding symmetric four-term progressions](candidates/Q-MATH-436.md) — Unverified.
 
 <a id="q-math-437"></a>
 
-[Q-MATH-437 · A Lipschitz integer graph without three-term progressions](candidates/Q-MATH-437.md) — Source reports open.
+[Q-MATH-437 · A Lipschitz integer graph without three-term progressions](candidates/Q-MATH-437.md) — Unverified.
 
 <a id="q-math-438"></a>
 
@@ -1695,7 +1695,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-454"></a>
 
-[Q-MATH-454 · The second-order extremal size of Sidon subsets of an interval](candidates/Q-MATH-454.md) — Source reports open.
+[Q-MATH-454 · Sharper bounds for Sidon subsets of an interval](candidates/Q-MATH-454.md) — Source reports open.
 
 <a id="q-math-455"></a>
 
@@ -1719,7 +1719,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-460"></a>
 
-[Q-MATH-460 · Minimum norms of a nonnegative autoconvolution](candidates/Q-MATH-460.md) — Source reports open.
+[Q-MATH-460 · Bounds for norms of nonnegative autoconvolutions](candidates/Q-MATH-460.md) — Source reports open.
 
 <a id="q-math-461"></a>
 
@@ -1743,15 +1743,15 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-466"></a>
 
-[Q-MATH-466 · Rota–Baxter image equal to a free-group commutator subgroup](candidates/Q-MATH-466.md) — Source reports open.
+[Q-MATH-466 · Rota–Baxter image equal to a free-group commutator subgroup](candidates/Q-MATH-466.md) — Reported resolved.
 
 <a id="q-math-467"></a>
 
-[Q-MATH-467 · A brace with finitely generated additive group and nonsolvable multiplicative group](candidates/Q-MATH-467.md) — Source reports open.
+[Q-MATH-467 · A brace with finitely generated additive group and nonsolvable multiplicative group](candidates/Q-MATH-467.md) — Reported resolved.
 
 <a id="q-math-468"></a>
 
-[Q-MATH-468 · A brace of finite additive rank containing a multiplicative free subgroup](candidates/Q-MATH-468.md) — Source reports open.
+[Q-MATH-468 · A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](candidates/Q-MATH-468.md) — Reported resolved.
 
 <a id="q-math-469"></a>
 
@@ -1963,7 +1963,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-math-521"></a>
 
-[Q-MATH-521 · Asphericity of strata of abelian differentials](candidates/Q-MATH-521.md) — Source reports open.
+[Q-MATH-521 · Asphericity of strata of abelian differentials](candidates/Q-MATH-521.md) — Unverified.
 
 <a id="q-math-522"></a>
 
@@ -2051,7 +2051,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-418"></a>
 
-[Q-FORMAL-418 · Sublogarithmic approximation for metric freeze-tag](candidates/Q-FORMAL-418.md) — Unverified.
+[Q-FORMAL-418 · Sublogarithmic approximation for metric freeze-tag](candidates/Q-FORMAL-418.md) — Reported resolved.
 
 <a id="q-formal-419"></a>
 
@@ -2107,7 +2107,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-432"></a>
 
-[Q-FORMAL-432 · Complexity of rolling a die across a fully labelled rectangle](candidates/Q-FORMAL-432.md) — Unverified.
+[Q-FORMAL-432 · Complexity of rolling a die across a fully labelled rectangle](candidates/Q-FORMAL-432.md) — Reported resolved.
 
 <a id="q-formal-433"></a>
 
@@ -2207,7 +2207,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-457"></a>
 
-[Q-FORMAL-457 · General relay-channel capacity](candidates/Q-FORMAL-457.md) — Conflicting evidence.
+[Q-FORMAL-457 · General relay-channel capacity](candidates/Q-FORMAL-457.md) — Unverified.
 
 <a id="q-formal-458"></a>
 
@@ -2547,7 +2547,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-model-437"></a>
 
-[Q-MODEL-437 · Priceability together with Pareto efficiency](candidates/Q-MODEL-437.md) — Unverified.
+[Q-MODEL-437 · Priceability together with Pareto efficiency](candidates/Q-MODEL-437.md) — Source reports open.
 
 <a id="q-model-438"></a>
 
@@ -2787,7 +2787,7 @@ Each record has its own page with the statement, source locator, information gap
 
 <a id="q-formal-510"></a>
 
-[Q-FORMAL-510 · Optimal acceleration from predetermined gradient-descent stepsizes](candidates/Q-FORMAL-510.md) — Source reports open.
+[Q-FORMAL-510 · Optimal acceleration from predetermined gradient-descent stepsizes](candidates/Q-FORMAL-510.md) — Unverified.
 
 <a id="q-formal-511"></a>
 

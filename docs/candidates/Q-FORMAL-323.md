@@ -10,23 +10,23 @@ For every L_{ω1,ω} sentence in a countable vocabulary, must the class of count
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The paper retains this stronger infinitary target while resolving some Ehrenfeucht and Scott-rank special cases.
+**Status basis:** Ackerman, Freer and Knight report an infinitary sentence with ℵ₁ countable models up to isomorphism. This would contradict the cardinality dichotomy when CH fails. Their perfect-set claim is separate.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-FORMAL-314: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** The infinitary Vaught conjecture for a single L_{ω₁,ω} sentence, including the role of the continuum hypothesis.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The seminar describes the authors’ formalization. Independent review of its statement and proof remains pending.
 
 **Primary branch:** [Model theory](../domains/logic.md#logic-model). **Related branches:** [Set theory and independence](../domains/logic.md#logic-set).
 
-**Sources:** [Scott Analysis below the Vaught Ordinal](../sources.md#src-formal-314).
+**Sources:** [Scott Analysis below the Vaught Ordinal](../sources.md#src-formal-314); [A counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-046); [A Lean-verified counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-047).
 
 **Exact locator:** Gonzalez–Rossegger–Turetsky, introduction and section 3.
 
@@ -40,7 +40,38 @@ For every L_{ω1,ω} sentence in a countable vocabulary, must the class of count
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Ackerman, Freer and Knight report an infinitary sentence with ℵ₁ countable models up to isomorphism. This would contradict the cardinality dichotomy when CH fails. Their perfect-set claim is separate.
+
+**Search scope:** The infinitary Vaught conjecture for a single L_{ω₁,ω} sentence, including the role of the continuum hypothesis.
+
+**Inspected evidence**
+
+- [A counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-046) — Abstract. The authors report exactly ℵ₁ isomorphism classes of countable models and no nonempty perfect set of pairwise nonisomorphic countable models.
+- [A Lean-verified counterexample to Vaught’s Conjecture for L_{ω₁,ω}](../sources.md#src-cur-047) — Oxford Mathematical Institute, Advanced Class Logic seminar, 26 November 2026, abstract. Knight describes the infinitary result, its relationship to CH and the accompanying Lean development.
+
+**Limits and remaining work**
+
+- The seminar describes the authors’ formalization. Independent review of its statement and proof remains pending.
+
+<details>
+<summary>Search queries</summary>
+
+- Vaught conjecture infinitary Ackerman Freer Knight counterexample 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

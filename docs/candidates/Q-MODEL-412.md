@@ -26,7 +26,7 @@ For A=−d²/dx²+x²+V on L²(R), V∈L∞(R;C), is its eigensystem a Riesz bas
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Pseudomodes for Schrödinger operators with complex potentials](../sources.md#src-model-609).
+**Sources:** [Riesz basis for Schrödinger operator with complex potential](../sources.md#src-sheet-010); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Pseudomodes for Schrödinger operators with complex potentials](../sources.md#src-model-609); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §15.1, Petr Siegl
 

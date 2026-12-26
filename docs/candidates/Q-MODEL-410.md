@@ -26,7 +26,7 @@ For −d²/dx² + V(x) on (0,π) with periodic boundary conditions and V(x) = Σ
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Schauder basis for Schrödinger operators with periodic boundary conditions](../sources.md#src-phys-923); [Convergence of spectral decompositions of Hill operators with trigonometric polynomial potentials](../sources.md#src-phys-924).
+**Sources:** [Schauder basis for Schrödinger operators with periodic boundary conditions](../sources.md#src-phys-923); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Convergence of spectral decompositions of Hill operators with trigonometric polynomial potentials](../sources.md#src-phys-924); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** Mityagin, 2015 AIM sheet 23, Open Problem and Known Case. Djakov and Mityagin, abstract, cases (i) and (ii).
 

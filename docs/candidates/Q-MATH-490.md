@@ -10,25 +10,23 @@ For each prime p, determine all n for which every finite p-group having an abeli
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The October 2026 Kourovka Notebook entry (Problem 21.51(a); G. Glauberman) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.
+**Status basis:** Gong, Chen and Li report an affirmative answer for abelian subgroups at p = 5 and n = 6. The December editors flag the separate p = 7 claim as unconfirmed. The classification for arbitrary primes remains incomplete in these sources.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** Normal abelian subgroups of the prescribed order in finite p-groups, including the cases p = 5 and p = 7.
 
 **Information still needed**
 
-- Searches outside the collection were not performed for this entry.
-- The source's absence of a solution annotation is not a proof of current openness.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The editorial notice does not validate the proposed threshold for p = 7. Neither prime addresses the full classification.
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [December 2026 update-2 for the 21st edition of the Kourovka Notebook](../sources.md#src-cur-031); [Normal abelian subgroups of order 5^6 in finite 5-groups](../sources.md#src-cur-032).
 
 **Exact locator:** Problem 21.51(a); G. Glauberman.
 
@@ -47,6 +45,35 @@ For each prime p, determine all n for which every finite p-group having an abeli
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Gong, Chen and Li report an affirmative answer for abelian subgroups at p = 5 and n = 6. The December editors flag the separate p = 7 claim as unconfirmed. The classification for arbitrary primes remains incomplete in these sources.
+
+**Search scope:** Normal abelian subgroups of the prescribed order in finite p-groups, including the cases p = 5 and p = 7.
+
+**Inspected evidence**
+
+- [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001) — Problem 21.51(a). For each prime, the question asks which exponents guarantee a normal abelian subgroup of the same order.
+- [December 2026 update-2 for the 21st edition of the Kourovka Notebook](../sources.md#src-cur-031) — December update, p. 44, comments on Problem 21.51. For p = 7 the editors list an unverified AI claim of affirmative answers through n = 7 and negative answers from n = 8 onward.
+- [Normal abelian subgroups of order 5^6 in finite 5-groups](../sources.md#src-cur-032) — 25 November, abstract. The authors report a normal abelian subgroup of order 5^6 whenever a finite 5-group has an abelian subgroup of that order. If the given subgroup is elementary abelian, the normal one can be chosen elementary abelian.
+
+**Limits and remaining work**
+
+- The editorial notice does not validate the proposed threshold for p = 7. Neither prime addresses the full classification.
+
+<details>
+<summary>Search queries</summary>
+
+- Kourovka 21.51(a) normal abelian subgroup p 7
+- Gong Chen Li normal abelian subgroups order 5^6
+
+
+</details>
 
 ### 2026-10-14
 

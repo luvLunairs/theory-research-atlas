@@ -17,7 +17,7 @@ Can four people always divide indivisible goods so that removing any one item fr
 | Primary field | [Mechanism design and fair allocation](../domains/econ.md#econ-mech) |
 | Related fields | [Computational complexity](../domains/cs.md#cs-complex), [Optimization and operations research](../domains/math.md#math-opt) |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Source reports open](../evidence-policy.md) · checked 2026-10-14 |
+| Current status | [Source reports open](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -29,9 +29,9 @@ Can four people always divide indivisible goods so that removing any one item fr
 
 For four agents and every finite set M of indivisible goods with nonnegative additive values v_i, does there exist a complete partition X of M such that v_i(X_i)≥v_i(X_j\{g}) for all agents i,j and every g∈X_j? The deletion quantifier includes goods of zero value to i (EFX0).
 
-**Required output:** Seek an existence argument for the full question or a rigorously certified counterexample. A first bounded milestone is an exact EFX0 cover for one stated continuous valuation region, or a concrete counterexample that survives exhaustive allocation checking.
+**Required output:** Prove complete EFX0 for four agents and arbitrarily many goods, or give an exact counterexample. The optional ten-good exercise asks for an explicit menu of allocations covering a specified continuous region.
 
-**Scope:** The literature question allows arbitrary m. A proposed first milestone uses m=10 and one explicitly specified rational polytope of normalized valuation matrices. This restriction is curator-designed and awaits assessment; it is not a separately verified open case.
+**Scope:** The research question covers every finite number of goods. Li’s Theorem 2 covers all valuations through ten goods. The proposed ten-good exercise on a rational polytope of normalized valuations is now a way to reproduce a special case and extract a certificate.
 
 ### Assumptions
 
@@ -41,10 +41,10 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 
 ### Success criteria
 
-1. Write the region R as explicit rational linear inequalities in the 40 values before search; explain nonemptiness and any row normalization or symmetry reduction.
-2. For a positive regional result, give a finite menu of complete allocations and an exact proof that every v∈R admits at least one menu allocation satisfying all EFX0 inequalities.
-3. For a negative result, give exact rational valuations and a checkable reason every one of the 4^10 complete allocations fails EFX0.
-4. State uncovered regions and preserve ties and zero values. A regional certificate alone does not settle all ten-good instances or the all-m question.
+1. A general proof must cover all nonnegative additive valuations, including ties and zeros. A counterexample must give exact valuations and rule out every complete allocation.
+2. For the ten-good exercise, define a nonempty region R by rational linear inequalities in the 40 values. Justify any normalization or symmetry reduction.
+3. Provide a finite menu of complete allocations and certify that each valuation matrix in R satisfies every EFX0 inequality for at least one menu entry. Record any uncovered region.
+4. A failed menu leaves other allocations available. A purported ten-good counterexample must give exact rational valuations, exclude all 4^10 allocations and address Li’s Theorem 2.
 
 ### Background needed
 
@@ -58,7 +58,7 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 
 ### Resource requirements
 
-**Computing:** First-pilot policy: one region, at most 128 menu allocations, one CPU-hour and 8 GiB memory, then stop with an unresolved region if necessary. These are proposed resource caps, not measured requirements or a promise of completion. The complete allocation space at m=10 has 4^10=1,048,576 assignments; exhaustive region coverage may require much more.
+**Computing:** The proposed ten-good certificate exercise allows one region, at most 128 menu allocations, one CPU-hour and 8 GiB of memory. Record any uncovered region when a limit is reached. These are proposed caps. There are 4^10 = 1,048,576 assignments even for one fixed valuation matrix, and covering a continuous region may require more resources.
 
 **Data:** Only explicitly recorded valuation constraints and any future exact candidate matrix; no preference survey is required.
 
@@ -97,22 +97,24 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 **Expected obstacles:**
 
 - A finite grid of values cannot prove a statement over real valuations.
-- Positive results can become vacuous if the selected region only contains a previously solved special class.
+- A menu can miss an allocation that satisfies EFX0. Conversely, coverage of a ten-good region falls within Li’s reported result and cannot by itself extend the existence bound.
 - Symmetry choices and discarded allocation clauses can silently remove hard boundary cases.
 
 ### Checks still needed
 
-- Assess the novelty and usefulness of a proposed ten-good region before running it.
-- Independently inspect the recent m≤9 certificate and any later version before relying on its detailed reductions.
-- Refresh the all-m four-agent status before any claimed solution.
+- Compare any proposed extension with Li’s all-pairs theorem and prescribed-cycle theorem.
+- Check the computational evidence for the nine- and ten-good results before relying on their reductions.
+- Check for later work on the unrestricted four-agent problem before claiming a resolution.
 
 <a id="evidence"></a>
 
 ## Evidence and context
 
-**Status basis:** The August 2026 source still reports the unrestricted four-agent question as open while proving m≤9. Targeted later searches found no general resolution; the suggested m=10 pilot has not received a separate exhaustive novelty check.
+**Status basis:** Li reports complete EFX for four additive agents with at most ten goods, including goods worth zero to the comparing agent. With arbitrarily many goods the prescribed-cycle theorem guarantees at least eleven of the twelve directed comparisons. The all-pairs question remains open in that account.
 
-**Exact problem / theorem locator:** Alkassar et al., Introduction and Theorem 1; He and Tao, Section 6.
+[Dated literature checks and remaining limits](../candidates/Q-MODEL-201.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
+
+**Exact problem / theorem locator:** Alkassar et al., Theorem 1. Li, §1, equation (1) and Theorems 1–2.
 
 ### Sources
 
@@ -122,13 +124,18 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 - [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202). Wentao He; Biaoshuai Tao. 2026. [Read source](https://arxiv.org/html/2606.08872v1).
   - **Relevant sections:** Version 1, 7 June 2026; Section 2, Theorems 1–3, start of Section 5 and Section 6.
   - **Source limitations:** Preprint. Distinguish common from personalized values, chores from goods, and fairness alone from fairness with efficiency.
+- [EFX exists for four agents along a cycle or at most ten goods](../sources.md#src-cur-070). Yaqiao Li. 2026. [Read source](https://arxiv.org/html/2612.36871v1).
+  - **Relevant sections:** Version 1, 22 December 2026, §1, equation (1) and Theorems 1–2.
+  - **Source limitations:** Theorem 2 uses computation. The cycle result can leave one directed comparison unsatisfied.
 
 ### Known results and partial progress
 
-- SRC-MODEL-201 reports the m≤9 theorem. Its continuous-domain encoding supplies a relevant method; it does not solve unrestricted m.
-- SRC-MODEL-202 distinguishes additive goods, still open, from chore nonexistence and nonadditive goods counterexamples.
+- Alkassar, Fouz and Mehlhorn report complete EFX through nine goods using an encoding over continuous valuations.
+- Li’s Theorem 2 extends the reported bound to ten goods. Equation (1) includes items worth zero to the comparing agent.
+- For arbitrary numbers of goods, Li’s Theorem 1 guarantees comparisons in both directions along a prescribed cycle and at least eleven of the twelve directed comparisons overall. Complete EFX requires all twelve.
+- He and Tao distinguish the open additive-goods question from counterexamples for chores and for nonadditive goods.
 
-**Research value:** The four-agent case is a small-agent boundary of exact fair division. A new regional argument could expose reusable structure, but a collection of successful sampled allocations is not an existence theorem.
+**Research value:** Four agents are the first unresolved case by agent count for complete EFX with additive goods. A regional certificate can test the proof method, while the existence question allows any finite number of goods.
 
 ### Related problems
 
@@ -136,24 +143,29 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 
 ### Scope of the status check
 
-**Finding:** The August 2026 source still reports the unrestricted four-agent question as open while proving m≤9. Targeted later searches found no general resolution; the suggested m=10 pilot has not received a separate exhaustive novelty check.
+**Finding:** Li reports complete EFX for four additive agents with at most ten goods, including goods worth zero to the comparing agent. With arbitrarily many goods the prescribed-cycle theorem guarantees at least eleven of the twelve directed comparisons. The all-pairs question remains open in that account.
 
-**Search limits:** Dated primary-source checks and targeted later-work searches cannot establish that no unpublished or newly posted solution exists. Refresh the literature before claiming progress.
+**Search limits:** Li’s ten-good theorem is partly computer-assisted. A separate certificate for a restricted valuation family would document that case rather than establish a new existence bound.
 
 <details>
 <summary>Literature references checked</summary>
+
+**Queries used:**
+
+- 2026 EFX existence 3 agents chores four agents goods 10 Li Zhang unrestricted December
 
 **Sources checked:**
 
 - [Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods](../sources.md#src-model-201)
 - [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202)
+- [EFX exists for four agents along a cycle or at most ten goods](../sources.md#src-cur-070)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- Alkassar, Fouz and Mehlhorn (2026) provide a computer-assisted proof through nine goods; their package is an external public record, not a project attempt.
+- Alkassar, Fouz and Mehlhorn (2026) report a computer-assisted proof through nine goods. Li (2026) reports a partly computer-assisted proof through ten, using a finite check of disjunctions of linear inequalities over real item values.
 
 </details>
 
@@ -168,7 +180,7 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 - Wentao He
 - Biaoshuai Tao
 
-**Suggested citation:** Alkassar, Fouz and Mehlhorn (2026), arXiv:2608.08590v1; He and Tao (2026), arXiv:2606.08872v1, Section 6. These sources document the target and recent boundary results; the ten-good regional milestone is curator-proposed.
+**Suggested citation:** Alkassar, Fouz and Mehlhorn (2026), arXiv:2608.08590v1. He and Tao (2026), arXiv:2606.08872v1, §6. Yaqiao Li (2026), arXiv:2612.36871v1, equation (1) and Theorems 1–2. The regional certificate exercise is curator-proposed.
 
 **Editorial credit:** Compiled for Theory Research Atlas with AI assistance.
 
@@ -180,11 +192,11 @@ For four agents and every finite set M of indivisible goods with nonnegative add
 
 **Label:** [Preparation needed](../ai-assessment.md). **Evidence:** Untested forecast. **Assessed:** 2026-10-14.
 
-Exact linear constraints let AI propose regions and allocation menus while a separate checker tests each claim. A specialist must first judge whether the chosen region adds anything to known reductions.
+Exact linear constraints let AI propose menus of allocations for independent checking. A ten-good certificate can help assess the encoding and its coverage. A specialist must assess any extension to arbitrarily many goods.
 
 **Model or capability conditions:** No named model evaluated; assumes tool-using AI able to manipulate exact formulas, generate auditable code and explain mathematical assumptions.
 
-**Uncertainty:** Novelty of any chosen ten-good subregion is unverified. Solver difficulty and generalization from local structure are unknown.
+**Uncertainty:** Li’s theorem covers ten-good existence. The cost of extracting an explicit regional certificate and the usefulness of this method for larger instances remain uncertain.
 
 Ratings are separate judgments, not a score. High expertise needed or verification difficulty means a larger burden; high method availability or checkability means stronger support.
 
@@ -205,7 +217,7 @@ The literature supports the question; no project answer has been submitted for r
 
 **Novelty:** Requires future literature review.
 
-The all-m question is source-reported open. Neither the selected ten-good region nor any future certificate is claimed novel without a fresh literature comparison.
+Ten-good existence is already claimed in the literature. The unrestricted case remains open in Li’s account. Any claim of a new certificate or method requires its own comparison.
 
 <details>
 <summary>Difficulty and significance</summary>
@@ -227,6 +239,15 @@ The reasons are given under [research value](#evidence).
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-26 | Added Li’s ten-good and prescribed-cycle results. Retained the ten-good region as a certificate exercise. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

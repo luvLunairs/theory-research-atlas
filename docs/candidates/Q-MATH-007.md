@@ -23,10 +23,11 @@ For positive n and positive even degree d, classify when every convex real, nonh
 **Information still needed**
 
 - Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Optimization and operations research](../domains/math.md#math-opt). **Related branches:** [Geometry](../domains/math.md#math-geom).
 
-**Sources:** [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008); [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012).
+**Sources:** [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008); [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012); [Convex algebraic geometry, optimization and applications — workshop](../sources.md#src-event-004).
 
 **Exact locator:** Historical AIM report, 'Sum of Squares and Polynomial Convexity'; Ahmadi–Parrilo abstract, nonhomogeneous-polynomial characterization.
 

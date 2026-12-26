@@ -10,15 +10,15 @@ For every n≥5, finite chore set M and common real ratio r>2, with additive cos
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** He and Tao explicitly leave the more-than-four-agent common bi-valued case open. Their r≤2 case works for any n; m≤2n is also known. No later general resolution was located. Particular bounded pilots may already be known.
+**Status basis:** He and Tao’s November revision still asks whether complete EFX always exists for more than four agents with two common positive costs. The four-agent theorem and the all-agent guarantee for ratios at most two leave the stated range unresolved.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-MODEL-202: 2026, SRC-MODEL-206: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Use the full card for assumptions and validation limits.
+**Scope limits:** Common costs 1 and r with r > 2, at least five agents and no efficiency requirement.
 
 **Information still needed**
 
@@ -28,9 +28,9 @@ For every n≥5, finite chore set M and common real ratio r>2, with additive cos
 
 **Primary branch:** [Mechanism design and fair allocation](../domains/econ.md#econ-mech). **Related branches:** [Computational complexity](../domains/cs.md#cs-complex), [Optimization and operations research](../domains/math.md#math-opt).
 
-**Sources:** [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202); [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206).
+**Sources:** [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-model-202); [Existence of 2-EFX Allocations of Chores](../sources.md#src-model-206); [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071).
 
-**Exact locator:** He and Tao, Section 2, start of Section 5 and Section 6; Garg and Murhekar, abstract.
+**Exact locator:** He and Tao, version 3, §§2, 5.7 and 6. See also the earlier version for the original formulation.
 
 **Potential difficulty:** High. The complete target is an unresolved existence problem. A bounded search does not establish the general statement.
 
@@ -43,6 +43,36 @@ For every n≥5, finite chore set M and common real ratio r>2, with additive cos
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** The n=5,m=11,r=3 pilot may have known positive structure. No AI success, runtime or cost has been measured, and the general n≥5 problem may resist finite experimentation.
 
 [Read the full card](../cards/Q-MODEL-202.md). **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+He and Tao’s November revision still asks whether complete EFX always exists for more than four agents with two common positive costs. The four-agent theorem and the all-agent guarantee for ratios at most two leave the stated range unresolved.
+
+**Search scope:** Common costs 1 and r with r > 2, at least five agents and no efficiency requirement.
+
+**Inspected evidence**
+
+- [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](../sources.md#src-cur-071) — Version 3, 30 November 2026, §§2, 5.7 and 6. Section 6 lists existence above four agents among the open problems for common bi-valued chores. For ratios at most two, the paper gives a round-robin guarantee.
+
+**Limits and remaining work**
+
+- The novelty of the five-agent, eleven-chore case remains unverified.
+
+<details>
+<summary>Search queries</summary>
+
+- EFX bi-valued additive chores five agents He Tao November 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

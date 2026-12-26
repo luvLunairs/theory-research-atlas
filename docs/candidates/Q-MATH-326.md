@@ -10,23 +10,23 @@ Uniformly over n-element A⊂Z, is ∫₀¹|∑_{a∈A} exp(2πiat)|dt ≥ (4/π
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The December 2025 author revision explicitly calls the strong conjecture unresolved. A scoped 2026 search found related work on inverse formulations but did not establish this sharp lower bound.
+**Status basis:** Alsalem’s second version claims the sharp asymptotic coefficient 4/π² for arbitrary integer frequency sets. This directly addresses the strong Littlewood question in Green’s comments. The claimed proof and formalization await independent review.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-302: 2025. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** The strong Littlewood inequality for all finite subsets of the integers, distinct from inverse statements about near minimizers.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- A reported Lean formalization alone does not establish that the checked statement has the required uniformity.
 
 **Primary branch:** [Harmonic, real and complex analysis](../domains/math.md#math-anal-harm). **Related branches:** [Extremal and Ramsey theory](../domains/math.md#math-comb-ext).
 
-**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302).
+**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [A Proof of the Inverse and Strong Littlewood Conjectures](../sources.md#src-cur-016).
 
 **Exact locator:** Green, comments following Problem 83, p. 39: Strong Littlewood Conjecture.
 
@@ -40,7 +40,39 @@ Uniformly over n-element A⊂Z, is ∫₀¹|∑_{a∈A} exp(2πiat)|dt ≥ (4/π
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** This Fourier-analysis problem is distinct from Littlewood's simultaneous Diophantine approximation conjecture.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Alsalem’s second version claims the sharp asymptotic coefficient 4/π² for arbitrary integer frequency sets. This directly addresses the strong Littlewood question in Green’s comments. The claimed proof and formalization await independent review.
+
+**Search scope:** The strong Littlewood inequality for all finite subsets of the integers, distinct from inverse statements about near minimizers.
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Problem 83, comments, p. 39. The comments distinguish the sharp lower bound from the inverse question about structure.
+- [A Proof of the Inverse and Strong Littlewood Conjectures](../sources.md#src-cur-016) — Version 2, 24 December, abstract and comments. The author claims a uniform lower bound of (4/π² − o(1)) log N for the L¹ norm of every N-term integer idempotent sum.
+
+**Limits and remaining work**
+
+- A reported Lean formalization alone does not establish that the checked statement has the required uniformity.
+
+<details>
+<summary>Search queries</summary>
+
+- strong Littlewood conjecture sharp constant Alsalem
+- inverse and strong Littlewood conjectures December Lean
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

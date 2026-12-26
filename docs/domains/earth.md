@@ -37,7 +37,7 @@ Mathematical models of Earth and environmental processes.
 | [Information value of hydrological observations](../candidates/Q-CROSS-427.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-427 |
 | [Inferring coupled human-water models](../candidates/Q-CROSS-428.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-428 |
 | [Hydrological prediction under changing conditions](../candidates/Q-CROSS-429.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-429 |
-| [Separating hydrological uncertainty sources](../candidates/Q-CROSS-430.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-430 |
+| [Attributing and reducing hydrological uncertainty](../candidates/Q-CROSS-430.md) | High | Literature-origin question | Unverified | Outline · Q-CROSS-430 |
 
 <a id="sources"></a>
 
@@ -259,7 +259,7 @@ Formal models of coupled environmental processes.
 - [Persistence of water-quality sources](../candidates/Q-CROSS-426.md)
 - [Information value of hydrological observations](../candidates/Q-CROSS-427.md)
 - [Inferring coupled human-water models](../candidates/Q-CROSS-428.md)
-- [Separating hydrological uncertainty sources](../candidates/Q-CROSS-430.md)
+- [Attributing and reducing hydrological uncertainty](../candidates/Q-CROSS-430.md)
 
 [Back to domain tasks](#tasks) · [Branch guide](#branches)
 

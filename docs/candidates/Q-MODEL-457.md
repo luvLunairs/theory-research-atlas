@@ -12,23 +12,25 @@ Determine whether the maximal Cauchy development of generic vacuum data is inext
 
 **Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.
+**Status basis:** The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data. Three September manuscripts report generic future inextendibility near a fixed rotating subextremal Kerr bridge. They treat C¹, C² and continuous metrics with locally square-integrable weak connection under specified data topologies. The claims concern nearby two-ended vacuum data. Coley also singles out compact initial manifolds.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question.
+**Scope limits:** Compare local extensions across a Cauchy horizon with future extensions of the full maximal globally hyperbolic development. Extension regularity, initial-data topology and decay assumptions matter. Observational applicability requires separate evidence.
 
 **Information still needed**
 
 - The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data.
+- These are local results in the space of initial data. They do not cover arbitrary vacuum data, compact Cauchy surfaces or all extension classes.
+- The reported exclusions impose more regularity than continuity of the extension metric alone.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610); [The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon](../sources.md#src-model-952); [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411); [Non-linear instability of the Kerr Cauchy horizon near i₊](../sources.md#src-model-953).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610); [The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon](../sources.md#src-model-952); [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411); [Non-linear instability of the Kerr Cauchy horizon near i₊](../sources.md#src-model-953); [Generic C¹ Future Inextendibility Near Rotating Subextremal Kerr Spacetimes](../sources.md#src-cur-082); [Generic Future Inextendibility with Square-Integrable Connection Near a Fixed Kerr Spacetime](../sources.md#src-cur-083); [Quantitative Near-Kerr Evolution and Generic C² Future Inextendibility](../sources.md#src-cur-084).
 
-**Exact locator:** §2.1
+**Exact locator:** Coley, §2.1, p. 9. OpenAI, abstracts of the three 23 September 2026 near-Kerr manuscripts. See the earlier check on Dafermos and Luk, Hintz and Gurriaran.
 
 **Potential difficulty:** Frontier. The question concerns a major unresolved formulation or generalization in nonlinear gravitational geometry.
 
@@ -52,9 +54,9 @@ These are editorial evidence checks, not signed expert reviews or independent pr
 
 **Recorded status:** Unverified → Unverified.
 
-The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.
+The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data. Three September manuscripts report generic future inextendibility near a fixed rotating subextremal Kerr bridge. They treat C¹, C² and continuous metrics with locally square-integrable weak connection under specified data topologies. The claims concern nearby two-ended vacuum data. Coley also singles out compact initial manifolds.
 
-**Search scope:** Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question.
+**Search scope:** Compare local extensions across a Cauchy horizon with future extensions of the full maximal globally hyperbolic development. Extension regularity, initial-data topology and decay assumptions matter. Observational applicability requires separate evidence.
 
 **Inspected evidence**
 
@@ -62,16 +64,23 @@ The regularity of an extension matters. Dafermos and Luk obtain continuous exten
 - [The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon](../sources.md#src-model-952) — Abstract, 4 October 2017, opening two paragraphs. For vacuum data satisfying the stated conditions inside a black hole, the metric extends continuously across part of a Cauchy horizon.
 - [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411) — Version 2, 3 August 2026. Abstract, Theorem 1.1 and the first consequence on PDF p. 7. For small vacuum perturbations satisfying the asymptotic expansion and decay assumptions, Hintz reports convergence to a nearby subextremal Kerr metric in spatially compact regions. He also derives continuous stability of the Cauchy horizon for rotating Kerr using Dafermos and Luk.
 - [Non-linear instability of the Kerr Cauchy horizon near i₊](../sources.md#src-model-953) — Version 2, 23 March 2026, abstract, first paragraph. Under a specified nonlinear Price-law estimate inside a black hole approaching subextremal Kerr, the author reports curvature blow-up and Lipschitz inextendibility across a portion of the horizon near future timelike infinity.
+- [Mathematical General Relativity](../sources.md#src-model-405) — §2.1, p. 9, paragraph on strong cosmic censorship. Coley describes the generic vacuum problem and calls out the case of compact three-dimensional initial manifolds.
+- [Generic C¹ Future Inextendibility Near Rotating Subextremal Kerr Spacetimes](../sources.md#src-cur-082) — 23 September 2026 manuscript, build/main.tex, abstract. The authors report a dense Gδ set of smooth complete two-ended vacuum data near fixed Kerr with 0 < a < M whose developments admit no future C¹ extension.
+- [Generic Future Inextendibility with Square-Integrable Connection Near a Fixed Kerr Spacetime](../sources.md#src-cur-083) — 23 September 2026 manuscript, build/main.tex, abstract. Near a fixed two-ended Kerr bridge with 0 < |a| < M, the authors report that the set of data admitting a continuous nondegenerate future extension with locally square-integrable weak connection is meagre.
+- [Quantitative Near-Kerr Evolution and Generic C² Future Inextendibility](../sources.md#src-cur-084) — 23 September 2026 manuscript, build/main.tex, abstract. The authors report that the set of smooth vacuum data admitting a future C² extension is meagre near each fixed rotating subextremal Kerr bridge.
 
 **Limits and remaining work**
 
 - The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data.
+- These are local results in the space of initial data. They do not cover arbitrary vacuum data, compact Cauchy surfaces or all extension classes.
+- The reported exclusions impose more regularity than continuity of the extension metric alone.
 
 <details>
 <summary>Search queries</summary>
 
 - strong cosmic censorship Kerr Cauchy horizon continuous Lipschitz extension Price law Gurriaran 2026
 - Hintz subextremal Kerr nonlinear stability Cauchy horizon Dafermos Luk
+- "Generic Future Inextendibility" Kerr 2026 proof error errata OpenAI
 
 
 </details>

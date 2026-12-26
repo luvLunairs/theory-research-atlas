@@ -6,7 +6,7 @@ Abstract structures, spaces, quantities and transformations.
 
 **Boundary:** Formal questions; applications cross-link to their model domain.
 
-**Research sources: 173 · Primary tasks: 158 · Full cards: 10 · Cross-linked tasks: 66.**
+**Research sources: 216 · Primary tasks: 158 · Full cards: 10 · Cross-linked tasks: 66.**
 
 **Further work:** Extend coverage and review these cards.
 
@@ -51,7 +51,7 @@ Abstract structures, spaces, quantities and transformations.
 | [Resolvent degree of the general octic polynomial](../candidates/Q-LAND-310.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-LAND-310 |
 | [Zero divisors in integral group rings of torsion-free groups](../candidates/Q-MATH-301.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-301 |
 | [The conjugacy problem for one-relator groups](../candidates/Q-MATH-302.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-302 |
-| [Finite exponent for profinite torsion groups](../candidates/Q-MATH-303.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-303 |
+| [Finite exponent for profinite torsion groups](../candidates/Q-MATH-303.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-303 |
 | [Partition numbers dividing factorials beyond 39](../candidates/Q-MATH-304.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-304 |
 | [Willems's lower bound for Brauer character degrees](../candidates/Q-MATH-305.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-305 |
 | [Herzog–Schönheim coset-partition conjecture](../candidates/Q-MATH-306.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-306 |
@@ -61,33 +61,33 @@ Abstract structures, spaces, quantities and transformations.
 | [Size of an additive basis for the first n squares](../candidates/Q-MATH-310.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-310 |
 | [Komlós–Ruzsa dispersion of integer dilates on the circle](../candidates/Q-MATH-311.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-311 |
 | [Additivity of knot crossing number](../candidates/Q-MATH-312.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-312 |
-| [Does the Jones polynomial detect the unknot?](../candidates/Q-MATH-313.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-313 |
+| [Does the Jones polynomial detect the unknot?](../candidates/Q-MATH-313.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-313 |
 | [The smooth slice–ribbon conjecture](../candidates/Q-MATH-314.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-314 |
 | [Computability of the unknotting number](../candidates/Q-MATH-315.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-315 |
 | [The 11/8 conjecture for smooth spin four-manifolds](../candidates/Q-MATH-316.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-316 |
 | [Smooth four-dimensional Schoenflies conjecture](../candidates/Q-MATH-317.md) | Frontier | Literature-origin question | Open after scoped check | Outline · Q-MATH-317 |
-| [Whitehead's asphericity conjecture](../candidates/Q-MATH-318.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-318 |
+| [Whitehead's asphericity conjecture](../candidates/Q-MATH-318.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-318 |
 | [Zeeman's collapsibility conjecture](../candidates/Q-MATH-319.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-319 |
 | [The Erdős–Straus conjecture](../candidates/Q-MATH-320.md) | Frontier | Literature-origin question | Conflicting evidence | Outline · Q-MATH-320 |
 | [Existence of odd perfect numbers](../candidates/Q-MATH-321.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-321 |
 | [Lehmer's gap problem for Mahler measure](../candidates/Q-MATH-322.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-322 |
 | [Littlewood's simultaneous Diophantine approximation conjecture](../candidates/Q-MATH-323.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-323 |
-| [The invariant subspace problem on complex Hilbert space](../candidates/Q-MATH-324.md) | Frontier | Literature-origin question | Conflicting evidence | Outline · Q-MATH-324 |
-| [The Birkhoff caustic-integrability conjecture](../candidates/Q-MATH-325.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-325 |
-| [The sharp asymptotic Littlewood inequality for exponential sums](../candidates/Q-MATH-326.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MATH-326 |
-| [A strongly polynomial algorithm for general linear programming](../candidates/Q-FORMAL-311.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-FORMAL-311 |
+| [The invariant subspace problem on complex Hilbert space](../candidates/Q-MATH-324.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-324 |
+| [The Birkhoff caustic-integrability conjecture](../candidates/Q-MATH-325.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-325 |
+| [The sharp asymptotic Littlewood inequality for exponential sums](../candidates/Q-MATH-326.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MATH-326 |
+| [A strongly polynomial algorithm for general linear programming](../candidates/Q-FORMAL-311.md) | Frontier | Literature-origin question | Unverified | Outline · Q-FORMAL-311 |
 | [Extremal product-free subsets across finite groups](../candidates/Q-MATH-426.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-426 |
 | [Asymptotic density of sum-free subsets of integer grids](../candidates/Q-MATH-427.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-427 |
 | [Positive density of the classical Ulam sequence](../candidates/Q-MATH-428.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-428 |
 | [Eventual periodicity in Dickson's greedy sum-avoiding sequence](../candidates/Q-MATH-429.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-429 |
 | [Eventual periodicity in Queneau's greedy sequence](../candidates/Q-MATH-430.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-430 |
-| [Sharp quantitative arithmetic removal](../candidates/Q-MATH-431.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-431 |
-| [A logarithmic saving for five-term-progression-free sets](../candidates/Q-MATH-432.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-432 |
+| [Quantitative bounds for arithmetic removal](../candidates/Q-MATH-431.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-431 |
+| [A logarithmic saving for five-term-progression-free sets](../candidates/Q-MATH-432.md) | High | Literature-origin question | Unverified | Outline · Q-MATH-432 |
 | [Exponential density decay for four-term progressions over F5](../candidates/Q-MATH-433.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-433 |
 | [A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](../candidates/Q-MATH-434.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-434 |
-| [Four-term progressions in Fourier-uniform sets](../candidates/Q-MATH-435.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-435 |
-| [Subpolynomial colorings avoiding symmetric four-term progressions](../candidates/Q-MATH-436.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-436 |
-| [A Lipschitz integer graph without three-term progressions](../candidates/Q-MATH-437.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-437 |
+| [Four-term progressions in Fourier-uniform sets](../candidates/Q-MATH-435.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-435 |
+| [Subpolynomial colorings avoiding symmetric four-term progressions](../candidates/Q-MATH-436.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-436 |
+| [A Lipschitz integer graph without three-term progressions](../candidates/Q-MATH-437.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-437 |
 | [Avoiding four-distinct-variable solutions to x+3y=2z+2w](../candidates/Q-MATH-438.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-438 |
 | [Exponential threshold for restricted-difference progressions in F3](../candidates/Q-MATH-439.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-439 |
 | [A counting lemma for restricted-difference progressions](../candidates/Q-MATH-440.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-440 |
@@ -103,21 +103,21 @@ Abstract structures, spaces, quantities and transformations.
 | [Color thresholds for large unions of restricted sumsets](../candidates/Q-MATH-451.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-451 |
 | [Small sets with no uniquely represented sum modulo a prime](../candidates/Q-MATH-452.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-452 |
 | [Polynomial control of small powers inside an approximate group](../candidates/Q-MATH-453.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-453 |
-| [The second-order extremal size of Sidon subsets of an interval](../candidates/Q-MATH-454.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-454 |
+| [Sharper bounds for Sidon subsets of an interval](../candidates/Q-MATH-454.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-454 |
 | [Asymptotically optimal Sidon sets in every prime cyclic group](../candidates/Q-MATH-455.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-455 |
 | [Sidon subsets of the binary integer cube](../candidates/Q-MATH-456.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-456 |
 | [Large empty intervals after dilating a square-root-size set](../candidates/Q-MATH-457.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-457 |
 | [Nearly counting-optimal two-sum bases in cyclic groups](../candidates/Q-MATH-458.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-458 |
 | [Unbounded representations in an asymptotic additive basis](../candidates/Q-MATH-459.md) | High | Literature-origin question | Source reports open | Outline · Q-MATH-459 |
-| [Minimum norms of a nonnegative autoconvolution](../candidates/Q-MATH-460.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-460 |
+| [Bounds for norms of nonnegative autoconvolutions](../candidates/Q-MATH-460.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-460 |
 | [Dense simultaneous sumset encodings for matrix multiplication](../candidates/Q-MATH-461.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-461 |
 | [Polynomially many rotations for the pyjama covering](../candidates/Q-MATH-462.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-462 |
 | [Sharp Cohn–Elkies bounds for planar circle packing](../candidates/Q-MATH-463.md) | High | Literature-origin question | Unverified | Outline · Q-MATH-463 |
 | [Carbery's large-rectangle problem](../candidates/Q-MATH-464.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-464 |
 | [The three-dimensional box-free grid problem](../candidates/Q-MATH-465.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-465 |
-| [Rota–Baxter image equal to a free-group commutator subgroup](../candidates/Q-MATH-466.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-466 |
-| [A brace with finitely generated additive group and nonsolvable multiplicative group](../candidates/Q-MATH-467.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-467 |
-| [A brace of finite additive rank containing a multiplicative free subgroup](../candidates/Q-MATH-468.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-468 |
+| [Rota–Baxter image equal to a free-group commutator subgroup](../candidates/Q-MATH-466.md) | Unknown | Literature-origin question | Reported resolved | Outline · Q-MATH-466 |
+| [A brace with finitely generated additive group and nonsolvable multiplicative group](../candidates/Q-MATH-467.md) | Unknown | Literature-origin question | Reported resolved | Outline · Q-MATH-467 |
+| [A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](../candidates/Q-MATH-468.md) | Unknown | Literature-origin question | Reported resolved | Outline · Q-MATH-468 |
 | [Simplicity from a bijection comparing element orders](../candidates/Q-MATH-469.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-469 |
 | [Disjoint conjugates of solvable permutation subgroups from degree 21](../candidates/Q-MATH-470.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-470 |
 | [Five solvable subgroups with trivial conjugate intersection](../candidates/Q-MATH-471.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-471 |
@@ -170,12 +170,12 @@ Abstract structures, spaces, quantities and transformations.
 | [Negatively curved surface bundles over surfaces](../candidates/Q-MATH-518.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-518 |
 | [Three distinct surface-bundle structures on a complex surface](../candidates/Q-MATH-519.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-519 |
 | [Multisections of surface bundles with injective monodromy](../candidates/Q-MATH-520.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-520 |
-| [Asphericity of strata of abelian differentials](../candidates/Q-MATH-521.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-521 |
+| [Asphericity of strata of abelian differentials](../candidates/Q-MATH-521.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-521 |
 | [Artin groups embedding in mapping class groups](../candidates/Q-MATH-522.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-522 |
 | [Closed hyperbolic surface subgroups in right-angled Artin groups](../candidates/Q-MATH-523.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-523 |
 | [Rational stable commutator length in closed surface groups](../candidates/Q-MATH-524.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-524 |
 | [Groups with sharp regularity thresholds for surface actions](../candidates/Q-MATH-525.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-525 |
-| [Optimal acceleration from predetermined gradient-descent stepsizes](../cards/Q-FORMAL-510.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-510 |
+| [Optimal acceleration from predetermined gradient-descent stepsizes](../cards/Q-FORMAL-510.md) | High | Literature-origin question | Unverified | Full card · Q-FORMAL-510 |
 
 <a id="sources"></a>
 
@@ -361,6 +361,49 @@ These are mapped to this domain or a descendant. A source entry does not mean al
 | [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960) | Research entry | 2020 |
 | [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961) | Research entry | 2026 |
 | [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962) | Research entry | 2026 |
+| [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001) | Research entry | 2026 |
+| [K3: A new problem list in low-dimensional topology — workshop](../sources.md#src-event-001) | Research entry | Not verified |
+| [The computational complexity of polynomial factorization — workshop](../sources.md#src-event-002) | Research entry | Not verified |
+| [New connections between dynamical systems and PDE's — workshop](../sources.md#src-event-003) | Research entry | Not verified |
+| [Convex algebraic geometry, optimization and applications — workshop](../sources.md#src-event-004) | Research entry | Not verified |
+| [Rational and integral points on higher-dimensional varieties — workshop](../sources.md#src-event-005) | Research entry | Not verified |
+| [Mahler's conjecture and duality in convex geometry — workshop](../sources.md#src-event-006) | Research entry | Not verified |
+| [An upper bound of 60 for the Ramsey number R(3,3,3,3)](../sources.md#src-cur-003) | Research entry | 2026 |
+| [R(3,3,3,3)](../sources.md#src-cur-004) | Research entry | 2026 |
+| [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005) | Research entry | 2026 |
+| [Finite exponent for periodic profinite groups](../sources.md#src-cur-006) | Research entry | 2026 |
+| [On trivial Jones–Vassiliev polynomials](../sources.md#src-cur-007) | Research entry | 2026 |
+| [Seiberg–Witten simple type and the geography of spin four-manifolds](../sources.md#src-cur-008) | Research entry | 2026 |
+| [On the Whitehead asphericity conjecture](../sources.md#src-cur-009) | Research entry | 2026 |
+| [On the solution of Kim, Pearcy and Shields problem and its consequences](../sources.md#src-cur-010) | Research entry | 2026 |
+| [A Counterexample to the Invariant Subspace Problem on ℓ²](../sources.md#src-cur-011) | Research entry | 2026 |
+| [A Hilbert space counterexample to the invariant subset problem](../sources.md#src-cur-012) | Research entry | 2026 |
+| [On complex algebraic caustics in planar and projective billiards](../sources.md#src-cur-013) | Research entry | 2025 |
+| [Rigidity of Smooth Billiards with a Continuous Caustic Collar](../sources.md#src-cur-014) | Research entry | 2026 |
+| [Continuous Phase Foliations Create Analytic Caustic Collars](../sources.md#src-cur-015) | Research entry | 2026 |
+| [A Proof of the Inverse and Strong Littlewood Conjectures](../sources.md#src-cur-016) | Research entry | 2026 |
+| [Quasipolynomial Bounds for Arithmetic Progressions](../sources.md#src-cur-017) | Research entry | 2026 |
+| [A stretched-exponential bound for four points on a line](../sources.md#src-cur-018) | Research entry | 2026 |
+| [Green 12 and the ten-vertex Möbius ladder](../sources.md#src-cur-019) | Research entry | 2026 |
+| [A quarter-density theorem for odd Möbius ladders](../sources.md#src-cur-020) | Research entry | 2026 |
+| [Ruzsa’s question on progressions in uniform sets](../sources.md#src-cur-021) | Research entry | 2026 |
+| [Uniform sets with fewer progressions than every fixed power](../sources.md#src-cur-022) | Research entry | 2026 |
+| [RuzsaUniform.lean](../sources.md#src-cur-023) | Research entry | 2026 |
+| [Ruzsa uniform progressions verification receipt](../sources.md#src-cur-024) | Research entry | 2026 |
+| [At most one repeated pair in a bounded arithmetic progression](../sources.md#src-cur-025) | Research entry | 2026 |
+| [An additive-square-free word on five integers](../sources.md#src-cur-026) | Research entry | 2026 |
+| [On the diameter and distribution of Sidon sets](../sources.md#src-cur-027) | Research entry | 2026 |
+| [An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers](../sources.md#src-cur-028) | Research entry | 2026 |
+| [An injective Rota–Baxter operator onto the derived subgroup of a free group](../sources.md#src-cur-029) | Research entry | 2026 |
+| [A regular free action on the integral plane and a problem on left braces](../sources.md#src-cur-030) | Research entry | 2026 |
+| [December 2026 update-2 for the 21st edition of the Kourovka Notebook](../sources.md#src-cur-031) | Research entry | 2026 |
+| [Normal abelian subgroups of order 5^6 in finite 5-groups](../sources.md#src-cur-032) | Research entry | 2026 |
+| [Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory](../sources.md#src-cur-033) | Research entry | 2026 |
+| [Silver rate is sharp for gradient descent](../sources.md#src-cur-037) | Research entry | 2026 |
+| [Silver Rate Is (Almost) Optimal for Gradient Descent](../sources.md#src-cur-038) | Research entry | 2026 |
+| [Strongly polynomial linear programming](../sources.md#src-cur-040) | Research entry | 2026 |
+| [Strongly Polynomial Linear Programming in O(nm² + m⁵⁰) Operations](../sources.md#src-cur-041) | Research entry | 2026 |
+| [Unpacking OpenAI’s strongly polynomial linear programming method: from facial reduction to optimization](../sources.md#src-cur-042) | Research entry | 2026 |
 
 <a id="branches"></a>
 
@@ -437,7 +480,7 @@ Operations, symmetries and algebraic structures.
 
 **Representative objects:** groups, rings, modules, representations.
 
-**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [Hilbert's 13th problem in prime characteristic](../sources.md#src-land-309), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [The Rank of the 4x4 Matrix-Multiplication Tensor](../sources.md#src-impact-006), [A non-commutative algorithm for multiplying 4x4 matrices using 48 non-complex multiplications](../sources.md#src-impact-007), [Cloudroom Math: new matrix multiplication algorithms found by AI agents](../sources.md#src-impact-008), [Description of fast matrix multiplication algorithm: 4 x 4 x 4](../sources.md#src-impact-010), [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900), [The p-length of finite linear groups and Kourovka Problem 21.55](../sources.md#src-math-901), [On the regularity number of a finite group and other base-related invariants](../sources.md#src-math-902), [On derangements in simple permutation groups](../sources.md#src-math-903), [Chordality of Enhanced Power Graphs of Finite Simple Groups: A Resolution of a Conjecture](../sources.md#src-math-920), [Enhanced power graphs of finite groups with cograph structure](../sources.md#src-math-921), [Hopfian wreath products and the stable finiteness conjecture](../sources.md#src-math-922), [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923), [A Torsion-Free Group Algebra That Is Not Directly Finite](../sources.md#src-math-924), [A Note on the OpenAI Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture](../sources.md#src-math-925).
+**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [Hilbert's 13th problem in prime characteristic](../sources.md#src-land-309), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [The Rank of the 4x4 Matrix-Multiplication Tensor](../sources.md#src-impact-006), [A non-commutative algorithm for multiplying 4x4 matrices using 48 non-complex multiplications](../sources.md#src-impact-007), [Cloudroom Math: new matrix multiplication algorithms found by AI agents](../sources.md#src-impact-008), [Description of fast matrix multiplication algorithm: 4 x 4 x 4](../sources.md#src-impact-010), [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900), [The p-length of finite linear groups and Kourovka Problem 21.55](../sources.md#src-math-901), [On the regularity number of a finite group and other base-related invariants](../sources.md#src-math-902), [On derangements in simple permutation groups](../sources.md#src-math-903), [Chordality of Enhanced Power Graphs of Finite Simple Groups: A Resolution of a Conjecture](../sources.md#src-math-920), [Enhanced power graphs of finite groups with cograph structure](../sources.md#src-math-921), [Hopfian wreath products and the stable finiteness conjecture](../sources.md#src-math-922), [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923), [A Torsion-Free Group Algebra That Is Not Directly Finite](../sources.md#src-math-924), [A Note on the OpenAI Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture](../sources.md#src-math-925), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001), [The computational complexity of polynomial factorization — workshop](../sources.md#src-event-002), [An injective Rota–Baxter operator onto the derived subgroup of a free group](../sources.md#src-cur-029), [A regular free action on the integral plane and a problem on left braces](../sources.md#src-cur-030), [December 2026 update-2 for the 21st edition of the Kourovka Notebook](../sources.md#src-cur-031), [Normal abelian subgroups of order 5^6 in finite 5-groups](../sources.md#src-cur-032).
 
 **Primary tasks in this branch and its descendants**
 
@@ -456,7 +499,7 @@ Operations, symmetries and algebraic structures.
 - [Polynomial control of small powers inside an approximate group](../candidates/Q-MATH-453.md)
 - [Rota–Baxter image equal to a free-group commutator subgroup](../candidates/Q-MATH-466.md)
 - [A brace with finitely generated additive group and nonsolvable multiplicative group](../candidates/Q-MATH-467.md)
-- [A brace of finite additive rank containing a multiplicative free subgroup](../candidates/Q-MATH-468.md)
+- [A left brace with finitely generated additive group and a nonabelian free multiplicative subgroup](../candidates/Q-MATH-468.md)
 - [Simplicity from a bijection comparing element orders](../candidates/Q-MATH-469.md)
 - [Disjoint conjugates of solvable permutation subgroups from degree 21](../candidates/Q-MATH-470.md)
 - [Five solvable subgroups with trivial conjugate intersection](../candidates/Q-MATH-471.md)
@@ -540,7 +583,7 @@ Ideals, modules and derived algebraic invariants.
 
 **Representative objects:** ideals, resolutions, homology.
 
-**Direct source entries:** [The Stacks Project](../sources.md#src-base-014), [Counterexamples to two conjectures about matroids](../sources.md#src-math-104), [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105).
+**Direct source entries:** [The Stacks Project](../sources.md#src-base-014), [Counterexamples to two conjectures about matroids](../sources.md#src-math-104), [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105), [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005).
 
 **Primary tasks in this branch and its descendants**
 
@@ -580,7 +623,7 @@ Group structure and linear actions.
 
 **Representative objects:** finite groups, characters, Lie algebras.
 
-**Direct source entries:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Direct source entries:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001), [Finite exponent for periodic profinite groups](../sources.md#src-cur-006).
 
 **Primary tasks in this branch and its descendants**
 
@@ -629,7 +672,7 @@ Arithmetic of integers, fields and arithmetic varieties.
 
 **Representative objects:** primes, Diophantine equations, elliptic curves.
 
-**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [Hilbert's 12th problem via p-adic Galois deformations](../sources.md#src-land-311), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On odd perfect numbers with exactly one even exponent greater than 2](../sources.md#src-math-304), [Small Mahler measures with bounds on the house and shortness](../sources.md#src-math-305), [Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24)](../sources.md#src-math-310), [A solution to the Straus–Erdős conjecture](../sources.md#src-math-311), [Odd perfect numbers](../sources.md#src-math-314), [Ulam numbers have zero density (version 12)](../sources.md#src-math-409), [Millennium Prize Problems Update](../sources.md#src-land-952), [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](../sources.md#src-land-953), [Lean exports of OpenAI’s proofs of weak BSD and related results](../sources.md#src-land-954).
+**Direct source entries:** [Open Questions From AIM Workshop: The Computational Complexity of Polynomial Factorization](../sources.md#src-math-006), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [Hilbert's 12th problem via p-adic Galois deformations](../sources.md#src-land-311), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On odd perfect numbers with exactly one even exponent greater than 2](../sources.md#src-math-304), [Small Mahler measures with bounds on the house and shortness](../sources.md#src-math-305), [Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24)](../sources.md#src-math-310), [A solution to the Straus–Erdős conjecture](../sources.md#src-math-311), [Odd perfect numbers](../sources.md#src-math-314), [Ulam numbers have zero density (version 12)](../sources.md#src-math-409), [Millennium Prize Problems Update](../sources.md#src-land-952), [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](../sources.md#src-land-953), [Lean exports of OpenAI’s proofs of weak BSD and related results](../sources.md#src-land-954), [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001), [The computational complexity of polynomial factorization — workshop](../sources.md#src-event-002), [Rational and integral points on higher-dimensional varieties — workshop](../sources.md#src-event-005).
 
 **Primary tasks in this branch and its descendants**
 
@@ -737,7 +780,7 @@ Metric, differential and algebraic structures on spaces.
 
 **Representative objects:** varieties, metrics, curvature.
 
-**Direct source entries:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The No-Three-in-Line Problem](../sources.md#src-math-201), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Constructions and bounds for subspace codes](../sources.md#src-phys-702), [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703), [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704), [What Is a Scissors Congruence?](../sources.md#src-land-923), [The Kepler conjecture](../sources.md#src-land-925), [Dense crystalline dimer packings of regular tetrahedra](../sources.md#src-land-926), [Number of No Three in Line Configurations](../sources.md#src-math-952), [No-three-in-line configuration for n = 75 (rct4)](../sources.md#src-math-953), [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954).
+**Direct source entries:** [Problems on q-Analogs in Coding Theory](../sources.md#src-formal-008), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [Problems from the workshop 'Mahler's conjecture and duality in convex geometry'](../sources.md#src-math-011), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The No-Three-in-Line Problem](../sources.md#src-math-201), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Constructions and bounds for subspace codes](../sources.md#src-phys-702), [The order of the automorphism group of a binary q-analog of the Fano plane is at most two](../sources.md#src-phys-703), [The binary q-analogue of the Fano plane has a trivial automorphism group (withdrawn)](../sources.md#src-phys-704), [What Is a Scissors Congruence?](../sources.md#src-land-923), [The Kepler conjecture](../sources.md#src-land-925), [Dense crystalline dimer packings of regular tetrahedra](../sources.md#src-land-926), [Number of No Three in Line Configurations](../sources.md#src-math-952), [No-three-in-line configuration for n = 75 (rct4)](../sources.md#src-math-953), [From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization](../sources.md#src-math-954), [Convex algebraic geometry, optimization and applications — workshop](../sources.md#src-event-004), [Mahler's conjecture and duality in convex geometry — workshop](../sources.md#src-event-006).
 
 **Primary tasks in this branch and its descendants**
 
@@ -811,7 +854,7 @@ Geometric objects defined through algebraic equations.
 
 **Representative objects:** schemes, moduli, birational maps.
 
-**Direct source entries:** [The Stacks Project](../sources.md#src-base-014), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [The Hodge Conjecture](../sources.md#src-land-304), [Hilbert's 13th problem in prime characteristic](../sources.md#src-land-309), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Stable homology of strata of abelian differentials](../sources.md#src-math-608).
+**Direct source entries:** [The Stacks Project](../sources.md#src-base-014), [AIM Open Problem Session: Rational and integral points on higher-dimensional varieties](../sources.md#src-math-009), [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105), [The Birch and Swinnerton-Dyer Conjecture](../sources.md#src-land-303), [The Hodge Conjecture](../sources.md#src-land-304), [Hilbert's 13th problem in prime characteristic](../sources.md#src-land-309), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Stable homology of strata of abelian differentials](../sources.md#src-math-608), [Rational and integral points on higher-dimensional varieties — workshop](../sources.md#src-event-005), [Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory](../sources.md#src-cur-033).
 
 **Primary tasks in this branch and its descendants**
 
@@ -863,7 +906,7 @@ Smooth and symplectic structures and their invariants.
 
 **Representative objects:** manifolds, geodesics, symplectic forms.
 
-**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Discrete Differential Geometry: An Applied Introduction](../sources.md#src-math-107), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Integrable Billiards and Related Topics](../sources.md#src-math-308), [On Complex Algebraic Caustics in Planar and Projective Billiards](../sources.md#src-math-309), [Unmarked simple length spectral rigidity for covers](../sources.md#src-math-607).
+**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Discrete Differential Geometry: An Applied Introduction](../sources.md#src-math-107), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [Integrable Billiards and Related Topics](../sources.md#src-math-308), [On Complex Algebraic Caustics in Planar and Projective Billiards](../sources.md#src-math-309), [Unmarked simple length spectral rigidity for covers](../sources.md#src-math-607), [New connections between dynamical systems and PDE's — workshop](../sources.md#src-event-003).
 
 **Primary tasks in this branch and its descendants**
 
@@ -914,7 +957,7 @@ Continuity, deformation and global invariants of spaces.
 
 **Representative objects:** knots, homotopy groups, complexes.
 
-**Direct source entries:** [Discrete Differential Geometry: An Applied Introduction](../sources.md#src-math-107), [The Hodge Conjecture](../sources.md#src-land-304), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303).
+**Direct source entries:** [Discrete Differential Geometry: An Applied Introduction](../sources.md#src-math-107), [The Hodge Conjecture](../sources.md#src-land-304), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [On the Whitehead asphericity conjecture](../sources.md#src-cur-009).
 
 **Primary tasks in this branch and its descendants**
 
@@ -983,7 +1026,7 @@ Topology of knots and low-dimensional manifolds.
 
 **Representative objects:** knots, three-manifolds, four-manifolds.
 
-**Direct source entries:** [K3: A new problem list in low-dimensional topology — Workshop Summary](../sources.md#src-math-005), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [A Dunfield–Gong 4-Sphere is Standard](../sources.md#src-math-312), [The congruence subgroup property for mapping class groups and the residual finiteness of hyperbolic groups](../sources.md#src-math-609), [From arcs to curves: Quadratic growth of 1-systems](../sources.md#src-math-800), [Sparse curve systems have intermediate growth type](../sources.md#src-math-801), [Exotic four-spheres detected by Khovanov homology](../sources.md#src-math-950), [Diary 1: Initial thoughts](../sources.md#src-math-951).
+**Direct source entries:** [K3: A new problem list in low-dimensional topology — Workshop Summary](../sources.md#src-math-005), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [A Dunfield–Gong 4-Sphere is Standard](../sources.md#src-math-312), [The congruence subgroup property for mapping class groups and the residual finiteness of hyperbolic groups](../sources.md#src-math-609), [From arcs to curves: Quadratic growth of 1-systems](../sources.md#src-math-800), [Sparse curve systems have intermediate growth type](../sources.md#src-math-801), [Exotic four-spheres detected by Khovanov homology](../sources.md#src-math-950), [Diary 1: Initial thoughts](../sources.md#src-math-951), [K3: A new problem list in low-dimensional topology — workshop](../sources.md#src-event-001), [On trivial Jones–Vassiliev polynomials](../sources.md#src-cur-007), [Seiberg–Witten simple type and the geography of spin four-manifolds](../sources.md#src-cur-008).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1063,7 +1106,7 @@ Finite or discrete configurations and their structure.
 - [Komlós–Ruzsa dispersion of integer dilates on the circle](../candidates/Q-MATH-311.md)
 - [Extremal product-free subsets across finite groups](../candidates/Q-MATH-426.md)
 - [Asymptotic density of sum-free subsets of integer grids](../candidates/Q-MATH-427.md)
-- [Sharp quantitative arithmetic removal](../candidates/Q-MATH-431.md)
+- [Quantitative bounds for arithmetic removal](../candidates/Q-MATH-431.md)
 - [A logarithmic saving for five-term-progression-free sets](../candidates/Q-MATH-432.md)
 - [Exponential density decay for four-term progressions over F5](../candidates/Q-MATH-433.md)
 - [A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](../candidates/Q-MATH-434.md)
@@ -1083,7 +1126,7 @@ Finite or discrete configurations and their structure.
 - [Maximum affine copies of {0,1,3}](../candidates/Q-MATH-450.md)
 - [Color thresholds for large unions of restricted sumsets](../candidates/Q-MATH-451.md)
 - [Small sets with no uniquely represented sum modulo a prime](../candidates/Q-MATH-452.md)
-- [The second-order extremal size of Sidon subsets of an interval](../candidates/Q-MATH-454.md)
+- [Sharper bounds for Sidon subsets of an interval](../candidates/Q-MATH-454.md)
 - [Sidon subsets of the binary integer cube](../candidates/Q-MATH-456.md)
 - [Large empty intervals after dilating a square-root-size set](../candidates/Q-MATH-457.md)
 - [Nearly counting-optimal two-sum bases in cyclic groups](../candidates/Q-MATH-458.md)
@@ -1107,7 +1150,7 @@ Finite or discrete configurations and their structure.
 - [Quaternary length-six covering codes of radius two](../cards/Q-CODE-203.md)
 - [Quaternary length-eight covering codes of radius two](../candidates/Q-CODE-204.md)
 - [A 150-point no-three-in-line configuration on a 75 by 75 grid](../cards/Q-MATH-201.md)
-- [A linear bound for avoiding a specified automaton state](../cards/Q-FORMAL-201.md)
+- [Avoiding a specified automaton state in at most 2n−2 steps](../cards/Q-FORMAL-201.md)
 - [A linear bound for merging a specified state with some other state](../candidates/Q-FORMAL-202.md)
 - [The sharp triple rendezvous bound for binary synchronizing automata](../cards/Q-FORMAL-203.md)
 - [Sharp bounds for avoiding or compressing a subset](../candidates/Q-FORMAL-208.md)
@@ -1153,7 +1196,7 @@ Thresholds forcing or excluding finite configurations.
 
 **Representative objects:** colorings, hypergraphs, set families.
 
-**Direct source entries:** [Small Ramsey Numbers, Dynamic Survey DS1, revision 18](../sources.md#src-math-001), [The journey of the union-closed sets conjecture](../sources.md#src-math-002), [An improved lower bound for the union-closed set conjecture](../sources.md#src-math-003), [An Upper Bound of 62 on the Classical Ramsey Number R(3,3,3,3)](../sources.md#src-math-013), [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014), [Sufficiently dense Kuramoto networks are globally synchronizing](../sources.md#src-formal-105), [Semidefinite lower bounds for covering codes](../sources.md#src-code-201), [Quaternary Preparata codes are quasi-perfect covering codes in the Hamming metric](../sources.md#src-code-202), [Tables for bounds on covering codes](../sources.md#src-code-203), [The No-Three-in-Line Problem](../sources.md#src-math-201), [R(3,10) <= 41](../sources.md#src-math-202), [R(4,6) Colorings](../sources.md#src-math-203), [Ramsey Numbers](../sources.md#src-math-206), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On Unique Sums in Abelian Groups](../sources.md#src-math-407), [Monochromatic finite sums and products in the positive integers](../sources.md#src-math-408), [Partition regularity of Pythagorean pairs](../sources.md#src-math-410), [An Improved Upper Bound for Colorings Without Symmetrically Colored k-Term Arithmetic Progressions](../sources.md#src-math-610), [Improved bounds for five-term arithmetic progressions](../sources.md#src-math-611), [A new proof of two-color partition regularity of Pythagorean triples](../sources.md#src-math-612), [Graphs with connectivity 3/4 - epsilon are globally synchronizing](../sources.md#src-formal-619), [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620), [R(5,5) <= 46](../sources.md#src-math-802).
+**Direct source entries:** [Small Ramsey Numbers, Dynamic Survey DS1, revision 18](../sources.md#src-math-001), [The journey of the union-closed sets conjecture](../sources.md#src-math-002), [An improved lower bound for the union-closed set conjecture](../sources.md#src-math-003), [An Upper Bound of 62 on the Classical Ramsey Number R(3,3,3,3)](../sources.md#src-math-013), [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014), [Sufficiently dense Kuramoto networks are globally synchronizing](../sources.md#src-formal-105), [Semidefinite lower bounds for covering codes](../sources.md#src-code-201), [Quaternary Preparata codes are quasi-perfect covering codes in the Hamming metric](../sources.md#src-code-202), [Tables for bounds on covering codes](../sources.md#src-code-203), [The No-Three-in-Line Problem](../sources.md#src-math-201), [R(3,10) <= 41](../sources.md#src-math-202), [R(4,6) Colorings](../sources.md#src-math-203), [Ramsey Numbers](../sources.md#src-math-206), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [On Unique Sums in Abelian Groups](../sources.md#src-math-407), [Monochromatic finite sums and products in the positive integers](../sources.md#src-math-408), [Partition regularity of Pythagorean pairs](../sources.md#src-math-410), [An Improved Upper Bound for Colorings Without Symmetrically Colored k-Term Arithmetic Progressions](../sources.md#src-math-610), [Improved bounds for five-term arithmetic progressions](../sources.md#src-math-611), [A new proof of two-color partition regularity of Pythagorean triples](../sources.md#src-math-612), [Graphs with connectivity 3/4 - epsilon are globally synchronizing](../sources.md#src-formal-619), [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620), [R(5,5) <= 46](../sources.md#src-math-802), [An upper bound of 60 for the Ramsey number R(3,3,3,3)](../sources.md#src-cur-003), [R(3,3,3,3)](../sources.md#src-cur-004), [Quasipolynomial Bounds for Arithmetic Progressions](../sources.md#src-cur-017), [A stretched-exponential bound for four points on a line](../sources.md#src-cur-018), [Green 12 and the ten-vertex Möbius ladder](../sources.md#src-cur-019), [A quarter-density theorem for odd Möbius ladders](../sources.md#src-cur-020), [Ruzsa’s question on progressions in uniform sets](../sources.md#src-cur-021), [Uniform sets with fewer progressions than every fixed power](../sources.md#src-cur-022), [RuzsaUniform.lean](../sources.md#src-cur-023), [Ruzsa uniform progressions verification receipt](../sources.md#src-cur-024), [At most one repeated pair in a bounded arithmetic progression](../sources.md#src-cur-025), [An additive-square-free word on five integers](../sources.md#src-cur-026), [On the diameter and distribution of Sidon sets](../sources.md#src-cur-027), [An Unconditional All-N Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers](../sources.md#src-cur-028).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1170,7 +1213,7 @@ Thresholds forcing or excluding finite configurations.
 - [Komlós–Ruzsa dispersion of integer dilates on the circle](../candidates/Q-MATH-311.md)
 - [Extremal product-free subsets across finite groups](../candidates/Q-MATH-426.md)
 - [Asymptotic density of sum-free subsets of integer grids](../candidates/Q-MATH-427.md)
-- [Sharp quantitative arithmetic removal](../candidates/Q-MATH-431.md)
+- [Quantitative bounds for arithmetic removal](../candidates/Q-MATH-431.md)
 - [A logarithmic saving for five-term-progression-free sets](../candidates/Q-MATH-432.md)
 - [Exponential density decay for four-term progressions over F5](../candidates/Q-MATH-433.md)
 - [A Cayley-Sidorenko inequality for the five-by-five Mobius ladder](../candidates/Q-MATH-434.md)
@@ -1190,7 +1233,7 @@ Thresholds forcing or excluding finite configurations.
 - [Maximum affine copies of {0,1,3}](../candidates/Q-MATH-450.md)
 - [Color thresholds for large unions of restricted sumsets](../candidates/Q-MATH-451.md)
 - [Small sets with no uniquely represented sum modulo a prime](../candidates/Q-MATH-452.md)
-- [The second-order extremal size of Sidon subsets of an interval](../candidates/Q-MATH-454.md)
+- [Sharper bounds for Sidon subsets of an interval](../candidates/Q-MATH-454.md)
 - [Sidon subsets of the binary integer cube](../candidates/Q-MATH-456.md)
 - [Large empty intervals after dilating a square-root-size set](../candidates/Q-MATH-457.md)
 - [Nearly counting-optimal two-sum bases in cyclic groups](../candidates/Q-MATH-458.md)
@@ -1294,7 +1337,7 @@ Limits, functions, operators and continuous structures.
 - [Three-dimensional Navier–Stokes global regularity without forcing](../candidates/Q-LAND-305.md)
 - [The invariant subspace problem on complex Hilbert space](../candidates/Q-MATH-324.md)
 - [The sharp asymptotic Littlewood inequality for exponential sums](../candidates/Q-MATH-326.md)
-- [Minimum norms of a nonnegative autoconvolution](../candidates/Q-MATH-460.md)
+- [Bounds for norms of nonnegative autoconvolutions](../candidates/Q-MATH-460.md)
 - [Sharp Cohn–Elkies bounds for planar circle packing](../candidates/Q-MATH-463.md)
 - [Carbery's large-rectangle problem](../candidates/Q-MATH-464.md)
 
@@ -1344,7 +1387,7 @@ Existence, regularity and structure of ODE/PDE solutions.
 
 **Representative objects:** weak solutions, boundary problems, energies.
 
-**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Navier-Stokes Announcement](../sources.md#src-math-015), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Existence and Smoothness of the Navier-Stokes Equation](../sources.md#src-land-306), [On the Navier–Stokes Millennium Prize Problem](../sources.md#src-land-904), [Finite-time blow-up for the Navier–Stokes equations](../sources.md#src-land-905), [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](../sources.md#src-land-906), [Navier-Stokes Equation](../sources.md#src-land-958), [A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing](../sources.md#src-land-959).
+**Direct source entries:** [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Navier-Stokes Announcement](../sources.md#src-math-015), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Mathematical Biology: Spatial Variations](../sources.md#src-model-107), [Existence and Smoothness of the Navier-Stokes Equation](../sources.md#src-land-306), [On the Navier–Stokes Millennium Prize Problem](../sources.md#src-land-904), [Finite-time blow-up for the Navier–Stokes equations](../sources.md#src-land-905), [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](../sources.md#src-land-906), [Navier-Stokes Equation](../sources.md#src-land-958), [A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing](../sources.md#src-land-959), [New connections between dynamical systems and PDE's — workshop](../sources.md#src-event-003).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1390,12 +1433,12 @@ Transforms, analytic functions and analytic inequalities.
 
 **Representative objects:** Fourier transforms, holomorphic functions, measures.
 
-**Direct source entries:** [Unsolved Problems in Function Theory](../sources.md#src-math-010), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923), [A sharp Fourier certificate for planar circle packing](../sources.md#src-math-926).
+**Direct source entries:** [Unsolved Problems in Function Theory](../sources.md#src-math-010), [100 Open Problems, December 2025 revision](../sources.md#src-math-302), [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923), [A sharp Fourier certificate for planar circle packing](../sources.md#src-math-926), [A Proof of the Inverse and Strong Littlewood Conjectures](../sources.md#src-cur-016).
 
 **Primary tasks in this branch and its descendants**
 
 - [The sharp asymptotic Littlewood inequality for exponential sums](../candidates/Q-MATH-326.md)
-- [Minimum norms of a nonnegative autoconvolution](../candidates/Q-MATH-460.md)
+- [Bounds for norms of nonnegative autoconvolutions](../candidates/Q-MATH-460.md)
 - [Sharp Cohn–Elkies bounds for planar circle packing](../candidates/Q-MATH-463.md)
 
 [Back to domain tasks](#tasks) · [Branch guide](#branches)
@@ -1431,7 +1474,7 @@ Infinite-dimensional spaces and maps between them.
 
 **Representative objects:** Banach spaces, spectra, operator algebras.
 
-**Direct source entries:** [On the two-copy distillability of Werner states and a new partial trace inequality](../sources.md#src-model-019), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Recent perspectives on the Invariant Subspace Problem](../sources.md#src-math-307), [On the solution of Kim, Pearcy and Shields problem and its consequences](../sources.md#src-math-313), [Sharp Plücker Geometry for Three-Copy Werner Distillation](../sources.md#src-phys-011), [Undistillability of Werner states from three, four and five copies](../sources.md#src-phys-707).
+**Direct source entries:** [On the two-copy distillability of Werner states and a new partial trace inequality](../sources.md#src-model-019), [Ordinary Differential Equations and Dynamical Systems](../sources.md#src-math-106), [Recent perspectives on the Invariant Subspace Problem](../sources.md#src-math-307), [On the solution of Kim, Pearcy and Shields problem and its consequences](../sources.md#src-math-313), [Sharp Plücker Geometry for Three-Copy Werner Distillation](../sources.md#src-phys-011), [Undistillability of Werner states from three, four and five copies](../sources.md#src-phys-707), [On the solution of Kim, Pearcy and Shields problem and its consequences](../sources.md#src-cur-010), [A Counterexample to the Invariant Subspace Problem on ℓ²](../sources.md#src-cur-011), [A Hilbert space counterexample to the invariant subset problem](../sources.md#src-cur-012).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1478,7 +1521,7 @@ Long-term behavior under repeated evolution.
 
 **Representative objects:** flows, maps, invariant measures.
 
-**Direct source entries:** [SIAM Journals](../sources.md#src-base-007), [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Extreme Sensitivity and Climate Tipping Points](../sources.md#src-model-011), [Dense networks that do not synchronize and sparse ones that do](../sources.md#src-formal-104), [Sufficiently dense Kuramoto networks are globally synchronizing](../sources.md#src-formal-105), [Introduction to Celestial Mechanics, 2nd Edition: Stability of Lagrange points](../sources.md#src-model-103), [Randomstrasse101: Open Problems of 2024](../sources.md#src-model-210), [Uniform bounds for planar polynomial limit cycles: claim record](../sources.md#src-land-312), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306), [Integrable Billiards and Related Topics](../sources.md#src-math-308), [On Complex Algebraic Caustics in Planar and Projective Billiards](../sources.md#src-math-309), [Open Problems and Conjectures in the Evolutionary Periodic Ricker Competition Model](../sources.md#src-model-302), [Toward Finiteness of Central Configurations for the Planar Six-Body Problem by Symbolic Computations. (II) Determine Mass Relations](../sources.md#src-model-318), [Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean](../sources.md#src-model-319), [On the Hausdorff Dimension of the Mather Quotient](../sources.md#src-math-613), [Graphs with connectivity 3/4 - epsilon are globally synchronizing](../sources.md#src-formal-619), [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620).
+**Direct source entries:** [SIAM Journals](../sources.md#src-base-007), [New connections between dynamical systems and PDE's](../sources.md#src-math-007), [Extreme Sensitivity and Climate Tipping Points](../sources.md#src-model-011), [Dense networks that do not synchronize and sparse ones that do](../sources.md#src-formal-104), [Sufficiently dense Kuramoto networks are globally synchronizing](../sources.md#src-formal-105), [Introduction to Celestial Mechanics, 2nd Edition: Stability of Lagrange points](../sources.md#src-model-103), [Randomstrasse101: Open Problems of 2024](../sources.md#src-model-210), [Uniform bounds for planar polynomial limit cycles: claim record](../sources.md#src-land-312), [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303), [On the exceptional set in Littlewood's discrete conjecture](../sources.md#src-math-306), [Integrable Billiards and Related Topics](../sources.md#src-math-308), [On Complex Algebraic Caustics in Planar and Projective Billiards](../sources.md#src-math-309), [Open Problems and Conjectures in the Evolutionary Periodic Ricker Competition Model](../sources.md#src-model-302), [Toward Finiteness of Central Configurations for the Planar Six-Body Problem by Symbolic Computations. (II) Determine Mass Relations](../sources.md#src-model-318), [Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean](../sources.md#src-model-319), [On the Hausdorff Dimension of the Mather Quotient](../sources.md#src-math-613), [Graphs with connectivity 3/4 - epsilon are globally synchronizing](../sources.md#src-formal-619), [Beyond 11/16: dense Kuramoto networks that resist synchrony](../sources.md#src-formal-620), [New connections between dynamical systems and PDE's — workshop](../sources.md#src-event-003), [On complex algebraic caustics in planar and projective billiards](../sources.md#src-cur-013), [Rigidity of Smooth Billiards with a Continuous Caustic Collar](../sources.md#src-cur-014), [Continuous Phase Foliations Create Analytic Caustic Collars](../sources.md#src-cur-015).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1535,7 +1578,7 @@ Optimal values, algorithms and structural bounds.
 
 **Representative objects:** convex programs, integer programs, transport.
 
-**Direct source entries:** [SIAM Journals](../sources.md#src-base-007), [Convex Optimization: author resource page](../sources.md#src-base-013), [Information Inequalities for Five Random Variables](../sources.md#src-formal-016), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014), [Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities](../sources.md#src-model-004), [Linear Matrix Inequalities in System and Control Theory](../sources.md#src-formal-101), [Benign landscapes for synchronization on spheres via normalized Laplacian matrices](../sources.md#src-formal-106), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [Computational bounds on randomized algorithms for online bin stretching](../sources.md#src-formal-206), [On the convergence of computational methods for the online bin stretching problem](../sources.md#src-formal-207), [Online bin stretching lower bounds: Improved search of computational proofs](../sources.md#src-formal-208), [Antoine Lhomme: publications](../sources.md#src-formal-209), [The Probably Approximately Correct Learning Model in Computational Learning Theory](../sources.md#src-formal-307), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent](../sources.md#src-impact-001), [Acceleration by stepsize hedging: Silver Stepsize Schedule for smooth convex optimization](../sources.md#src-impact-002), [Anytime Acceleration of Gradient Descent](../sources.md#src-impact-003), [When Maximum Nash Welfare Becomes Strongly Fair: Bi-valued Goods](../sources.md#src-impact-004).
+**Direct source entries:** [SIAM Journals](../sources.md#src-base-007), [Convex Optimization: author resource page](../sources.md#src-base-013), [Information Inequalities for Five Random Variables](../sources.md#src-formal-016), [Convex algebraic geometry, optimization and applications — Workshop Summary](../sources.md#src-math-008), [A Complete Characterization of the Gap between Convexity and SOS-Convexity](../sources.md#src-math-012), [The Four-Color Ramsey Multiplicity of Triangles](../sources.md#src-math-014), [Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities](../sources.md#src-model-004), [Linear Matrix Inequalities in System and Control Theory](../sources.md#src-formal-101), [Benign landscapes for synchronization on spheres via normalized Laplacian matrices](../sources.md#src-formal-106), [Solving the Heilbronn Triangle Problem using Global Optimization Methods](../sources.md#src-math-204), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-math-205), [Computational bounds on randomized algorithms for online bin stretching](../sources.md#src-formal-206), [On the convergence of computational methods for the online bin stretching problem](../sources.md#src-formal-207), [Online bin stretching lower bounds: Improved search of computational proofs](../sources.md#src-formal-208), [Antoine Lhomme: publications](../sources.md#src-formal-209), [The Probably Approximately Correct Learning Model in Computational Learning Theory](../sources.md#src-formal-307), [From Computational Certification to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Optimization](../sources.md#src-review-901), [Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent](../sources.md#src-impact-001), [Acceleration by stepsize hedging: Silver Stepsize Schedule for smooth convex optimization](../sources.md#src-impact-002), [Anytime Acceleration of Gradient Descent](../sources.md#src-impact-003), [When Maximum Nash Welfare Becomes Strongly Fair: Bi-valued Goods](../sources.md#src-impact-004), [Convex algebraic geometry, optimization and applications — workshop](../sources.md#src-event-004), [Silver rate is sharp for gradient descent](../sources.md#src-cur-037), [Silver Rate Is (Almost) Optimal for Gradient Descent](../sources.md#src-cur-038), [Strongly polynomial linear programming](../sources.md#src-cur-040), [Strongly Polynomial Linear Programming in O(nm² + m⁵⁰) Operations](../sources.md#src-cur-041), [Unpacking OpenAI’s strongly polynomial linear programming method: from facial reduction to optimization](../sources.md#src-cur-042).
 
 **Primary tasks in this branch and its descendants**
 
@@ -1655,7 +1698,7 @@ These retain their primary record in another domain and are not added to this do
 | [Certify deficiency-zero hypotheses for small reaction networks](../cards/Q-MODEL-002.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-MODEL-002 |
 | [Enumerate equilibria of a supplied rational bimatrix game](../cards/Q-MODEL-003.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-MODEL-003 |
 | [Yang-Mills existence and a mass gap in four dimensions](../candidates/Q-MODEL-004.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-004 |
-| [NPT bound entanglement](../candidates/Q-MODEL-005.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MODEL-005 |
+| [NPT bound entanglement](../candidates/Q-MODEL-005.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MODEL-005 |
 | [Two-copy distillability of the two-ququart Werner boundary state](../candidates/Q-MODEL-006.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MODEL-006 |
 | [Four mutually unbiased bases in dimension six](../candidates/Q-MODEL-007.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MODEL-007 |
 | [Audit uniform coordinate scaling in an exchange functional](../candidates/Q-MODEL-008.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-008 |
@@ -1663,7 +1706,7 @@ These retain their primary record in another domain and are not added to this do
 | [Bound structural perturbations in a selected biological model](../candidates/Q-MODEL-014.md) | Unknown | Curator proposal | Unverified | Outline · Q-MODEL-014 |
 | [Check common quadratic Lyapunov certificates for small matrix polytopes](../cards/Q-FORMAL-101.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-FORMAL-101 |
 | [Check twisted-state spectra on Kuramoto cycle networks](../cards/Q-FORMAL-103.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-FORMAL-103 |
-| [Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](../cards/Q-FORMAL-104.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-104 |
+| [Determine the sharp connectivity threshold for homogeneous Kuramoto synchronization](../cards/Q-FORMAL-104.md) | High | Literature-origin question | Unverified | Full card · Q-FORMAL-104 |
 | [Recover the linear stability threshold of triangular Lagrange points](../cards/Q-MODEL-102.md) | Medium | Known-result calibration | Known result in literature | Full card · Q-MODEL-102 |
 | [Reproduce log-concavity of Moran fixation probability](../candidates/Q-MODEL-104.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-104 |
 | [Verify Jacobi conservation and certified forbidden regions](../candidates/Q-MODEL-105.md) | Unknown | Known-result calibration | Known result in literature | Outline · Q-MODEL-105 |
@@ -1672,7 +1715,7 @@ These retain their primary record in another domain and are not added to this do
 | [Ternary length-seven covering codes of radius two](../cards/Q-CODE-202.md) | High | Literature-origin question | Source reports open | Full card · Q-CODE-202 |
 | [Quaternary length-six covering codes of radius two](../cards/Q-CODE-203.md) | High | Literature-origin question | Source reports open | Full card · Q-CODE-203 |
 | [Quaternary length-eight covering codes of radius two](../candidates/Q-CODE-204.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-CODE-204 |
-| [A linear bound for avoiding a specified automaton state](../cards/Q-FORMAL-201.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-201 |
+| [Avoiding a specified automaton state in at most 2n−2 steps](../cards/Q-FORMAL-201.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-201 |
 | [A linear bound for merging a specified state with some other state](../candidates/Q-FORMAL-202.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-FORMAL-202 |
 | [The sharp triple rendezvous bound for binary synchronizing automata](../cards/Q-FORMAL-203.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-203 |
 | [The optimal randomized stretch for two online bins](../cards/Q-FORMAL-204.md) | High | Literature-origin question | Source reports open | Full card · Q-FORMAL-204 |
@@ -1687,7 +1730,7 @@ These retain their primary record in another domain and are not added to this do
 | [Exact EFX for common three-value additive goods](../candidates/Q-MODEL-206.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MODEL-206 |
 | [Global synchronization of random cubic graphs](../candidates/Q-MODEL-207.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MODEL-207 |
 | [Complete EFX for binary submodular chore costs](../candidates/Q-MODEL-208.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MODEL-208 |
-| [A deterministic factor-2 approximation for tournament feedback vertex set](../candidates/Q-FORMAL-330.md) | High | Literature-origin question | Source reports open | Outline · Q-FORMAL-330 |
+| [A deterministic factor-2 approximation for tournament feedback vertex set](../candidates/Q-FORMAL-330.md) | High | Literature-origin question | Unverified | Outline · Q-FORMAL-330 |
 | [Slow-evolution global stability in the autonomous evolutionary Ricker model](../candidates/Q-MODEL-305.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-305 |
 | [Local-to-global stability for periodic evolutionary Ricker dynamics](../candidates/Q-MODEL-306.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-306 |
 | [Bifurcations of the periodically forced evolutionary Ricker model](../candidates/Q-MODEL-307.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-307 |
@@ -1701,7 +1744,7 @@ These retain their primary record in another domain and are not added to this do
 | [Universal expressibility of one group word from others](../candidates/Q-MATH-406.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-406 |
 | [Expressibility over all finite groups](../candidates/Q-MATH-407.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-407 |
 | [Computability of primitive length in a free group](../candidates/Q-MATH-408.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-408 |
-| [Effective coherence of free-by-cyclic groups](../candidates/Q-MATH-409.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-409 |
+| [Effective coherence of free-by-cyclic groups](../candidates/Q-MATH-409.md) | Unknown | Literature-origin question | Unverified | Outline · Q-MATH-409 |
 | [Uniform subgroup membership in a fixed free-by-cyclic group](../candidates/Q-MATH-410.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-410 |
 | [Decidability of mapping-class-group first-order theories](../candidates/Q-MATH-411.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-411 |
 | [Solvability of equations and inequations in mapping class and braid groups](../candidates/Q-MATH-412.md) | Unknown | Literature-origin question | Source reports open | Outline · Q-MATH-412 |

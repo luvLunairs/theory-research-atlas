@@ -10,25 +10,25 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The June 2026 source explicitly states quadratic generation as a conjecture. The July 2026 source separates it from the symmetric-exchange version it disproves and reports no counterexample to this weak version. A targeted update search found no later resolution, which is not proof of global open status.
+**Status basis:** Larson separates generation by arbitrary quadratics from generation by symmetric exchanges. Ercan reports further positive cases, including all relaxations in a family based on Larson’s example. The unrestricted quadratic-generation question remains open in these sources.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-MATH-104: 2026, SRC-MATH-105: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Use the full card for assumptions and validation limits.
+**Scope limits:** Quadratic generation for matroid base ideals, symmetric exchanges and Gröbner bases.
 
 **Information still needed**
 
-- A current specialist literature review is still needed before committing to an unrestricted attempt; no exhaustive proof of open status is possible from this check.
-- Original White (1980) and the cited results on special classes have not been directly inspected here.
-- Recent preprints and their computational artifacts need independent review before their stronger-variant results are treated as settled atlas facts.
+- Check the hypotheses and proofs of Ercan’s exchange and relaxation results before using them to exclude a search region.
+- For a proposed counterexample, compare its move set with Larson’s Conjecture 1.1(3) and independently check that every allowed replacement was included.
+- Consult White’s original paper and subsequent work on the selected matroid class before making a novelty claim. The original attribution here comes through later papers.
 
 **Primary branch:** [Commutative and homological algebra](../domains/math.md#math-alg-comm). **Related branches:** [Enumerative and algebraic combinatorics](../domains/math.md#math-comb-enum), [Algebraic geometry](../domains/math.md#math-geom-alg).
 
-**Sources:** [Counterexamples to two conjectures about matroids](../sources.md#src-math-104); [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105).
+**Sources:** [Counterexamples to two conjectures about matroids](../sources.md#src-math-104); [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105); [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005).
 
 **Exact locator:** SRC-MATH-104, Conjecture 1.1(3) and its toric-ideal interpretation; SRC-MATH-105, Conjecture 1.1.
 
@@ -43,6 +43,39 @@ For every finite matroid M of positive rank on [n], with set of bases B(M), let 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** The open label is source-based and dated. No AI experiment supports tractability of the unrestricted problem; source-reported computational searches do not transfer to this task or model configuration.
 
 [Read the full card](../cards/Q-MATH-104.md). **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Larson separates generation by arbitrary quadratics from generation by symmetric exchanges. Ercan reports further positive cases, including all relaxations in a family based on Larson’s example. The unrestricted quadratic-generation question remains open in these sources.
+
+**Search scope:** Quadratic generation for matroid base ideals, symmetric exchanges and Gröbner bases.
+
+**Inspected evidence**
+
+- [Counterexamples to two conjectures about matroids](../sources.md#src-math-104) — §1, Conjecture 1.1, parts (2) and (3). Part (3) allows all quadratic binomials. The failure of the exchange condition in part (2) leaves this question intact.
+- [The Gröbner Version of White's Conjecture is False](../sources.md#src-math-105) — Abstract, Fano matroid counterexample. The obstruction concerns a quadratic Gröbner basis, a stronger requirement than quadratic generation.
+- [White's conjecture, exchange defects and sharp Gröbner bounds for matroids](../sources.md#src-cur-005) — Abstract, first and third paragraphs. The author reports exchange results for rank or corank at most five and quadratic generation for all 2^64 circuit-hyperplane relaxations of Larson’s matroid.
+
+**Limits and remaining work**
+
+- The new results are preprint claims. A restriction on which quadratics can generate the ideal changes the problem.
+
+<details>
+<summary>Search queries</summary>
+
+- White matroid toric ideal arbitrary quadratic generation Larson
+- Ercan exchange defects rank corank five relaxations
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

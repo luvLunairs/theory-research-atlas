@@ -8,12 +8,13 @@
   "kind": "literature_open",
   "statement": "Characterize causal DAGs, allowing latent variables, and disjoint observed variable sets X, M and Y on which the unadjusted front-door functional Σ_m P(m|x*) Σ_x P(y|m,x)P(x) equals P(y|do(x*)) for every compatible causal model whose joint distribution over all observed variables is strictly positive. Here x, m and y denote joint values of the corresponding sets. The target is validity of this particular functional, not identifiability by some other formula.",
   "source_ids": [
-    "SRC-FORMAL-107"
+    "SRC-FORMAL-107",
+    "SRC-CUR-036"
   ],
-  "source_locator": "Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6.",
-  "status": "source_reports_open",
-  "status_basis": "The April 2026 primary preprint explicitly leaves a necessary-and-sufficient graphical criterion open and gives examples outside its sufficient criterion. A scoped subsequent-literature search found no complete resolution; latent-variable and positivity conventions still require specialist review.",
-  "last_checked": "2026-10-14",
+  "source_locator": "Wu–Robeva, §2.1.1 standing positivity assumption; §6, 'Concluding Remarks and Further Questions', Figure 4; Theorems 1.1, 3.5 and 3.6. Freni, Henckel and Weichwald, Theorem 4.10 and Corollaries 4.11–4.12.",
+  "status": "unverified",
+  "status_basis": "Freni, Henckel and Weichwald report a necessary and sufficient criterion for the specific front-door formula. Its correspondence to every positive discrete model on a fixed latent DAG needs review.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "a-complete-graphical-criterion-for-the-front-door-formula",
   "proposed_card": true,
@@ -23,7 +24,7 @@
   ],
   "curation_level": "C",
   "human_review_status": "pending",
-  "plain_summary": "The front-door formula can identify an intervention effect even with hidden confounding, but its familiar sufficient graphical conditions do not describe every graph where the formula works. The task is to find a complete graph-based rule for this specific formula.",
+  "plain_summary": "When does the front-door formula recover an intervention effect in the presence of hidden variables? A December preprint proposes a complete rule. The main question for review is how its necessity argument applies when the model class is restricted to positive discrete distributions.",
   "assumptions": [
     "A causal directed acyclic graph is supplied, with observed and latent nodes distinguished.",
     "The general question allows disjoint observed variable sets X, M and Y; summation is over their joint values.",
@@ -31,7 +32,7 @@
     "Following the source's standing assumption, P(v)>0 for every joint assignment v of all observed variables. The bounded initial task imposes the stronger sufficient condition of strictly positive local conditional probability tables."
   ],
   "scope": "Curator-proposed first milestone, pending review: examine at most 200 acyclic graphs on three observed binary variables X,M,Y and at most two latent binary variables, up to isomorphism fixing the observed roles. For graphs outside the cited sufficient criterion, either give a positive rational countermodel or prove the formula identically for that binary parameterization. These size and cardinality restrictions are exploratory, not literature-certified open subcases.",
-  "target": "Obtain an exact small countermodel to a proposed graphical extension, or a proved new sufficient graph pattern. The long-term target remains a necessary-and-sufficient criterion for universal validity.",
+  "target": "Compare the proposed complete criterion with the exact model class in this question. In the binary pilot, use exact countermodels or identities to test the boundary of each proposed rule.",
   "success_criteria": [
     "A countermodel includes the graph, positive rational conditional tables, the observational marginal, the intervention distribution and an exact nonzero discrepancy.",
     "A symbolic identity must be proved as a rational-function identity with denominator conditions, and labelled with its binary/cardinality restrictions.",
@@ -41,7 +42,9 @@
   "known_results": [
     "Wu and Robeva give a sufficient criterion weaker than the classical front-door criterion.",
     "Their §6 explicitly calls that new criterion incomplete and asks for necessary and sufficient graphical conditions.",
-    "They give a graph violating one of their sufficient conditions where the same front-door functional nevertheless remains valid."
+    "They give a graph violating one of their sufficient conditions where the same front-door functional nevertheless remains valid.",
+    "Freni, Henckel and Weichwald report a necessary and sufficient criterion for the front-door formula on acyclic directed mixed graphs. Theorem 4.10 gives a non-iterative test. Corollary 4.11 relates it to reductions of the mediator set.",
+    "Their framework permits discrete and continuous variables and uses almost-everywhere equality. Proposition 4.8 and Corollary 4.12 use linear Gaussian models on a fixed latent DAG. A Gaussian countermodel alone does not establish failure within a discrete-only class."
   ],
   "prerequisites": [
     "Causal DAGs, latent variables and intervention by truncated factorization.",
@@ -100,7 +103,7 @@
       }
     },
     "evidence_level": "untested_forecast",
-    "uncertainty": "The open question is based on a recent preprint and may overlap specialized functional-equivalence results. The bounded graph class may be completely covered by existing methods; no novelty or AI success is assumed.",
+    "uncertainty": "The December criterion may cover the full target. The scope of its necessity argument for strictly positive discrete models needs review. Small binary tests may reproduce known examples.",
     "assessment_date": "2026-10-14",
     "model_scope": "No named model evaluated; assumes a tool-using AI can manipulate small causal models and exact algebra, with causal-inference review and an independent arithmetic checker.",
     "evidence_refs": []
@@ -126,43 +129,53 @@
     "Agreement on many distributions does not prove agreement on all compatible models.",
     "A complete general identifiability algorithm may produce another functional and thus not answer the stated question.",
     "Cardinality-restricted identities can be mistaken for graphical theorems.",
-    "Finite observational fits do not validate a causal graph."
+    "Finite observational fits do not validate a causal graph.",
+    "A counterexample in a broader class can depend on variable types or cardinalities excluded from a particular formulation."
   ],
   "validation": {
     "steps": [
+      "Match X, M and Y to the source’s treatment, mediator and outcome sets. Check the latent projection and the quantifier over DAGs and compatible distributions.",
       "Check graph acyclicity, observed roles, probability normalization and strict positivity.",
       "Independently compute the joint and observed distributions from the local conditional tables.",
       "Compute the intervention distribution by replacing the X mechanism, and separately evaluate the front-door expression.",
       "For a countermodel, compare exact rationals; for an identity, verify the cleared-denominator polynomial and all denominator assumptions.",
-      "Have a causal-inference reviewer check the model class and whether a proof transfers beyond the binary milestone."
+      "Have a causal-inference reviewer check the model class and whether a proof transfers beyond the binary milestone.",
+      "For a claimed necessity result, verify that a violating model exists in the stipulated class on the original DAG."
     ],
     "human_review_difficulty": "Moderate for a small countermodel; high for necessary-and-sufficient graph criteria and cardinality-independent proofs.",
     "statement_alignment": "The question concerns universal validity of one fixed functional under the source's observed-distribution positivity assumption. A proof in the small binary family or identification by another functional is a narrower result."
   },
   "known_attempts": [
-    "Wu and Robeva's 2026 paper gives a generalized sufficient criterion, a necessity result and an explicit remaining gap. Its new theorems have not been independently verified here."
+    "Wu and Robeva's 2026 paper gives a generalized sufficient criterion, a necessity result and an explicit remaining gap. Its new theorems have not been independently verified here.",
+    "The December preprint addresses the same functional, with T for treatment and Z for mediators. Its claim of completeness awaits independent assessment."
   ],
   "unresolved_checks": [
-    "Check whether later work on functional equivalence already supplies a complete criterion.",
-    "Clarify any desired restriction on treatment, mediator or outcome sets before extending the initial single-variable milestone.",
-    "Verify that any proposed new graph pattern lies outside the paper's full sufficient theorem and equivalent known criteria."
+    "Check that the positive discrete formulation agrees with the paper’s density and almost-everywhere conventions.",
+    "Determine whether the necessity argument supplies countermodels in the discrete class for each fixed latent DAG. Keep the binary pilot separate.",
+    "Compare any new pattern with both the Wu–Robeva conditions and the December criteria."
   ],
   "attribution": {
     "original_authors": [
       "Carol Wu",
       "Elina Robeva",
-      "Judea Pearl"
+      "Judea Pearl",
+      "Francesco Freni",
+      "Leonard Henckel",
+      "Sebastian Weichwald"
     ],
-    "citation": "Wu and Robeva, Generalization of Pearl's Front-Door Criterion, arXiv:2604.15288v1 (2026), §6. The classical front-door result is due to Judea Pearl.",
+    "citation": "Wu and Robeva, Generalization of Pearl's Front-Door Criterion, arXiv:2604.15288v1 (2026), §6. The classical front-door result is due to Judea Pearl. See also Freni, Henckel and Weichwald, arXiv:2612.17270 (2026), Definition 2.1, Proposition 4.8, Theorem 4.10 and Corollaries 4.11–4.12.",
     "curator_credit": "Compiled for Theory Research Atlas with AI assistance."
   },
   "status_search": {
-    "queries": [],
-    "checked_sources": [
-      "SRC-FORMAL-107"
+    "queries": [
+      "front-door graphical criterion necessary sufficient Wu Robeva 2026"
     ],
-    "result": "The primary preprint explicitly leaves completeness open. No later complete criterion was identified in the scoped search.",
-    "limitations": "The open-state judgment rests on the dated preprint and a limited follow-up search, not an exhaustive review of all graphical-functional-equivalence literature."
+    "checked_sources": [
+      "SRC-FORMAL-107",
+      "SRC-CUR-036"
+    ],
+    "result": "Freni, Henckel and Weichwald report a necessary and sufficient criterion for the specific front-door formula. Its correspondence to every positive discrete model on a fixed latent DAG needs review.",
+    "limitations": "Check how the almost-everywhere formulation and the countermodels for necessity apply to the stated discrete DAG class."
   },
   "epistemic_layers": {
     "formal_validity": "Formula validity is conditional on the supplied causal graph, model class and strict positivity of the full observed joint distribution.",
@@ -180,7 +193,7 @@
     },
     "novelty": {
       "status": "requires_future_literature_review",
-      "basis": "The general question is explicitly sourced; all proposed restricted milestones and future outcomes need separate novelty review."
+      "basis": "Compare any proposed criterion with both the non-iterative and reduced criteria of Freni, Henckel and Weichwald before claiming a new graph class."
     },
     "significance": {
       "rating": "high",
@@ -188,5 +201,10 @@
     }
   },
   "experimental_dependency": "none_for_formal_task",
-  "revision_history": []
+  "revision_history": [
+    {
+      "date": "2026-12-26",
+      "change": "Added the proposed complete front-door criterion and identified the remaining model-class checks for discrete counterexamples."
+    }
+  ]
 }

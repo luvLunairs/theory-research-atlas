@@ -10,19 +10,19 @@ Does every convex three-dimensional polytope have a tetrahedralization using its
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-26.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The Open Problems Project labels the unrestricted question open. Chin, Ding and Wang rule out pulling as a universal construction. Escalona, Fabila-Monroy and Urrutia prove a positive case for general-position point sets with at most 20 hull vertices and a broader bound allowing added points.
+**Status basis:** The Open Problems Project lists the unrestricted question as open and credits Abdul-Hadi with the maximum-degree-four case. The special case allows nonsimplicial facets and requires no general-position assumption.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The directory records updates through September 2007. The inspected research texts date from 2005 and 2012.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** A tetrahedron is adjacent to another when they share a face. The requested tetrahedralization may be chosen freely and must use only vertices of the polytope.
+**Scope limits:** Hamiltonian tetrahedralizations of convex three-dimensional polytopes using only existing vertices.
 
 **Information still needed**
 
-- A later resolution for arbitrary convex three-dimensional polytopes without additional vertices.
+- The degree-four result is reported by the editors. The cited preprint was not separately assessed.
 
 **Primary branch:** [Computational geometry and topology](../domains/cs.md#cs-geom). **Related branches:** None recorded.
 
@@ -45,6 +45,32 @@ Does every convex three-dimensional polytope have a tetrahedralization using its
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The Open Problems Project lists the unrestricted question as open and credits Abdul-Hadi with the maximum-degree-four case. The special case allows nonsimplicial facets and requires no general-position assumption.
+
+**Search scope:** Hamiltonian tetrahedralizations of convex three-dimensional polytopes using only existing vertices.
+
+**Inspected evidence**
+
+- [The Open Problems Project: Problem 29](../sources.md#src-formal-416) — Problem 29, Status/Conjectures and Partial and Related Results, revised 16 December 2026. The editors credit Nazeeh Abdul-Hadi with the result for maximum vertex degree at most four and retain the unrestricted problem.
+
+**Limits and remaining work**
+
+- The degree-four result is reported by the editors. The cited preprint was not separately assessed.
+
+<details>
+<summary>Search queries</summary>
+
+- TOPP Hamiltonian tetrahedralizations Abdul Hadi maximum degree 4 2026
+
+
+</details>
 
 ### 2026-11-26
 

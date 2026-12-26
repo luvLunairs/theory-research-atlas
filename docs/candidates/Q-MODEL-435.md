@@ -10,25 +10,25 @@ For every finite approval profile A and target size k, can a polynomial-time rul
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Dong's September 2026 preprint states NP-hardness of constructing a committee satisfying even JR and Pareto optimality on unrestricted profiles. Its explicit PJR consequence is conditional on P differing from NP. The full theorem and model are now located, but independent acceptance and correctness of the reduction remain unverified.
+**Status basis:** Dong reports NP-hardness for constructing a committee satisfying even JR and Pareto optimality. The stated consequence for PJR rules out polynomial time unless P = NP. Becker, Greger and Peters invoke this result in their discussion of winner determination.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Book question, 2022 chapter; Dong arXiv v1, 8 September 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Do not conflate constructing a committee, checking Pareto optimality of a supplied committee, and existence of a compatible committee. Restricted-domain positive results do not settle the unrestricted target.
+**Scope limits:** Unrestricted approval profiles. The obstruction concerns finding a committee efficiently, even though suitable committees exist.
 
 **Information still needed**
 
-- Independent acceptance or a specialist audit of the full search-hardness reduction.
+- The later citation does not independently verify the reduction. The complexity conclusion remains conditional on P ≠ NP.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Jointly Satisfying Pareto Optimality and Justified Representation is NP-Hard in Approval-Based Multiwinner Voting](../sources.md#src-model-603).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Jointly Satisfying Pareto Optimality and Justified Representation is NP-Hard in Approval-Based Multiwinner Voting](../sources.md#src-model-603); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602).
 
-**Exact locator:** Lackner and Skowron, Section 7.1, Q5; Dong (2026), Section 2, Definitions 1-3, and Section 3, Theorem 1 and its PJR consequence.
+**Exact locator:** Lackner and Skowron, Q5. Dong, Definitions 1–3 and Theorem 1. Becker, Greger and Peters, §6, discussion following Proposition 6.9.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -45,6 +45,34 @@ For every finite approval profile A and target size k, can a polynomial-time rul
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+Dong reports NP-hardness for constructing a committee satisfying even JR and Pareto optimality. The stated consequence for PJR rules out polynomial time unless P = NP. Becker, Greger and Peters invoke this result in their discussion of winner determination.
+
+**Search scope:** Unrestricted approval profiles. The obstruction concerns finding a committee efficiently, even though suitable committees exist.
+
+**Inspected evidence**
+
+- [Jointly Satisfying Pareto Optimality and Justified Representation is NP-Hard in Approval-Based Multiwinner Voting](../sources.md#src-model-603) — §3, Theorem 1 and following paragraph. Dong states the JR hardness result and explicitly draws the conditional PJR consequence.
+- [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602) — §6, paragraph following Proposition 6.9. The authors cite Dong’s obstruction as an alternative way to infer hardness of finding a harmonic entropy winner.
+
+**Limits and remaining work**
+
+- The later citation does not independently verify the reduction. The complexity conclusion remains conditional on P ≠ NP.
+
+<details>
+<summary>Search queries</summary>
+
+- "priceability" "Pareto" utilitarian representation approval committees 2026 "approval-based"
+- C Dong 2026 approval voting Pareto JR NP-hard proportional justified representation PJR
+
+
+</details>
 
 ### 2026-11-06
 

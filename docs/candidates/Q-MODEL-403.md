@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MODEL-403%3A+Multiplier+criteria+for+periodic+Schauder+bases&target=Q-MODEL-403) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MODEL-403%3A+Multiplier+criteria+for+periodic+Schauder+bases&target=Q-MODEL-403)
 
-Under §2.1's symmetry and periodicity assumptions on f, characterize its Fourier coefficients for which {f(nx)} is a Schauder basis of Lp(0,1), p≠2.
+Under the symmetry and periodicity assumptions of §2.1, which conditions on the Fourier coefficients of f make {f(nx)} a Schauder basis of Lᵖ(0,1) for 1 < p < ∞, p ≠ 2?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** Partial later results were located, but the general necessary-and-sufficient characterization remains unverified.
 
-**Statement check:** Needs clarification. **Status check:** Later literature checked.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-401: 2015; SRC-MODEL-608: 2016. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** An operator-theoretic question under the stated domains and boundary conditions; it does not establish that the operator is an empirically adequate physical model.
 
@@ -26,7 +26,7 @@ Under §2.1's symmetry and periodicity assumptions on f, characterize its Fourie
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Systems of Dilated Functions: completeness, minimality, basisness](../sources.md#src-model-608).
+**Sources:** [Schauder bases of periodic functions and multipliers](../sources.md#src-sheet-003); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Systems of Dilated Functions: completeness, minimality, basisness](../sources.md#src-model-608); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §2.1, Lyonell Boulton
 
@@ -45,6 +45,32 @@ Under §2.1's symmetry and periodicity assumptions on f, characterize its Fourie
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+The multiplier formulation concerns the range 1 < p < ∞ outside the Hilbert case.
+
+**Search scope:** Compared the indexed wording with 2015-03-AIM, problem statement and assumptions.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Under §2.1's symmetry and periodicity assumptions on f, characterize its Fourier coefficients for which {f(nx)} is a Schauder basis of Lp(0,1), p≠2.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Schauder bases of periodic functions and multipliers](../sources.md#src-sheet-003) — 2015-03-AIM, problem statement and assumptions. The multiplier formulation concerns the range 1 < p < ∞ outside the Hilbert case.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

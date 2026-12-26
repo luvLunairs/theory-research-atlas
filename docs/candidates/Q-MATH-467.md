@@ -10,43 +10,69 @@ Does a left brace (G,+,circle) exist with (G,+) finitely generated abelian and (
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Reported resolved. **Last checked:** 2026-12-26.
 
-**Status basis:** The October 2026 Kourovka Notebook entry (Problem 20.126(a); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search.
+**Status basis:** The December Kourovka Notebook marks Problem 20.126(a) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that is nonsolvable.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-301: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. Kourovka Problem 20.126(a). A positive answer to the free-subgroup variant Q-MATH-468 would also give a positive answer here; the source asks both variants separately.
+**Scope limits:** Existence of a left brace with finitely generated additive group whose multiplicative group is nonsolvable.
 
 **Information still needed**
 
-- Searches outside the collection were not performed for this entry.
-- The source's absence of a solution annotation is not a proof of current openness.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The status follows the editors’ assessment of the example. There is no independent proof audit here.
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [A regular free action on the integral plane and a problem on left braces](../sources.md#src-cur-030).
 
 **Exact locator:** Problem 20.126(a); V. G. Bardakov, M. V. Neshchadim, M. K. Yadav.
 
 **Potential difficulty:** Unknown. The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.
 
-**Possible AI role:** After checking current status, AI with the relevant mathematical background and tools could compare affine-action constructions and constraints on the multiplicative group. Specialist review remains necessary; no named model has been evaluated.
+**Possible AI role:** Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.
 
 **Verification burden:** High. A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.
 
 **Resource expectations:** No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Current resolution status, practical resource needs and AI usefulness remain unmeasured. This asks nonsolvability, not the stronger free-subgroup property in part (b).
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** examine the cited result or develop a clearly labeled reproduction. Any new variant needs its own statement and relation to this record. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Reported resolved.
+
+The December Kourovka Notebook marks Problem 20.126(a) solved affirmatively. Gong’s example has additive group Z² and a multiplicative group that is nonsolvable.
+
+**Search scope:** Existence of a left brace with finitely generated additive group whose multiplicative group is nonsolvable.
+
+**Inspected evidence**
+
+- [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001) — Problem 20.126(a), pp. 182–183, and the key to the asterisk. The editors record an affirmative answer to the existence question in part (a).
+- [A regular free action on the integral plane and a problem on left braces](../sources.md#src-cur-030) — 11 November, abstract. Gong reports a left brace with additive group Z² and multiplicative group free of countably infinite rank. This example addresses both parts of Problem 20.126.
+
+**Limits and remaining work**
+
+- The status follows the editors’ assessment of the example. There is no independent proof audit here.
+
+<details>
+<summary>Search queries</summary>
+
+- Kourovka 20.126(a) left brace solution
+- Gong integral plane free action left braces
+
+
+</details>
 
 ### 2026-10-14
 

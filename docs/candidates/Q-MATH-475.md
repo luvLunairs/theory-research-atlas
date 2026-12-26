@@ -16,7 +16,7 @@ Classify finite nonabelian simple groups whose enhanced power graphs are chordal
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The problem statement and references listed in the 28 November 2026 literature check were inspected.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** Kourovka 21.23(b). Bubboloni, Fumagalli and Praeger, Open Problem 1. Manna, Theorem 1.1.
 
@@ -26,7 +26,7 @@ Classify finite nonabelian simple groups whose enhanced power graphs are chordal
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [Enhanced power graphs of finite groups with cograph structure](../sources.md#src-math-921); [Chordality of Enhanced Power Graphs of Finite Simple Groups: A Resolution of a Conjecture](../sources.md#src-math-920).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [Enhanced power graphs of finite groups with cograph structure](../sources.md#src-math-921); [Chordality of Enhanced Power Graphs of Finite Simple Groups: A Resolution of a Conjecture](../sources.md#src-math-920).
 
 **Exact locator:** Kourovka 21.23(b). Bubboloni, Fumagalli and Praeger, Open Problem 1. Manna, Theorem 1.1.
 

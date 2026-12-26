@@ -30,7 +30,7 @@
     "ai_role": "No named model evaluated; assumes tool-using AI capable of reading advanced combinatorics, writing exact graph code, and working under specialist human review.",
     "verification_burden": "high",
     "verification_basis": "Upper-bound completeness, solver proof artifacts, and symmetry reductions can dominate review.",
-    "resource_expectation": "Experiment: None; a mathematical finite-coloring problem. Data: Public papers and, for a future attempt, existing lower-bound colorings with checked provenance. No empirical dataset required. Computation: Unassessed and potentially substantial. The naive space at N vertices is 4^(N*(N-1)/2). Structural restrictions, solver complexity, certificate storage, and checking cost require separate planning. No hardware, runtime, fee, or affordable-solution promise is made.",
+    "resource_expectation": "No physical experiment is needed. Checking the repository’s 50-vertex coloring takes one test per triple after validating the edge partition. An unrestricted search grows exponentially in the edge count. A computational upper bound also needs resources to store and verify the reductions and SAT evidence.",
     "assessment_date": "2026-10-13",
     "evidence_level": "untested_forecast",
     "uncertainty": "No named model or project attempt was evaluated. Public computer-assisted mathematics supports the method family, not a measured AI ability to improve these bounds. A solution newer than the scoped search may exist."
@@ -554,7 +554,7 @@
   {
     "problem_id": "Q-FORMAL-104",
     "difficulty": "high",
-    "difficulty_basis": "The historical dynamical sharpness question is still source-reported open. A bounded search does not establish its all-graph statement.",
+    "difficulty_basis": "The proposed threshold combines an all-graph upper bound, counterexamples approaching the same density and control of the basins of degenerate equilibria.",
     "ai_role": "No named model evaluated; assumes tool-using AI able to manipulate exact formulas, generate auditable code and explain mathematical assumptions. AI can suggest graph families and derive spectra while exact arithmetic checks stability. Expert review must prevent a marginal linear condition from being mistaken for a nonlinear obstruction.",
     "verification_burden": "high",
     "verification_basis": "Linear degeneracies and the all-graph quantifier are serious obstacles.",
@@ -873,7 +873,7 @@
     "resource_expectation": "Experiment: No experiment is needed to prove a statement about a supplied causal model. Establishing that a real system satisfies the graph is a separate empirical task. Data: Synthetic rational conditional tables and explicit graphs only; observational data alone does not establish the assumed causal graph. Computation: With at most five binary nodes, a single full joint table has at most 32 assignments. Symbolic expression growth can still be substantial. Proposed ceilings are 200 graphs, 100 rational parameter assignments per graph, 50,000 expanded polynomial terms per identity, 1 GiB memory and four elapsed hours. Stop at the first ceiling and retain an unresolved label. No runtime or cost has been measured.",
     "assessment_date": "2026-10-14",
     "evidence_level": "untested_forecast",
-    "uncertainty": "The open question is based on a recent preprint and may overlap specialized functional-equivalence results. The bounded graph class may be completely covered by existing methods; no novelty or AI success is assumed."
+    "uncertainty": "The December criterion may cover the full target. The scope of its necessity argument for strictly positive discrete models needs review. Small binary tests may reproduce known examples."
   },
   {
     "problem_id": "Q-FORMAL-206",
@@ -939,13 +939,13 @@
     "problem_id": "Q-MODEL-201",
     "difficulty": "high",
     "difficulty_basis": "The complete target is an unresolved existence problem. A bounded search does not establish the general statement.",
-    "ai_role": "No named model evaluated; assumes tool-using AI able to manipulate exact formulas, generate auditable code and explain mathematical assumptions. Exact linear constraints let AI propose regions and allocation menus while a separate checker tests each claim. A specialist must first judge whether the chosen region adds anything to known reductions.",
+    "ai_role": "No named model evaluated; assumes tool-using AI able to manipulate exact formulas, generate auditable code and explain mathematical assumptions. Exact linear constraints let AI propose menus of allocations for independent checking. A ten-good certificate can help assess the encoding and its coverage. A specialist must assess any extension to arbitrarily many goods.",
     "verification_burden": "high",
     "verification_basis": "All valuations in the claimed region must be covered, including boundary faces.",
-    "resource_expectation": "Experiment: None for the mathematical existence task. Whether people accept EFX as fair is an empirical question outside this target. Data: Only explicitly recorded valuation constraints and any future exact candidate matrix; no preference survey is required. Computation: First-pilot policy: one region, at most 128 menu allocations, one CPU-hour and 8 GiB memory, then stop with an unresolved region if necessary. These are proposed resource caps, not measured requirements or a promise of completion. The complete allocation space at m=10 has 4^10=1,048,576 assignments; exhaustive region coverage may require much more.",
+    "resource_expectation": "Experiment: None for the mathematical existence task. Whether people accept EFX as fair is an empirical question outside this target. Data: Only explicitly recorded valuation constraints and any future exact candidate matrix; no preference survey is required. Computation: The proposed ten-good certificate exercise allows one region, at most 128 menu allocations, one CPU-hour and 8 GiB of memory. Record any uncovered region when a limit is reached. These are proposed caps. There are 4^10 = 1,048,576 assignments even for one fixed valuation matrix, and covering a continuous region may require more resources.",
     "assessment_date": "2026-10-14",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Novelty of any chosen ten-good subregion is unverified. Solver difficulty and generalization from local structure are unknown."
+    "uncertainty": "Li’s theorem covers ten-good existence. The cost of extracting an explicit regional certificate and the usefulness of this method for larger instances remain uncertain."
   },
   {
     "problem_id": "Q-MODEL-202",
@@ -1419,13 +1419,13 @@
     "problem_id": "Q-MATH-324",
     "difficulty": "frontier",
     "difficulty_basis": "A central century-old operator-theoretic question; known Banach-space counterexamples do not transfer to Hilbert spaces.",
-    "ai_role": "A tool-using AI could audit the new claim, especially the passage from reproducing-kernel models to arbitrary bounded operators, and formalize local lemmas.",
+    "ai_role": "Compare the two December claims with the Hilbert-space formulation. Check the operator, the underlying space and the distinction between invariant subspaces and more general invariant subsets.",
     "verification_burden": "high",
     "verification_basis": "Finite matrices always have invariant subspaces and cannot test the infinite-dimensional obstruction; analytic domain and closure details are crucial.",
     "resource_expectation": "Advanced proof review is needed. Symbolic calculations may help but finite-dimensional experiments cannot settle the problem.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "The 2026 claim needs independent mathematical assessment before the candidate is described as currently open."
+    "uncertainty": "The July proof was withdrawn. Neither December counterexample has been independently reviewed here."
   },
   {
     "problem_id": "Q-MATH-325",
@@ -1903,9 +1903,9 @@
     "verification_burden": "high",
     "verification_basis": "A valid proof must cover boundary states, closed classes and explosion; finite truncations cannot certify recurrence.",
     "resource_expectation": "Experiment: none for the stated mathematical model. Data: public definitions and any generated certificates. Computation: small examples may fit ordinary hardware; the general proof has no defensible runtime or cost estimate. Mathematical validity would not establish empirical adequacy. Large state-space truncations may consume substantial memory and introduce uncontrolled boundary artifacts.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "The two-species claim is an announcement with a manuscript still listed as in preparation. The arbitrary-dimensional target remains source-reported open; proof availability and later progress require rechecking."
+    "uncertainty": "Two groups report the general result. Neither proof has received an independent atlas review."
   },
   {
     "problem_id": "Q-MODEL-309",
@@ -1915,9 +1915,9 @@
     "verification_burden": "high",
     "verification_basis": "Verify every unilateral deviation, tail event and epsilon quantifier; a sunspot equilibrium does not meet this target.",
     "resource_expectation": "Experiment: none for the stated mathematical model. Data: public definitions and any generated certificates. Computation: small examples may fit ordinary hardware; the general proof has no defensible runtime or cost estimate. Mathematical validity would not establish empirical adequacy.",
-    "assessment_date": "2026-11-28",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "The two theorems do not establish equilibrium in every ordinary quitting game with at least four players. A reduction would have to preserve the players’ information."
+    "uncertainty": "The earlier stopping-game results depend on information assumptions. The December claims address ordinary independent strategies and still require proof review."
   },
   {
     "problem_id": "Q-MODEL-310",
@@ -3079,9 +3079,9 @@
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. Later improvements after the December 2025 revision remain unchecked."
+    "uncertainty": "The reported bound would exceed the logarithmic target. The manuscript has not been independently checked here."
   },
   {
     "problem_id": "Q-MATH-433",
@@ -3127,9 +3127,9 @@
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. A later status check of the original conjecture is missing."
+    "uncertainty": "The December construction and its formal statement need comparison with the symmetric-pair restriction. No proof was replayed here."
   },
   {
     "problem_id": "Q-MATH-437",
@@ -3331,9 +3331,9 @@
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. The source contains later improvements to the displayed original bound; a current numerical record is not supplied."
+    "uncertainty": "The all-N upper estimate and its reported formalization still need review. It does not determine a second-order asymptotic."
   },
   {
     "problem_id": "Q-MATH-455",
@@ -3471,37 +3471,37 @@
     "problem_id": "Q-MATH-466",
     "difficulty": "unknown",
     "difficulty_basis": "The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.",
-    "ai_role": "After checking current status, AI with the relevant mathematical background and tools could investigate exact word identities and candidate operator constructions. Specialist review remains necessary; no named model has been evaluated.",
+    "ai_role": "Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.",
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. The rank dependence and later work on group Rota–Baxter operators remain unchecked."
+    "uncertainty": "The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded."
   },
   {
     "problem_id": "Q-MATH-467",
     "difficulty": "unknown",
     "difficulty_basis": "The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.",
-    "ai_role": "After checking current status, AI with the relevant mathematical background and tools could compare affine-action constructions and constraints on the multiplicative group. Specialist review remains necessary; no named model has been evaluated.",
+    "ai_role": "Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.",
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. This asks nonsolvability, not the stronger free-subgroup property in part (b)."
+    "uncertainty": "The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded."
   },
   {
     "problem_id": "Q-MATH-468",
     "difficulty": "unknown",
     "difficulty_basis": "The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.",
-    "ai_role": "After checking current status, AI with the relevant mathematical background and tools could analyze candidate brace actions for free-subgroup criteria. Specialist review remains necessary; no named model has been evaluated.",
+    "ai_role": "Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.",
     "verification_burden": "high",
     "verification_basis": "A general proof or classification needs expert checking of hypotheses, reductions and completeness. A finite construction can support a restricted result only unless it certifies a counterexample to the exact statement.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "Current resolution status, practical resource needs and AI usefulness remain unmeasured. The full brace axioms and the distinction from part (a) must be retained."
+    "uncertainty": "The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded."
   },
   {
     "problem_id": "Q-MATH-469",
@@ -4395,13 +4395,13 @@
     "problem_id": "Q-FORMAL-418",
     "difficulty": "unknown",
     "difficulty_basis": "The source identifies an unresolved research target; its present difficulty has not been independently assessed.",
-    "ai_role": "After the computational model and current status are checked, generate small geometric instances, inspect exact witnesses and assist with combinatorial or algebraic lemmas. Finite tests do not establish asymptotic complexity or universal existence.",
+    "ai_role": "Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.",
     "verification_burden": "high",
     "verification_basis": "Review geometric degeneracies, exact arithmetic, admissible constructions and model-dependent running time; floating-point drawings alone are not certificates.",
     "resource_expectation": "No physical experiment or external dataset is intrinsic. Exact geometry and combinatorial enumeration may be expensive; useful instance sizes remain unestimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "No model has been tested. Current status, useful subcases and feasible computational scale require further review."
+    "uncertainty": "The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded."
   },
   {
     "problem_id": "Q-FORMAL-419",
@@ -4563,13 +4563,13 @@
     "problem_id": "Q-FORMAL-432",
     "difficulty": "unknown",
     "difficulty_basis": "The source identifies an unresolved research target; its present difficulty has not been independently assessed.",
-    "ai_role": "After the computational model and current status are checked, generate small geometric instances, inspect exact witnesses and assist with combinatorial or algebraic lemmas. Finite tests do not establish asymptotic complexity or universal existence.",
+    "ai_role": "Use the cited resolution to check the exact hypotheses and reproduce the argument. The original question is retained for reference.",
     "verification_burden": "high",
     "verification_basis": "Review geometric degeneracies, exact arithmetic, admissible constructions and model-dependent running time; floating-point drawings alone are not certificates.",
     "resource_expectation": "No physical experiment or external dataset is intrinsic. Exact geometry and combinatorial enumeration may be expensive; useful instance sizes remain unestimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "No model has been tested. Current status, useful subcases and feasible computational scale require further review."
+    "uncertainty": "The literature status follows the cited problem collection. The difficulty estimate concerns the original task. No independent replication is recorded."
   },
   {
     "problem_id": "Q-FORMAL-433",
@@ -4863,13 +4863,13 @@
     "problem_id": "Q-FORMAL-457",
     "difficulty": "unknown",
     "difficulty_basis": "The source identifies an unresolved research target; its present difficulty has not been independently assessed.",
-    "ai_role": "Compare both preprint versions against the explicit binary channel before using the proposed formula as a research premise.",
+    "ai_role": "Trace the disputed argument against the binary example, keeping the withdrawn characterization separate from established capacity bounds.",
     "verification_burden": "high",
     "verification_basis": "Achievability and converse arguments must match channel, coding, error and asymptotic conventions; local numerical extrema are insufficient.",
     "resource_expectation": "No physical channel experiment is required for the formal question. Alphabet optimization and symbolic calculations may be costly; no resource bound is established.",
-    "assessment_date": "2026-11-26",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "A comparison of the revised scheme definitions against Shiu's example and independent assessment. No AI performance has been measured on this task."
+    "uncertainty": "Ponniah withdrew the proposed characterization. The counterexample to the first version does not determine general capacity."
   },
   {
     "problem_id": "Q-FORMAL-458",
@@ -6147,13 +6147,13 @@
     "problem_id": "Q-MODEL-459",
     "difficulty": "frontier",
     "difficulty_basis": "The question concerns a major unresolved formulation or generalization in nonlinear gravitational geometry.",
-    "ai_role": "A tool-using AI could audit unique-continuation steps and identify the remaining smoothness barrier. This is a forecast; no named model has been evaluated on the task.",
+    "ai_role": "Compare the regularity and horizon assumptions of the smooth vacuum claim with earlier uniqueness theorems before assessing the scope of any remaining question.",
     "verification_burden": "high",
     "verification_basis": "Review gauge, initial-data class, causal and asymptotic definitions, regularity and PDE estimates. Numerical evolution is evidence within its discretization and cannot establish a generic continuum theorem.",
     "resource_expectation": "Special cases may permit symbolic analysis or workstation calculations. General nonlinear PDE results require expert proof review, and numerical-relativity exploration may require substantial computing.",
-    "assessment_date": "2026-11-06",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "The recent analytic and axisymmetric claims do not establish general smooth uniqueness; the exact vacuum or electrovacuum formulation remains to be fixed."
+    "uncertainty": "The smooth vacuum claim assumes a single rotating nondegenerate horizon and a maximal exterior slice. The proof and broader formulations need separate review."
   },
   {
     "problem_id": "Q-MODEL-460",
@@ -6602,7 +6602,7 @@
   {
     "problem_id": "Q-FORMAL-510",
     "difficulty": "high",
-    "difficulty_basis": "The full target requires a general argument beyond the inspected partial results.",
+    "difficulty_basis": "Checking the reported fixed-horizon rate requires uniform bounds over all schedules and dimensions. The anytime result has an additional vanishing exponent term and an infinitely-often quantifier.",
     "ai_role": "No model evaluated; assumes a tool-using assistant able to read the cited mathematics and preserve reproducible evidence.",
     "verification_burden": "high",
     "verification_basis": "High for a new general rate theorem; finite algebraic certificates may be easier to audit.",

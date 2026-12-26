@@ -27,7 +27,7 @@ For 0<α≤2/3, is the eigensystem of −d²/dx²+i|x|^α complete on R, or on R
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L=-d²/dx²+cx^(2/3)](../sources.md#src-model-607); [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L_c = -d²/dx² + cx^α](../sources.md#src-phys-800); [Open problems in non-self-adjoint spectral theory](../sources.md#src-phys-808).
+**Sources:** [Completeness of eigenfunctions for Schrödinger operators with complex potentials](../sources.md#src-sheet-001); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L=-d²/dx²+cx^(2/3)](../sources.md#src-model-607); [Completeness theorem for the system of eigenfunctions of the complex Schrödinger operator L_c = -d²/dx² + cx^α](../sources.md#src-phys-800); [Open problems in non-self-adjoint spectral theory](../sources.md#src-phys-808); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** Almog, AIM §1.1; Tumanov (2021), Theorem 1 and Corollary.
 

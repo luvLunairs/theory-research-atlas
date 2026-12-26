@@ -16,7 +16,7 @@ Is the standard restricted wreath product of two finitely generated Hopfian grou
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The problem statement and references listed in the 28 November 2026 literature check were inspected.
+**Source date and freshness:** The problem number also identifies the December edition. The dates in the status assessment refer to the evidence cited there.
 
 **Scope limits:** Kourovka 21.22. Bradford and Fournier-Facio, abelian-base characterization. Kriebel, section on Hopfian factors.
 
@@ -26,7 +26,7 @@ Is the standard restricted wreath product of two finitely generated Hopfian grou
 
 **Primary branch:** [Algebra](../domains/math.md#math-alg). **Related branches:** None recorded.
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [Hopfian wreath products and the stable finiteness conjecture](../sources.md#src-math-922); [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923); [A Torsion-Free Group Algebra That Is Not Directly Finite](../sources.md#src-math-924); [A Note on the OpenAI Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture](../sources.md#src-math-925).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Unsolved Problems in Group Theory: The Kourovka Notebook (21st edition, November 2026 update)](../sources.md#src-math-900); [Hopfian wreath products and the stable finiteness conjecture](../sources.md#src-math-922); [Two consequences of group-algebra and planar Fourier certificates: wreath products and triangle bounds](../sources.md#src-math-923); [A Torsion-Free Group Algebra That Is Not Directly Finite](../sources.md#src-math-924); [A Note on the OpenAI Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture](../sources.md#src-math-925).
 
 **Exact locator:** Kourovka 21.22. Bradford and Fournier-Facio, abelian-base characterization. Kriebel, section on Hopfian factors.
 

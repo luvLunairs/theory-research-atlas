@@ -6,30 +6,29 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-440%3A+Instance-optimal+sampling+for+approximate+matrix-game+equilibria&target=Q-FORMAL-440) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-440%3A+Instance-optimal+sampling+for+approximate+matrix-game+equilibria&target=Q-FORMAL-440)
 
-Determine the optimal instance-dependent number of noisy payoff samples required to find an approximate Nash equilibrium of a two-player zero-sum matrix game.
+For an unknown real n × m zero-sum payoff matrix A, each query returns a chosen entry plus zero-mean 1-subgaussian noise. As a function of A, ε and δ, what matching upper and lower sample bounds suffice to return mixed strategies with probability at least 1 − δ of each player gaining at most ε by unilateral deviation?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
 
-**Statement check:** Needs clarification. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** COLT 2025 problem note.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
 
 **Information still needed**
 
-- Noise, accuracy and confidence conventions and later bounds need verification.
-- Inspect the full problem note before selecting a concrete research task.
+- Compare later results under the same noise model and distinguish fixed-confidence asymptotics from finite-sample bounds.
 
 **Primary branch:** [Inference and decision theory](../domains/stat.md#stat-infer). **Related branches:** None recorded.
 
 **Sources:** [Open Problem: Optimal Instance-Dependent Sample Complexity for finding Nash Equilibrium in Two Player Zero-Sum Matrix games](../sources.md#src-formal-438).
 
-**Exact locator:** Abstract
+**Exact locator:** Maiti, COLT 2025, §2, payoff queries, approximation inequalities and Open Problem.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
@@ -46,6 +45,32 @@ Determine the optimal instance-dependent number of noisy payoff samples required
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+The question asks for a tight instance-dependent characterization under entrywise sampling. Both players must satisfy their own deviation bound.
+
+**Search scope:** Compared the indexed wording with Maiti, COLT 2025, §2, payoff queries, approximation inequalities and Open Problem.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine the optimal instance-dependent number of noisy payoff samples required to find an approximate Nash equilibrium of a two-player zero-sum matrix game.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [Open Problem: Optimal Instance-Dependent Sample Complexity for finding Nash Equilibrium in Two Player Zero-Sum Matrix games](../sources.md#src-formal-438) — Maiti, COLT 2025, §2, payoff queries, approximation inequalities and Open Problem. The question asks for a tight instance-dependent characterization under entrywise sampling. Both players must satisfy their own deviation bound.
+
+**Limits and remaining work**
+
+- Compare later results under the same noise model and distinguish fixed-confidence asymptotics from finite-sample bounds.
 
 ### 2026-10-14
 

@@ -2,7 +2,7 @@
 
 [Browse](README.md) · [Results](results.md) · [Contribute](../CONTRIBUTING.md)
 
-**Collection updated: 2026-12-26.** 16 domains, 113 nodes, 580 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
+**Collection updated: 2026-12-26.** 16 domains, 113 nodes, 694 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
 
 Research sources are directly mapped to the selected node or its descendants; ancestor mappings are not inherited. Cards are included in candidate counts. Cross-linked tasks keep one primary record. Source counts include separately cited versions and cannot be summed across domains. Each source and question retains its own inspection date.
 
@@ -10,20 +10,20 @@ Research sources are directly mapped to the selected node or its descendants; an
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 173 | 158 | 10 | Extend coverage and review these cards |
-| [Logic and foundations](domains/logic.md) | 24 | 24 | 1 | Extend coverage and review these cards |
-| [Theoretical computer science](domains/cs.md) | 176 | 112 | 6 | Extend coverage and review these cards |
+| [Mathematics](domains/math.md) | 216 | 158 | 10 | Extend coverage and review these cards |
+| [Logic and foundations](domains/logic.md) | 31 | 24 | 1 | Extend coverage and review these cards |
+| [Theoretical computer science](domains/cs.md) | 190 | 112 | 6 | Extend coverage and review these cards |
 | [Probability theory](domains/prob.md) | 44 | 15 | 1 | Extend coverage and review these cards |
-| [Statistical and learning theory](domains/stat.md) | 38 | 19 | 2 | Extend coverage and review these cards |
-| [Information and coding theory](domains/info.md) | 41 | 26 | 7 | Extend coverage and review these cards |
-| [Theoretical physics](domains/phys.md) | 65 | 30 | 6 | Extend coverage and review these cards |
-| [Mathematical physics](domains/mphy.md) | 29 | 19 | 1 | Extend coverage and review these cards |
-| [Theoretical chemistry and materials](domains/chem.md) | 18 | 22 | 1 | Extend coverage and review these cards |
+| [Statistical and learning theory](domains/stat.md) | 43 | 19 | 2 | Extend coverage and review these cards |
+| [Information and coding theory](domains/info.md) | 51 | 26 | 7 | Extend coverage and review these cards |
+| [Theoretical physics](domains/phys.md) | 72 | 30 | 6 | Extend coverage and review these cards |
+| [Mathematical physics](domains/mphy.md) | 44 | 19 | 1 | Extend coverage and review these cards |
+| [Theoretical chemistry and materials](domains/chem.md) | 20 | 22 | 1 | Extend coverage and review these cards |
 | [Theoretical biology](domains/bio.md) | 20 | 29 | 1 | Extend coverage and review these cards |
-| [Economics and game theory](domains/econ.md) | 26 | 22 | 4 | Extend coverage and review these cards |
-| [Networks and complex systems](domains/net.md) | 20 | 12 | 2 | Extend coverage and review these cards |
+| [Economics and game theory](domains/econ.md) | 36 | 22 | 4 | Extend coverage and review these cards |
+| [Networks and complex systems](domains/net.md) | 22 | 12 | 2 | Extend coverage and review these cards |
 | [Earth, climate and environmental theory](domains/earth.md) | 11 | 20 | 1 | Extend coverage and review these cards |
-| [Astrophysics and cosmology theory](domains/astro.md) | 22 | 20 | 1 | Extend coverage and review these cards |
+| [Astrophysics and cosmology theory](domains/astro.md) | 23 | 20 | 1 | Extend coverage and review these cards |
 | [Control and theoretical engineering](domains/eng.md) | 18 | 13 | 1 | Extend coverage and review these cards |
 | [Formal cognition and language](domains/cog.md) | 16 | 11 | 1 | Extend coverage and review these cards |
 
@@ -31,18 +31,18 @@ Cross-links, full-card views and historical collection positions do not add reco
 
 | Domain | Primary records | Open-status evidence | Unverified |
 | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 158 | 136 | 14 |
-| [Logic and foundations](domains/logic.md) | 24 | 22 | 0 |
-| [Theoretical computer science](domains/cs.md) | 112 | 44 | 62 |
+| [Mathematics](domains/math.md) | 158 | 121 | 27 |
+| [Logic and foundations](domains/logic.md) | 24 | 18 | 4 |
+| [Theoretical computer science](domains/cs.md) | 112 | 42 | 62 |
 | [Probability theory](domains/prob.md) | 15 | 7 | 6 |
-| [Statistical and learning theory](domains/stat.md) | 19 | 6 | 9 |
-| [Information and coding theory](domains/info.md) | 26 | 15 | 10 |
+| [Statistical and learning theory](domains/stat.md) | 19 | 5 | 10 |
+| [Information and coding theory](domains/info.md) | 26 | 14 | 12 |
 | [Theoretical physics](domains/phys.md) | 30 | 14 | 13 |
 | [Mathematical physics](domains/mphy.md) | 19 | 1 | 16 |
-| [Theoretical chemistry and materials](domains/chem.md) | 22 | 1 | 17 |
+| [Theoretical chemistry and materials](domains/chem.md) | 22 | 0 | 18 |
 | [Theoretical biology](domains/bio.md) | 29 | 8 | 18 |
 | [Economics and game theory](domains/econ.md) | 22 | 8 | 11 |
-| [Networks and complex systems](domains/net.md) | 12 | 8 | 2 |
+| [Networks and complex systems](domains/net.md) | 12 | 7 | 3 |
 | [Earth, climate and environmental theory](domains/earth.md) | 20 | 1 | 18 |
 | [Astrophysics and cosmology theory](domains/astro.md) | 20 | 7 | 10 |
 | [Control and theoretical engineering](domains/eng.md) | 13 | 0 | 11 |
@@ -59,25 +59,25 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Algebra](domains/math.md#math-alg) | 20 | 46 | 1 | Extend coverage and review these cards |
-| [Commutative and homological algebra](domains/math.md#math-alg-comm) | 3 | 2 | 1 | Extend coverage and review these cards |
-| [Groups and representation theory](domains/math.md#math-alg-rep) | 1 | 6 | 0 | Develop detailed problem cards |
-| [Number theory and arithmetic geometry](domains/math.md#math-num) | 41 | 17 | 1 | Extend coverage and review these cards |
+| [Algebra](domains/math.md#math-alg) | 28 | 46 | 1 | Extend coverage and review these cards |
+| [Commutative and homological algebra](domains/math.md#math-alg-comm) | 4 | 2 | 1 | Extend coverage and review these cards |
+| [Groups and representation theory](domains/math.md#math-alg-rep) | 3 | 6 | 0 | Develop detailed problem cards |
+| [Number theory and arithmetic geometry](domains/math.md#math-num) | 44 | 17 | 1 | Extend coverage and review these cards |
 | [Analytic number theory](domains/math.md#math-num-analytic) | 28 | 4 | 1 | Extend coverage and review these cards |
-| [Geometry](domains/math.md#math-geom) | 30 | 18 | 2 | Extend coverage and review these cards |
-| [Algebraic geometry](domains/math.md#math-geom-alg) | 8 | 4 | 0 | Develop detailed problem cards |
-| [Differential and symplectic geometry](domains/math.md#math-geom-diff) | 6 | 5 | 0 | Develop detailed problem cards |
-| [Topology](domains/math.md#math-top) | 10 | 24 | 0 | Develop detailed problem cards |
-| [Low-dimensional topology](domains/math.md#math-top-low) | 8 | 21 | 0 | Develop detailed problem cards |
-| [Combinatorics and discrete mathematics](domains/math.md#math-comb) | 39 | 39 | 5 | Extend coverage and review these cards |
-| [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | 23 | 39 | 5 | Extend coverage and review these cards |
+| [Geometry](domains/math.md#math-geom) | 35 | 18 | 2 | Extend coverage and review these cards |
+| [Algebraic geometry](domains/math.md#math-geom-alg) | 10 | 4 | 0 | Develop detailed problem cards |
+| [Differential and symplectic geometry](domains/math.md#math-geom-diff) | 7 | 5 | 0 | Develop detailed problem cards |
+| [Topology](domains/math.md#math-top) | 14 | 24 | 0 | Develop detailed problem cards |
+| [Low-dimensional topology](domains/math.md#math-top-low) | 11 | 21 | 0 | Develop detailed problem cards |
+| [Combinatorics and discrete mathematics](domains/math.md#math-comb) | 53 | 39 | 5 | Extend coverage and review these cards |
+| [Extremal and Ramsey theory](domains/math.md#math-comb-ext) | 37 | 39 | 5 | Extend coverage and review these cards |
 | [Enumerative and algebraic combinatorics](domains/math.md#math-comb-enum) | 2 | 0 | 0 | Identify well-specified questions |
-| [Analysis](domains/math.md#math-anal) | 20 | 7 | 0 | Develop detailed problem cards |
-| [Differential equations and variational analysis](domains/math.md#math-anal-pde) | 10 | 1 | 0 | Develop detailed problem cards |
-| [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | 4 | 3 | 0 | Develop detailed problem cards |
-| [Functional and operator analysis](domains/math.md#math-anal-func) | 6 | 2 | 0 | Develop detailed problem cards |
-| [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | 18 | 4 | 0 | Develop detailed problem cards |
-| [Optimization and operations research](domains/math.md#math-opt) | 21 | 3 | 1 | Extend coverage and review these cards |
+| [Analysis](domains/math.md#math-anal) | 25 | 7 | 0 | Develop detailed problem cards |
+| [Differential equations and variational analysis](domains/math.md#math-anal-pde) | 11 | 1 | 0 | Develop detailed problem cards |
+| [Harmonic, real and complex analysis](domains/math.md#math-anal-harm) | 5 | 3 | 0 | Develop detailed problem cards |
+| [Functional and operator analysis](domains/math.md#math-anal-func) | 9 | 2 | 0 | Develop detailed problem cards |
+| [Dynamical systems and ergodic theory](domains/math.md#math-dyn) | 22 | 4 | 0 | Develop detailed problem cards |
+| [Optimization and operations research](domains/math.md#math-opt) | 27 | 3 | 1 | Extend coverage and review these cards |
 | [Numerical analysis and scientific computation](domains/math.md#math-numer) | 6 | 0 | 0 | Identify well-specified questions |
 
 | Node | Classification references | Cross-linked candidates |
@@ -113,10 +113,10 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
 | [Set theory and independence](domains/logic.md#logic-set) | 4 | 0 | 0 | Identify well-specified questions |
-| [Model theory](domains/logic.md#logic-model) | 4 | 5 | 1 | Extend coverage and review these cards |
-| [Proof theory and constructive logic](domains/logic.md#logic-proof) | 7 | 5 | 0 | Develop detailed problem cards |
+| [Model theory](domains/logic.md#logic-model) | 9 | 5 | 1 | Extend coverage and review these cards |
+| [Proof theory and constructive logic](domains/logic.md#logic-proof) | 9 | 5 | 0 | Develop detailed problem cards |
 | [Type theory and formal verification](domains/logic.md#logic-type) | 2 | 0 | 0 | Identify well-specified questions |
-| [Computability and degree theory](domains/logic.md#logic-recur) | 10 | 14 | 0 | Develop detailed problem cards |
+| [Computability and degree theory](domains/logic.md#logic-recur) | 11 | 14 | 0 | Develop detailed problem cards |
 | [Category theory and categorical foundations](domains/logic.md#logic-cat) | 1 | 0 | 0 | Identify well-specified questions |
 
 | Node | Classification references | Cross-linked candidates |
@@ -137,14 +137,14 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Algorithms and data structures](domains/cs.md#cs-alg) | 32 | 15 | 2 | Extend coverage and review these cards |
-| [Computational complexity](domains/cs.md#cs-complex) | 27 | 11 | 3 | Extend coverage and review these cards |
-| [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | 17 | 7 | 2 | Extend coverage and review these cards |
+| [Algorithms and data structures](domains/cs.md#cs-alg) | 40 | 15 | 2 | Extend coverage and review these cards |
+| [Computational complexity](domains/cs.md#cs-complex) | 30 | 11 | 3 | Extend coverage and review these cards |
+| [Circuit and algebraic complexity](domains/cs.md#cs-complex-circuit) | 18 | 7 | 2 | Extend coverage and review these cards |
 | [Randomized, online and distributed algorithms](domains/cs.md#cs-random) | 9 | 6 | 1 | Extend coverage and review these cards |
 | [Cryptographic foundations](domains/cs.md#cs-crypto) | 2 | 0 | 0 | Identify well-specified questions |
 | [Programming languages and verification theory](domains/cs.md#cs-semantics) | 48 | 41 | 0 | Develop detailed problem cards |
-| [Computational geometry and topology](domains/cs.md#cs-geom) | 57 | 34 | 0 | Develop detailed problem cards |
-| [Computational learning theory](domains/cs.md#cs-learn) | 10 | 5 | 0 | Develop detailed problem cards |
+| [Computational geometry and topology](domains/cs.md#cs-geom) | 59 | 34 | 0 | Develop detailed problem cards |
+| [Computational learning theory](domains/cs.md#cs-learn) | 11 | 5 | 0 | Develop detailed problem cards |
 | [Quantum computation theory](domains/cs.md#cs-quant) | 0 | 0 | 0 | Find specialist sources |
 
 | Node | Classification references | Cross-linked candidates |
@@ -189,10 +189,10 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Inference and decision theory](domains/stat.md#stat-infer) | 12 | 7 | 1 | Extend coverage and review these cards |
+| [Inference and decision theory](domains/stat.md#stat-infer) | 13 | 7 | 1 | Extend coverage and review these cards |
 | [Asymptotic and nonparametric theory](domains/stat.md#stat-asym) | 0 | 0 | 0 | Find specialist sources |
-| [Causal inference and identifiability](domains/stat.md#stat-causal) | 4 | 3 | 1 | Extend coverage and review these cards |
-| [Statistical learning and high-dimensional theory](domains/stat.md#stat-learn) | 22 | 8 | 0 | Develop detailed problem cards |
+| [Causal inference and identifiability](domains/stat.md#stat-causal) | 5 | 3 | 1 | Extend coverage and review these cards |
+| [Statistical learning and high-dimensional theory](domains/stat.md#stat-learn) | 25 | 8 | 0 | Develop detailed problem cards |
 | [Bayesian and computational statistics](domains/stat.md#stat-compute) | 1 | 1 | 0 | Develop detailed problem cards |
 | [Uncertainty quantification and robust inference](domains/stat.md#stat-uq) | 0 | 0 | 0 | Find specialist sources |
 
@@ -214,10 +214,10 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Classical information theory](domains/info.md#info-shannon) | 15 | 10 | 1 | Extend coverage and review these cards |
+| [Classical information theory](domains/info.md#info-shannon) | 16 | 10 | 1 | Extend coverage and review these cards |
 | [Entropy inequalities and information geometry](domains/info.md#info-entropy) | 5 | 5 | 1 | Extend coverage and review these cards |
-| [Coding theory](domains/info.md#info-codes) | 9 | 5 | 3 | Extend coverage and review these cards |
-| [Quantum information theory](domains/info.md#info-quant) | 10 | 5 | 2 | Extend coverage and review these cards |
+| [Coding theory](domains/info.md#info-codes) | 10 | 5 | 3 | Extend coverage and review these cards |
+| [Quantum information theory](domains/info.md#info-quant) | 18 | 5 | 2 | Extend coverage and review these cards |
 | [Communication complexity and distributed information](domains/info.md#info-complex) | 4 | 1 | 0 | Develop detailed problem cards |
 | [Signal processing theory](domains/info.md#info-signal) | 0 | 0 | 0 | Find specialist sources |
 
@@ -245,7 +245,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | [Quantum field, particle and nuclear theory](domains/phys.md#phys-field) | 10 | 4 | 0 | Develop detailed problem cards |
 | [Condensed matter and materials theory](domains/phys.md#phys-cond) | 10 | 5 | 2 | Extend coverage and review these cards |
 | [Statistical and nonequilibrium physics](domains/phys.md#phys-stat) | 15 | 2 | 1 | Extend coverage and review these cards |
-| [Gravitation and spacetime theory](domains/phys.md#phys-grav) | 29 | 16 | 1 | Extend coverage and review these cards |
+| [Gravitation and spacetime theory](domains/phys.md#phys-grav) | 36 | 16 | 1 | Extend coverage and review these cards |
 | [Optics, waves and atomic theory](domains/phys.md#phys-optics) | 1 | 0 | 0 | Identify well-specified questions |
 
 | Node | Classification references | Cross-linked candidates |
@@ -268,7 +268,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Spectral and operator theory in physics](domains/mphy.md#mphy-spectral) | 16 | 17 | 0 | Develop detailed problem cards |
+| [Spectral and operator theory in physics](domains/mphy.md#mphy-spectral) | 31 | 17 | 0 | Develop detailed problem cards |
 | [Rigorous statistical mechanics](domains/mphy.md#mphy-stat) | 1 | 1 | 1 | Extend coverage and review these cards |
 | [Constructive and axiomatic field theory](domains/mphy.md#mphy-qft) | 3 | 1 | 0 | Develop detailed problem cards |
 | [Integrable and Hamiltonian systems](domains/mphy.md#mphy-classical) | 5 | 0 | 0 | Identify well-specified questions |
@@ -290,7 +290,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
 | [Quantum chemistry and electronic structure](domains/chem.md#chem-quant) | 8 | 15 | 0 | Develop detailed problem cards |
-| [Reaction-network and kinetics theory](domains/chem.md#chem-reaction) | 8 | 6 | 1 | Extend coverage and review these cards |
+| [Reaction-network and kinetics theory](domains/chem.md#chem-reaction) | 10 | 6 | 1 | Extend coverage and review these cards |
 | [Molecular statistical mechanics](domains/chem.md#chem-stat) | 2 | 1 | 0 | Develop detailed problem cards |
 | [Theoretical materials and crystallography](domains/chem.md#chem-material) | 1 | 0 | 0 | Identify well-specified questions |
 
@@ -335,9 +335,9 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Game and equilibrium theory](domains/econ.md#econ-game) | 5 | 2 | 1 | Extend coverage and review these cards |
-| [Mechanism design and fair allocation](domains/econ.md#econ-mech) | 11 | 6 | 3 | Extend coverage and review these cards |
-| [Social choice and collective decisions](domains/econ.md#econ-social) | 11 | 14 | 0 | Develop detailed problem cards |
+| [Game and equilibrium theory](domains/econ.md#econ-game) | 8 | 2 | 1 | Extend coverage and review these cards |
+| [Mechanism design and fair allocation](domains/econ.md#econ-mech) | 14 | 6 | 3 | Extend coverage and review these cards |
+| [Social choice and collective decisions](domains/econ.md#econ-social) | 15 | 14 | 0 | Develop detailed problem cards |
 | [Decision and utility theory](domains/econ.md#econ-decision) | 1 | 0 | 0 | Identify well-specified questions |
 | [General equilibrium and economic dynamics](domains/econ.md#econ-equil) | 1 | 0 | 0 | Identify well-specified questions |
 | [Econometric theory](domains/econ.md#econ-metrics) | 0 | 0 | 0 | Find specialist sources |
@@ -363,7 +363,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
 | [Network structure and random networks](domains/net.md#net-struct) | 3 | 2 | 0 | Develop detailed problem cards |
-| [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | 17 | 8 | 2 | Extend coverage and review these cards |
+| [Dynamics on networks and collective behavior](domains/net.md#net-dynamics) | 19 | 8 | 2 | Extend coverage and review these cards |
 | [Network inference and multiscale structure](domains/net.md#net-infer) | 2 | 2 | 0 | Develop detailed problem cards |
 | [Complex adaptive systems](domains/net.md#net-complex) | 0 | 0 | 0 | Find specialist sources |
 
@@ -404,7 +404,7 @@ Expand a domain to inspect its branches without scrolling through the entire tax
 
 | Domain / branch | A: research sources | B + C: primary tasks | C: full cards | Next action |
 | --- | --- | --- | --- | --- |
-| [Celestial dynamics](domains/astro.md#astro-dyn) | 9 | 13 | 1 | Extend coverage and review these cards |
+| [Celestial dynamics](domains/astro.md#astro-dyn) | 10 | 13 | 1 | Extend coverage and review these cards |
 | [Cosmology and gravitational astrophysics](domains/astro.md#astro-cosmo) | 11 | 6 | 0 | Develop detailed problem cards |
 | [Stellar and astrophysical plasma theory](domains/astro.md#astro-plasma) | 2 | 1 | 0 | Develop detailed problem cards |
 
@@ -493,7 +493,7 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Reason:** A finite verification supports only the inspected range; altered quantifiers or extra hypotheses can change the problem.
 
-**Remaining:** The Littlewood and Lehmer problems and odd perfect numbers have explicit targets. Erdős–Straus retains conflicting proof claims, without a judgment of their correctness. New bounded tasks need a current status source and an independent verification plan.
+**Remaining:** The Littlewood and Lehmer problems and odd perfect numbers have explicit targets. The Erdős–Straus entry distinguishes a proposed outline from a later account treating the conjecture as open. New bounded tasks need a current status source and an independent verification plan.
 
 
 </details>
@@ -521,7 +521,7 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Reason:** Convergence, regularity and boundary assumptions must be explicit; numerical evidence does not establish a general existence theorem.
 
-**Status limits:** Caustic integrability has an explicit target. The Hilbert invariant-subspace problem retains conflicting proof claims, without a judgment of their correctness. The Navier–Stokes entry distinguishes the September forced claim from the November unforced claim and records the missing certificate for the latter.
+**Status limits:** Caustic integrability has an explicit target. The invariant-subspace entry distinguishes the withdrawn affirmative argument from two December counterexample claims. The Navier–Stokes entry distinguishes the September forced claim from the November unforced claim and records the missing certificate for the latter.
 
 
 </details>
@@ -535,7 +535,7 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Reason:** A local optimum, a numerical objective and a certified global bound are separate results.
 
-**Status limits:** Acceleration beyond the constant-stepsize rate is already known; the indexed target is the remaining sharp-rate gap under fixed assumptions.
+**Status limits:** For predetermined stepsizes, recent manuscripts report a sharp fixed-horizon rate and an anytime exponent. Subpolynomial factors matter when comparing the two guarantees.
 
 
 </details>
@@ -611,7 +611,7 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Reason:** Channel assumptions, blocklength limits and allowed encoders determine whether a claimed bound addresses the target.
 
-**Status limits:** The deletion-channel enclosure rests on numerical certificates that still need independent replay. For general relay channels, a counterexample targets the first version of a proposed capacity formula. Its scope against the revised formula remains unsettled. A counterexample to the one-letter Marton sum rate also leaves the general broadcast capacity region undetermined.
+**Status limits:** The deletion-channel enclosure rests on numerical certificates that still need independent replay. Ponniah withdrew the general relay-channel characterization in December. Shiu’s counterexample concerns its first version. A counterexample to the one-letter Marton sum rate also leaves the general broadcast capacity region undetermined.
 
 
 </details>
@@ -639,7 +639,7 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Scope:** Bell correlations, entanglement and finite-dimensional quantum structures.
 
-**Remaining:** Quantum channels, metrology and broader resource theories remain unevenly covered. Finite-copy undistillability does not establish NPT bound entanglement; the d=3 three-copy candidate still needs proof review. Initialization is separate from a memory-lifetime theorem.
+**Remaining:** Quantum channels, metrology and broader resource theories remain unevenly covered. The all-copy NPT claim needs review. The three-copy question and the fixed Werner endpoint have separate proof obligations. Initialization is separate from a memory-lifetime theorem.
 
 
 </details>
@@ -817,9 +817,9 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 <details>
 <summary>Fair allocation: distinctions between open and resolved cases</summary>
 
-**Scope:** Complete four-agent goods EFX0 through nine goods and EFX for cancelable multigraph goods have positive results. These bounded or structured results are not listed as unsolved tasks. Additive-chore counterexamples exist for every n≥4, while the narrower common bi-valued question remains open.
+**Scope:** Li reports complete EFX for four agents with nonnegative additive values and at most ten goods. The prescribed-cycle result allows more goods but requires fewer comparisons. For chores, counterexamples with general additive costs leave the common bi-valued case for five or more agents separate. The separate result for cancelable multigraph goods remains a structured case.
 
-**Sources:** [Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods](sources.md#src-model-201), [EFX Allocations Exist on Multi-Graphs](sources.md#src-model-207), [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](sources.md#src-model-202).
+**Sources:** [Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods](sources.md#src-model-201), [EFX Allocations Exist on Multi-Graphs](sources.md#src-model-207), [EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence](sources.md#src-model-202), [EFX exists for four agents along a cycle or at most ten goods](sources.md#src-cur-070).
 
 
 </details>
@@ -855,9 +855,9 @@ These notes identify the remaining work; broad portals do not fill a specialist 
 
 **Scope:** The density threshold concerns almost-everywhere convergence of homogeneous Kuramoto dynamics. The random cubic graph question is stated in terms of local minima of the potential; equivalences between stability and global convergence require proof.
 
-**Remaining:** Oscillator coverage includes a cycle-spectrum calibration and the dense-network threshold. Heterogeneity, delays and inference from data need separate tasks. The inspected August 2026 paper leaves the 3/4 Kuramoto conjecture unresolved; a fresh literature check is needed before an attempt, and no current numerical lower bound is asserted.
+**Remaining:** Two December preprints report a critical fraction near 0.6929077064 for identical oscillators. The dynamical conclusions have explicit analytic dependencies. Heterogeneity, delays and inference from observations remain separate questions.
 
-**Sources:** [Benign landscapes for synchronization on spheres via normalized Laplacian matrices](sources.md#src-formal-106), [Randomstrasse101: Open Problems of 2024](sources.md#src-model-210).
+**Sources:** [Benign landscapes for synchronization on spheres via normalized Laplacian matrices](sources.md#src-formal-106), [Randomstrasse101: Open Problems of 2024](sources.md#src-model-210), [A formally verified proof of the critical connectivity of Kuramoto networks](sources.md#src-cur-034), [The critical connectivity of Kuramoto networks is 0.6929077...](sources.md#src-cur-035).
 
 **Status limits:** The negative random cubic graph preprint was withdrawn by its authors after they reported finding an earlier matching argument. The withdrawal notice alone does not decide whether the argument proves the conjecture false.
 
@@ -965,7 +965,7 @@ Selected binary, ternary and quaternary covering-code gaps have exact finite wit
 
 **Scope:** The original KKS source explicitly requires strong connectivity. The 2026 survey omits it in the avoiding-state formulation; this atlas retains the original hypothesis. The general two-state avoiding conjecture is deferred because the older conjecture and newer summary require reconciliation. The indexed formulation excludes unavoidable subsets.
 
-**Status limits:** The September 2026 triple construction supersedes older lower-bound baselines and suggests a sharp binary conjecture. The October 2026 paper claims a proof for the corrected Figure 3 specified-state family, so that family is excluded from the unresolved candidates. These recent preprints require independent mathematical review.
+**Status limits:** The September 2026 triple construction supersedes older lower-bound baselines and suggests a sharp binary conjecture. The November revision reports a proof for the corrected Figure 3 specified-state family, so that family is excluded from the unresolved candidates. These recent preprints require independent mathematical review.
 
 
 </details>

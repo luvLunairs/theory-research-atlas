@@ -10,24 +10,23 @@ For each fixed group G=Fn semidirect Z with Fn finitely generated free, is there
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The October 2026 Kourovka Notebook entry (Problem 21.61, I. Kapovich) was inspected together with its local comments and adjacent resolution markers. This selected question is presented without a confirmed-solution marker. This records the editors' dated presentation, not an exhaustive current-status search. Theorem 1.5 is an existence result for rewriting systems. The effective theorem has additional hypotheses and does not provide the general subgroup-presentation algorithm.
+**Status basis:** The December Kourovka Notebook flags a negative answer by T. Stengel as an unconfirmed AI submission. It concerns the algorithm for computing a finite presentation of a finitely generated subgroup. The editors still count the problem as unsolved.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-301: 2026, SRC-MATH-601: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The current collection presents this target as unresolved. No independent, exhaustive later-literature check is claimed. A source-stated decision or definability question is indexed with its input promises; finite tests do not determine decidability.
+**Scope limits:** Effective coherence of a fixed finitely generated free-by-cyclic group, distinguished from the membership problem.
 
 **Information still needed**
 
-- This targeted search and scope comparison is not exhaustive and does not independently verify the follow-up proofs.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The linked manuscript was inaccessible. The editor’s notice alone does not establish the proposed answer.
 
 **Primary branch:** [Computability and degree theory](../domains/logic.md#logic-recur). **Related branches:** [Algebra](../domains/math.md#math-alg).
 
-**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601).
+**Sources:** [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001); [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, October 2026 update](../sources.md#src-math-301); [Finite complete rewriting systems for graphs of free groups with applications to free-by-cyclic, one-relator, and three-manifold groups](../sources.md#src-math-601).
 
 **Exact locator:** Problem 21.61, I. Kapovich.
 
@@ -41,11 +40,38 @@ For each fixed group G=Fn semidirect Z with Fn finitely generated free, is there
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Current resolution status, practical resource needs and AI usefulness remain unmeasured. Uniformity in the ambient group is not asserted; the source fixes G.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+The December Kourovka Notebook flags a negative answer by T. Stengel as an unconfirmed AI submission. It concerns the algorithm for computing a finite presentation of a finitely generated subgroup. The editors still count the problem as unsolved.
+
+**Search scope:** Effective coherence of a fixed finitely generated free-by-cyclic group, distinguished from the membership problem.
+
+**Inspected evidence**
+
+- [The Kourovka Notebook: Unsolved Problems in Group Theory, 21st edition, December 2026 update 2](../sources.md#src-edition-001) — Problem 21.61, p. 194, and the key to the ♯ symbol. The editors flag a proposed negative answer to 21.61. The neighboring membership question is 21.62.
+
+**Limits and remaining work**
+
+- The linked manuscript was inaccessible. The editor’s notice alone does not establish the proposed answer.
+
+<details>
+<summary>Search queries</summary>
+
+- Kourovka 21.61 effective coherence free-by-cyclic
+- Stengel effective coherence free by cyclic groups
+
+
+</details>
 
 ### 2026-10-14
 

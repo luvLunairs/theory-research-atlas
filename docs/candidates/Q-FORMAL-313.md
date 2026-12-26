@@ -10,24 +10,23 @@ Find an explicit tautology family requiring superpolynomial-size AC0[2]-Frege pr
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The inspected ITCS paper leaves explicit hard tautologies open. Later preprints claim bounds for unrestricted Res(parity) and for random formulas at depth 2. Neither establishes this entry's explicit-family lower bound at every fixed formula depth; their proofs and formalization claims remain independently unchecked.
+**Status basis:** Xiao reports exponential AC⁰[p]-Frege lower bounds for explicit Tseitin contradictions at each fixed circuit depth, including p = 2. The proof and the exact proof-system conventions await review.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** ITCS 2026; Braun arXiv v1: 19 September 2026, manuscript revision 2; Conneryd v1: 29 October 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Compared the fixed depth of proof-line circuits with derivation depth, and distinguished an explicit family from a high-probability random-family result. Fragment lower bounds do not automatically transfer to stronger Frege systems.
+**Scope limits:** Parity-Frege lower bounds and the correspondence between refuting an unsatisfiable formula and proving its negation.
 
 **Information still needed**
 
-- Independent assessment of both recent preprints and the claimed formalization.
-- Check tautologicity, explicit constructibility and the exact Frege rule set for any proposed family.
+- Check the size measure, the passage from refutations to tautologies and the scope of the formalized result.
 
 **Primary branch:** [Proof theory and constructive logic](../domains/logic.md#logic-proof). **Related branches:** [Circuit and algebraic complexity](../domains/cs.md#cs-complex-circuit).
 
-**Sources:** [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308); [An exponential lower bound for the bit pigeonhole principle in resolution over parities](../sources.md#src-math-805); [Random (log n)-CNF Formulas Are Hard for Depth-2 Frege with Modular Gates](../sources.md#src-math-806).
+**Sources:** [AC⁰[p]-Frege Cannot Efficiently Prove That Constant-Depth Algebraic Circuit Lower Bounds Are Hard](../sources.md#src-formal-308); [An exponential lower bound for the bit pigeonhole principle in resolution over parities](../sources.md#src-math-805); [Random (log n)-CNF Formulas Are Hard for Depth-2 Frege with Modular Gates](../sources.md#src-math-806); [Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas](../sources.md#src-cur-043).
 
 **Exact locator:** Lu-Santhanam-Tzameret, Sections 1.1-1.3; Braun, Theorem 1.1 and Section 1.3; Conneryd, Corollary 1.2 and Theorem 1.3
 
@@ -41,11 +40,37 @@ Find an explicit tautology family requiring superpolynomial-size AC0[2]-Frege pr
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model has been evaluated. These are possible research-support roles, not evidence that current AI can resolve the general problem.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Xiao reports exponential AC⁰[p]-Frege lower bounds for explicit Tseitin contradictions at each fixed circuit depth, including p = 2. The proof and the exact proof-system conventions await review.
+
+**Search scope:** Parity-Frege lower bounds and the correspondence between refuting an unsatisfiable formula and proving its negation.
+
+**Inspected evidence**
+
+- [Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas](../sources.md#src-cur-043) — Theorem 1.1 and Section 2.2. The paper reports an explicit family of unsatisfiable CNFs of width at most three with exponential refutation lower bounds at every fixed depth for each prime p.
+
+**Limits and remaining work**
+
+- Check the size measure, the passage from refutations to tautologies and the scope of the formalized result.
+
+<details>
+<summary>Search queries</summary>
+
+- AC0 p Frege exponential lower bounds Tseitin Xiao 2026
+
+
+</details>
 
 ### 2026-11-06
 

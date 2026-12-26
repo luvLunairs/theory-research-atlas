@@ -21,7 +21,7 @@
       "coverage": "Classical conjectures and individually numbered additive, multiplicative and prime-distribution questions are indexed alongside selected arithmetic geometry problems.",
       "gaps": "Automorphic forms, arithmetic statistics, effective Diophantine geometry and algorithmic number theory need further specialist sources and precise subproblems.",
       "reason": "A finite verification supports only the inspected range; altered quantifiers or extra hypotheses can change the problem.",
-      "remaining": "The Littlewood and Lehmer problems and odd perfect numbers have explicit targets. Erdős–Straus retains conflicting proof claims, without a judgment of their correctness. New bounded tasks need a current status source and an independent verification plan."
+      "remaining": "The Littlewood and Lehmer problems and odd perfect numbers have explicit targets. The Erdős–Straus entry distinguishes a proposed outline from a later account treating the conjecture as open. New bounded tasks need a current status source and an independent verification plan."
     }
   },
   {
@@ -39,7 +39,7 @@
       "coverage": "The directory includes classical analytic conjectures, dynamical questions, spectral problems and systems governed by differential equations.",
       "gaps": "Harmonic analysis, operator algebras, nonlinear PDE and rigorous numerics need more full research cards and systematic status review.",
       "reason": "Convergence, regularity and boundary assumptions must be explicit; numerical evidence does not establish a general existence theorem.",
-      "status_limits": "Caustic integrability has an explicit target. The Hilbert invariant-subspace problem retains conflicting proof claims, without a judgment of their correctness. The Navier–Stokes entry distinguishes the September forced claim from the November unforced claim and records the missing certificate for the latter."
+      "status_limits": "Caustic integrability has an explicit target. The invariant-subspace entry distinguishes the withdrawn affirmative argument from two December counterexample claims. The Navier–Stokes entry distinguishes the September forced claim from the November unforced claim and records the missing certificate for the latter."
     }
   },
   {
@@ -48,7 +48,7 @@
       "coverage": "Finite constructions, control design and selected convex and nonconvex optimization questions connect symbolic and numerical methods. A detailed card covers sharp stepsize-only gradient-descent rates, separating known-horizon schedules from anytime guarantees.",
       "gaps": "Polynomial optimization hierarchies, real algebraic geometry and global-complexity bounds need dedicated problem collections.",
       "reason": "A local optimum, a numerical objective and a certified global bound are separate results.",
-      "status_limits": "Acceleration beyond the constant-stepsize rate is already known; the indexed target is the remaining sharp-rate gap under fixed assumptions."
+      "status_limits": "For predetermined stepsizes, recent manuscripts report a sharp fixed-horizon rate and an anytime exponent. Subpolynomial factors matter when comparing the two guarantees."
     }
   },
   {
@@ -98,7 +98,7 @@
       "coverage": "Coding, entropy inequalities, source coding, distributed testing and channel-capacity questions have individual records and source locations. The deletion-channel capacity card includes the d=1/2 benchmark and the provenance of the reported 2026 enclosure.",
       "gaps": "Network information theory, finite-blocklength analysis and source coding still need broader extraction and detailed cards.",
       "reason": "Channel assumptions, blocklength limits and allowed encoders determine whether a claimed bound addresses the target.",
-      "status_limits": "The deletion-channel enclosure rests on numerical certificates that still need independent replay. For general relay channels, a counterexample targets the first version of a proposed capacity formula. Its scope against the revised formula remains unsettled. A counterexample to the one-letter Marton sum rate also leaves the general broadcast capacity region undetermined."
+      "status_limits": "The deletion-channel enclosure rests on numerical certificates that still need independent replay. Ponniah withdrew the general relay-channel characterization in December. Shiu’s counterexample concerns its first version. A counterexample to the one-letter Marton sum rate also leaves the general broadcast capacity region undetermined."
     }
   },
   {
@@ -126,7 +126,7 @@
         "SRC-PHYS-014"
       ],
       "scope": "Bell correlations, entanglement and finite-dimensional quantum structures.",
-      "remaining": "Quantum channels, metrology and broader resource theories remain unevenly covered. Finite-copy undistillability does not establish NPT bound entanglement; the d=3 three-copy candidate still needs proof review. Initialization is separate from a memory-lifetime theorem."
+      "remaining": "Quantum channels, metrology and broader resource theories remain unevenly covered. The all-copy NPT claim needs review. The three-copy question and the fixed Werner endpoint have separate proof obligations. Initialization is separate from a memory-lifetime theorem."
     }
   },
   {
@@ -305,11 +305,12 @@
   {
     "area": "Fair allocation: distinctions between open and resolved cases",
     "note": {
-      "scope": "Complete four-agent goods EFX0 through nine goods and EFX for cancelable multigraph goods have positive results. These bounded or structured results are not listed as unsolved tasks. Additive-chore counterexamples exist for every n≥4, while the narrower common bi-valued question remains open.",
+      "scope": "Li reports complete EFX for four agents with nonnegative additive values and at most ten goods. The prescribed-cycle result allows more goods but requires fewer comparisons. For chores, counterexamples with general additive costs leave the common bi-valued case for five or more agents separate. The separate result for cancelable multigraph goods remains a structured case.",
       "source_ids": [
         "SRC-MODEL-201",
         "SRC-MODEL-207",
-        "SRC-MODEL-202"
+        "SRC-MODEL-202",
+        "SRC-CUR-070"
       ]
     }
   },
@@ -339,10 +340,12 @@
       "gaps": "Network formation, temporal networks, causal interventions and epidemic control need broader sources and model-specific cards.",
       "reason": "Representational choices and hidden interactions can affect identifiability; a successful fit alone does not establish the mechanism.",
       "scope": "The density threshold concerns almost-everywhere convergence of homogeneous Kuramoto dynamics. The random cubic graph question is stated in terms of local minima of the potential; equivalences between stability and global convergence require proof.",
-      "remaining": "Oscillator coverage includes a cycle-spectrum calibration and the dense-network threshold. Heterogeneity, delays and inference from data need separate tasks. The inspected August 2026 paper leaves the 3/4 Kuramoto conjecture unresolved; a fresh literature check is needed before an attempt, and no current numerical lower bound is asserted.",
+      "remaining": "Two December preprints report a critical fraction near 0.6929077064 for identical oscillators. The dynamical conclusions have explicit analytic dependencies. Heterogeneity, delays and inference from observations remain separate questions.",
       "source_ids": [
         "SRC-FORMAL-106",
-        "SRC-MODEL-210"
+        "SRC-MODEL-210",
+        "SRC-CUR-034",
+        "SRC-CUR-035"
       ],
       "status_limits": "The negative random cubic graph preprint was withdrawn by its authors after they reported finding an earlier matching argument. The withdrawal notice alone does not decide whether the argument proves the conjecture false."
     }
@@ -420,7 +423,7 @@
     "area": "Automata",
     "note": {
       "scope": "The original KKS source explicitly requires strong connectivity. The 2026 survey omits it in the avoiding-state formulation; this atlas retains the original hypothesis. The general two-state avoiding conjecture is deferred because the older conjecture and newer summary require reconciliation. The indexed formulation excludes unavoidable subsets.",
-      "status_limits": "The September 2026 triple construction supersedes older lower-bound baselines and suggests a sharp binary conjecture. The October 2026 paper claims a proof for the corrected Figure 3 specified-state family, so that family is excluded from the unresolved candidates. These recent preprints require independent mathematical review."
+      "status_limits": "The September 2026 triple construction supersedes older lower-bound baselines and suggests a sharp binary conjecture. The November revision reports a proof for the corrected Figure 3 specified-state family, so that family is excluded from the unresolved candidates. These recent preprints require independent mathematical review."
     }
   },
   {

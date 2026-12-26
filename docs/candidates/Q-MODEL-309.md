@@ -10,25 +10,25 @@ Does every finite-player quitting game with at least four players admit an epsil
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-28.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The November stopping-game paper gives ε-equilibria with arbitrarily many players under a conditionally atomless filtration, and for three players with any filtration. The ordinary four-or-more-player quitting game allows no extra public randomness. The article leaves unrestricted stopping games with more than three players open.
+**Status basis:** Otte and Moustakas report independent-strategy ε-Nash equilibria for every finite number of players. Cardozo identifies this as Solan’s Problem 251* and gives a further argument allowing arbitrary perpetual-play payoffs. The five-player counterexample in that paper concerns subgame perfection.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Eilon Solan, EMS Magazine, Problem 251*. Simon, Solan and Tomkowicz, November 2026, Theorems 2.11–2.12.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The November stopping-game paper gives ε-equilibria with arbitrarily many players under a conditionally atomless filtration, and for three players with any filtration. The ordinary four-or-more-player quitting game allows no extra public randomness. The article leaves unrestricted stopping games with more than three players open.
+**Scope limits:** Ordinary equilibrium from the initial date, for every ε > 0, with no public randomization.
 
 **Information still needed**
 
-- The two theorems do not establish equilibrium in every ordinary quitting game with at least four players. A reduction would have to preserve the players’ information.
+- The two Hexagon records disclose AI assistance. Cardozo supplies a further preprint argument. Formal claims and proofs have not been independently checked here.
 
 **Primary branch:** [Game and equilibrium theory](../domains/econ.md#econ-game). **Related branches:** [Stochastic processes and stochastic analysis](../domains/prob.md#prob-process).
 
-**Sources:** [Solved and unsolved problems: Equilibrium in Quitting Games](../sources.md#src-model-305); [The APS approach for undiscounted quitting games](../sources.md#src-model-306); [Multiplayer Stopping Games with a Conditionally Atomless Filtration](../sources.md#src-model-921).
+**Sources:** [Solved and unsolved problems: Equilibrium in Quitting Games](../sources.md#src-model-305); [The APS approach for undiscounted quitting games](../sources.md#src-model-306); [Multiplayer Stopping Games with a Conditionally Atomless Filtration](../sources.md#src-model-921); [Periodic approximate equilibria in n-player quitting games](../sources.md#src-cur-075); [Approximate Nash equilibria in quitting games](../sources.md#src-cur-076); [Subgame perfect equilibria in finite quitting games](../sources.md#src-cur-077).
 
-**Exact locator:** Eilon Solan, EMS Magazine, Problem 251*. Simon, Solan and Tomkowicz, November 2026, Theorems 2.11–2.12.
+**Exact locator:** Solan, EMS Magazine, Problem 251*. Otte and Moustakas, abstracts. Cardozo, §1 and Appendix B, Proposition 2.
 
 **Potential difficulty:** Frontier. The action space is infinite and limiting approximate strategies may lose incentive properties.
 
@@ -38,13 +38,41 @@ Does every finite-player quitting game with at least four players admit an epsil
 
 **Resource expectations:** Experiment: none for the stated mathematical model. Data: public definitions and any generated certificates. Computation: small examples may fit ordinary hardware; the general proof has no defensible runtime or cost estimate. Mathematical validity would not establish empirical adequacy.
 
-**Assessment:** 2026-11-28; untested forecast. **Uncertainty:** The two theorems do not establish equilibrium in every ordinary quitting game with at least four players. A reduction would have to preserve the players’ information.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** The earlier stopping-game results depend on information assumptions. The December claims address ordinary independent strategies and still require proof review.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Otte and Moustakas report independent-strategy ε-Nash equilibria for every finite number of players. Cardozo identifies this as Solan’s Problem 251* and gives a further argument allowing arbitrary perpetual-play payoffs. The five-player counterexample in that paper concerns subgame perfection.
+
+**Search scope:** Ordinary equilibrium from the initial date, for every ε > 0, with no public randomization.
+
+**Inspected evidence**
+
+- [Periodic approximate equilibria in n-player quitting games](../sources.md#src-cur-075) — Hexagon version 1, 14 December 2026, abstract and author comments. Otte reports ordinary approximate equilibria in periodic independent strategies for any finite number of players.
+- [Approximate Nash equilibria in quitting games](../sources.md#src-cur-076) — Hexagon version 1, 15 December 2026, abstract. The stated result permits arbitrary payoffs for simultaneous quitting and perpetual continuation.
+- [Subgame perfect equilibria in finite quitting games](../sources.md#src-cur-077) — Version 1, 17 December 2026, §1 and Appendix B, Proposition 2. Proposition 2 credits Otte and Moustakas for ordinary equilibrium from the initial date. The five-player example has a pure Nash equilibrium.
+
+**Limits and remaining work**
+
+- The two Hexagon records disclose AI assistance. Cardozo supplies a further preprint argument. Formal claims and proofs have not been independently checked here.
+
+<details>
+<summary>Search queries</summary>
+
+- quitting game Otte Moustakas Solan 251* 2026 approximate solution
+
+
+</details>
 
 ### 2026-11-28
 

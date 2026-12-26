@@ -10,26 +10,25 @@ Is there an approval-based committee rule satisfying both extended justified rep
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2022 book question is explicitly reiterated as open by Chandak, Goel and Peters in their February 2026 article, Appendix B.2. Their reduction from online Weak EJR does not solve multi-winner EJR with committee monotonicity. No exhaustive October 2026 literature check is claimed.
+**Status basis:** Becker and Frank still describe prefix-EJR as open in December 2026. Their impossibility requires each prefix to satisfy weak Pareto optimality as well. It does not rule out EJR with committee monotonicity alone.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The 2022 question is explicitly discussed as open in the February 2026 paper, Appendix B.2, accessed 2026-10-14.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately.
+**Scope limits:** Unrestricted approval profiles and a nested choice of committees across all sizes.
 
 **Information still needed**
 
-- Resolute versus irresolute conventions must match the chapter; known weak monotonicity results are insufficient.
-- Check publications after the February 2026 article before treating the status as current beyond that date.
+- The paper also studies weaker forms of representation. The positive result with weak Pareto optimality concerns JR.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Proportional Aggregation of Preferences for Sequential Decision Making](../sources.md#src-model-412).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Proportional Aggregation of Preferences for Sequential Decision Making](../sources.md#src-model-412); [Efficient and Proportional Approval Ranking](../sources.md#src-cur-078).
 
-**Exact locator:** §7.1, Q2; Chandak–Goel–Peters (2026), Appendix B.2 and Theorem B.8.
+**Exact locator:** Lackner and Skowron, Q2. Chandak, Goel and Peters, Appendix B.2. Becker and Frank, §1 and Theorem 3.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -42,6 +41,37 @@ Is there an approval-based committee rule satisfying both extended justified rep
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Resolute versus irresolute conventions must match the chapter; known weak monotonicity results are insufficient.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Becker and Frank still describe prefix-EJR as open in December 2026. Their impossibility requires each prefix to satisfy weak Pareto optimality as well. It does not rule out EJR with committee monotonicity alone.
+
+**Search scope:** Unrestricted approval profiles and a nested choice of committees across all sizes.
+
+**Inspected evidence**
+
+- [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403) — §7.1, Q2. The authors ask about committee monotonicity together with EJR on unrestricted profiles.
+- [Efficient and Proportional Approval Ranking](../sources.md#src-cur-078) — Version 1, 21 December 2026, §1 and Theorem 3. The introduction explicitly leaves prefix-EJR open. Theorem 3 rules out the conjunction of prefix-EJR and prefix weak Pareto optimality.
+
+**Limits and remaining work**
+
+- The paper also studies weaker forms of representation. The positive result with weak Pareto optimality concerns JR.
+
+<details>
+<summary>Search queries</summary>
+
+- "prefix-EJR" committee monotonicity weak Pareto optimality approval ranking 2026
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

@@ -10,26 +10,27 @@ Determine the nonlinear stationary axisymmetric tidal response of four-dimension
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Open after scoped check. **Last checked:** 2026-10-20.
+**Current status:** Open after scoped check. **Last checked:** 2026-12-26.
 
-**Status basis:** The review explicitly identifies the incomplete multipolar calculation and EFT matching. The October 2026 Kerr-Newman result concerns linear response. A targeted later-literature search found no closure of this specific gap.
+**Status basis:** Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources and relevant later publications were inspected on 2026-10-20; this is a bounded literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The literature gap is multipolar nonlinear response and EFT matching, not the already-studied linear Kerr response.
+**Scope limits:** Four-dimensional stationary axisymmetric response beyond linear order. Distinguish a tail in a chosen potential from coefficients extracted by worldline effective field theory matching.
 
 **Information still needed**
 
-- Select a finite tidal order and multipole sector; this narrowing is Curator-proposed; pending review.
-- Check subsequent literature for that exact sector before claiming novelty.
+- Select a finite tidal order and multipole sector. This restriction is curator-proposed and awaits review.
+- Check whether the selected distortion belongs to the family treated by Ben Achour and Lupsasca. Compare its response prescription with the one in Kehagias and Riotto before claiming new coverage.
+- Check subsequent literature for a worldline matching calculation in that sector.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Mathematical physics](../domains/mphy.md).
 
-**Sources:** [Love numbers of black holes and compact objects](../sources.md#src-phys-006); [The Vanishing of the Non-linear Static Love Number of Kerr Black Holes and the Role of Symmetries](../sources.md#src-phys-007); [Vanishing Love Numbers of Kerr-Newman Black Holes](../sources.md#src-phys-008).
+**Sources:** [Love numbers of black holes and compact objects](../sources.md#src-phys-006); [The Vanishing of the Non-linear Static Love Number of Kerr Black Holes and the Role of Symmetries](../sources.md#src-phys-007); [Vanishing Love Numbers of Kerr-Newman Black Holes](../sources.md#src-phys-008); [Nonlinear Love symmetry of the Kerr black hole](../sources.md#src-cur-087); [Vanishing of the Kerr–Newman Love numbers at All Orders and the Role of Symmetries](../sources.md#src-cur-088).
 
-**Exact locator:** Rodríguez et al., section 6.3.2, PDF p.112; Gounis et al., section 5.1; Chakraborty et al., introduction and final discussion.
+**Exact locator:** Rodríguez et al., §6.3.2, p. 112. Gounis et al., §5.1. Ben Achour and Lupsasca, “Nonlinear Love symmetry”. Kehagias and Riotto, §7.
 
 **Potential difficulty:** High. Nonlinear multipole coupling, gauge choices and EFT matching must be controlled together; symbolic expression growth is an additional burden.
 
@@ -46,6 +47,34 @@ Determine the nonlinear stationary axisymmetric tidal response of four-dimension
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Open after scoped check → Open after scoped check.
+
+Ben Achour and Lupsasca report no decaying multipole of the distortion potential for finite stationary axisymmetric deformations in a Kerr subsector. Kehagias and Riotto give a related all-orders near-zone result for Kerr–Newman and explicitly leave nonlinear worldline matching for further study. No complete multipolar Kerr matching calculation was located.
+
+**Search scope:** Four-dimensional stationary axisymmetric response beyond linear order. Distinguish a tail in a chosen potential from coefficients extracted by worldline effective field theory matching.
+
+**Inspected evidence**
+
+- [Love numbers of black holes and compact objects](../sources.md#src-phys-006) — §6.3.2, p. 112, discussion following equation (6.82) and footnote 102. The review identifies the missing all-multipole Kerr matching calculation and describes limits of identifying couplings using axisymmetry.
+- [Nonlinear Love symmetry of the Kerr black hole](../sources.md#src-cur-087) — Version 1, 17 December 2026, abstract, introduction and “Nonlinear Love symmetry”. A symmetry generates finite-amplitude stationary axisymmetric Kerr distortions without an independent decaying multipole in the distortion potential.
+- [Vanishing of the Kerr–Newman Love numbers at All Orders and the Role of Symmetries](../sources.md#src-cur-088) — Version 1, 20 December 2026, abstract and §7, especially the closing discussion of matching. The authors report vanishing static response to all orders with their near-zone prescription and distinguish this from matching nonlinear worldline coefficients.
+
+**Limits and remaining work**
+
+- The results depend on the solution class and response prescription. Axisymmetry can leave independent worldline couplings indistinguishable. These theoretical claims do not establish observational constraints.
+
+<details>
+<summary>Search queries</summary>
+
+- 2026 nonlinear Kerr Love numbers matching response multipole stationary axisymmetric worldline December
+
+
+</details>
 
 ### 2026-10-20
 

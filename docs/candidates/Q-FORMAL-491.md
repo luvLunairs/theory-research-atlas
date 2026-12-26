@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-FORMAL-491%3A+Exact+complexity+of+word+equations&target=Q-FORMAL-491) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-FORMAL-491%3A+Exact+complexity+of+word+equations&target=Q-FORMAL-491)
 
-Determine the exact complexity of satisfiability of finite word equations over a free monoid.
+What is the exact complexity of deciding whether a finite system of word equations over a finite alphabet has a solution? Variables range over the free monoid and may be assigned the empty word. No regular constraints are imposed.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
 **Status basis:** A primary paper first published online in September 2025 explicitly says the precise complexity of word-equation satisfiability remains open. Its PSPACE upper bound and NP-hardness concern ordinary equations; adding regular constraints changes the problem.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The entry was first dated 1998; later references on the page do not constitute a current-status audit.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
 
@@ -28,7 +28,7 @@ Determine the exact complexity of satisfiability of finite word equations over a
 
 **Sources:** [RTA Problem 92: Exact complexity of word equations](../sources.md#src-formal-480); [When GNNs Met a Word Equations Solver: Learning to Rank Equations](../sources.md#src-formal-613).
 
-**Exact locator:** Problem 92
+**Exact locator:** RTA Problem 92. Abdulla et al., introduction and the Word Equations paragraph defining Σ* and ε.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
@@ -45,6 +45,32 @@ Determine the exact complexity of satisfiability of finite word equations over a
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The monoid convention comes from the later word-equations paper. RTA 92 alone specifies associativity.
+
+**Search scope:** Compared the indexed wording with RTA Problem 92. Abdulla et al., introduction and the Word Equations paragraph defining Σ* and ε.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine the exact complexity of satisfiability of finite word equations over a free monoid.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [When GNNs Met a Word Equations Solver: Learning to Rank Equations](../sources.md#src-formal-613) — RTA Problem 92. Abdulla et al., introduction and the Word Equations paragraph defining Σ* and ε. The monoid convention comes from the later word-equations paper. RTA 92 alone specifies associativity.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

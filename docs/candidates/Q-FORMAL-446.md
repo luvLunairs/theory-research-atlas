@@ -10,23 +10,23 @@ Give a direct analytic proof of the inequalities relating the truncated two-thir
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-11-06.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The source asks for a direct analytic comparison of the two existing functionals, whose relationship is obtained through testing bounds. This differs from finding a fully tight functional (Question 1) or repairing the corner-case lower-bound argument (Question 3). The scoped search did not establish a later direct proof.
+**Status basis:** Zhang cites a November preprint by Shmalo on the direct comparison in Canonne’s Question 2. The preprint itself remains uninspected, so the claimed inequalities and parameter ranges await confirmation.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** COLT 2024 problem note; later keyword search on 6 November 2026.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** Keep the source's truncation conventions and epsilon arguments in inequalities (1) and (3). A proof of Question 3 does not by itself answer this question.
+**Scope limits:** Direct analytic comparison of the two functionals in Canonne’s second question, distinct from the sample-complexity characterization.
 
 **Information still needed**
 
-- A later direct analytic proof and its exact truncation parameters and constants were not established.
+- The lead is DOI 10.5281/zenodo.24364640. Check the exact truncations, constants and directness of the argument against equations (1) and (3).
 
 **Primary branch:** [Inference and decision theory](../domains/stat.md#stat-infer). **Related branches:** None recorded.
 
-**Sources:** [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442).
+**Sources:** [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442); [Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level](../sources.md#src-cur-052).
 
 **Exact locator:** Canonne (2024), Section 5, Open Question 2; definitions and bounds (1) and (3) in Section 2.
 
@@ -45,6 +45,33 @@ Give a direct analytic proof of the inequalities relating the truncated two-thir
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Unverified.
+
+Zhang cites a November preprint by Shmalo on the direct comparison in Canonne’s Question 2. The preprint itself remains uninspected, so the claimed inequalities and parameter ranges await confirmation.
+
+**Search scope:** Direct analytic comparison of the two functionals in Canonne’s second question, distinct from the sample-complexity characterization.
+
+**Inspected evidence**
+
+- [Open Problem: Tight Characterization of Instance-Optimal Identity Testing](../sources.md#src-formal-442) — Linked paper, Section 5, Open Question 2. Canonne asks for a direct analytic comparison without going through a statistical-testing problem.
+- [Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level](../sources.md#src-cur-052) — Section 1.6, discussion on p. 23 and bibliography on p. 25. Zhang identifies Y. Shmalo’s November preprint as addressing Question 2 and supplies DOI 10.5281/zenodo.24364640.
+
+**Limits and remaining work**
+
+- The lead is DOI 10.5281/zenodo.24364640. Check the exact truncations, constants and directness of the argument against equations (1) and (3).
+
+<details>
+<summary>Search queries</summary>
+
+- Shmalo direct comparison Valiant Valiant Blais Canonne Gur functionals 2026
+
+
+</details>
 
 ### 2026-11-06
 

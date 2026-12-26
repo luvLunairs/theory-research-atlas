@@ -10,41 +10,68 @@ Determine the capacity of an arbitrary discrete memoryless relay channel with a 
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Conflicting evidence. **Last checked:** 2026-11-26.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Ponniah claims a general capacity formula. Shiu's 16 September preprint gives a binary channel with a rate exceeding the original proposal. Ponniah's 20 September revision still claims a characterization. Independent adjudication of the revised formula was not located.
+**Status basis:** Ponniah withdrew the capacity claim on 18 December 2026. Shiu’s counterexample addresses the earlier proposal. Neither record establishes the general capacity formula.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The tutorial dates to 2011. The September 2026 rebuttal appeared between versions 1 and 2 of the proposed formula.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The target uses a strictly causal relay in a discrete memoryless channel. The dated objection addresses the proposed characterization, not the underlying capacity question.
+**Scope limits:** Version history of the proposed general relay-channel characterization and the scope of Shiu’s counterexample.
 
 **Information still needed**
 
-- A comparison of the revised scheme definitions against Shiu's example and independent assessment.
+- The withdrawal supersedes the September claim. Shiu’s preprint predates version 2 and does not independently adjudicate that revision.
 
 **Primary branch:** [Classical information theory](../domains/info.md#info-shannon). **Related branches:** None recorded.
 
-**Sources:** [Elements of Network Information Theory: ISIT 2011 tutorial](../sources.md#src-formal-446); [The Capacity of the Relay Channel](../sources.md#src-math-907); [Counterexample to a Proposed Capacity Characterization of the Relay Channel](../sources.md#src-math-908).
+**Sources:** [Elements of Network Information Theory: ISIT 2011 tutorial](../sources.md#src-formal-446); [The Capacity of the Relay Channel](../sources.md#src-math-907); [Counterexample to a Proposed Capacity Characterization of the Relay Channel](../sources.md#src-math-908); [The Capacity of the Relay Channel](../sources.md#src-cur-053).
 
-**Exact locator:** El Gamal–Kim, relay channel slides, Ponniah v2 Theorem 4, and Shiu sections 2–4
+**Exact locator:** El Gamal–Kim, relay channel slides, Ponniah v2 Theorem 4, and Shiu sections 2–4. Ponniah, version 3, withdrawal notice of 18 December.
 
 **Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
 
-**Possible AI role:** Compare both preprint versions against the explicit binary channel before using the proposed formula as a research premise.
+**Possible AI role:** Trace the disputed argument against the binary example, keeping the withdrawn characterization separate from established capacity bounds.
 
 **Verification burden:** High. Achievability and converse arguments must match channel, coding, error and asymptotic conventions; local numerical extrema are insufficient.
 
 **Resource expectations:** No physical channel experiment is required for the formal question. Alphabet optimization and symbolic calculations may be costly; no resource bound is established.
 
-**Assessment:** 2026-11-26; untested forecast. **Uncertainty:** A comparison of the revised scheme definitions against Shiu's example and independent assessment. No AI performance has been measured on this task.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** Ponniah withdrew the proposed characterization. The counterexample to the first version does not determine general capacity.
 
 **Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Conflicting evidence → Unverified.
+
+Ponniah withdrew the capacity claim on 18 December 2026. Shiu’s counterexample addresses the earlier proposal. Neither record establishes the general capacity formula.
+
+**Search scope:** Version history of the proposed general relay-channel characterization and the scope of Shiu’s counterexample.
+
+**Inspected evidence**
+
+- [The Capacity of the Relay Channel](../sources.md#src-cur-053) — Version 3, withdrawal notice and author comments, 18 December 2026. Ponniah withdrew the paper and stated that he no longer considered the claimed capacity characterization proved.
+- [Counterexample to a Proposed Capacity Characterization of the Relay Channel](../sources.md#src-math-908) — Version 1, abstract and Sections 2–4, 16 September 2026. Shiu reports an achievable rate on a binary relay channel exceeding the original proposed characterization.
+
+**Limits and remaining work**
+
+- The withdrawal supersedes the September claim. Shiu’s preprint predates version 2 and does not independently adjudicate that revision.
+
+<details>
+<summary>Search queries</summary>
+
+- Ponniah relay channel capacity withdrawal Shiu 2026
+
+
+</details>
 
 ### 2026-11-26
 

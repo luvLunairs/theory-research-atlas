@@ -6,17 +6,17 @@
 
 [Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-CROSS-417%3A+Spatial+organization+of+catchment+fluxes&target=Q-CROSS-417) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-CROSS-417%3A+Spatial+organization+of+catchment+fluxes&target=Q-CROSS-417)
 
-Explain spatial contrasts in hydrological fluxes and their sensitivity to environmental controls.
+What explains spatial similarities and differences in runoff, evaporation, subsurface flow and transport of carbon, nutrients and sediment? Why does sensitivity to the controlling factors vary across locations?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
 **Status basis:** The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.
 
 **Statement check:** Needs clarification. **Status check:** Source report only.
 
-**Source date and freshness:** Recorded source years: SRC-CROSS-402: 2019. Later evidence is limited to the passages in the dated literature check; an access date does not refresh a historical claim.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The numbered IAHS question is a broad research direction. Its source statement is identifiable, but a single current solved/open verdict is not established without a specified model and outcome.
 
@@ -46,6 +46,32 @@ Explain spatial contrasts in hydrological fluxes and their sensitivity to enviro
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Unverified → Unverified.
+
+UPH 5 covers transport of materials as well as water and asks about both uniformity and variation.
+
+**Search scope:** Compared the indexed wording with IAHS UPH question 5; 2019 community list.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Explain spatial contrasts in hydrological fluxes and their sensitivity to environmental controls.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [The 23 Unsolved Problems in Hydrology](../sources.md#src-cross-402) — IAHS UPH question 5; 2019 community list. UPH 5 covers transport of materials as well as water and asks about both uniformity and variation.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

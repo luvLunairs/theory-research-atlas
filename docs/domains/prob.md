@@ -368,7 +368,7 @@ These retain their primary record in another domain and are not added to this do
 | [Largest neutral birth–death diversity time on undirected graphs](../candidates/Q-MODEL-302.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-302 |
 | [Smallest neutral birth–death diversity time on undirected graphs](../candidates/Q-MODEL-303.md) | High | Literature-origin question | Source reports open | Outline · Q-MODEL-303 |
 | [Largest neutral death–birth diversity time on undirected graphs](../candidates/Q-MODEL-304.md) | High | Literature-origin question | Unverified | Outline · Q-MODEL-304 |
-| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-308 |
-| [Approximate equilibrium in quitting games with at least four players](../candidates/Q-MODEL-309.md) | Frontier | Literature-origin question | Source reports open | Outline · Q-MODEL-309 |
+| [Chemical recurrence for weakly reversible stochastic reaction networks](../candidates/Q-MODEL-308.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MODEL-308 |
+| [Approximate equilibrium in quitting games with at least four players](../candidates/Q-MODEL-309.md) | Frontier | Literature-origin question | Unverified | Outline · Q-MODEL-309 |
 
 [Back to all domains](../README.md) · [Full outline](../taxonomy.md) · [Coverage gaps](../coverage.md)

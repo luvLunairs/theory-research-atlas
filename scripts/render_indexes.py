@@ -463,7 +463,8 @@ def render_indexes(d, root=ROOT):
     text = '# Source directory\n\n' + nav()
     text += ('Find literature by [domain](README.md), or scan the complete directory below. '
              '**Opened** means the recorded location was inspected, not every page or linked question. '
-             'An access date is not confirmation that a problem remained open on that date.\n\n')
+             'An access date is not confirmation that a problem remained open on that date.\n\n'
+             '[Structured source data](../data/sources.json) · [Subject mappings](../data/source-map.json)\n\n')
     for role in ('research_entry', 'classification'):
         text += '## ' + ('Research entry points' if role == 'research_entry' else 'Classification references') + '\n\n'
         text += source_table([s['id'] for s in d['sources'] if s['role'] == role])
@@ -476,16 +477,18 @@ def render_indexes(d, root=ROOT):
     for s in d['sources']:
         text += f'<a id="{s["id"].lower()}"></a>\n\n'
         body = f'[{s["title"]}]({s["url"]})\n\n'
-        body += '**Authors / responsible organization:** ' + '; '.join(s['authors']) + '.\n\n'
-        body += f'**Publication year:** {s["year"] or "Not verified"}. **Access / attempt date:** {s["accessed"]}.\n\n'
+        body += '**By:** ' + '; '.join(s['authors']) + '.\n\n'
+        body += f'**Year:** {s["year"] or "Not verified"}. **Access date:** {s["accessed"]}.\n\n'
         body += f'**Type:** {label(s["source_type"])}. **Purpose:** {label(s["role"])}. **Inspection:** {label(s["verification"])}.\n\n'
-        body += '**Inspected location:** ' + s['locator'] + '\n\n'
+        body += '**Location:** ' + s['locator'] + '\n\n'
         body += '**Supports**\n\n' + bullets(s['supports']) + '**Limits:** ' + s['limitations'] + '\n\n'
         body += '**Related subjects:** ' + ', '.join(node_link(i) for i in mappings[s['id']]['domain_ids']) + '.\n\n'
-        body += '**Connection to these subjects:** ' + mappings[s['id']]['mapping_basis'] + '\n\n'
+        basis = mappings[s['id']]['mapping_basis']
+        if basis not in body:
+            body += '**Subject mapping:** ' + basis + '\n\n'
         referencing = tasks_by_source[s['id']]
         body += '**Indexed tasks using this source**\n\n' + (bullets(problem_link(c) for c in referencing) if referencing else 'No candidate has been extracted from this entry yet.\n\n')
-        body += '[Structured source data](../data/sources.json) · [Back to the directory](#source-directory)\n'
+        body += '[Back to the directory](#source-directory)\n'
         text += details(f'{s["id"]} · {s["title"]}', body)
     alias_body = table(['Earlier identifier', 'Canonical record'], [(a, source_link(s)) for a, s in d['aliases'].items()])
     text += details('Source aliases retained for provenance', alias_body)

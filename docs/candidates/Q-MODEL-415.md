@@ -27,7 +27,7 @@ Determine what classical-symbol information is identifiable from the semiclassic
 
 **Primary branch:** [Spectral and operator theory in physics](../domains/mphy.md#mphy-spectral). **Related branches:** [Quantum theory and foundations](../domains/phys.md#phys-quant).
 
-**Sources:** [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401).
+**Sources:** [Inverse spectral problems for non-self-adjoint operators, especially in the semiclassical limit](../sources.md#src-sheet-013); [Mathematical aspects of physics with non-self-adjoint operators: list of open problems](../sources.md#src-model-401); [Mathematical aspects of physics with non-self-adjoint operators — workshop](../sources.md#src-event-007).
 
 **Exact locator:** §20.1, Michael Hitrik
 

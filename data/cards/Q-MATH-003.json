@@ -12,16 +12,18 @@
   "source_ids": [
     "SRC-MATH-001",
     "SRC-MATH-013",
-    "SRC-MATH-014"
+    "SRC-MATH-014",
+    "SRC-CUR-003",
+    "SRC-CUR-004"
   ],
-  "source_locator": "DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2.",
+  "source_locator": "DS1.18 section 6.1.1, printed page 56 (PDF page index 55); Fettes–Kramer–Radziszowski abstract; Kiem–Pokutta–Spiegel section 2. Tatarevic, version 2, abstract and comments. Ramsey Graph Repository, record 3-3-3-3-50-1.",
   "status": "open_after_scoped_check",
-  "status_basis": "The April 2026 author-maintained survey explicitly calls this open and states 51 <= N <= 62. Targeted October 2026 searches found no source establishing an exact value; the inspected recent-sounding multiplicity paper addresses a different quantity. This is a scoped literature check, not proof that no solution exists.",
-  "last_checked": "2026-10-13",
+  "status_basis": "Chung’s coloring gives a lower bound of 51. Tatarevic reports an upper bound of 60 in version 2, which the Ramsey Graph Repository now lists. The sources checked give no exact value.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "math:ramsey:4colors:triangle:exact-threshold",
   "proposed_card": true,
-  "plain_summary": "How many vertices force a same-colored triangle when every pair is assigned one of four colors? Existing constructive and universal bounds leave a gap.",
+  "plain_summary": "How many vertices force a monochromatic triangle in every four-coloring of the edges of a complete graph? A coloring on 50 vertices gives a lower bound of 51. A recent preprint reports an upper bound of 60.",
   "assumptions": [
     "Finite simple complete graph K_N, without loops.",
     "Coloring is a total map from unordered two-element vertex subsets to {1,2,3,4}; not all colors need occur.",
@@ -29,18 +31,18 @@
     "No restrictions such as cyclicity, group constructions, or balanced color-class sizes are imposed."
   ],
   "scope": "The unrestricted finite threshold. A restricted construction class or a single improved bound is valuable partial progress but does not determine the exact number.",
-  "target": "Find an exact integer N and establish both a triangle-free four-coloring of K_(N-1) and a proof that no such coloring of K_N exists.",
+  "target": "Find the least N that forces a monochromatic triangle. Give a four-coloring of K_(N−1) with no monochromatic triangle and prove that every four-coloring of K_N contains one.",
   "success_criteria": [
-    "For a lower bound, serialize a complete coloring and independently test all vertex triples.",
-    "For an upper bound, supply a complete mathematical proof or a complete encoding with a independently checkable unsatisfiability proof and justified symmetry reductions.",
-    "For exact determination, the certified lower and upper bounds must coincide.",
-    "Document theorem assumptions, source versions, computation artifacts, reviewer scope, and unresolved gaps.",
-    "A certified improvement alone is labeled partial progress, not resolution."
+    "For a lower bound, supply a complete edge coloring and independently check every triple of distinct vertices.",
+    "For an upper bound, give a mathematical proof or a complete reduction with independently checkable certificates for all infeasible cases. Justify each symmetry restriction.",
+    "An exact value requires matching lower and upper bounds. A certified improvement on one side is partial progress.",
+    "Preserve the assumptions, source versions, computational artifacts and scope of review."
   ],
   "known_results": [
-    "The April 2026 dynamic survey gives 51 <= R(3,3,3,3) <= 62 and explicitly calls the exact value open.",
-    "Fettes, Kramer, and Radziszowski establish the upper bound 62 (2004).",
-    "The Kiem–Pokutta–Spiegel asymptotic multiplicity theorem concerns triangle density, not this finite threshold."
+    "Chung’s 50-vertex coloring gives R(3,3,3,3) ≥ 51. The Ramsey Graph Repository lists the coloring as 3-3-3-3-50-1.",
+    "Fettes, Kramer and Radziszowski established the upper bound of 62 in 2004. Radziszowski’s April 2026 survey records the interval from 51 to 62.",
+    "In version 2 (6 November 2026), Tatarevic reports an upper bound of 60, improving the first version’s 61. The repository cites the same preprint for 60.",
+    "Kiem, Pokutta and Spiegel study the asymptotic density of monochromatic triangles. Their result leaves the exact finite threshold undetermined."
   ],
   "prerequisites": [
     "Extremal graph theory and Ramsey bounds",
@@ -62,10 +64,10 @@
     }
   ],
   "requirements": {
-    "experiment": "None; a mathematical finite-coloring problem.",
-    "data": "Public papers and, for a future attempt, existing lower-bound colorings with checked provenance. No empirical dataset required.",
-    "compute": "Unassessed and potentially substantial. The naive space at N vertices is 4^(N*(N-1)/2). Structural restrictions, solver complexity, certificate storage, and checking cost require separate planning. No hardware, runtime, fee, or affordable-solution promise is made.",
-    "theoretical_assumptions": "Ordinary finite combinatorics. Every symmetry breaking or restricted construction must have its scope proved. Approximate SDP output is not by itself an upper-bound certificate."
+    "experiment": "None. The objects are finite edge colorings.",
+    "data": "The Ramsey Graph Repository lists a 50-vertex coloring attributed to Chung. For an upper-bound audit, obtain the exact reductions, generated formulas and proof artifacts for the version under review.",
+    "compute": "A supplied coloring requires one test per vertex triple. An unrestricted search on N vertices has 4^(N(N−1)/2) assignments before reductions. Estimate the time and storage for generating, solving and checking each instance separately.",
+    "theoretical_assumptions": "Ordinary finite combinatorics. Prove that each symmetry reduction preserves coverage. Approximate semidefinite bounds require exact certification."
   },
   "ai_assessment": {
     "priority": "preparation_required",
@@ -120,36 +122,31 @@
     "Optional symbolic inequality or semidefinite methods with exact certification"
   ],
   "obstacles": [
-    "Search space grows exponentially in the number of edges.",
-    "Failure to find a coloring is not nonexistence.",
-    "Restricted cyclic/group constructions may have known limitations.",
-    "The source notes a typo in a displayed historical lower-bound matrix; reconstructing from the paper without checking is unsafe.",
-    "Ramsey multiplicity, Ramsey thresholds, and unrelated Rado-number notation can be confused in searches.",
-    "Old source lists and unreviewed online claims can disagree."
+    "The survey warns of an error in a printed lower-bound matrix. Check the actual coloring used in any experiment.",
+    "Unsuccessful searches within a cyclic or other restricted family give no general upper bound.",
+    "The new upper bound relies on both a mathematical reduction and SAT computations. A missing case or a mismatched formula can invalidate the conclusion.",
+    "An improvement must go beyond the current evidence. A second derivation of 60 would help verify the claim without narrowing the reported interval."
   ],
   "validation": {
     "steps": [
-      "Specialist verifies current scope and rechecks recent literature before a future attempt.",
-      "Verify a lower-bound artifact on every triple with a separately authored exact checker.",
-      "For upper bounds, audit reduction from the mathematical statement to constraints, including both directions and all symmetry assumptions.",
-      "Check any solver proof with an independently maintained checker and preserve environment, hashes, and logs.",
-      "Human reviewers separate correctness, novelty, and significance; perform a fresh novelty/status search before announcing progress.",
-      "If formalized, review the correspondence between the formal finite coloring theorem and the unrestricted source question."
+      "Fix the vertex set and check that the four color classes partition all unordered pairs. Use a separate checker to test every triple.",
+      "For an upper bound, verify that every possible counterexample survives the reductions and appears in at least one case.",
+      "Match each generated SAT formula to its mathematical case. Check the refutation independently and retain the input, certificate, hashes and checker version.",
+      "For a formal proof, compare the exact theorem and its assumptions with the unrestricted coloring question. Identify any external computations it relies on.",
+      "Check subsequent bounds and assess correctness, novelty and significance separately."
     ],
-    "human_review_difficulty": "High for universal upper bounds; low for a supplied finite lower-bound witness after its complete encoding is established.",
-    "statement_alignment": "Four available colors, unordered edges, and monochromatic triangles are essential. Proving an asymptotic density theorem or impossibility inside one construction family does not solve the threshold problem."
+    "human_review_difficulty": "A complete coloring is straightforward to check. Upper bounds require careful review of case coverage, reductions and computational evidence.",
+    "statement_alignment": "All unordered pairs receive one of four colors. The forbidden configuration is a monochromatic triangle on distinct vertices. Density estimates and restrictions on the coloring family answer different questions."
   },
   "known_attempts": [
-    "Published computer-assisted upper-bound work: Fettes, Kramer, Radziszowski (2004).",
-    "The dynamic survey attributes the lower bound to Chung and warns about an error in a displayed matrix; the original construction was not independently inspected.",
-    "No attempt or model test by this project."
+    "Fettes, Kramer and Radziszowski used a computer-assisted argument for 62.",
+    "Tatarevic combines incidence counting and neighborhood classifications with SAT. He reports formalizing the mathematical reductions in Lean and refuting each resulting formula with two SAT solvers.",
+    "The Ramsey Graph Repository labels the 50-vertex coloring machine-checked. The Atlas has not replayed that check or the upper-bound computations."
   ],
   "unresolved_checks": [
-    "Inspect Chung's original lower-bound construction and obtain a corrected machine-readable witness.",
-    "Audit the full upper-bound paper and available code before adopting its implementation.",
-    "Perform a focused citation-forward review after April 2026 in addition to this web search.",
-    "Select a genuinely bounded research subproblem only after expert review; do not treat the full question as the first cheap AI trial.",
-    "Estimate computation and proof-checker storage only after selecting a method."
+    "Compare the repository coloring with Chung’s original construction and check the artifact independently before using it as a benchmark.",
+    "Audit the correspondence between the Lean reductions and the SAT instances for version 2. Identify which refutations can be independently replayed.",
+    "A four-coloring of K_51 without a monochromatic triangle would raise the lower bound to 52. Proving that every four-coloring of K_59 has a monochromatic triangle would lower the reported upper bound to 59. Check for newer results before claiming either improvement."
   ],
   "attribution": {
     "original_authors": [
@@ -157,20 +154,27 @@
       "Susan E. Fettes",
       "Richard L. Kramer",
       "Stanisław P. Radziszowski (upper-bound paper)",
-      "Fan Chung (lower bound, credited in survey; original paper not yet inspected)"
+      "Fan Chung (lower bound, credited in survey; original paper not yet inspected)",
+      "Milos Tatarevic (2026 upper-bound preprint)",
+      "Ramsey Graph Repository (coloring record and bounds table)"
     ],
-    "citation": "Radziszowski, Small Ramsey Numbers, Electronic Journal of Combinatorics DS1, revision 18 (24 April 2026), section 6.1.1; Fettes, Kramer, Radziszowski, Ars Combinatoria 72 (2004), 41–63, institutional record https://repository.rit.edu/article/667/. Cite original construction after direct inspection.",
+    "citation": "Radziszowski, Small Ramsey Numbers, DS1, revision 18 (24 April 2026), §6.1.1. Fettes, Kramer and Radziszowski, Ars Combinatoria 72 (2004), 41–63 (https://repository.rit.edu/article/667/). Tatarevic, An upper bound of 60 for the Ramsey number R(3,3,3,3), arXiv:2610.36648v2. For Chung’s coloring, cite the Ramsey Graph Repository, record 3-3-3-3-50-1, and identify the artifact used.",
     "curator_credit": "Compiled for Theory Research Atlas with AI assistance."
   },
   "status_search": {
-    "queries": [],
+    "queries": [
+      "R(3,3,3,3) upper bound 60 Tatarevic SAT",
+      "Ramsey Graph Repository 3 3 3 3 K50"
+    ],
     "checked_sources": [
       "SRC-MATH-001",
       "SRC-MATH-013",
-      "SRC-MATH-014"
+      "SRC-MATH-014",
+      "SRC-CUR-003",
+      "SRC-CUR-004"
     ],
-    "result": "Current opened author survey explicitly reports open. Inspected primary upper-bound metadata supports 62; the relevant multiplicity paper does not settle this threshold. No exact solution was found in the scoped search.",
-    "limitations": "No exhaustive database/citation search and no private or unpublished results checked. The 2026 journal publication of the multiplicity paper was not independently opened; the inspected author preprint is dated 2023."
+    "result": "Chung’s coloring gives a lower bound of 51. Tatarevic reports an upper bound of 60 in version 2, which the Ramsey Graph Repository now lists. The sources checked give no exact value.",
+    "limitations": "The repository cites the same upper-bound paper. The SAT refutations and Lean reductions have not been independently replayed here."
   },
   "primary_domain_id": "MATH.COMB.EXT",
   "cross_domain_ids": [
@@ -214,5 +218,10 @@
       "basis": "A concrete unresolved finite parameter connects extremal constructions, structural graph theory, and computational proof. Its apparent simplicity does not make its search space tractable."
     }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "date": "2026-12-26",
+      "change": "Record the reported upper bound of 60 and Chung’s indexed coloring. Distinguish the Lean reductions from the SAT checks and update the targets for improving either bound."
+    }
+  ]
 }

@@ -10,13 +10,13 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-20.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
 **Status basis:** The 2026 bounded-read paper identifies general deterministic PIT as open. The cited complexity references specify the formal-degree and bit-encoding conventions used here. Later restricted-model improvements were inspected; no resolution of this polynomial-formal-degree, commutative bit-complexity target was located in the scoped search.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Survey from 2014; 2026 conference papers and the September 2026 depth-four note inspected on 20 October 2026. Computational conventions checked against the 2013 thesis and the 2023 Theory of Computing paper.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The canonical entry now specifies binary-encoded rational circuits of polynomial formal degree and polynomial bit complexity. Restricted results retain their own models; read-five status is not asserted.
 
@@ -27,9 +27,9 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 
 **Primary branch:** [Circuit and algebraic complexity](../domains/cs.md#cs-complex-circuit). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg), [Algebra](../domains/math.md#math-alg).
 
-**Sources:** [Progress on Polynomial Identity Testing — II](../sources.md#src-formal-007); [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-impact-011); [A Note on Deterministic PIT for Sigma^[3] Pi Sigma Pi^[delta] Circuits](../sources.md#src-impact-012); [Homomorphism Indistinguishability, Multiplicity Automata Equivalence, and Polynomial Identity Testing](../sources.md#src-impact-013); [Independence in Algebraic Complexity Theory](../sources.md#src-impact-014); [Near-Optimal Bootstrapping of Hitting Sets for Algebraic Models](../sources.md#src-impact-015).
+**Sources:** [Progress on Polynomial Identity Testing — II](../sources.md#src-formal-007); [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-impact-011); [A Note on Deterministic PIT for Sigma^[3] Pi Sigma Pi^[delta] Circuits](../sources.md#src-impact-012); [Homomorphism Indistinguishability, Multiplicity Automata Equivalence, and Polynomial Identity Testing](../sources.md#src-impact-013); [Independence in Algebraic Complexity Theory](../sources.md#src-impact-014); [Near-Optimal Bootstrapping of Hitting Sets for Algebraic Models](../sources.md#src-impact-015); [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-cur-002).
 
-**Exact locator:** SRC-FORMAL-007 introduction and section 5; SRC-IMPACT-011 introduction, theorems 1.1-1.2 and definitions 2.1-2.2; SRC-IMPACT-012 corollary 2.7; SRC-IMPACT-013 introduction and theorem 1. SRC-IMPACT-014 definitions 2.2.1 and 2.2.6, theorem 2.2.8 and section 2.6; SRC-IMPACT-015 section 1.1.
+**Exact locator:** Circuit definitions and the bit cost of rational constants in SRC-IMPACT-014, Definitions 2.2.1 and 2.2.6 and the following paragraph. The polynomial formal-degree restriction specifies the atlas version. See also SRC-FORMAL-007, introduction and §5, Kaplan and Shpilka, Theorems 1.1–1.2, SRC-IMPACT-012, Corollary 2.7, SRC-IMPACT-013, Theorem 1, and SRC-IMPACT-015, §1.1.
 
 **Potential difficulty:** Unknown. The general problem is a major open derandomization question. No narrower target has received a task-specific difficulty assessment.
 
@@ -46,6 +46,25 @@ Does a uniform deterministic Turing machine decide whether a division-free arith
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Circuit encoding size accounts for the bit sizes of the constants.
+
+**Search scope:** Compared the indexed wording with Definition 2.2.6 and the paragraph on rational constants.
+
+**Inspected evidence**
+
+- [Independence in Algebraic Complexity Theory](../sources.md#src-impact-014) — Definition 2.2.6 and the paragraph on rational constants. Circuit encoding size accounts for the bit sizes of the constants.
+- [Polynomial Identity Testing for Read-4 Arithmetic Formulas](../sources.md#src-cur-002) — CCC 2026, Article 25, introduction and Theorems 1.1–1.2. Read-four formulas are a restricted case of the circuit question.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-20
 

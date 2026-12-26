@@ -10,24 +10,23 @@ Is every connected component of every stratum of abelian differentials a K(pi,1)
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2026 author version of K3 presents the target at Problem 2.26, asphericity part, and Remarks (1)–(2); M. Kontsevich, A. Zorich; scribed by N. Salter. The source asks for orbifold asphericity of each connected component, not injectivity of a monodromy map or stable homology. The selected statement and local progress remarks were inspected on 2026-10-14; a complete later-literature review is not claimed. The 2026 result concerns stable homology in a range; it is not a proof that all components are orbifold K(pi,1)s.
+**Status basis:** Chen, Huang, Qiu and Yu report that principal strata of Abelian differentials fail to be orbifold K(π,1) spaces in every genus at least three. They address both projectivized and unprojectivized strata. Their claim would refute the universal statement.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-303: 2026, SRC-MATH-608: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The source presents this target or its remaining general case as open; the scope of the check is the named entry. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** The orbifold K(π,1) question for components of strata and the principal-stratum counterexamples.
 
 **Information still needed**
 
-- This targeted search and scope comparison is not exhaustive and does not independently verify the follow-up proofs.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The proposed obstruction needs independent review. A counterexample to the universal assertion would not classify all components.
 
 **Primary branch:** [Algebraic geometry](../domains/math.md#math-geom-alg). **Related branches:** None recorded.
 
-**Sources:** [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303); [Stable homology of strata of abelian differentials](../sources.md#src-math-608).
+**Sources:** [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303); [Stable homology of strata of abelian differentials](../sources.md#src-math-608); [Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory](../sources.md#src-cur-033).
 
 **Exact locator:** Problem 2.26, asphericity part, and Remarks (1)–(2); M. Kontsevich, A. Zorich; scribed by N. Salter.
 
@@ -41,11 +40,39 @@ Is every connected component of every stratum of abelian differentials a K(pi,1)
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Current resolution status, practical resource needs and AI usefulness remain unmeasured. Monodromy injectivity is a separate question and is known to fail in some components.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+Chen, Huang, Qiu and Yu report that principal strata of Abelian differentials fail to be orbifold K(π,1) spaces in every genus at least three. They address both projectivized and unprojectivized strata. Their claim would refute the universal statement.
+
+**Search scope:** The orbifold K(π,1) question for components of strata and the principal-stratum counterexamples.
+
+**Inspected evidence**
+
+- [K3: A New Problem List in Low-Dimensional Topology](../sources.md#src-math-303) — Problem 2.26. The question asks for the K(π,1) property across connected components of strata of Abelian differentials.
+- [Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory](../sources.md#src-cur-033) — 1 December, Theorem 1.1 and following paragraph, p. 2. The authors state non-asphericity for the projectivized principal stratum in genus at least three and explain the implication for the unprojectivized space.
+
+**Limits and remaining work**
+
+- The proposed obstruction needs independent review. A counterexample to the universal assertion would not classify all components.
+
+<details>
+<summary>Search queries</summary>
+
+- K3 problem 2.26 strata abelian differentials K pi 1
+- Chen Huang Qiu Yu principal stratum Smith theory non-asphericity
+
+
+</details>
 
 ### 2026-10-14
 

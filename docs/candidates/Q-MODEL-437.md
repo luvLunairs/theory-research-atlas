@@ -10,26 +10,25 @@ Does an approval-based committee rule always select a committee that is both pri
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.
+**Status basis:** Becker, Greger and Peters explicitly leave compatibility of priceability and Pareto optimality open. Their harmonic entropy rule satisfies Pareto optimality but can fail priceability.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-403: 2022. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** A finite approval-election model with fixed rule and axiom definitions from the book. An axiomatic result does not establish that voter preferences or welfare are represented adequately.
+**Scope limits:** Joint existence for ordinary integral committees with the Peters–Skowron priceability definition.
 
 **Information still needed**
 
-- Use standard priceability, not stable priceability; later existence or impossibility results need review.
-- Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.
+- The counterexample excludes one rule. Fractional Pareto optimality is a separate, stronger requirement.
 
 **Primary branch:** [Social choice and collective decisions](../domains/econ.md#econ-social). **Related branches:** [Algorithms and data structures](../domains/cs.md#cs-alg).
 
-**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403).
+**Sources:** [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403); [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602).
 
-**Exact locator:** §7.2, Q10
+**Exact locator:** Lackner and Skowron, §7.2, Q10. Becker, Greger and Peters, §6, discussion after Proposition 6.6.
 
 **Potential difficulty:** High. The target quantifies over unrestricted approval profiles or asks for a general algorithmic guarantee.
 
@@ -41,11 +40,38 @@ Does an approval-based committee rule always select a committee that is both pri
 
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Use standard priceability, not stable priceability; later existence or impossibility results need review.
 
-**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
+**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Source reports open.
+
+Becker, Greger and Peters explicitly leave compatibility of priceability and Pareto optimality open. Their harmonic entropy rule satisfies Pareto optimality but can fail priceability.
+
+**Search scope:** Joint existence for ordinary integral committees with the Peters–Skowron priceability definition.
+
+**Inspected evidence**
+
+- [Outlook and Research Directions, in Multi-Winner Voting with Approval Preferences](../sources.md#src-model-403) — §7.2, Q10. The book asks whether an approval rule can guarantee priceability and Pareto efficiency together.
+- [Existence of the Core in Approval-Based Committee Elections](../sources.md#src-model-602) — §6, Proposition 6.6 and the following paragraph. The authors distinguish failure of priceability for their rule from the general compatibility question, which they list as open.
+
+**Limits and remaining work**
+
+- The counterexample excludes one rule. Fractional Pareto optimality is a separate, stronger requirement.
+
+<details>
+<summary>Search queries</summary>
+
+- "priceability" "Pareto" approval "2026" incompatibility
+
+
+</details>
 
 ### 2026-10-14
 

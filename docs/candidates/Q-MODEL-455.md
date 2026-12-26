@@ -24,10 +24,11 @@ Prove existence of prograde orbits for three distinct comparable masses without 
 
 - The intended prograde family and comparable-mass range need clarification; perturbative and equal-mass cases are already known.
 - Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.
+- The original AIM file is unavailable at its recorded URL. The event page confirms the workshop only. Retain the problem number when locating a replacement copy.
 
 **Primary branch:** [Celestial dynamics](../domains/astro.md#astro-dyn). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Variational Methods in Celestial Mechanics](../sources.md#src-model-404).
+**Sources:** [Variational Methods in Celestial Mechanics](../sources.md#src-model-404); [Variational Methods in Celestial Mechanics — workshop](../sources.md#src-event-008).
 
 **Exact locator:** Problem 29, Kuo-Chang Chen
 

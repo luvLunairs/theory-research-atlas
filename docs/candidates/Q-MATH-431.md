@@ -1,22 +1,22 @@
-# Sharp quantitative arithmetic removal
+# Quantitative bounds for arithmetic removal
 
 [Browse](../README.md) · [Results](../results.md) · [Contribute](../../CONTRIBUTING.md)
 
 **Q-MATH-431 · Candidate outline.**
 
-[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MATH-431%3A+Sharp+quantitative+arithmetic+removal&target=Q-MATH-431) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MATH-431%3A+Sharp+quantitative+arithmetic+removal&target=Q-MATH-431)
+[Suggest a correction](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=correction.yml&title=%5BCorrection%5D+Q-MATH-431%3A+Quantitative+bounds+for+arithmetic+removal&target=Q-MATH-431) · [Share progress](https://github.com/luvLunairs/theory-research-atlas/issues/new?template=research-progress.yml&title=%5BResearch%5D+Q-MATH-431%3A+Quantitative+bounds+for+arithmetic+removal&target=Q-MATH-431)
 
-Determine the optimal relation between epsilon and delta in the following statement: if A subset {1,...,N} has at most delta*N^2 solutions of x+y=z, then deleting at most epsilon*N elements makes A sum-free, uniformly in N.
+Give a quantitative bound for the following removal problem. For ε > 0, how large can one take δ(ε) so that any A ⊆ {1,…,N} with at most δN² solutions of x + y = z can be made sum-free by deleting at most εN elements, uniformly in N? Any improved guarantee is of interest.
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** Green's author-maintained collection, last updated December 2025, poses this target at Problem 8. Deletion is measured by epsilon*N and solution count by delta*N^2; a polynomial bound is already ruled out in the integer setting. The numbered entry and local updates were inspected on 2026-10-14; the source date alone does not establish present openness.
+**Status basis:** Green asks for a useful quantitative relationship between the deletion fraction and the density of solutions. The discussion rules out a polynomial bound in the integer setting.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-302: 2025. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** The collection reports this precise target as open at its stated update date. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
 
@@ -29,7 +29,7 @@ Determine the optimal relation between epsilon and delta in the following statem
 
 **Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302).
 
-**Exact locator:** Problem 8.
+**Exact locator:** Green, Problem 8 and comments.
 
 **Potential difficulty:** Unknown. The statement is source-located, but a current difficulty assessment and comparison with the latest partial results have not been completed. A simple formulation is not evidence of tractability.
 
@@ -46,6 +46,32 @@ Determine the optimal relation between epsilon and delta in the following statem
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Corrected.
+
+**Recorded status:** Source reports open → Source reports open.
+
+Green requests a quantitative estimate. Determining the optimum is a stronger goal.
+
+**Search scope:** Compared the indexed wording with Green, Problem 8 and comments.
+
+<details>
+<summary>Previous indexed wording</summary>
+
+Determine the optimal relation between epsilon and delta in the following statement: if A subset {1,...,N} has at most delta*N^2 solutions of x+y=z, then deleting at most epsilon*N elements makes A sum-free, uniformly in N.
+
+The current statement appears at the top of this page.
+</details>
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Green, Problem 8 and comments. Green requests a quantitative estimate. Determining the optimum is a stronger goal.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-10-14
 

@@ -10,13 +10,13 @@ For every finite point set in R^3 with no four coplanar, is its tetrahedralizati
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-11-06.
+**Current status:** Source reports open. **Last checked:** 2026-12-26.
 
-**Status basis:** TOPP's 2008 entry reports the general fixed-point Euclidean question as open. Khoury's September 2026 preprint reports connectivity for four through eight points. Benway's October 2026 revision concerns cusped hyperbolic manifolds, a different setting. An accepted resolution for arbitrary finite Euclidean point sets was not established.
+**Status basis:** The December 2026 revision of TOPP 28 still lists the question for nine or more points. It records the eight-point result. Benway’s hyperbolic setting differs from the Euclidean one here.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** TOPP revision: 22 December 2008; Khoury version 1: 13 September 2026; Benway version 2: 19 October 2026.
+**Source date and freshness:** The 26 December 2026 entry concerns the wording and cited passages. The earlier status evidence retains its original scope.
 
 **Scope limits:** All points and coordinates remain fixed, with only geometric 2-to-3 and 3-to-2 moves. Hyperbolic ideal triangulations and abstract topological triangulations have different hypotheses.
 
@@ -46,6 +46,24 @@ For every finite point set in R^3 with no four coplanar, is its tetrahedralizati
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement only. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Source reports open.
+
+The updated problem page covers configurations with up to eight points and distinguishes geometric flips from abstract triangulations.
+
+**Search scope:** Compared the indexed wording with Problem 28, status and partial results, revision of 16 December 2026.
+
+**Inspected evidence**
+
+- [The Open Problems Project: Problem 28](../sources.md#src-formal-415) — Problem 28, status and partial results, revision of 16 December 2026. The updated problem page covers configurations with up to eight points and distinguishes geometric flips from abstract triangulations.
+
+**Limits and remaining work**
+
+- This comparison concerns the formulation. It does not establish current openness or independently validate a proof.
 
 ### 2026-11-06
 

@@ -10,24 +10,23 @@ Does there exist c>0 such that the largest subset of {1,...,N} without a nontriv
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The source question asks for a fixed power of log N saving. The inspected Leng–Sah–Sawhney theorem improves the bound but has a weaker denominator. Green's December 2025 update still reports the stronger target as open; the targeted search does not supply a later settlement.
+**Status basis:** A September manuscript by OpenAI claims a stretched-exponential saving in log N for each fixed progression length k ≥ 3. At k = 5 this exceeds the logarithmic saving in Green’s question. The proof awaits independent assessment.
 
 **Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Inspected source years: SRC-MATH-302: 2025, SRC-MATH-611: 2023. Checked on 2026-10-14 within the scope recorded in the literature check.
+**Source date and freshness:** The literature record for 26 December 2026 lists the sources and editions compared.
 
-**Scope limits:** The source question asks for a fixed power of log N saving. The inspected Leng–Sah–Sawhney theorem improves the bound but has a weaker denominator. Green's December 2025 update still reports the stronger target as open; the targeted search does not supply a later settlement. One source-stated conjecture, classification target or independently posed subquestion is indexed. Known special cases are background, not additional open records.
+**Scope limits:** Bounds for progression-free subsets of an integer interval, with the length fixed at five.
 
 **Information still needed**
 
-- The search is not exhaustive and the later proof was not independently verified.
-- The mathematical proof or counterexample, if proposed, still requires expert review.
+- The claim concerns fixed k. The manuscript has not been independently verified here.
 
 **Primary branch:** [Extremal and Ramsey theory](../domains/math.md#math-comb-ext). **Related branches:** None recorded.
 
-**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [Improved bounds for five-term arithmetic progressions](../sources.md#src-math-611).
+**Sources:** [100 Open Problems, December 2025 revision](../sources.md#src-math-302); [Improved bounds for five-term arithmetic progressions](../sources.md#src-math-611); [Quasipolynomial Bounds for Arithmetic Progressions](../sources.md#src-cur-017).
 
 **Exact locator:** Problem 9(ii).
 
@@ -39,13 +38,41 @@ Does there exist c>0 such that the largest subset of {1,...,N} without a nontriv
 
 **Resource expectations:** No physical experiment or empirical dataset is required. Literature review and proof development are the principal tasks. Any exact search, simulation or symbolic calculation needs an explicit finite scope; its compute and memory requirements have not been estimated.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** Current resolution status, practical resource needs and AI usefulness remain unmeasured. Later improvements after the December 2025 revision remain unchecked.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** The reported bound would exceed the logarithmic target. The manuscript has not been independently checked here.
 
-**Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+**Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Unverified.
+
+A September manuscript by OpenAI claims a stretched-exponential saving in log N for each fixed progression length k ≥ 3. At k = 5 this exceeds the logarithmic saving in Green’s question. The proof awaits independent assessment.
+
+**Search scope:** Bounds for progression-free subsets of an integer interval, with the length fixed at five.
+
+**Inspected evidence**
+
+- [100 Open Problems, December 2025 revision](../sources.md#src-math-302) — Problem 9(ii). The target for five terms is a positive power of log N in the denominator.
+- [Quasipolynomial Bounds for Arithmetic Progressions](../sources.md#src-cur-017) — 23 September, p. 1, main bound. For each fixed k ≥ 3 the manuscript reports r_k(N) ≤ C_k N exp(−c_k (log N)^ε_k) with positive constants depending on k.
+
+**Limits and remaining work**
+
+- The claim concerns fixed k. The manuscript has not been independently verified here.
+
+<details>
+<summary>Search queries</summary>
+
+- Green Problem 9 five-term progressions logarithmic saving
+- OpenAI quasipolynomial bounds arithmetic progressions fixed length
+
+
+</details>
 
 ### 2026-10-14
 
