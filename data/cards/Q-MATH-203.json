@@ -11,12 +11,13 @@
   "source_ids": [
     "SRC-MATH-204",
     "SRC-MATH-205",
-    "SRC-REVIEW-901"
+    "SRC-REVIEW-901",
+    "SRC-MATH-954"
   ],
-  "source_locator": "Monji et al. v1, Table 5 and Section 5; Sudermann-Merx v1, Section 7 and Appendix A, Table 11; v2, Sections 4.1, 5.6 and 7, and Appendix A, Table 11.",
+  "source_locator": "Monji et al., Table 5. Sudermann-Merx, v1 and v2, Appendix A, Table 11, and v3, §§4.7, 5.1 and 6.",
   "status": "open_after_scoped_check",
-  "status_basis": "Both inspected preprints leave unrestricted n=10 optimality unresolved; the 2026 paper supplies an exact incumbent. A scoped search through 2026-10-14 found no authoritative matching global bound. Inspection of Sudermann-Merx v2 on 2026-10-17 confirmed that n=10 certification remains a stated open direction and clarified the numerical precision of the reported optimization certificates. Solver-tolerance discrepancies in the 2025 paper are retained as unresolved numerical evidence.",
-  "last_checked": "2026-10-17",
+  "status_basis": "Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.",
+  "last_checked": "2026-12-26",
   "curator_origin": false,
   "duplicate_key": "the-exact-ten-point-heilbronn-number-in-the-unit-square",
   "proposed_card": true,
@@ -33,6 +34,10 @@
     {
       "date": "2026-10-17",
       "change": "Added Sudermann-Merx v2 and corrected the distinction between an exact nine-point construction and a numerical global optimality certificate. The algebraic nine-point value is not adopted as a certified upper bound for H_10. The ten-point target and open-status category are unchanged."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Added the third version of Sudermann-Merx and separated its numerical upper estimate from the exact lower bound."
     }
   ],
   "epistemic_layers": {
@@ -73,6 +78,7 @@
     "An exact solution also requires a matching upper bound for all configurations, with every reduction justified. A restricted-family optimum or local optimality certificate must retain that restricted label."
   ],
   "known_results": [
+    "Version 3 of Sudermann-Merx gives exact coordinates for ten points and a minimum area of at least 0.0465374. The numerical upper estimate of 0.0465430 depends on solver precision. The exact value L in the task statement remains the comparison target.",
     "Appendix A, Table 11 of the 2026 preprint reproduces Comellas-Yebra coordinates and the exact lower bound L above; global optimality is explicitly unproved.",
     "Sudermann-Merx gives an exact nine-point configuration with minimum triangle area -11/64+9*sqrt(65)/320 and reports numerical global optimization. Version 2, Section 4.1, qualifies the optimization certificate by solver precision. Although H_10 <= H_9, the algebraic value is not adopted here as a rigorously certified upper bound for H_10: exact coordinate recovery does not by itself prove global optimality. Any upper bound used in a future argument needs its own checked justification.",
     "The 2025 paper's n=10 model uses unproved restrictions. Its Table 5 distinguishes solver objective 0.0465383 from recomputed minimum area 0.0465369; this card does not adopt the larger floating-point value as an exact bound."
@@ -174,7 +180,7 @@
   ],
   "unresolved_checks": [
     "Independently check the published n=10 algebraic witness before using it as a numerical baseline.",
-    "Identify and check a rigorous unrestricted upper bound before using one in a proof; distinguish numerical solver bounds from exact optimality and account for the precision qualification in Sudermann-Merx v2, Section 4.1.",
+    "Seek an unrestricted upper bound with a rigorous certificate. The numerical upper estimate in version 3 does not provide one.",
     "Check newer exact constructions and unrestricted bounds before a novelty claim.",
     "Reconcile solver-objective and recomputed-area discrepancies rather than treating them as distinct certified records."
   ],
@@ -187,17 +193,21 @@
       "Burak Kocuk",
       "Nathan Sudermann-Merx"
     ],
-    "citation": "Sudermann-Merx (2026), arXiv:2603.11107v1, Appendix A, Table 11 and Sections 3.5 and 7; v2, Sections 4.1, 5.6 and 7 and Appendix A, Table 11. Monji, Modir and Kocuk (2025), arXiv:2512.14505v1, Table 5. Credit for the exact construction follows their reference to Comellas and Yebra (2002); that original paper was not directly inspected.",
+    "citation": "Sudermann-Merx (2026), arXiv:2603.11107v1, Appendix A, Table 11 and Sections 3.5 and 7; v2, Sections 4.1, 5.6 and 7 and Appendix A, Table 11. Monji, Modir and Kocuk (2025), arXiv:2512.14505v1, Table 5. Credit for the exact construction follows their reference to Comellas and Yebra (2002); that original paper was not directly inspected. See also Sudermann-Merx, arXiv:2603.11107v3, §§4.7, 5.1 and 6.",
     "curator_credit": "Compiled for Theory Research Atlas with AI assistance."
   },
   "status_search": {
-    "queries": [],
+    "queries": [
+      "Heilbronn triangle unit square n=10 global optimality exact bound December 2026",
+      "2603.11107v3 ten points upper bound"
+    ],
     "checked_sources": [
       "SRC-MATH-204",
       "SRC-MATH-205",
-      "SRC-REVIEW-901"
+      "SRC-REVIEW-901",
+      "SRC-MATH-954"
     ],
-    "result": "The scoped search through 2026-10-14 found no authoritative resolution of unrestricted n=10 optimality. The 2026-10-17 version check inspected Sudermann-Merx v2, whose Section 7 still identifies n=10 certification as an open direction; Section 4.1 limits the reported optimization certificates to numerical precision. This version check does not replace or extend the earlier search into an exhaustive status review.",
-    "limitations": "The 2026-10-17 check concerns the cited version and relevant passages, not an independent audit of optimization certificates or a complete survey of later and unpublished records. The strongest rigorously justified unrestricted upper bound remains to be checked."
+    "result": "Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.",
+    "limitations": "The optimization runs have not been independently reproduced. A more recent certified bound may exist."
   }
 }

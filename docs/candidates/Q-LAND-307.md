@@ -10,25 +10,25 @@ Are there infinitely many primes p such that p+2 is prime?
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Source reports open. **Last checked:** 2026-10-14.
+**Current status:** Open after scoped check. **Last checked:** 2026-12-26.
 
-**Status basis:** The author-maintained exposition presents this as open. The scoped 2026 search found no accepted resolution in the inspected authoritative material; bounded gaps and computed prime pairs do not prove gap two infinitely often.
+**Status basis:** Song and Yue’s December preprint reports infinitely many consecutive prime gaps at most 176. Ebadi’s 15 December manuscript explicitly leaves Hypothesis 7.11 open in the fixed-gap argument. The scoped search found no accepted proof of infinitely many gaps of exactly two.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** Recorded source years: SRC-LAND-310: 2014, SRC-LAND-307: 1902. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented.
+**Scope limits:** The target fixes the gap at two. A bounded gap or a result for almost all shifts leaves that quantifier unresolved.
 
 **Information still needed**
 
-- Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task.
+- The two December papers were checked for scope. Their sieve estimates have not been independently reviewed here. No claim of a best current gap bound is intended.
 
 **Primary branch:** [Analytic number theory](../domains/math.md#math-num-analytic). **Related branches:** None recorded.
 
-**Sources:** [254A announcement: Analytic prime number theory](../sources.md#src-land-310); [Mathematical Problems](../sources.md#src-land-307).
+**Sources:** [254A announcement: Analytic prime number theory](../sources.md#src-land-310); [Mathematical Problems](../sources.md#src-land-307); [Variants of the Selberg sieve, and bounded intervals containing many primes](../sources.md#src-land-955); [Bounded Gaps Between Primes: An Upper Bound of 176](../sources.md#src-land-956); [On the Proof of the Twin Prime Conjecture](../sources.md#src-land-957).
 
-**Exact locator:** Tao, Landau list item 2; Hilbert Problem 8.
+**Exact locator:** Tao, Landau problem 2. Song and Yue, abstract. Ebadi, Hypothesis 7.11.
 
 **Potential difficulty:** Frontier. The full statement is a longstanding foundational research target. A bounded example or computational check would address only part of it.
 
@@ -41,6 +41,41 @@ Are there infinitely many primes p such that p+2 is prime?
 **Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No named model or research run has been evaluated. A role in supporting lemmas is plausible; ability to settle the full target is unknown. Specialist review remains necessary.
 
 **Further work:** define a scoped target, resource requirements and a verification plan before developing a full card. **Human review:** Pending.
+
+## Literature checks
+
+These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Source reports open → Open after scoped check.
+
+Song and Yue’s December preprint reports infinitely many consecutive prime gaps at most 176. Ebadi’s 15 December manuscript explicitly leaves Hypothesis 7.11 open in the fixed-gap argument. The scoped search found no accepted proof of infinitely many gaps of exactly two.
+
+**Search scope:** The target fixes the gap at two. A bounded gap or a result for almost all shifts leaves that quantifier unresolved.
+
+**Inspected evidence**
+
+- [254A announcement: Analytic prime number theory](../sources.md#src-land-310) — Landau list, item 2. The twin prime conjecture asks for infinitely many prime pairs differing by exactly two.
+- [Variants of the Selberg sieve, and bounded intervals containing many primes](../sources.md#src-land-955) — Abstract, version 4, statements on H₁. The Polymath project gives an unconditional upper bound of 246 for the limit inferior of consecutive prime gaps.
+- [Bounded Gaps Between Primes: An Upper Bound of 176](../sources.md#src-land-956) — 2 December 2026, abstract and definition of H₁. The authors report infinitely many consecutive prime gaps at most 176.
+- [On the Proof of the Twin Prime Conjecture](../sources.md#src-land-957) — 15 December 2026, introduction, Hypothesis 7.11 and concluding discussion. The author explicitly identifies an outstanding estimate in the fixed-shift proof. The result covering almost all shifts has different quantifiers.
+
+**Limits and remaining work**
+
+- The two December papers were checked for scope. Their sieve estimates have not been independently reviewed here. No claim of a best current gap bound is intended.
+
+<details>
+<summary>Search queries</summary>
+
+- twin prime conjecture proof December 2026 arXiv gaps two primes
+- site:arxiv.org 176 gap Song Yue primes
+- On the Proof of the Twin Prime Conjecture Ebadi remains open
+
+
+</details>
 
 <details>
 <summary>Structured records</summary>

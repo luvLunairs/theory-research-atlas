@@ -10,24 +10,23 @@ Formulate and establish weak cosmic censorship for generic regular gravitational
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.
+**Status basis:** Recent results depend on the topology of the perturbations. Zheng reports stability of particular spherically symmetric naked singularities in a localized Hölder topology. An and Wu find arbitrarily small anisotropic perturbations that form trapped surfaces in a different setting. The unrestricted generic-collapse question still needs a choice of data class and matter model.
 
-**Statement check:** Needs clarification. **Status check:** Source report only.
+**Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-405: 2018. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate.
+**Scope limits:** Weak censorship concerns whether singularities are visible to distant observers for generic initial data. The model, asymptotic conditions, regularity and topology determine what counts as generic.
 
 **Information still needed**
 
-- Genericity, admissible matter and visibility must be formalized; symmetric examples and anti-de Sitter counterexamples cannot be silently excluded or transferred.
-- Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed.
+- The two stability results use different backgrounds and norms. Neither identifies a generic outcome for arbitrary smooth asymptotically flat collapse.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I: main results](../sources.md#src-model-950); [Naked Singularities beyond Spherical Symmetry: Instability of κ-Self-Similar Solutions via an Iteration Scheme](../sources.md#src-model-951).
 
 **Exact locator:** §2.1
 
@@ -46,6 +45,35 @@ Formulate and establish weak cosmic censorship for generic regular gravitational
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+Recent results depend on the topology of the perturbations. Zheng reports stability of particular spherically symmetric naked singularities in a localized Hölder topology. An and Wu find arbitrarily small anisotropic perturbations that form trapped surfaces in a different setting. The unrestricted generic-collapse question still needs a choice of data class and matter model.
+
+**Search scope:** Weak censorship concerns whether singularities are visible to distant observers for generic initial data. The model, asymptotic conditions, regularity and topology determine what counts as generic.
+
+**Inspected evidence**
+
+- [Mathematical General Relativity](../sources.md#src-model-405) — §2.1, PDF p. 9, discussion of genericity and weak censorship. Coley frames visibility of singularities as a question about generic data and notes the role of the matter model.
+- [Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I: main results](../sources.md#src-model-950) — Abstract, 15 May 2026, first and last paragraphs. In spherical symmetry, the preprint reports nonlinear stability of a family of self-similar naked singularities under perturbations in a localized Hölder topology.
+- [Naked Singularities beyond Spherical Symmetry: Instability of κ-Self-Similar Solutions via an Iteration Scheme](../sources.md#src-model-951) — Abstract, 4 September 2026, paragraphs 1 and 3. The authors report trapped-surface formation for arbitrarily small anisotropic perturbations of outgoing data in a scale-critical norm around a family of nonspherical solutions.
+
+**Limits and remaining work**
+
+- The two stability results use different backgrounds and norms. Neither identifies a generic outcome for arbitrary smooth asymptotically flat collapse.
+
+<details>
+<summary>Search queries</summary>
+
+- 2026 weak cosmic censorship naked singularities Einstein scalar field Hölder stability perturbations beyond spherical symmetry
+- December 2026 generic weak cosmic censorship gravitational collapse regular asymptotically flat data
+
+
+</details>
 
 ### 2026-10-14
 

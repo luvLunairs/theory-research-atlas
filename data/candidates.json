@@ -1719,12 +1719,14 @@
     "kind": "literature_open",
     "statement": "Does there exist S contained in {0,...,74}^2 with |S|=150 such that (x_j-x_i)(y_k-y_i)-(x_k-x_i)(y_j-y_i) is nonzero for every three distinct points of S? A construction attains the row-count upper bound; an impossibility proof must cover all configurations.",
     "source_ids": [
-      "SRC-MATH-201"
+      "SRC-MATH-201",
+      "SRC-MATH-952",
+      "SRC-MATH-953"
     ],
-    "source_locator": "Introduction and maintained frontier entries for n=71,73,74,76; summary-table date 2026-09-11.",
-    "status": "open_after_scoped_check",
-    "status_basis": "The author-maintained frontier records all sizes 2 through 74 and size 76, but no size 75. Searches for a size-75 construction or impossibility result found no authoritative resolution by 2026-10-14. This is an open-status inference from a dated frontier gap, not an explicit theorem of open status.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Flammenkamp, “Solution for n=75”, row 75 of the configuration table and the first record of n75_rct4.few.",
+    "status": "resolved",
+    "status_basis": "On 24 December Flammenkamp recorded a construction by Samridh. The published coordinates give 150 distinct grid points with no collinear triple, attaining the upper bound of two points per row.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "a-150-point-no-three-in-line-configuration-on-a-75-by-75-grid",
     "proposed_card": true,
@@ -1777,12 +1779,13 @@
     "source_ids": [
       "SRC-MATH-204",
       "SRC-MATH-205",
-      "SRC-REVIEW-901"
+      "SRC-REVIEW-901",
+      "SRC-MATH-954"
     ],
-    "source_locator": "Monji et al. v1, Table 5 and Section 5; Sudermann-Merx v1, Section 7 and Appendix A, Table 11; v2, Sections 4.1, 5.6 and 7, and Appendix A, Table 11.",
+    "source_locator": "Monji et al., Table 5. Sudermann-Merx, v1 and v2, Appendix A, Table 11, and v3, §§4.7, 5.1 and 6.",
     "status": "open_after_scoped_check",
-    "status_basis": "Both inspected preprints leave unrestricted n=10 optimality unresolved; the 2026 paper supplies an exact incumbent. A scoped search through 2026-10-14 found no authoritative matching global bound. Inspection of Sudermann-Merx v2 on 2026-10-17 confirmed that n=10 certification remains a stated open direction and clarified the numerical precision of the reported optimization certificates. Solver-tolerance discrepancies in the 2025 paper are retained as unresolved numerical evidence.",
-    "last_checked": "2026-10-17",
+    "status_basis": "Sudermann-Merx’s third version gives exact coordinates and a numerical upper estimate for ten points. The scoped search found no matching rigorous upper bound over the full configuration space.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "the-exact-ten-point-heilbronn-number-in-the-unit-square",
     "proposed_card": true,
@@ -1887,12 +1890,13 @@
     "statement": "Curator-proposed subproblem, pending assessment: Prove or disprove the n=10 case of Monji, Modir and Kocuk's Conjecture 1: every ten-point configuration attaining H_10 in the closed unit square has exactly two points on each of its four closed sides. A corner lies on two sides; this formulation must not be replaced without proof by a claim of eight distinct boundary points.",
     "source_ids": [
       "SRC-MATH-204",
-      "SRC-MATH-205"
+      "SRC-MATH-205",
+      "SRC-MATH-954"
     ],
-    "source_locator": "Monji et al., Section 3.2.3, Conjecture 1; Sudermann-Merx, Section 3.5, Remark 11.",
+    "source_locator": "Monji et al., §3.2.3, Conjecture 1. Sudermann-Merx, v1, Remark 11, and v3, §4.7.",
     "status": "unverified",
-    "status_basis": "The restriction to n=10 remains a curator-proposed subproblem. Both source scopes were reread: later comments about larger noncertified configurations do not disprove this case, and corner incidence must be counted by sides. Separate novelty and current openness of n=10 remain unverified.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Sudermann-Merx still describes the two-points-per-side assumption as unproved. His unrestricted search does not establish that every maximizer satisfies it. The ten-point specialization remains a curator proposal.",
+    "last_checked": "2026-12-26",
     "curator_origin": true,
     "duplicate_key": "two-points-on-each-side-in-every-optimal-ten-point-heilbronn-configuration",
     "proposed_card": false,
@@ -2418,12 +2422,16 @@
     "statement": "Does every nontrivial zero of the meromorphic continuation of the Riemann zeta function have real part 1/2?",
     "source_ids": [
       "SRC-LAND-302",
-      "SRC-LAND-301"
+      "SRC-LAND-301",
+      "SRC-LAND-950",
+      "SRC-LAND-944",
+      "SRC-LAND-951",
+      "SRC-LAND-952"
     ],
-    "source_locator": "Bombieri, opening formulation; Clay current unsolved list.",
-    "status": "source_reports_open",
-    "status_basis": "Clay lists the full hypothesis as unsolved. Estimates in a smaller region or checks to finite height do not resolve it.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Bombieri, p. 1. Alpöge, announcement. Sutherland, “What was verified”. Clay, 23 December update.",
+    "status": "unverified",
+    "status_basis": "Levent Alpöge announced a Lean proof with Claude on 20 November. Andrew Sutherland reports independent kernel and statement checks for the full Riemann hypothesis and a further December check of a separate formalization. Clay now lists the problem as active. Its 23 December update describes the continuing work of understanding the proofs. The atlas records the external checks pending specialist assessment.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "riemann-hypothesis",
     "proposed_card": false,
@@ -2443,12 +2451,15 @@
     "statement": "For every elliptic curve E over Q, does ord at s=1 of L(E,s) equal rank E(Q)? This record concerns the rank equality; the leading-coefficient formula is a separate refinement.",
     "source_ids": [
       "SRC-LAND-303",
-      "SRC-LAND-301"
+      "SRC-LAND-301",
+      "SRC-LAND-953",
+      "SRC-LAND-954",
+      "SRC-LAND-952"
     ],
-    "source_locator": "Wiles, p. 2, displayed conjecture; Clay current unsolved list.",
-    "status": "source_reports_open",
-    "status_basis": "Clay lists BSD as unsolved. The all-curve rank statement is not replaced by a numerical fit or a theorem for a restricted rank.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Wiles, p. 2. OpenAI, rank statement. Sutherland, BSD.lean row. Clay, 23 December update.",
+    "status": "unverified",
+    "status_basis": "OpenAI’s 19 December manuscript claims the rank equality for every elliptic curve over the rationals. Andrew Sutherland reports that all eight checks of the weakBSD theorem passed, with a repeat on 24 December. Clay lists the problem as active and discusses ongoing evaluation in its 23 December update. The general leading-coefficient formula is a separate question.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "birch-and-swinnerton-dyer-rank-conjecture-over-q",
     "proposed_card": false,
@@ -2524,12 +2535,14 @@
       "SRC-LAND-301",
       "SRC-LAND-904",
       "SRC-LAND-905",
-      "SRC-LAND-906"
+      "SRC-LAND-906",
+      "SRC-LAND-958",
+      "SRC-LAND-959"
     ],
-    "source_locator": "Fefferman, alternative A, conditions (1)–(4), (6) and (7). For the unforced claim see Alpöge and Buckmaster, Theorem 1.1 and the release notes.",
+    "source_locator": "Fefferman, alternative A, conditions (1)–(4), (6) and (7). Alpöge and Buckmaster, Theorem 1.1 and repository README. Lei and Ren, abstract on the forced case.",
     "status": "unverified",
-    "status_basis": "Fefferman’s alternative A sets the force to zero. OpenAI’s September construction uses an external force. In November Alpöge and Buckmaster claimed an unforced whole-space counterexample with compactly supported data. Their release omits the certificate and its computation. The unforced claim awaits independent assessment.",
-    "last_checked": "2026-11-26",
+    "status_basis": "Clay lists Navier–Stokes as active. Lei and Ren’s 30 November preprint gives a simplified argument for blow-up with a smooth applied force. The separate unforced claim of Alpöge and Buckmaster depends on a computational certificate. Their repository still omitted that certificate and the external interval-arithmetic check on 26 December.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "three-dimensional-navier-stokes-global-regularity",
     "proposed_card": false,
@@ -2564,12 +2577,15 @@
       "SRC-LAND-941",
       "SRC-LAND-942",
       "SRC-LAND-943",
-      "SRC-LAND-944"
+      "SRC-LAND-944",
+      "SRC-LAND-960",
+      "SRC-LAND-961",
+      "SRC-LAND-962"
     ],
     "source_locator": "Tao, Landau problem 1. Oliveira e Silva, Herzog and Pardi, §2 and Table 5. Bhowmik and Grimmelt, introduction. See the dated literature check for the recent claims and their versions.",
     "status": "open_after_scoped_check",
-    "status_basis": "The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.",
-    "last_checked": "2026-11-29",
+    "status_basis": "The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "even-goldbach-conjecture",
     "proposed_card": true,
@@ -2587,12 +2603,15 @@
     "statement": "Are there infinitely many primes p such that p+2 is prime?",
     "source_ids": [
       "SRC-LAND-310",
-      "SRC-LAND-307"
+      "SRC-LAND-307",
+      "SRC-LAND-955",
+      "SRC-LAND-956",
+      "SRC-LAND-957"
     ],
-    "source_locator": "Tao, Landau list item 2; Hilbert Problem 8.",
-    "status": "source_reports_open",
-    "status_basis": "The author-maintained exposition presents this as open. The scoped 2026 search found no accepted resolution in the inspected authoritative material; bounded gaps and computed prime pairs do not prove gap two infinitely often.",
-    "last_checked": "2026-10-14",
+    "source_locator": "Tao, Landau problem 2. Song and Yue, abstract. Ebadi, Hypothesis 7.11.",
+    "status": "open_after_scoped_check",
+    "status_basis": "Song and Yue’s December preprint reports infinitely many consecutive prime gaps at most 176. Ebadi’s 15 December manuscript explicitly leaves Hypothesis 7.11 open in the fixed-gap argument. The scoped search found no accepted proof of infinitely many gaps of exactly two.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "twin-prime-conjecture",
     "proposed_card": false,
@@ -3104,12 +3123,14 @@
     "kind": "literature_open",
     "statement": "For every smooth embedding S³→S⁴, is the closure of each complementary component diffeomorphic to the standard D⁴?",
     "source_ids": [
-      "SRC-MATH-303"
+      "SRC-MATH-303",
+      "SRC-MATH-950",
+      "SRC-MATH-951"
     ],
-    "source_locator": "K3 Problem 4.23; PDF p. 209.",
-    "status": "source_reports_open",
-    "status_basis": "The 2026 K3 author version retains this question; scoped searches did not establish a general resolution. This is source-reported open status. The topological Schoenflies theorem does not settle this smooth assertion.",
-    "last_checked": "2026-10-14",
+    "source_locator": "K3, Problem 4.23. OpenAI, discussion of Schoenflies. Ren, 5 December commentary.",
+    "status": "open_after_scoped_check",
+    "status_basis": "The December exotic four-sphere manuscript explicitly states that its punctured examples cannot occur on either side of a smoothly embedded three-sphere in the standard four-sphere. Qiuyu Ren also distinguishes these examples from a Schoenflies counterexample. The scoped search found no resolution for arbitrary smooth embeddings.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "math:smooth:four:dimensional:schoenflies:conjecture",
     "proposed_card": false,
@@ -10728,12 +10749,14 @@
     "kind": "literature_open",
     "statement": "Does a term-rewriting system have unique normal forms when its left-hand sides do not overlap under unification with infinite terms?",
     "source_ids": [
-      "SRC-FORMAL-474"
+      "SRC-FORMAL-474",
+      "SRC-FORMAL-950",
+      "SRC-FORMAL-951"
     ],
-    "source_locator": "Problem 79",
-    "status": "unverified",
-    "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "source_locator": "RTA Problem 79. Kahrs and Smith, abstract. Rahnama, v2, §1 and the counterexample to Lemma 64.",
+    "status": "conflicting",
+    "status_basis": "Kahrs and Smith claimed a positive answer in 2016. Rahnama reports a mechanized counterexample to Lemma 64 of their proof. It challenges the argument while leaving the unique-normal-form statement undecided by that example.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:485:unique-normal-forms-under-infinitary-nonoverlap",
     "proposed_card": false,
@@ -10839,12 +10862,13 @@
     "kind": "literature_open",
     "statement": "Does every automatic group admit a finite convergent string-rewriting presentation?",
     "source_ids": [
-      "SRC-FORMAL-479"
+      "SRC-FORMAL-479",
+      "SRC-MATH-601"
     ],
-    "source_locator": "Problem 91",
+    "source_locator": "RTA Problem 91, first question. Gray and Linton, abstract and introduction.",
     "status": "unverified",
-    "status_basis": "The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Gray and Linton obtain finite complete rewriting systems for several classes of groups. Their theorems do not cover all automatic groups, and one construction allows a free product with an additional free group. The general implication still needs a status check.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "formal:490:finite-convergent-presentations-of-automatic-groups",
     "proposed_card": false,
@@ -12666,12 +12690,14 @@
     "kind": "literature_open",
     "statement": "Formulate and establish weak cosmic censorship for generic regular gravitational-collapse data: exclude singularities visible from distant observers under explicit matter and asymptotic assumptions.",
     "source_ids": [
-      "SRC-MODEL-405"
+      "SRC-MODEL-405",
+      "SRC-MODEL-950",
+      "SRC-MODEL-951"
     ],
     "source_locator": "§2.1",
     "status": "unverified",
-    "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Recent results depend on the topology of the perturbations. Zheng reports stability of particular spherically symmetric naked singularities in a localized Hölder topology. An and Wu find arbitrarily small anisotropic perturbations that form trapped surfaces in a different setting. The unrestricted generic-collapse question still needs a choice of data class and matter model.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:weak-cosmic-censorship-for-generic-collapse",
     "proposed_card": false,
@@ -12693,12 +12719,15 @@
     "statement": "Determine whether the maximal Cauchy development of generic vacuum data is inextendible in an explicitly chosen regularity class.",
     "source_ids": [
       "SRC-MODEL-405",
-      "SRC-MODEL-610"
+      "SRC-MODEL-610",
+      "SRC-MODEL-952",
+      "SRC-MODEL-411",
+      "SRC-MODEL-953"
     ],
     "source_locator": "§2.1",
     "status": "unverified",
-    "status_basis": "The 2025 review confirms ongoing distinctions between formulations. Genericity, topology of data and extension regularity must be fixed before the general indexed target has a single status.",
-    "last_checked": "2026-10-14",
+    "status_basis": "The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:strong-cosmic-censorship-for-generic-vacuum-initial-data",
     "proposed_card": false,
@@ -12776,12 +12805,14 @@
     "kind": "literature_open",
     "statement": "Do generic asymptotically flat vacuum data disperse or approach, in the exterior, finitely many separating Kerr black holes?",
     "source_ids": [
-      "SRC-MODEL-405"
+      "SRC-MODEL-405",
+      "SRC-MODEL-411",
+      "SRC-MODEL-954"
     ],
     "source_locator": "§2.4, The Final State Conjecture",
     "status": "unverified",
-    "status_basis": "The historical source matches the indexed question. Targeted keyword searches did not establish a later primary result resolving its full scope; present-day openness remains unverified.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Hintz reports stability near a single subextremal Kerr exterior under explicit decay assumptions. Shen and Wan construct vacuum data that develop several causally independent trapped regions. Whether those regions merge or yield distinct late-time black holes remains a separate question. The sources leave the generic large-data conjecture unsettled.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:penrose-s-final-state-conjecture",
     "proposed_card": false,
@@ -12991,12 +13022,14 @@
     "statement": "Establish conditions under which generic expanding spatially inhomogeneous cosmologies with positive cosmological constant approach de Sitter behaviour.",
     "source_ids": [
       "SRC-MODEL-405",
-      "SRC-MODEL-610"
+      "SRC-MODEL-610",
+      "SRC-MODEL-955",
+      "SRC-MODEL-956"
     ],
     "source_locator": "§3.6",
     "status": "unverified",
-    "status_basis": "Special-model and perturbative theorems do not settle the unqualified generic inhomogeneous target. Matter, completeness and convergence hypotheses still require selection.",
-    "last_checked": "2026-10-14",
+    "status_basis": "Creminelli and coauthors allow large initial density fluctuations under symmetry and energy conditions and obtain de Sitter behaviour on arbitrarily large regions. Leimbacher treats perturbations of vacuum de Sitter space and describes their conformal boundary. Both results leave open the choice of conditions for a generic inhomogeneous cosmology and the region on which convergence should hold.",
+    "last_checked": "2026-12-26",
     "curator_origin": false,
     "duplicate_key": "phys.grav:cosmic-no-hair-beyond-homogeneous-or-small-data-models",
     "proposed_card": false,

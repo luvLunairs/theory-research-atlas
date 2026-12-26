@@ -408,9 +408,11 @@
     "note": {
       "coverage": "Ramsey, no-three-in-line and Heilbronn targets offer finite parameters and independently checkable witnesses. Bounded milestones are curator proposals whose novelty and feasibility remain unverified.",
       "gaps": "These entries do not cover all open Ramsey numbers, lattice configurations or Heilbronn variants. Ramsey parameters share methods but have different forbidden subgraphs and witnesses.",
-      "status_limits": "No-three-in-line size 75 is inferred from the maintained frontier gap, not explicitly certified open by an exhaustive literature audit. Heilbronn source tolerances and the strongest unrestricted upper bound require further review. The seed neighborhoods proposed in the graph cards have not been checked for prior exhaustion.",
+      "status_limits": "The size-75 no-three-in-line problem has a published construction. For ten-point Heilbronn, the numerical upper estimate still lacks a rigorous certificate. The proposed graph search neighborhoods have not been checked for prior exhaustion.",
       "source_ids": [
-        "SRC-MATH-001"
+        "SRC-MATH-001",
+        "SRC-MATH-201",
+        "SRC-MATH-954"
       ]
     }
   },

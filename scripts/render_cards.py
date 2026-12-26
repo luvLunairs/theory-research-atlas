@@ -12,7 +12,7 @@ PRIORITIES = {
     'priority_trial': 'Priority for a later trial',
     'preparation_required': 'Preparation needed',
     'exploratory': 'Exploratory',
-    'unassessed': 'Not yet assessed',
+    'unassessed': 'No trial priority assigned',
 }
 KINDS = {
     'known_result_calibration': 'Known-result calibration',

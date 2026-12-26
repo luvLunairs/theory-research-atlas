@@ -17,7 +17,7 @@ Can every even number from 4 onward be split into two primes? For example, 4 = 2
 | Primary field | [Analytic number theory](../domains/math.md#math-num-analytic) |
 | Related fields | None recorded |
 | Task origin | [Literature-origin question](../evidence-policy.md) |
-| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-11-29 |
+| Current status | [Open after a scoped check](../evidence-policy.md) · checked 2026-12-26 |
 | AI suitability | [Preparation needed](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -105,7 +105,7 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 
 ## Evidence and context
 
-**Status basis:** The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.
+**Status basis:** The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.
 
 [Dated literature checks and remaining limits](../candidates/Q-LAND-306.md#literature-checks). These are editorial evidence checks, not signed expert reviews.
 
@@ -123,7 +123,7 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
   - **Relevant sections:** Mathematics of Computation 83, 2033–2060. Abstract, §2 and Table 5.
   - **Source limitations:** The verification ends at a finite inclusive bound. Table 5 records the information available at publication.
 - [Goldbach Verification Network: public verification board](../sources.md#src-land-931). Goldbach Verification Network. 2026. [Read source](https://goldbach.net01.io/board).
-  - **Relevant sections:** Snapshot headed 28 November 2026, 17:40 UTC. Progress and Top 30 ridges, first row.
+  - **Relevant sections:** Board snapshots on 28 November at 17:40 UTC and 25 December 2026 at 17:21 UTC. Progress and Top 30 ridges, first row.
   - **Source limitations:** The page changes. Its live counters and individual rows are reports by the project. Independent replay and complete coverage up to 5 × 10^18 have not been established here.
 - [The ternary Goldbach conjecture is true](../sources.md#src-land-932). H. A. Helfgott. 2013. [Read source](https://arxiv.org/abs/1312.7748).
   - **Relevant sections:** Abstract and introduction. Submitted in 2013, revised January 2014.
@@ -164,6 +164,15 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 - [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944). Andrew Sutherland. 2026. [Read source](https://math.mit.edu/~drew/grh/index.html).
   - **Relevant sections:** 27 November 2026 update. Summary and five statements under “What was verified”.
   - **Source limitations:** The checked statements concern zeros of L-functions. The checks do not cover the Goldbach arguments, the spectral assumptions of Jiamin Li and Jianya Liu, or the binary conjecture.
+- [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960). Jing-Jing Huang; Huixi Li. 2020. [Read source](https://arxiv.org/pdf/2005.03811).
+  - **Relevant sections:** Pages 4–5, Corollary 1 and following remark.
+  - **Source limitations:** The hypothesis is additional. The corollary on its own does not handle every even integer.
+- [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961). Marco Cantarini. 2026. [Read source](https://arxiv.org/abs/2607.09110v2).
+  - **Relevant sections:** Version 2, 9 December, abstract.
+  - **Source limitations:** Cancellation in a signed average need not bound the error at each even integer.
+- [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962). Yilin Liu. 2026. [Read source](https://hexagonmath.org/2611.00788v1).
+  - **Relevant sections:** Version 1, abstract and authorship disclosure.
+  - **Source limitations:** This AI-assisted preprint concerns R. The argument does not decide the alternative hypothesis S or the binary Goldbach conjecture.
 
 ### Known results and partial progress
 
@@ -172,6 +181,7 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 - Almost all even integers. Bhowmik and Grimmelt survey the unconditional bound E(X) ≪ X^(1−δ) for some δ &gt; 0. Exceptions have density zero, but the bound can grow with X. Zhao’s revised preprint reports E(X) ≪ X^(7/10) with an ineffective constant.
 - Intervals. Chirre and Hagen proved, on the Riemann hypothesis (RH), that for every real x ≥ 2 the interval (x, x + 123(log x)^2] contains a sum of two odd primes. This gives one representable number per interval. The positions of other even numbers in the same interval remain unrestricted.
 - Status of the zero hypotheses. On 27 November Andrew Sutherland reported independent formal checks of RH and the corresponding zero statements for Dirichlet L-functions. This supplies separate evidence for the RH inputs in the cited papers. Each downstream argument, and any additional spectral hypothesis, still needs to be assessed on its own terms.
+- A sufficient condition. Huang and Li’s Corollary 1 would give a representation for every sufficiently large even N from their distribution hypothesis for Λ(n)μ(N−n) at level N^θ′, with 1/2 &lt; θ′ &lt; 1. Their remark allows the residue class n ≡ N modulo q for (q,N) = 1. Covering smaller N also requires a usable threshold and a complete check below it.
 
 **Research value:** Goldbach asks whether the primes form an additive basis of order two for the even integers from 4 onward. Its force lies in the word “every”: estimates on average and very long runs of examples leave room for a single exception.
 
@@ -181,9 +191,9 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 
 ### Scope of the status check
 
-**Finding:** The peer-reviewed 2026 literature treats the binary conjecture as open. A search through 29 November found finite verification, exceptional-set bounds and results with additional hypotheses. The authors withdrew a November claim of a general proof on 21 November. No accepted proof or counterexample was identified.
+**Finding:** The December check found no accepted proof or counterexample. Huang and Li give a sufficient distribution estimate for all sufficiently large even integers. Cantarini studies weighted averages under additional hypotheses. Liu challenges an auxiliary spectral assumption. The November proof claim remains withdrawn.
 
-**Search limits:** Search of selected journal articles, preprints, author records and computing projects. No independent replay of large computations or adjudication of the new analytic arguments.
+**Search limits:** The recent preprints have not been independently refereed here. The live computation has not been replayed. Neither weighted averages nor a partial search exclude all exceptions.
 
 <details>
 <summary>Literature references checked</summary>
@@ -196,6 +206,10 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 - Goldbach numbers in short intervals 123 November 2026 under RH
 - explicit Chen threshold 32.7 29.28 2026 Wang
 - November 2026 Dirichlet GRH Andrew Sutherland verification
+- binary Goldbach conjecture December 2026 proof withdrawal
+- Huang Li Goldbach Elliott Halberstam twisted Möbius Cantarini
+- Goldbach Li Liu hypothesis R Dirichlet GRH
+- Goldbach Verification Network December 2026
 
 **Sources checked:**
 
@@ -216,13 +230,17 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 - [An explicit form of Chen’s theorem with threshold exp(exp(29.28))](../sources.md#src-land-942)
 - [The Goldbach exceptional set: an exponent 7/12 and conditional refinement](../sources.md#src-land-943)
 - [Verification files for the Lean proof of the Riemann Hypothesis](../sources.md#src-land-944)
+- [On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture](../sources.md#src-land-960)
+- [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](../sources.md#src-land-961)
+- [Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH](../sources.md#src-land-962)
 
 </details>
 
 <details>
 <summary>Previous attempts and public records</summary>
 
-- Live computation. The Goldbach Verification Network board at 17:40 UTC on 28 November reported a forward search from 4 × 10^18 to about 4.156250 × 10^18 and a reverse search from 5 × 10^18 down to about 4.998141 × 10^18. The two reported ranges leave a gap. Its reported minimum for the calibration task was transcribed from that snapshot.
+- Live computation. The Goldbach Verification Network board at 17:40 UTC on 28 November reported a forward search from 4 × 10^18 to about 4.156250 × 10^18 and a reverse search from 5 × 10^18 down to about 4.998141 × 10^18. The two reported ranges leave a gap. Its reported minimum for the calibration task was transcribed from that snapshot. The 25 December snapshot still showed separated ranges and the same calibration row.
+- Two limits on analytic arguments. Cantarini’s conditional signed averages over the additive parameter do not yield the pointwise control in Huang and Li. Under Dirichlet GRH, Yilin Liu reports failures of Li and Liu’s hypothesis R even at integers with many representations. This objection leaves the alternative hypothesis S and Goldbach itself undecided.
 - Exceptional-set preprints. Schiavone reports exponent 23/33 + ε and identifies the analytic step connecting Zhao’s estimates to a finite check as requiring independent review. Pintz and Althöfer give 7/12 + ε under a common fixed zero-free half-plane. Under Dirichlet GRH, Goldston’s older estimate already gives E(X) ≪ X^(1/2)(log X)^3. Huixi Li and Zhixin Liu report E(X) ≪Θ X^(1/2)(log X)^100 under a common bound Θ &lt; 11/12 on the real parts of nontrivial Dirichlet zeros, with 1/2 ≤ Θ. These estimates address how many exceptions could remain.
 - Recent refinements. Xinjun Wang reports a cutoff of exp(exp(29.28)) for a prime plus an almost prime. Anton Vynohradov’s v2, crediting an independent refinement by He Li, claims under RH that (x, x + (log x)^2] contains a Goldbach number for x ≥ r, where r + (log r)^2 = 6 and r &gt; 4. The change in starting point matters. Both are preprint claims.
 - Conditional binary result. On 13 November Jiamin Li and Jianya Liu reported a route for sufficiently large even N, assuming Dirichlet GRH and one of two additional spectral hypotheses. Their extra condition and the finite range remain separate obligations.
@@ -238,7 +256,7 @@ Is every even integer N&gt;2 expressible as p+q for primes p and q, with equalit
 - Christian Goldbach
 - Leonhard Euler
 
-**Suggested citation:** Credit the 1742 Goldbach–Euler correspondence for the origin. Cite Oliveira e Silva, Herzog and Pardi (2014) for finite coverage, and the relevant named authors and versions below for analytic bounds, conjectural refinements or verification data.
+**Suggested citation:** Credit the 1742 Goldbach–Euler correspondence for the origin. Cite Oliveira e Silva, Herzog and Pardi (2014) for finite coverage, and the relevant named authors and versions below for analytic bounds, conjectural refinements or verification data. For the distribution criterion cite Huang and Li (2020), Corollary 1. For the recent qualifications cite Cantarini (v2) and Yilin Liu (v1).
 
 **Editorial credit:** Theory Research Atlas. AI assistance with literature search and editorial comparison.
 
@@ -304,6 +322,7 @@ No project attempts or human reviews have been recorded.
 | Date | Change |
 | --- | --- |
 | 2026-11-29 | Expanded the existing candidate into a full card with a dated literature check, verification criteria and four tasks for independent work. |
+| 2026-12-26 | Added the twisted distribution criterion, the scope of two recent preprints and a second reading of the live verification board. |
 
 </details>
 

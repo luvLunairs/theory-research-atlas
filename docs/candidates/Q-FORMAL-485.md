@@ -10,27 +10,27 @@ Does a term-rewriting system have unique normal forms when its left-hand sides d
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Conflicting evidence. **Last checked:** 2026-12-26.
 
-**Status basis:** The inspected source poses this question. A comprehensive search for later resolutions has not been completed; current openness is not asserted.
+**Status basis:** Kahrs and Smith claimed a positive answer in 2016. Rahnama reports a mechanized counterexample to Lemma 64 of their proof. It challenges the argument while leaving the unique-normal-form statement undecided by that example.
 
-**Statement check:** Source located. **Status check:** Source report only.
+**Statement check:** Source located. **Status check:** Later literature checked.
 
-**Source date and freshness:** The entry was first dated 1995; later references on the page do not constitute a current-status audit.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** This is a source-defined research question, not a claim that a solution or a manageable research route is known.
+**Scope limits:** RTA Problem 79. Distinguish a counterexample to an auxiliary simulation lemma from a system with two distinct normal forms.
 
 **Information still needed**
 
-- The source includes nonduplicating special cases; establish the exact normal-form equivalence notion and check later results.
+- Check for a repair or an independent proof. The mechanization was not rerun here.
 
 **Primary branch:** [Programming languages and verification theory](../domains/cs.md#cs-semantics). **Related branches:** None recorded.
 
-**Sources:** [RTA Problem 79: Unique normal forms under infinitary nonoverlap](../sources.md#src-formal-474).
+**Sources:** [RTA Problem 79: Unique normal forms under infinitary nonoverlap](../sources.md#src-formal-474); [Non-omega-overlapping TRSs are UN](../sources.md#src-formal-950); [A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-ω-overlapping term rewriting systems have unique normal forms, and its implications for automated provers](../sources.md#src-formal-951).
 
-**Exact locator:** Problem 79
+**Exact locator:** RTA Problem 79. Kahrs and Smith, abstract. Rahnama, v2, §1 and the counterexample to Lemma 64.
 
-**Potential difficulty:** Unknown. The source identifies an unresolved research target; its present difficulty has not been independently assessed.
+**Potential difficulty:** Unknown. The reported gap in the published proof leaves the difficulty of a repair unclear.
 
 **Possible AI role:** After definitions and present status are checked, enumerate bounded terms and reduction peaks, search for finite counterexamples, and help formalize candidate lemmas. Bounded enumeration cannot certify general confluence or decidability.
 
@@ -38,13 +38,42 @@ Does a term-rewriting system have unique normal forms when its left-hand sides d
 
 **Resource expectations:** No physical experiment or external dataset is intrinsic. Term enumeration can grow exponentially; proof-assistant and expert-review effort are unestimated.
 
-**Assessment:** 2026-10-14; untested forecast. **Uncertainty:** No model has been tested. Current status, useful subcases and feasible computational scale require further review.
+**Assessment:** 2026-12-26; untested forecast. **Uncertainty:** No model has been tested. Current status, useful subcases and feasible computational scale require further review.
 
 **Further work:** resolve the statement and status questions above before planning an attempt. **Human review:** Pending.
 
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Matched.
+
+**Recorded status:** Unverified → Conflicting evidence.
+
+Kahrs and Smith claimed a positive answer in 2016. Rahnama reports a mechanized counterexample to Lemma 64 of their proof. It challenges the argument while leaving the unique-normal-form statement undecided by that example.
+
+**Search scope:** RTA Problem 79. Distinguish a counterexample to an auxiliary simulation lemma from a system with two distinct normal forms.
+
+**Inspected evidence**
+
+- [RTA Problem 79: Unique normal forms under infinitary nonoverlap](../sources.md#src-formal-474) — Problem 79, Mizuhito Ogawa (1995). The question concerns overlap under unification that allows infinite terms.
+- [Non-omega-overlapping TRSs are UN](../sources.md#src-formal-950) — FSCD 2016, abstract. The authors claim unique normal forms for non-ω-overlapping systems.
+- [A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-ω-overlapping term rewriting systems have unique normal forms, and its implications for automated provers](../sources.md#src-formal-951) — Version 2, abstract and §1. The author reports a three-term counterexample to Lemma 64 and explains why the published proof depends on it.
+
+**Limits and remaining work**
+
+- Check for a repair or an independent proof. The mechanization was not rerun here.
+
+<details>
+<summary>Search queries</summary>
+
+- RTA 79 non omega overlapping unique normal forms Kahrs Smith
+- Rahnama Lemma 64 unique normal forms repair
+
+
+</details>
 
 ### 2026-10-14
 

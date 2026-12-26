@@ -10,12 +10,12 @@ A reported resolution awaiting scrutiny is kept distinct from an accepted soluti
 
 | No. | Problem | Status | Research records |
 | --- | --- | --- | --- |
-| 1 | [Birch and Swinnerton-Dyer](#millennium-01) | Open | [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) |
+| 1 | [Birch and Swinnerton-Dyer](#millennium-01) | Claimed resolution under review | [Birch and Swinnerton-Dyer rank conjecture over Q](candidates/Q-LAND-302.md) |
 | 2 | [Hodge](#millennium-02) | Open | [Rational Hodge conjecture](candidates/Q-LAND-303.md) |
 | 3 | [Navier-Stokes](#millennium-03) | Claimed resolution under review | [Three-dimensional Navier–Stokes global regularity without forcing](candidates/Q-LAND-305.md) |
 | 4 | [P versus NP](#millennium-04) | Open | [P versus NP](candidates/Q-LAND-304.md) |
 | 5 | [Poincare](#millennium-05) | Resolved | Historical context; no separate candidate yet |
-| 6 | [Riemann hypothesis](#millennium-06) | Open | [Riemann hypothesis](candidates/Q-LAND-301.md) |
+| 6 | [Riemann hypothesis](#millennium-06) | Claimed resolution under review | [Riemann hypothesis](candidates/Q-LAND-301.md) |
 | 7 | [Yang-Mills existence and mass gap](#millennium-07) | Open | [Yang-Mills existence and a mass gap in four dimensions](candidates/Q-MODEL-004.md) |
 
 <a id="millennium-01"></a>
@@ -25,13 +25,13 @@ A reported resolution awaiting scrutiny is kept distinct from an accepted soluti
 
 Arithmetic of elliptic curves and special L-values.
 
-**Status:** Open. Clay retains the unsolved classification.
+**Status:** Claimed resolution under review. OpenAI’s 19 December manuscript claims the rank equality for every elliptic curve over the rationals. Andrew Sutherland reports that all eight checks of the weakBSD theorem passed, with a repeat on 24 December. Clay lists the problem as active and discusses ongoing evaluation in its 23 December update. The general leading-coefficient formula is a separate question.
 
-**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [The Birch and Swinnerton-Dyer Conjecture](sources.md#src-land-303).
+**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [The Birch and Swinnerton-Dyer Conjecture](sources.md#src-land-303); [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](sources.md#src-land-953); [Lean exports of OpenAI’s proofs of weak BSD and related results](sources.md#src-land-954); [Millennium Prize Problems Update](sources.md#src-land-952).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Active problems. Wiles, p. 2. OpenAI, rank statement. Sutherland, BSD.lean row. Clay, 23 December update.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -42,13 +42,13 @@ Arithmetic of elliptic curves and special L-values.
 
 Algebraic cycles representing rational Hodge classes.
 
-**Status:** Open. Clay retains the unsolved classification.
+**Status:** Open. Clay lists this problem as unsolved.
 
 **Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [The Hodge Conjecture](sources.md#src-land-304).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Unsolved problems. See also the official Hodge problem description.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -59,13 +59,13 @@ Algebraic cycles representing rational Hodge classes.
 
 Existence and regularity alternatives for three-dimensional incompressible flow.
 
-**Status:** Claimed resolution under review. Clay acknowledged an apparent settlement in September. The September construction uses an external force. An October preprint questions whether its written argument matches its formalization. In November Alpöge and Buckmaster claimed blow-up without forcing. Their release omits the computational certificate. The inspected Clay records give no final prize decision.
+**Status:** Claimed resolution under review. Clay lists the problem as active. Lei and Ren present a simplified argument for forced flow. An earlier critique questioned the correspondence between the September manuscript and its formalization. For the separate unforced claim, Alpöge and Buckmaster’s repository still lacked the computational certificate on 26 December.
 
-**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [Existence and Smoothness of the Navier-Stokes Equation](sources.md#src-land-306); [Navier-Stokes Announcement](sources.md#src-math-015); [On the Navier–Stokes Millennium Prize Problem](sources.md#src-land-904); [Finite-time blow-up for the Navier–Stokes equations](sources.md#src-land-905); [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](sources.md#src-land-906).
+**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [Existence and Smoothness of the Navier-Stokes Equation](sources.md#src-land-306); [Navier-Stokes Announcement](sources.md#src-math-015); [On the Navier–Stokes Millennium Prize Problem](sources.md#src-land-904); [Finite-time blow-up for the Navier–Stokes equations](sources.md#src-land-905); [Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](sources.md#src-land-906); [Navier-Stokes Equation](sources.md#src-land-958); [A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing](sources.md#src-land-959).
 
-**Locator:** Fefferman, alternatives A–D. Clay, 11 September notice. OpenAI, 8 September announcement. Bastounis and coauthors, abstract. Alpöge and Buckmaster, 20 November release notes.
+**Locator:** Clay, Active problems. Fefferman, alternative A, conditions (1)–(4), (6) and (7). Alpöge and Buckmaster, Theorem 1.1 and repository README. Lei and Ren, abstract on the forced case.
 
-**Checked:** 2026-11-26.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -76,13 +76,13 @@ Existence and regularity alternatives for three-dimensional incompressible flow.
 
 Deterministic versus nondeterministic polynomial time.
 
-**Status:** Open. Clay retains the unsolved classification.
+**Status:** Open. Clay lists this problem as unsolved.
 
 **Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [The P versus NP Problem](sources.md#src-land-305).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Unsolved problems. See also the official P versus NP description.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -97,9 +97,9 @@ Closed simply connected topological three-manifolds and the three-sphere.
 
 **Sources:** [The Millennium Prize Problems](sources.md#src-land-301).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Solved problems.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -110,13 +110,13 @@ Closed simply connected topological three-manifolds and the three-sphere.
 
 Nontrivial zeros of the Riemann zeta function.
 
-**Status:** Open. Clay retains the unsolved classification.
+**Status:** Claimed resolution under review. Levent Alpöge announced a Lean proof with Claude on 20 November. Andrew Sutherland reports independent kernel and statement checks for the full Riemann hypothesis and a further December check of a separate formalization. Clay now lists the problem as active. Its 23 December update describes the continuing work of understanding the proofs. The atlas records the external checks pending specialist assessment.
 
-**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [Riemann Hypothesis: official problem description](sources.md#src-land-302).
+**Sources:** [The Millennium Prize Problems](sources.md#src-land-301); [Riemann Hypothesis: official problem description](sources.md#src-land-302); [Announcement of a formal proof of the Riemann hypothesis](sources.md#src-land-950); [Verification files for the Lean proof of the Riemann Hypothesis](sources.md#src-land-944); [The extended Riemann hypothesis](sources.md#src-land-951); [Millennium Prize Problems Update](sources.md#src-land-952).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Active problems. Bombieri, p. 1. Alpöge, announcement. Sutherland, “What was verified”. Clay, 23 December update.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -127,13 +127,13 @@ Nontrivial zeros of the Riemann zeta function.
 
 Rigorous four-dimensional quantum Yang-Mills theory with positive mass gap.
 
-**Status:** Open. Clay retains the unsolved classification.
+**Status:** Open. Clay lists this problem as unsolved.
 
 **Sources:** [The Millennium Prize Problems](sources.md#src-land-301).
 
-**Locator:** Clay collection status list; linked official description where applicable.
+**Locator:** Clay, Unsolved problems. Yang–Mills and the mass gap.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 
@@ -291,13 +291,13 @@ Algebraic bases other than zero and one raised to algebraic irrational powers.
 
 Riemann hypothesis, additive prime representations and prime gaps.
 
-**Status:** Partly open. Several explicitly stated prime problems remain open.
+**Status:** Partly open. Clay lists the Riemann hypothesis as active following formal proof announcements. No resolution of binary Goldbach or the twin prime conjecture was identified in the December checks.
 
-**Sources:** [Mathematical Problems](sources.md#src-land-307); [Solved, Unsolved and Unsolvable: The Status of Hilbert's 23 Problems in Mathematics](sources.md#src-land-308).
+**Sources:** [Mathematical Problems](sources.md#src-land-307); [Solved, Unsolved and Unsolvable: The Status of Hilbert's 23 Problems in Mathematics](sources.md#src-land-308); [The Millennium Prize Problems](sources.md#src-land-301); [Verification files for the Lean proof of the Riemann Hypothesis](sources.md#src-land-944); [Bounded Gaps Between Primes: An Upper Bound of 176](sources.md#src-land-956); [Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights](sources.md#src-land-961).
 
-**Locator:** Hilbert, Problem 8; recent overview, matching numbered paragraph. Additional scope qualifications use the linked specialist source.
+**Locator:** Hilbert, Problem 8. See the linked records for the three distinct claims and their December evidence.
 
-**Checked:** 2026-10-14.
+**Checked:** 2026-12-26.
 
 </details>
 

@@ -722,14 +722,14 @@
   {
     "problem_id": "Q-MATH-201",
     "difficulty": "high",
-    "difficulty_basis": "The unrestricted target is a research frontier; a bounded trial has no assured outcome.",
-    "ai_role": "No named model evaluated; assumes tool-using AI able to implement integer constraints, reason about symmetry and produce inspectable solver inputs. Priority applies to the bounded construction experiment: its output is precise and independently checkable. It does not predict that the frontier target will be solved.",
+    "difficulty_basis": "The earlier high rating concerned finding a construction. Checking the published witness is much simpler.",
+    "ai_role": "The October forecast concerned encoding and searching for a construction. See the full card for the subsequent public result.",
     "verification_burden": "medium",
-    "verification_basis": "Positive checking is simple; UNSAT needs an encoding proof and certificate audit.",
-    "resource_expectation": "Experiment: None. Data: Self-contained. Optional attributed configurations and encodings come from Flammenkamp's database. Computation: Proposed cap: 8 CPU-hours and 16 GiB RAM. The grid has 5,625 positions. A positive witness needs C(150,3)=551,300 exact triple checks. Full impossibility may require much larger resources.",
-    "assessment_date": "2026-10-14",
+    "verification_basis": "Use the database alphabet and check all determinants exactly.",
+    "resource_expectation": "Checking all triples requires 551,300 integer determinants. Repeating the GPU search is unnecessary.",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
-    "uncertainty": "No model or search has been evaluated. Easy checking gives no estimate of success probability, and the frontier can change quickly."
+    "uncertainty": "The proposed search was never run by the atlas. The later construction is credited separately on the card."
   },
   {
     "problem_id": "Q-MATH-202",
@@ -1022,24 +1022,24 @@
   {
     "problem_id": "Q-LAND-301",
     "difficulty": "frontier",
-    "difficulty_basis": "The full statement is a longstanding foundational research target. A bounded example or computational check would address only part of it.",
+    "difficulty_basis": "The rating concerns the full analytic statement. The reported formal checks change the immediate task to understanding the proof and its precise scope.",
     "ai_role": "A tool-using mathematical assistant could compare equivalent criteria, audit analytic estimates and construct rigorously bounded finite-height calculations.",
     "verification_burden": "high",
     "verification_basis": "A general argument must control every zero; finite numerical agreement is insufficient.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Proof development has no reliable time or computing estimate; finite calculations need a separately chosen size and budget.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
     "uncertainty": "No named model or research run has been evaluated. A role in supporting lemmas is plausible; ability to settle the full target is unknown. Specialist review remains necessary."
   },
   {
     "problem_id": "Q-LAND-302",
     "difficulty": "frontier",
-    "difficulty_basis": "The full statement is a longstanding foundational research target. A bounded example or computational check would address only part of it.",
+    "difficulty_basis": "The rating concerns the rank equality over all rational elliptic curves. A specialist assessment of the formal theorem and its interpretation is still needed.",
     "ai_role": "A tool-using mathematical assistant could compare descent and L-function evidence for a chosen curve family and assist in checking the hypotheses of known rank theorems.",
     "verification_burden": "high",
     "verification_basis": "Exact rank bounds and analytic orders need rigorous justification; numerical L-values can conceal vanishing or rely on BSD itself.",
     "resource_expectation": "No physical experiment or empirical dataset is required. Proof development has no reliable time or computing estimate; finite calculations need a separately chosen size and budget.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
     "uncertainty": "No named model or research run has been evaluated. A role in supporting lemmas is plausible; ability to settle the full target is unknown. Specialist review remains necessary."
   },
@@ -5198,12 +5198,12 @@
   {
     "problem_id": "Q-FORMAL-485",
     "difficulty": "unknown",
-    "difficulty_basis": "The source identifies an unresolved research target; its present difficulty has not been independently assessed.",
+    "difficulty_basis": "The reported gap in the published proof leaves the difficulty of a repair unclear.",
     "ai_role": "After definitions and present status are checked, enumerate bounded terms and reduction peaks, search for finite counterexamples, and help formalize candidate lemmas. Bounded enumeration cannot certify general confluence or decidability.",
     "verification_burden": "high",
     "verification_basis": "Check the exact reduction relation, variable conventions and all quantifiers; confluence and decision procedures need proofs beyond finite examples.",
     "resource_expectation": "No physical experiment or external dataset is intrinsic. Term enumeration can grow exponentially; proof-assistant and expert-review effort are unestimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
     "uncertainty": "No model has been tested. Current status, useful subcases and feasible computational scale require further review."
   },
@@ -5258,12 +5258,12 @@
   {
     "problem_id": "Q-FORMAL-490",
     "difficulty": "unknown",
-    "difficulty_basis": "The source identifies an unresolved research target; its present difficulty has not been independently assessed.",
+    "difficulty_basis": "The known constructions cover restricted classes. Their relevance to automatic groups in general remains unclear.",
     "ai_role": "After definitions and present status are checked, enumerate bounded terms and reduction peaks, search for finite counterexamples, and help formalize candidate lemmas. Bounded enumeration cannot certify general confluence or decidability.",
     "verification_burden": "high",
     "verification_basis": "Check the exact reduction relation, variable conventions and all quantifiers; confluence and decision procedures need proofs beyond finite examples.",
     "resource_expectation": "No physical experiment or external dataset is intrinsic. Term enumeration can grow exponentially; proof-assistant and expert-review effort are unestimated.",
-    "assessment_date": "2026-10-14",
+    "assessment_date": "2026-12-26",
     "evidence_level": "untested_forecast",
     "uncertainty": "No model has been tested. Current status, useful subcases and feasible computational scale require further review."
   },

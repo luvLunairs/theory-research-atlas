@@ -31,6 +31,13 @@ class IndexRenderingTests(unittest.TestCase):
             for support in source['supports']:
                 self.assertIn(support, page, source['id'])
 
+    def test_sources_link_back_to_cards_that_checked_them(self):
+        page = self.pages['docs/sources.md']
+        for card in self.dataset['cards']:
+            for source_id in card['status_search']['checked_sources']:
+                section = page.split(f'<a id="{source_id.lower()}"></a>', 1)[1].split('</details>', 1)[0]
+                self.assertEqual(section.count(f'](cards/{card["id"]}.md)'), 1, source_id)
+
     def test_candidate_statements_and_status_basis_survive(self):
         for candidate in self.dataset['candidates']:
             page = self.pages[f'docs/candidates/{candidate["id"]}.md']
@@ -70,11 +77,33 @@ class IndexRenderingTests(unittest.TestCase):
         for node in self.dataset['nodes']:
             if node['parent_id'] is None:
                 self.assertIn(f'](domains/{node["id"].lower()}.md)', expanded)
-        for destination in ('research-candidates.md', 'pending-checks.md', '../CONTRIBUTING.md'):
+        for destination in ('research-candidates.md', 'pending-checks.md', '../CONTRIBUTING.md',
+                            'candidates.md#record-details', 'literature-checks.md#recent-status-changes'):
             self.assertIn(f']({destination})', expanded)
         for destination in ('catalog.md', 'data-model.md', 'taxonomy.md', 'sources.md'):
             self.assertIn(f']({destination})', home)
             self.assertNotIn(f']({destination})', expanded)
+
+    def test_recent_changes_use_only_the_latest_check_per_question(self):
+        data = copy.deepcopy(self.dataset)
+        sample = data['literature_checks'][0]
+        ids = sorted(c['id'] for c in data['candidates'][:12])
+        data['literature_checks'] = [
+            dict(sample, problem_id=pid, checked_on='2026-10-01',
+                 status_before='unverified', status_after='source_reports_open')
+            for pid in ids
+        ]
+        data['literature_checks'].extend([
+            dict(sample, problem_id=ids[0], checked_on='2026-10-02',
+                 status_before='source_reports_open', status_after='resolved'),
+            dict(sample, problem_id=ids[-1], checked_on='2026-10-03',
+                 status_before='source_reports_open', status_after='source_reports_open'),
+        ])
+        page = render_indexes(data)['docs/literature-checks.md']
+        recent = page.split('## Recent status changes\n', 1)[1].split('\n## ', 1)[0]
+        links = re.findall(r'\]\(candidates/(Q-[A-Z]+-\d+)\.md#literature-checks\)', recent)
+        self.assertEqual(links, [ids[0], *reversed(ids[2:-1])])
+        self.assertIn('Source reports open | Reported resolved', recent)
 
     def test_candidate_routes_identify_target_and_keep_data_accessible(self):
         for candidate in self.dataset['candidates']:

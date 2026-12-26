@@ -10,23 +10,23 @@ Establish conditions under which generic expanding spatially inhomogeneous cosmo
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** Special-model and perturbative theorems do not settle the unqualified generic inhomogeneous target. Matter, completeness and convergence hypotheses still require selection.
+**Status basis:** Creminelli and coauthors allow large initial density fluctuations under symmetry and energy conditions and obtain de Sitter behaviour on arbitrarily large regions. Leimbacher treats perturbations of vacuum de Sitter space and describes their conformal boundary. Both results leave open the choice of conditions for a generic inhomogeneous cosmology and the region on which convergence should hold.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-405: 2018; SRC-MODEL-610: 2025. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate.
+**Scope limits:** Distinguish late-time behaviour on expanding regions from uniform convergence on an entire spatial slice. Record matter, energy, symmetry and singularity assumptions for each model. The mathematical results apply within the stated models. Observational support for those models is a separate question.
 
 **Information still needed**
 
-- Recollapse, black-hole regions, matter energy conditions and local versus global convergence must be separated.
+- A generic-data statement needs a specified matter model and topology. Recollapse, black-hole regions and the precise sense of convergence can affect its scope.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610); [A de Sitter no-hair theorem for 3+1d Cosmologies with isometry group forming 2-dimensional orbits](../sources.md#src-model-955); [Stability of de Sitter Space and Expansion at the Conformal Boundary](../sources.md#src-model-956).
 
 **Exact locator:** §3.6
 
@@ -45,6 +45,35 @@ Establish conditions under which generic expanding spatially inhomogeneous cosmo
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+Creminelli and coauthors allow large initial density fluctuations under symmetry and energy conditions and obtain de Sitter behaviour on arbitrarily large regions. Leimbacher treats perturbations of vacuum de Sitter space and describes their conformal boundary. Both results leave open the choice of conditions for a generic inhomogeneous cosmology and the region on which convergence should hold.
+
+**Search scope:** Distinguish late-time behaviour on expanding regions from uniform convergence on an entire spatial slice. Record matter, energy, symmetry and singularity assumptions for each model. The mathematical results apply within the stated models. Observational support for those models is a separate question.
+
+**Inspected evidence**
+
+- [Mathematical General Relativity](../sources.md#src-model-405) — §3.6, PDF p. 29, final paragraph. The review asks for a cosmic no-hair theorem for generic spatially inhomogeneous spacetimes.
+- [A de Sitter no-hair theorem for 3+1d Cosmologies with isometry group forming 2-dimensional orbits](../sources.md#src-model-955) — Abstract and assumptions on PDF p. 5, especially condition D. With positive cosmological constant, initial expansion everywhere, suitable two-dimensional symmetry orbits, energy conditions and restrictions on singularities, the authors obtain de Sitter behaviour on arbitrarily large spacetime regions even for large initial density fluctuations.
+- [Stability of de Sitter Space and Expansion at the Conformal Boundary](../sources.md#src-model-956) — Abstract, 5 May 2026, first two paragraphs. The author proves nonlinear stability for vacuum perturbations of de Sitter space in at least three spatial dimensions and describes the regularity of the conformally rescaled metric at the future boundary.
+
+**Limits and remaining work**
+
+- A generic-data statement needs a specified matter model and topology. Recollapse, black-hole regions and the precise sense of convergence can affect its scope.
+
+<details>
+<summary>Search queries</summary>
+
+- de Sitter no hair theorem large density fluctuations isometry orbits expanding Creminelli Vasy
+- 2026 stability of de Sitter space conformal boundary positive cosmological constant generic inhomogeneous cosmology
+
+
+</details>
 
 ### 2026-10-14
 

@@ -10,23 +10,23 @@ Determine whether the maximal Cauchy development of generic vacuum data is inext
 
 **Origin:** Literature-origin question. **Curator-designed scope:** No.
 
-**Current status:** Unverified. **Last checked:** 2026-10-14.
+**Current status:** Unverified. **Last checked:** 2026-12-26.
 
-**Status basis:** The 2025 review confirms ongoing distinctions between formulations. Genericity, topology of data and extension regularity must be fixed before the general indexed target has a single status.
+**Status basis:** The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.
 
 **Statement check:** Needs clarification. **Status check:** Later literature checked.
 
-**Source date and freshness:** Sources: SRC-MODEL-405: 2018; SRC-MODEL-610: 2025. The 2026-10-14 check covers the scope recorded in the linked literature check.
+**Source date and freshness:** Checked on 26 December 2026. The dated evidence identifies the versions consulted.
 
-**Scope limits:** A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate.
+**Scope limits:** Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question.
 
 **Information still needed**
 
-- Topology, genericity, cosmological constant and extension regularity materially change the conjecture; later partial results require assessment.
+- The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data.
 
 **Primary branch:** [Gravitation and spacetime theory](../domains/phys.md#phys-grav). **Related branches:** [Integrable and Hamiltonian systems](../domains/mphy.md#mphy-classical).
 
-**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610).
+**Sources:** [Mathematical General Relativity](../sources.md#src-model-405); [Cosmology, the big bang and the BKL conjecture](../sources.md#src-model-610); [The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon](../sources.md#src-model-952); [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411); [Non-linear instability of the Kerr Cauchy horizon near i₊](../sources.md#src-model-953).
 
 **Exact locator:** §2.1
 
@@ -45,6 +45,36 @@ Determine whether the maximal Cauchy development of generic vacuum data is inext
 ## Literature checks
 
 These are editorial evidence checks, not signed expert reviews or independent proof verification.
+
+### 2026-12-26
+
+**Coverage:** Statement and later literature. **Statement:** Needs clarification.
+
+**Recorded status:** Unverified → Unverified.
+
+The regularity of an extension matters. Dafermos and Luk obtain continuous extensions of the metric across part of a Kerr-like Cauchy horizon. Hintz reports that his exterior decay estimates meet their requirements for rotating Kerr. Under an additional Price-law assumption, Gurriaran rules out Lipschitz extensions near timelike infinity. The generic vacuum question depends on the extension class and the topology on initial data.
+
+**Search scope:** Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question.
+
+**Inspected evidence**
+
+- [Mathematical General Relativity](../sources.md#src-model-405) — §2.1, PDF p. 9, paragraph on strong censorship. Strong censorship concerns extendibility of a generic maximal Cauchy development.
+- [The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon](../sources.md#src-model-952) — Abstract, 4 October 2017, opening two paragraphs. For vacuum data satisfying the stated conditions inside a black hole, the metric extends continuously across part of a Cauchy horizon.
+- [Nonlinear stability of subextremal Kerr black holes](../sources.md#src-model-411) — Version 2, 3 August 2026. Abstract, Theorem 1.1 and the first consequence on PDF p. 7. For small vacuum perturbations satisfying the asymptotic expansion and decay assumptions, Hintz reports convergence to a nearby subextremal Kerr metric in spatially compact regions. He also derives continuous stability of the Cauchy horizon for rotating Kerr using Dafermos and Luk.
+- [Non-linear instability of the Kerr Cauchy horizon near i₊](../sources.md#src-model-953) — Version 2, 23 March 2026, abstract, first paragraph. Under a specified nonlinear Price-law estimate inside a black hole approaching subextremal Kerr, the author reports curvature blow-up and Lipschitz inextendibility across a portion of the horizon near future timelike infinity.
+
+**Limits and remaining work**
+
+- The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data.
+
+<details>
+<summary>Search queries</summary>
+
+- strong cosmic censorship Kerr Cauchy horizon continuous Lipschitz extension Price law Gurriaran 2026
+- Hintz subextremal Kerr nonlinear stability Cauchy horizon Dafermos Luk
+
+
+</details>
 
 ### 2026-10-14
 

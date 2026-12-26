@@ -5,17 +5,20 @@
     "number": 1,
     "title": "Birch and Swinnerton-Dyer",
     "scope": "Arithmetic of elliptic curves and special L-values.",
-    "status": "open",
-    "status_basis": "Clay retains the unsolved classification.",
+    "status": "claimed_resolution_under_review",
+    "status_basis": "OpenAI’s 19 December manuscript claims the rank equality for every elliptic curve over the rationals. Andrew Sutherland reports that all eight checks of the weakBSD theorem passed, with a repeat on 24 December. Clay lists the problem as active and discusses ongoing evaluation in its 23 December update. The general leading-coefficient formula is a separate question.",
     "problem_ids": [
       "Q-LAND-302"
     ],
     "source_ids": [
       "SRC-LAND-301",
-      "SRC-LAND-303"
+      "SRC-LAND-303",
+      "SRC-LAND-953",
+      "SRC-LAND-954",
+      "SRC-LAND-952"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Active problems. Wiles, p. 2. OpenAI, rank statement. Sutherland, BSD.lean row. Clay, 23 December update.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-02",
@@ -24,7 +27,7 @@
     "title": "Hodge",
     "scope": "Algebraic cycles representing rational Hodge classes.",
     "status": "open",
-    "status_basis": "Clay retains the unsolved classification.",
+    "status_basis": "Clay lists this problem as unsolved.",
     "problem_ids": [
       "Q-LAND-303"
     ],
@@ -32,8 +35,8 @@
       "SRC-LAND-301",
       "SRC-LAND-304"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Unsolved problems. See also the official Hodge problem description.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-03",
@@ -42,7 +45,7 @@
     "title": "Navier-Stokes",
     "scope": "Existence and regularity alternatives for three-dimensional incompressible flow.",
     "status": "claimed_resolution_under_review",
-    "status_basis": "Clay acknowledged an apparent settlement in September. The September construction uses an external force. An October preprint questions whether its written argument matches its formalization. In November Alpöge and Buckmaster claimed blow-up without forcing. Their release omits the computational certificate. The inspected Clay records give no final prize decision.",
+    "status_basis": "Clay lists the problem as active. Lei and Ren present a simplified argument for forced flow. An earlier critique questioned the correspondence between the September manuscript and its formalization. For the separate unforced claim, Alpöge and Buckmaster’s repository still lacked the computational certificate on 26 December.",
     "problem_ids": [
       "Q-LAND-305"
     ],
@@ -52,10 +55,12 @@
       "SRC-MATH-015",
       "SRC-LAND-904",
       "SRC-LAND-905",
-      "SRC-LAND-906"
+      "SRC-LAND-906",
+      "SRC-LAND-958",
+      "SRC-LAND-959"
     ],
-    "source_locator": "Fefferman, alternatives A–D. Clay, 11 September notice. OpenAI, 8 September announcement. Bastounis and coauthors, abstract. Alpöge and Buckmaster, 20 November release notes.",
-    "last_checked": "2026-11-26"
+    "source_locator": "Clay, Active problems. Fefferman, alternative A, conditions (1)–(4), (6) and (7). Alpöge and Buckmaster, Theorem 1.1 and repository README. Lei and Ren, abstract on the forced case.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-04",
@@ -64,7 +69,7 @@
     "title": "P versus NP",
     "scope": "Deterministic versus nondeterministic polynomial time.",
     "status": "open",
-    "status_basis": "Clay retains the unsolved classification.",
+    "status_basis": "Clay lists this problem as unsolved.",
     "problem_ids": [
       "Q-LAND-304"
     ],
@@ -72,8 +77,8 @@
       "SRC-LAND-301",
       "SRC-LAND-305"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Unsolved problems. See also the official P versus NP description.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-05",
@@ -87,8 +92,8 @@
     "source_ids": [
       "SRC-LAND-301"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Solved problems.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-06",
@@ -96,17 +101,21 @@
     "number": 6,
     "title": "Riemann hypothesis",
     "scope": "Nontrivial zeros of the Riemann zeta function.",
-    "status": "open",
-    "status_basis": "Clay retains the unsolved classification.",
+    "status": "claimed_resolution_under_review",
+    "status_basis": "Levent Alpöge announced a Lean proof with Claude on 20 November. Andrew Sutherland reports independent kernel and statement checks for the full Riemann hypothesis and a further December check of a separate formalization. Clay now lists the problem as active. Its 23 December update describes the continuing work of understanding the proofs. The atlas records the external checks pending specialist assessment.",
     "problem_ids": [
       "Q-LAND-301"
     ],
     "source_ids": [
       "SRC-LAND-301",
-      "SRC-LAND-302"
+      "SRC-LAND-302",
+      "SRC-LAND-950",
+      "SRC-LAND-944",
+      "SRC-LAND-951",
+      "SRC-LAND-952"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Active problems. Bombieri, p. 1. Alpöge, announcement. Sutherland, “What was verified”. Clay, 23 December update.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "MILLENNIUM-07",
@@ -115,15 +124,15 @@
     "title": "Yang-Mills existence and mass gap",
     "scope": "Rigorous four-dimensional quantum Yang-Mills theory with positive mass gap.",
     "status": "open",
-    "status_basis": "Clay retains the unsolved classification.",
+    "status_basis": "Clay lists this problem as unsolved.",
     "problem_ids": [
       "Q-MODEL-004"
     ],
     "source_ids": [
       "SRC-LAND-301"
     ],
-    "source_locator": "Clay collection status list; linked official description where applicable.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Clay, Unsolved problems. Yang–Mills and the mass gap.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "HILBERT-01",
@@ -246,7 +255,7 @@
     "title": "Prime numbers and zeta zeros",
     "scope": "Riemann hypothesis, additive prime representations and prime gaps.",
     "status": "partly_open",
-    "status_basis": "Several explicitly stated prime problems remain open.",
+    "status_basis": "Clay lists the Riemann hypothesis as active following formal proof announcements. No resolution of binary Goldbach or the twin prime conjecture was identified in the December checks.",
     "problem_ids": [
       "Q-LAND-301",
       "Q-LAND-306",
@@ -254,10 +263,14 @@
     ],
     "source_ids": [
       "SRC-LAND-307",
-      "SRC-LAND-308"
+      "SRC-LAND-308",
+      "SRC-LAND-301",
+      "SRC-LAND-944",
+      "SRC-LAND-956",
+      "SRC-LAND-961"
     ],
-    "source_locator": "Hilbert, Problem 8; recent overview, matching numbered paragraph. Additional scope qualifications use the linked specialist source.",
-    "last_checked": "2026-10-14"
+    "source_locator": "Hilbert, Problem 8. See the linked records for the three distinct claims and their December evidence.",
+    "last_checked": "2026-12-26"
   },
   {
     "id": "HILBERT-09",

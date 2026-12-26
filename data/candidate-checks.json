@@ -653,13 +653,11 @@
     "problem_id": "Q-MATH-201",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-MATH-201: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Refresh the latest table.",
-      "Determine whether the proposed symmetry case has already been exhausted.",
-      "Audit sub-150 records before claiming a lower-count improvement."
+      "The result concerns one board size. The database does not claim to enumerate all optimal configurations."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "The unrestricted 75 × 75 board. The announcement, the count table and the coordinate file refer to the same construction."
   },
   {
     "problem_id": "Q-MATH-202",
@@ -677,14 +675,11 @@
     "problem_id": "Q-MATH-203",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Recorded source years: SRC-MATH-204: 2025; SRC-MATH-205 and SRC-REVIEW-901: 2026. The scoped status search ended on 2026-10-14; the 2026-10-17 check inspected version 2 and its numerical-certification limits, without repeating a comprehensive literature search.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Independently check the published n=10 algebraic witness before using it as a numerical baseline.",
-      "Identify and check a rigorous unrestricted upper bound before using one in a proof; distinguish numerical solver bounds from exact optimality and account for the precision qualification in Sudermann-Merx v2, Section 4.1.",
-      "Check newer exact constructions and unrestricted bounds before a novelty claim.",
-      "Reconcile solver-objective and recomputed-area discrepancies rather than treating them as distinct certified records."
+      "The optimization runs have not been independently reproduced. A more recent certified bound may exist."
     ],
-    "scope_note": "Use the full card for assumptions and validation limits."
+    "scope_note": "Ten unrestricted points in the closed unit square. Compare the algebraic construction with the solver bounds in the October revision."
   },
   {
     "problem_id": "Q-MATH-204",
@@ -722,12 +717,11 @@
     "problem_id": "Q-MATH-207",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Inspected source years: SRC-MATH-204: 2025, SRC-MATH-205: 2026. Checked on 2026-10-14 within the scope recorded in the literature check.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "This is a scope check, not an independent proof verification or exhaustive literature review.",
-      "The proposed audit or subproblem has not been carried out or approved by a human reviewer."
+      "A dedicated search for a proof or counterexample to the ten-point specialization is still needed."
     ],
-    "scope_note": "The restriction to n=10 remains a curator-proposed subproblem. Both source scopes were reread: later comments about larger noncertified configurations do not disprove this case, and corner incidence must be counted by sides. Separate novelty and current openness of n=10 remain unverified. The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Every maximizer for ten points, with a corner counted on both incident sides. A single arrangement with that property would not establish necessity."
   },
   {
     "problem_id": "Q-MATH-208",
@@ -925,22 +919,22 @@
   {
     "problem_id": "Q-LAND-301",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-LAND-302: date unverified, SRC-LAND-301: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The atlas has not replayed the formal proofs or completed a specialist review of their mathematical interpretation. The inspected Clay announcement gives no prize decision."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "Bombieri’s statement concerns every nontrivial zero of the Riemann zeta function. The checks include that precise theorem, beyond finite-height calculations or estimates in a narrower region."
   },
   {
     "problem_id": "Q-LAND-302",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-LAND-303: date unverified, SRC-LAND-301: date unverified. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The atlas has not audited the manuscript or independently run the Lean checks. The inspected Clay announcement gives no prize decision."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The question is Wiles’s rank equality over the rationals, for all elliptic curves. The manuscript and independent verification record both address that scope. The leading-coefficient formula and the function-field case have different targets."
   },
   {
     "problem_id": "Q-LAND-303",
@@ -966,33 +960,31 @@
     "problem_id": "Q-LAND-305",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Fefferman’s official statement, the September Clay notice and author announcement, the October correspondence critique and the November unforced release were inspected on 26 November 2026.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "The November certificate and its interval-arithmetic computation were absent from the inspected release. The proof and Lean package were not independently checked.",
-      "Clay’s September announcement predates the unforced claim. Neither a prize decision nor independent acceptance was established in this check."
+      "The certificate and the external computation needed to assess the unforced claim were absent from the inspected release. No independent proof audit or final prize decision was found in these records."
     ],
-    "scope_note": "Fefferman’s alternative A sets the force to zero. OpenAI’s September construction uses an external force. In November Alpöge and Buckmaster claimed an unforced whole-space counterexample with compactly supported data. Their release omits the certificate and its computation. The unforced claim awaits independent assessment."
+    "scope_note": "Fefferman’s alternative A asks about unforced flow on three-dimensional Euclidean space. A construction with a nonzero force can address alternative C while leaving A undecided."
   },
   {
     "problem_id": "Q-LAND-306",
     "statement_check": "source_located",
     "status_check": "later_literature_checked",
-    "source_date_note": "Compared journal papers, versioned manuscripts, a withdrawal and a dated computation report on 29 November 2026.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Refresh the live first-occurrence records before any search; absence from a top-30 list does not establish that a minimum has never been observed.",
-      "Obtain independent specialist review of the recent analytic claims and their constants, including the additional spectral assumptions."
+      "The recent preprints have not been independently refereed here. The live computation has not been replayed. Neither weighted averages nor a partial search exclude all exceptions."
     ],
-    "scope_note": "Count the number of summands, check primality and read the quantifier over N. Results about three primes, almost primes, most inputs or a single number per interval have different conclusions."
+    "scope_note": "Binary Goldbach for every even integer above two. Check the quantifiers in the distribution estimates, the scope of the spectral objection, the withdrawal and the ranges on the live board."
   },
   {
     "problem_id": "Q-LAND-307",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-LAND-310: 2014, SRC-LAND-307: 1902. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "The two December papers were checked for scope. Their sieve estimates have not been independently reviewed here. No claim of a best current gap bound is intended."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "The target fixes the gap at two. A bounded gap or a result for almost all shifts leaves that quantifier unresolved."
   },
   {
     "problem_id": "Q-LAND-308",
@@ -1187,12 +1179,12 @@
   {
     "problem_id": "Q-MATH-317",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "Recorded source years: SRC-MATH-303: 2026. The last-checked date records the scope described in the status basis; it is not a comprehensive literature-search date.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Specify the assumptions, candidate methods, resource requirements and independent verification steps for a concrete research task."
+      "This check compares the stated scope of the exotic four-sphere construction with the embedding problem. It does not adjudicate the construction or the smooth four-dimensional Poincaré claim."
     ],
-    "scope_note": "The statement and locator identify the candidate. A full assumption set and verification protocol remain to be documented."
+    "scope_note": "K3 Problem 4.23 concerns the closures of both complementary components of a smooth three-sphere in the standard four-sphere. A counterexample needs a nonstandard ball realized as one of those components."
   },
   {
     "problem_id": "Q-MATH-318",
@@ -4629,12 +4621,12 @@
   {
     "problem_id": "Q-FORMAL-485",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "The entry was first dated 1995; later references on the page do not constitute a current-status audit.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "The source includes nonduplicating special cases; establish the exact normal-form equivalence notion and check later results."
+      "Check for a repair or an independent proof. The mechanization was not rerun here."
     ],
-    "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
+    "scope_note": "RTA Problem 79. Distinguish a counterexample to an auxiliary simulation lemma from a system with two distinct normal forms."
   },
   {
     "problem_id": "Q-FORMAL-486",
@@ -4679,12 +4671,12 @@
   {
     "problem_id": "Q-FORMAL-490",
     "statement_check": "source_located",
-    "status_check": "source_report_only",
-    "source_date_note": "The entry was first dated 1998; later references on the page do not constitute a current-status audit.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Check later automatic-group counterexamples or positive subclasses and distinguish changing the generating set from a fixed presentation."
+      "Check the literature on automatic groups beyond the classes in this preprint. Results for an enlarged group do not immediately descend to the original group."
     ],
-    "scope_note": "This is a source-defined research question, not a claim that a solution or a manageable research route is known."
+    "scope_note": "Only the first question of RTA Problem 91, about a presentation of the group itself. The automatic monoid question has a different scope."
   },
   {
     "problem_id": "Q-FORMAL-491",
@@ -5431,23 +5423,22 @@
   {
     "problem_id": "Q-MODEL-456",
     "statement_check": "needs_clarification",
-    "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-405: 2018. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Genericity, admissible matter and visibility must be formalized; symmetric examples and anti-de Sitter counterexamples cannot be silently excluded or transferred.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "The two stability results use different backgrounds and norms. Neither identifies a generic outcome for arbitrary smooth asymptotically flat collapse."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "Weak censorship concerns whether singularities are visible to distant observers for generic initial data. The model, asymptotic conditions, regularity and topology determine what counts as generic."
   },
   {
     "problem_id": "Q-MODEL-457",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Sources: SRC-MODEL-405: 2018; SRC-MODEL-610: 2025. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Topology, genericity, cosmological constant and extension regularity materially change the conjecture; later partial results require assessment."
+      "The Price-law condition is assumed in the Lipschitz result. A local conclusion near timelike infinity does not decide inextendibility at every boundary point for generic vacuum data."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "Compare continuous and Lipschitz extensions across a portion of the Cauchy horizon, keeping the hypotheses on the interior data and decay explicit. The mathematical results apply within the stated models. Observational support for those models is a separate question."
   },
   {
     "problem_id": "Q-MODEL-458",
@@ -5475,13 +5466,12 @@
   {
     "problem_id": "Q-MODEL-460",
     "statement_check": "needs_clarification",
-    "status_check": "source_report_only",
-    "source_date_note": "Sources: SRC-MODEL-405: 2018. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "status_check": "later_literature_checked",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Genericity, convergence and exclusion of naked singularities require precise hypotheses; local Kerr stability does not prove the large-data statement.",
-      "Only the recorded search terms were covered; later results, different terminology, corrections and exact-scope resolutions may have been missed."
+      "A precise genericity condition and a definition of convergence to several separating exteriors are still needed. Neither cited result classifies the outcome of generic large-data evolution."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "The target concerns the late-time exterior of generic asymptotically flat vacuum data, including data far from Kerr and configurations with several collapsing regions. The mathematical results apply within the stated models. Observational support for those models is a separate question."
   },
   {
     "problem_id": "Q-MODEL-461",
@@ -5562,11 +5552,11 @@
     "problem_id": "Q-MODEL-468",
     "statement_check": "needs_clarification",
     "status_check": "later_literature_checked",
-    "source_date_note": "Sources: SRC-MODEL-405: 2018; SRC-MODEL-610: 2025. The 2026-10-14 check covers the scope recorded in the linked literature check.",
+    "source_date_note": "Checked on 26 December 2026. The dated evidence identifies the versions consulted.",
     "missing_information": [
-      "Recollapse, black-hole regions, matter energy conditions and local versus global convergence must be separated."
+      "A generic-data statement needs a specified matter model and topology. Recollapse, black-hole regions and the precise sense of convergence can affect its scope."
     ],
-    "scope_note": "A mathematical question for specified Einstein equations, matter model and asymptotics. A theorem about these equations does not establish the empirical correctness of the assumptions; observational tests are separate."
+    "scope_note": "Distinguish late-time behaviour on expanding regions from uniform convergence on an entire spatial slice. Record matter, energy, symmetry and singularity assumptions for each model. The mathematical results apply within the stated models. Observational support for those models is a separate question."
   },
   {
     "problem_id": "Q-MODEL-469",

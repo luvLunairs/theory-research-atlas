@@ -2,19 +2,21 @@
 
 Choose a subject, then open a question to read its statement, sources and evidence limits. A **full card** also gives assumptions, possible methods, resource needs and a checking plan. You can browse and contribute through GitHub without installing anything.
 
-**16 main domains · 113 subjects and subfields · 553 source records · 552 candidate records · 46 full cards.** The cards are included in the 552 candidates.
+**16 main domains · 113 subjects and subfields · 580 source records · 552 candidate records · 46 full cards.** The cards are included in the 552 candidates.
+
+Open [all questions on one page](candidates.md#record-details) and use your browser’s **Find** command to search by title or ID. See [recent status changes](literature-checks.md#recent-status-changes).
 
 ## Choose a domain
 
 | Domain | Research sources | Questions | Full cards |
 | --- | --- | --- | --- |
-| [Mathematics](domains/math.md) | 155 | 158 | 10 |
+| [Mathematics](domains/math.md) | 173 | 158 | 10 |
 | [Logic and foundations](domains/logic.md) | 24 | 24 | 1 |
-| [Theoretical computer science](domains/cs.md) | 173 | 112 | 6 |
+| [Theoretical computer science](domains/cs.md) | 176 | 112 | 6 |
 | [Probability theory](domains/prob.md) | 44 | 15 | 1 |
 | [Statistical and learning theory](domains/stat.md) | 38 | 19 | 2 |
 | [Information and coding theory](domains/info.md) | 41 | 26 | 7 |
-| [Theoretical physics](domains/phys.md) | 58 | 30 | 6 |
+| [Theoretical physics](domains/phys.md) | 65 | 30 | 6 |
 | [Mathematical physics](domains/mphy.md) | 29 | 19 | 1 |
 | [Theoretical chemistry and materials](domains/chem.md) | 18 | 22 | 1 |
 | [Theoretical biology](domains/bio.md) | 20 | 29 | 1 |
@@ -24,8 +26,6 @@ Choose a subject, then open a question to read its statement, sources and eviden
 | [Astrophysics and cosmology theory](domains/astro.md) | 22 | 20 | 1 |
 | [Control and theoretical engineering](domains/eng.md) | 18 | 13 | 1 |
 | [Formal cognition and language](domains/cog.md) | 16 | 11 | 1 |
-
-Use your browser's **Find** command to look for a term on the current page. Expand any collapsed section you want to search.
 
 ## Choose a way to help
 
@@ -42,7 +42,6 @@ Checking references and improving explanations are useful contributions in their
 
 - [Full subject outline](taxonomy.md) — scan the hierarchy before choosing a branch.
 - [Problem cards by assessment and method](cards/README.md) — compare scoped tasks.
-- [All candidate questions](candidates.md) — separate literature-origin questions, proposals and calibrations.
 - [Source directory](sources.md) and [literature checks](literature-checks.md) — inspect evidence and its limits.
 - [Millennium and Hilbert problems](landmark-problems.md) — distinguish open questions from historical resolutions.
 - [Coverage and next actions](coverage.md) — find branches that need sources or deeper curation.

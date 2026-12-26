@@ -2,8 +2,10 @@
 import argparse
 import datetime as dt
 import json
+import re
 import shlex
 import sys
+import unicodedata
 
 from validate import load_dataset
 from research_records import statement_digest, records_for_problem
@@ -18,6 +20,19 @@ def descendant(node_id, ancestor, nodes):
         seen.add(node_id)
         node_id = nodes[node_id]['parent_id']
     return False
+
+
+def cited_source_ids(candidate, card, literature):
+    """Collect the same sources for the catalog and the directory's reverse links."""
+    cited = set(candidate['source_ids'])
+    for check in literature:
+        cited.update(item['source_id'] for item in check['evidence'])
+    if card:
+        cited.update(card['status_search']['checked_sources'])
+        assessment = card['ai_assessment']
+        if assessment['evidence_level'] == 'public_attempt_evidence':
+            cited.update(assessment['evidence_refs'])
+    return cited
 
 
 def records(dataset):
@@ -35,9 +50,7 @@ def records(dataset):
     for candidate in dataset['candidates']:
         pid = candidate['id']
         literature = sorted(history.get(pid, []), key=lambda x: (x['checked_on'], x['id']), reverse=True)
-        cited = set(candidate['source_ids'])
-        for check in literature:
-            cited.update(e['source_id'] for e in check['evidence'])
+        cited = cited_source_ids(candidate, cards.get(pid), literature)
         result.append({
             'candidate': candidate, 'profile': profiles[pid], 'check': checks[pid],
             'literature_checks': literature,
@@ -55,6 +68,25 @@ def records(dataset):
     return result
 
 
+def search_values(value):
+    """Keep field names out of searches and preserve boundaries between values."""
+    if isinstance(value, dict):
+        for item in value.values():
+            yield from search_values(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from search_values(item)
+    elif value is not None:
+        yield str(value)
+
+
+def normalize_search(text):
+    # Fold Latin accents without removing marks that distinguish symbols such as ≠ and =.
+    decomposed = unicodedata.normalize('NFD', text.casefold())
+    folded = re.sub(r'([a-z])[\u0300-\u036f]+', r'\1', decomposed)
+    return unicodedata.normalize('NFC', folded)
+
+
 def select(dataset, *, query='', domain=None, include_cross_links=False,
            statuses=(), difficulties=(), kind=None, level=None,
            statement_check=None, coverage=None, checked_before=None,
@@ -66,7 +98,7 @@ def select(dataset, *, query='', domain=None, include_cross_links=False,
     lexer.quotes = '"'
     lexer.commenters = ''
     lexer.escape = ''
-    terms = [t.casefold() for t in lexer]
+    terms = [normalize_search(t) for t in lexer]
     selected = []
     for row in records(dataset):
         c, p = row['candidate'], row['profile']
@@ -95,9 +127,10 @@ def select(dataset, *, query='', domain=None, include_cross_links=False,
         if research and not (c['kind'] == 'literature_open' and c['status'] in
                              {'source_reports_open', 'open_after_scoped_check'}):
             continue
-        searchable = json.dumps(row, ensure_ascii=False).casefold()
-        if not all(t in searchable for t in terms):
-            continue
+        if terms:
+            searchable = normalize_search('\n'.join(search_values(row)))
+            if not all(t in searchable for t in terms):
+                continue
         selected.append(row)
     return sorted(selected, key=lambda r: r['candidate']['id'])
 

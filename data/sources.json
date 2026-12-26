@@ -2115,14 +2115,13 @@
       "Discrete geometry",
       "Extremal combinatorics"
     ],
-    "locator": "Introduction; Conjectures; entries for grid sizes 71, 73, 74 and 76; summary table updated 2026-09-11.",
-    "accessed": "2026-10-14",
+    "locator": "Introduction, configuration format and Samridh’s entry for n = 75, dated 24 December 2026.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Defines the 2n-point lattice problem and records constructions through size 74 and at size 76.",
-      "The inspected frontier has no size-75 construction."
+      "Flammenkamp credits Samridh with a 150-point construction on the 75 × 75 grid in symmetry class rct4. The account credits Claude Opus 5.6 for the GPU search code."
     ],
-    "limitations": "A maintained collection is not an exhaustive account of unpublished work. Its missing size-75 entry supports a frontier candidate, not a proof of nonexistence or a global certification of open status. The page contains superseded historical conjecture formulations.",
+    "limitations": "The record documents a construction. It makes no claim to enumerate every size-75 solution or to settle the problem for all grid sizes.",
     "role": "research_entry"
   },
   {
@@ -2725,13 +2724,13 @@
       "Computational complexity",
       "Constructive and axiomatic field theory"
     ],
-    "locator": "Active, unsolved and solved problem lists",
-    "accessed": "2026-10-14",
+    "locator": "Active problems, Unsolved problems and Solved problems.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Current institutional classification of the seven problems."
+      "Clay lists Birch and Swinnerton-Dyer, Navier–Stokes and the Riemann hypothesis as active. Hodge, P versus NP and Yang–Mills are in the unsolved group. Poincaré is in the solved group."
     ],
-    "limitations": "An institutional status listing is not a proof audit; Navier-Stokes is listed separately as active.",
+    "limitations": "These are Clay’s prize classifications. The active category records developments under evaluation without announcing an award.",
     "role": "research_entry"
   },
   {
@@ -7229,11 +7228,12 @@
       "Combinatorial group theory",
       "Computability"
     ],
-    "locator": "Theorems 1.5 and 1.6; Section 3.3",
-    "accessed": "2026-10-14",
+    "locator": "Abstract and introduction, Theorems 1.5 and 1.6 and §3.3.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
-      "Existence of rewriting systems for subgroups must be distinguished from effective construction from ambient subgroup generators."
+      "Existence of rewriting systems for subgroups must be distinguished from effective construction from ambient subgroup generators.",
+      "The authors treat HNN extensions of finitely generated free groups over finitely generated subgroups. Their result for finite graphs of free groups can require taking a free product with the free group of rank two."
     ],
     "limitations": "The general existence theorem does not provide the algorithm demanded by effective coherence or the uniform subgroup membership question.",
     "role": "research_entry"
@@ -10626,8 +10626,8 @@
       "Partial differential equations",
       "Mathematical physics"
     ],
-    "locator": "20 November release, repository README on the certificate and lean/README.md under Theorem 1.1.",
-    "accessed": "2026-11-26",
+    "locator": "Repository README at ad53419d, certificate and verification notes. See also the 20 November release and lean/README.md on Theorem 1.1.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "The authors claim unforced blow-up for smooth compactly supported data on three-dimensional Euclidean space and for smooth periodic data."
@@ -12353,8 +12353,8 @@
     "domains": [
       "Analytic number theory"
     ],
-    "locator": "Snapshot headed 28 November 2026, 17:40 UTC. Progress and Top 30 ridges, first row.",
-    "accessed": "2026-11-29",
+    "locator": "Board snapshots on 28 November at 17:40 UTC and 25 December 2026 at 17:21 UTC. Progress and Top 30 ridges, first row.",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "The project reports two separate search ranges and a minimum prime summand of 8731 for 4116913566435093404."
@@ -12635,12 +12635,591 @@
       "Analytic number theory"
     ],
     "locator": "27 November 2026 update. Summary and five statements under “What was verified”.",
-    "accessed": "2026-11-29",
+    "accessed": "2026-12-26",
     "verification": "opened",
     "supports": [
       "Sutherland records independent proof checks for RH and zeros of Dirichlet L-functions for all moduli. These address hypotheses used by several cited Goldbach papers."
     ],
     "limitations": "The checked statements concern zeros of L-functions. The checks do not cover the Goldbach arguments, the spectral assumptions of Jiamin Li and Jianya Liu, or the binary conjecture.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-950",
+    "title": "Announcement of a formal proof of the Riemann hypothesis",
+    "authors": [
+      "Levent Alpöge"
+    ],
+    "year": 2026,
+    "url": "https://alpo.ge/remark.pdf",
+    "source_type": "author_announcement",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "Opening paragraphs, page 1. Clay dates the announcement to 20 November 2026.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Alpöge credits Claude and reports a proof and formalization of the Riemann hypothesis."
+    ],
+    "limitations": "The note presents the author’s claim. Independent checks are recorded separately.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-951",
+    "title": "The extended Riemann hypothesis",
+    "authors": [
+      "Andrew Sutherland"
+    ],
+    "year": 2026,
+    "url": "https://math.mit.edu/~drew/erh/index.html",
+    "source_type": "independent_verification_record",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "24 December update, ExtendedRiemannHypothesis challenge, riemannHypothesis and the isolated replay.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Sutherland reports that OpenAI’s separate formalization at commit 0a7d702ba75d passed its checks. The challenge includes the classical Riemann hypothesis."
+    ],
+    "limitations": "The checks compare exports against formal statements. Sutherland leaves interpretation of those statements to readers.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-952",
+    "title": "Millennium Prize Problems Update",
+    "authors": [
+      "Clay Mathematics Institute"
+    ],
+    "year": 2026,
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+    "source_type": "institutional_record",
+    "domains": [
+      "Analytic number theory",
+      "Number theory and arithmetic geometry"
+    ],
+    "locator": "23 December 2026, opening paragraphs and closing discussion of understanding and acceptance.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Clay acknowledges the announcements for the Riemann hypothesis and Birch and Swinnerton-Dyer and explains the role of human understanding and broad acceptance in evaluating them."
+    ],
+    "limitations": "The statement announces no prize decision.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-953",
+    "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+    "source_type": "author_repository",
+    "domains": [
+      "Number theory and arithmetic geometry"
+    ],
+    "locator": "19 December 2026 edition, statement of the result and paragraph on the leading coefficient.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim equality of analytic and algebraic rank for all elliptic curves over ℚ and explicitly distinguish the stronger leading-term formula."
+    ],
+    "limitations": "The author’s summary states the scope. It does not establish acceptance of the manuscript.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-954",
+    "title": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+    "authors": [
+      "Andrew Sutherland"
+    ],
+    "year": 2026,
+    "url": "https://math.mit.edu/~drew/openai-bsd/index.html",
+    "source_type": "independent_verification_record",
+    "domains": [
+      "Number theory and arithmetic geometry"
+    ],
+    "locator": "Challenge table, BSD.lean row, 20 December 2026. Repeat checks dated 24 December.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Sutherland reports eight successful checks of WeierstrassCurve.Affine.Rat.weakBSD at commit 25d68c071b48. It asserts rank equality for every elliptic curve over ℚ."
+    ],
+    "limitations": "The checks concern the formal rank theorem. The separate function-field challenge has a different scope.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-955",
+    "title": "Variants of the Selberg sieve, and bounded intervals containing many primes",
+    "authors": [
+      "D. H. J. Polymath"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1407.4897",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "Abstract, version 4, statements on H₁.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The Polymath project gives an unconditional upper bound of 246 for the limit inferior of consecutive prime gaps."
+    ],
+    "limitations": "A bound above two permits larger gaps.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-956",
+    "title": "Bounded Gaps Between Primes: An Upper Bound of 176",
+    "authors": [
+      "Zhao Song",
+      "Song Yue"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03693",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "2 December 2026, abstract and definition of H₁.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report infinitely many consecutive prime gaps at most 176."
+    ],
+    "limitations": "The preprint gives an upper bound on the gap.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-957",
+    "title": "On the Proof of the Twin Prime Conjecture",
+    "authors": [
+      "Hamed Ebadi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2612.25640v1",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "15 December 2026, introduction, Hypothesis 7.11 and concluding discussion.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author explicitly identifies an outstanding estimate in the fixed-shift proof. The result covering almost all shifts has different quantifiers."
+    ],
+    "limitations": "The title alone can obscure the additional hypothesis.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MATH-950",
+    "title": "Exotic four-spheres detected by Khovanov homology",
+    "authors": [
+      "OpenAI"
+    ],
+    "year": 2026,
+    "url": "https://www.alphaxiv.org/abs/2612.exotic-four-spheres-khovanov-homology.pdf",
+    "source_type": "preprint",
+    "domains": [
+      "Four-manifold topology"
+    ],
+    "locator": "Page 2, discussion of part (3) of the main result.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors state that their punctured examples cannot arise as complementary regions of a smooth three-sphere in the standard four-sphere."
+    ],
+    "limitations": "The manuscript explicitly leaves the Schoenflies problem open.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MATH-951",
+    "title": "Diary 1: Initial thoughts",
+    "authors": [
+      "Qiuyu Ren"
+    ],
+    "year": 2026,
+    "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html",
+    "source_type": "research_commentary",
+    "domains": [
+      "Four-manifold topology"
+    ],
+    "locator": "5 December 2026, Initial mathematical thoughts, paragraph on connected sums and embeddability.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Ren explains the additional embedding condition and describes smooth four-dimensional Schoenflies as open."
+    ],
+    "limitations": "A specialist commentary on the scope of the announcement.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-958",
+    "title": "Navier-Stokes Equation",
+    "authors": [
+      "Clay Mathematics Institute"
+    ],
+    "year": null,
+    "url": "https://www.claymath.org/millennium/navier-stokes-equation/",
+    "source_type": "institutional_record",
+    "domains": [
+      "Differential equations and variational analysis"
+    ],
+    "locator": "Status above the problem title, accessed 26 December 2026.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The institute places Navier–Stokes in its active category."
+    ],
+    "limitations": "The label describes the prize problem as a whole. It gives no separate verdict on the unforced claim.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-959",
+    "title": "A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing",
+    "authors": [
+      "Zhen Lei",
+      "Xiao Ren"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.41379",
+    "source_type": "preprint",
+    "domains": [
+      "Differential equations and variational analysis"
+    ],
+    "locator": "Abstract, 30 November 2026, first three sentences.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors present a simplified construction that starts from rest, uses a smooth compactly supported force and develops a singularity at time one."
+    ],
+    "limitations": "The construction uses an external force. It does not resolve the unforced problem.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-950",
+    "title": "Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I: main results",
+    "authors": [
+      "Weihao Zheng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.16235",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract, 15 May 2026, first and last paragraphs.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "In spherical symmetry, the preprint reports nonlinear stability of a family of self-similar naked singularities under perturbations in a localized Hölder topology."
+    ],
+    "limitations": "The result concerns the Einstein–scalar field system and a specific regularity class.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-951",
+    "title": "Naked Singularities beyond Spherical Symmetry: Instability of κ-Self-Similar Solutions via an Iteration Scheme",
+    "authors": [
+      "Xinliang An",
+      "Shengrong Wu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.04723v1",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract, 4 September 2026, paragraphs 1 and 3.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors report trapped-surface formation for arbitrarily small anisotropic perturbations of outgoing data in a scale-critical norm around a family of nonspherical solutions."
+    ],
+    "limitations": "The result addresses a particular instability mechanism. Genericity in a larger data class and global visibility require separate arguments.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-952",
+    "title": "The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon",
+    "authors": [
+      "Mihalis Dafermos",
+      "Jonathan Luk"
+    ],
+    "year": 2017,
+    "url": "https://arxiv.org/abs/1710.01722",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract, 4 October 2017, opening two paragraphs.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "For vacuum data satisfying the stated conditions inside a black hole, the metric extends continuously across part of a Cauchy horizon."
+    ],
+    "limitations": "Continuity gives no Lipschitz control. The argument begins with specified interior data.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-953",
+    "title": "Non-linear instability of the Kerr Cauchy horizon near i₊",
+    "authors": [
+      "Sebastian Gurriaran"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.17911v2",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Version 2, 23 March 2026, abstract, first paragraph.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Under a specified nonlinear Price-law estimate inside a black hole approaching subextremal Kerr, the author reports curvature blow-up and Lipschitz inextendibility across a portion of the horizon near future timelike infinity."
+    ],
+    "limitations": "The estimate is an assumption of this result. The paper describes its generic validity as an expectation.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-954",
+    "title": "Cauchy Data for Formation of Multiple Black Holes with Prescribed ADM Parameters",
+    "authors": [
+      "Dawei Shen",
+      "Jingbo Wan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.01517",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract and Theorem 1.1, followed by the discussion on PDF pp. 3–4.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors construct smooth asymptotically flat vacuum initial data without trapped surfaces for which trapped surfaces form in separate future domains of dependence."
+    ],
+    "limitations": "They distinguish formation of trapped surfaces from the eventual separation or merger of the black holes.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-955",
+    "title": "A de Sitter no-hair theorem for 3+1d Cosmologies with isometry group forming 2-dimensional orbits",
+    "authors": [
+      "Paolo Creminelli",
+      "Or Hershkovits",
+      "Leonardo Senatore",
+      "András Vasy"
+    ],
+    "year": 2020,
+    "url": "https://arxiv.org/abs/2004.10754",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract and assumptions on PDF p. 5, especially condition D.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "With positive cosmological constant, initial expansion everywhere, suitable two-dimensional symmetry orbits, energy conditions and restrictions on singularities, the authors obtain de Sitter behaviour on arbitrarily large spacetime regions even for large initial density fluctuations."
+    ],
+    "limitations": "The permitted singularities are of crushing type. The result requires geometric hypotheses on the orbits.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MODEL-956",
+    "title": "Stability of de Sitter Space and Expansion at the Conformal Boundary",
+    "authors": [
+      "Maurus Leimbacher"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.03481",
+    "source_type": "preprint",
+    "domains": [
+      "Mathematical general relativity"
+    ],
+    "locator": "Abstract, 5 May 2026, first two paragraphs.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author proves nonlinear stability for vacuum perturbations of de Sitter space in at least three spatial dimensions and describes the regularity of the conformally rescaled metric at the future boundary."
+    ],
+    "limitations": "The stability result concerns perturbative data. The smoothness statement depends on spatial dimension and, in even spatial dimensions, a boundary obstruction tensor.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MATH-952",
+    "title": "Number of No Three in Line Configurations",
+    "authors": [
+      "Achim Flammenkamp"
+    ],
+    "year": null,
+    "url": "https://wwwhomes.uni-bielefeld.de/achim/no3in/table.html",
+    "source_type": "author_maintained_database",
+    "domains": [
+      "Discrete geometry"
+    ],
+    "locator": "Table dated 25 December 2026, row 75, column c (rct4) and legend.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The table records a known configuration in class rct4 for n = 75."
+    ],
+    "limitations": "The entry counts known examples. It does not certify uniqueness.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MATH-953",
+    "title": "No-three-in-line configuration for n = 75 (rct4)",
+    "authors": [
+      "Samridh",
+      "Achim Flammenkamp (database curator)"
+    ],
+    "year": 2026,
+    "url": "https://wwwhomes.uni-bielefeld.de/~achim/no3in/download/configurations/n75_rct4.few",
+    "source_type": "construction_data",
+    "domains": [
+      "Discrete geometry"
+    ],
+    "locator": "First record in n75_rct4.few. See the encoding in Flammenkamp’s introduction.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "After the class marker c, the file gives two column symbols per row for all 75 rows. It supplies the witness for the existence claim."
+    ],
+    "limitations": "Use the database alphabet, including punctuation, in its published order. This file records the output of the search.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-MATH-954",
+    "title": "From Global Optimization to Exact Coordinates: Heilbronn’s Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization",
+    "authors": [
+      "Nathan Sudermann-Merx"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2603.11107v3",
+    "source_type": "preprint",
+    "domains": [
+      "Discrete geometry"
+    ],
+    "locator": "Version 3, §§4.7, 5.1 and 6.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The exact ten-point construction gives a lower bound of at least 0.0465374. The reported upper value of 0.0465430 comes from numerical optimization."
+    ],
+    "limitations": "The solver bound depends on numerical precision. Global optimality for ten points remains uncertified.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-FORMAL-950",
+    "title": "Non-omega-overlapping TRSs are UN",
+    "authors": [
+      "Stefan Kahrs",
+      "Connor Lane Smith"
+    ],
+    "year": 2016,
+    "url": "https://kar.kent.ac.uk/55349/",
+    "source_type": "conference_paper",
+    "domains": [
+      "Programming-language semantics and rewriting"
+    ],
+    "locator": "FSCD 2016, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The authors claim unique normal forms for non-ω-overlapping systems."
+    ],
+    "limitations": "Rahnama challenges Lemma 64 in the proof.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-FORMAL-951",
+    "title": "A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-ω-overlapping term rewriting systems have unique normal forms, and its implications for automated provers",
+    "authors": [
+      "Moses Rahnama"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/html/2611.37976v2",
+    "source_type": "preprint",
+    "domains": [
+      "Programming-language semantics and rewriting"
+    ],
+    "locator": "Version 2, abstract and §1.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author reports a three-term counterexample to Lemma 64 and explains why the published proof depends on it."
+    ],
+    "limitations": "The counterexample targets a lemma. It does not refute the unique-normal-form property itself.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-960",
+    "title": "On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture",
+    "authors": [
+      "Jing-Jing Huang",
+      "Huixi Li"
+    ],
+    "year": 2020,
+    "url": "https://arxiv.org/pdf/2005.03811",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "Pages 4–5, Corollary 1 and following remark.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "A Möbius-twisted distribution hypothesis at a level strictly between 1/2 and 1 suffices for all sufficiently large even integers. The indicated residue class alone suffices."
+    ],
+    "limitations": "The hypothesis is additional. The corollary on its own does not handle every even integer.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-961",
+    "title": "Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights",
+    "authors": [
+      "Marco Cantarini"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.09110v2",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "Version 2, 9 December, abstract.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "The author studies signed weighted averages over the additive parameter under GRH, simple zeta zeros and a weak Gonek–Hejhal hypothesis."
+    ],
+    "limitations": "Cancellation in a signed average need not bound the error at each even integer.",
+    "role": "research_entry"
+  },
+  {
+    "id": "SRC-LAND-962",
+    "title": "Failure of the Li–Liu spectral hypothesis R under Dirichlet GRH",
+    "authors": [
+      "Yilin Liu"
+    ],
+    "year": 2026,
+    "url": "https://hexagonmath.org/2611.00788v1",
+    "source_type": "preprint",
+    "domains": [
+      "Analytic number theory"
+    ],
+    "locator": "Version 1, abstract and authorship disclosure.",
+    "accessed": "2026-12-26",
+    "verification": "opened",
+    "supports": [
+      "Under Dirichlet GRH the author reports violations of hypothesis R even for many integers with numerous Goldbach representations."
+    ],
+    "limitations": "This AI-assisted preprint concerns R. The argument does not decide the alternative hypothesis S or the binary Goldbach conjecture.",
     "role": "research_entry"
   }
 ]

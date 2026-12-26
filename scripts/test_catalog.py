@@ -5,7 +5,7 @@ import json
 import unittest
 from contextlib import redirect_stdout
 
-from catalog import main, select
+from catalog import main, normalize_search, select
 from validate import load_dataset
 
 
@@ -47,6 +47,27 @@ class CatalogTests(unittest.TestCase):
     def test_phrase_search_finds_scientific_statement(self):
         rows = select(self.data, query='"covering code"')
         self.assertIn('Q-CODE-201', {r['candidate']['id'] for r in rows})
+
+    def test_search_matches_values_and_ignores_field_names(self):
+        data = copy.deepcopy(self.data)
+        candidate = data['candidates'][0]
+        candidate['metadata_only_key'] = 'Erdős and Rényi'
+        filters = {'problem_id': candidate['id']}
+        self.assertEqual(select(data, query='metadata_only_key', **filters), [])
+        self.assertEqual(len(select(data, query='"ERDOS and Renyi"', **filters)), 1)
+        self.assertNotEqual(normalize_search('≠'), normalize_search('='))
+
+    def test_export_includes_card_only_sources_once(self):
+        data = copy.deepcopy(self.data)
+        card = data['cards'][0]
+        card['status_search']['checked_sources'].append('SRC-TEST-001')
+        card['ai_assessment'].update(evidence_level='public_attempt_evidence',
+                                     evidence_refs=['SRC-TEST-001', 'SRC-TEST-002'])
+        data['sources'].extend([{'id': 'SRC-TEST-001'}, {'id': 'SRC-TEST-002'}])
+        row = select(data, problem_id=card['id'])[0]
+        ids = [source['id'] for source in row['sources']]
+        self.assertEqual(ids.count('SRC-TEST-001'), 1)
+        self.assertEqual(ids.count('SRC-TEST-002'), 1)
 
     def test_latest_coverage_not_any_historical_coverage(self):
         data = copy.deepcopy(self.data)
