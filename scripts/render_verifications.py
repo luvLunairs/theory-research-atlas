@@ -139,7 +139,7 @@ def render_verifications(dataset, root=ROOT):
             for s in sorted(specs.values(), key=lambda s: s['id'])])
     if runs:
         text += '## Runs\n\n' + _runs_table(dataset, runs, root=root)
-    text += ('Repository checks validate records and local hashes; they do not execute the certificate checker or authenticate an approval or runner. '
+    text += ('Repository checks validate records, local hashes and test cases. They cannot authenticate an approval or an independent run. '
              'The maintainer must verify provenance at intake. The derived run state does not replace this responsibility.\n')
     out['docs/verifications.md'] = text
 
@@ -148,7 +148,7 @@ def render_verifications(dataset, root=ROOT):
         text += f'[Verification records](../verifications.md) · {_problem_link(dataset, spec["problem_id"], "../")}\n\n'
         text += f'**Method:** {_human(spec["method"])}. **Recorded approval:** {_approval_label(dataset, spec)}.\n\n'
         text += 'Approval applies only to the recorded specification digest and supporting human review; the run pages show current eligibility.\n\n'
-        text += '## Certified claim\n\n' + _text(spec['claim']) + '\n\n'
+        text += '## Target claim\n\n' + _text(spec['claim']) + '\n\n'
         text += f'**Current specification digest:** `{specification_digest(spec)}`.\n\n'
         for field, value in spec.items():
             if field in {'id', 'problem_id', 'method', 'claim'}:

@@ -20,12 +20,14 @@ For reading, start at [Browse the atlas](README.md). Subject pages and backlinks
 | `data/landmark-problems.json` | Array of `landmark-problem.schema.json` | Seven Millennium and 23 Hilbert collection entries, linked to canonical candidates |
 | `data/cards/Q-*.json` | `card.schema.json` | Detailed records extending matching candidates |
 | `data/attempts/ATT-*.json` | `attempt.schema.json` | One research plan or attempt per file, linked to any candidate |
-| `data/reviews/REV-*.json` | `review.schema.json` | One scoped review per file, linked to a candidate and, when applicable, an attempt |
+| `data/reviews/REV-*.json` | `review.schema.json` | One scoped human review per file, linked to a candidate and, when applicable, an attempt |
 | `data/verification-specs/VSPEC-*.json` | `verification-spec.schema.json` | Fixed claims, checking protocols and version-bound human approval |
 | `data/verifications/VER-*.json` | `verification.schema.json` | Actual certificate-checking runs, evidence and derived eligibility |
 | `data/vocabularies.json` | Controlled lists | Methods, evidence, status and assessment labels |
 | `data/scope-decisions.json` | Array of `scope-decision.schema.json` | Inclusion, deferral and exclusion rules |
 | `data/coverage-notes.json` | Observations by subject area | Qualitative gaps alongside computed coverage counts |
+
+The [task list](../data/tasks.json) is a separate work queue checked by [tasks.py](../scripts/tasks.py). Tasks refer to existing problems by `problem_id`. The exported `version` binds the task definition to the entire target file. A task can be `available`, `paused` or `closed`. Available research tasks require an open status supported by literature. Closing a task does not resolve the problem. Neither task listings nor issue comments add attempts or reviews to the collection.
 
 Core schemas reject unknown fields. Source aliases, coverage notes and vocabulary containers receive integrity checks. A data-model change needs an intentional version update and migration; do not relax constraints merely to make an invalid record pass.
 
@@ -120,7 +122,7 @@ The brief candidate profiles remain forecasts. A full card's AI assessment can c
 An attempt may include `preliminary_screening`; omission means no structured preliminary screening is recorded. This optional object is separate from `review_ids`, `human_review_status` and machine verification. It contains:
 
 - `recorded_by`, `date`, nonempty `scope` and `limitations`, plus nonempty `evidence_artifacts`. Each evidence reference must already be a `process_artifacts` entry with a SHA-256 in the attempt's `artifact_manifest`. The evidence identifies the humans, actual AI configurations, roles, checks and any unreported details; these declarations require maintainer assessment.
-- `ai_basis`: `recommended_only`, `other_or_unknown` or `no_ai`; `ai_check_status`: `completed` or `not_recorded`; `human_preliminary_status`: `passed`, `changes_requested` or `not_recorded`. Recommended-only means all substantive AI contributors meet the cited policy, including delegated work and any documented maintainer recognition. The validator does not infer eligibility from a model name. `no_ai` cannot accompany completed AI checks.
+- `ai_basis`: `recommended_only`, `other_or_unknown` or `no_ai`; `ai_check_status`: `completed` or `not_recorded`; `human_preliminary_status`: `passed`, `changes_requested` or `not_recorded`. Recommended-only means all substantive AI contributors, including delegates, used configurations on the [dated list](ai-contributions.md#recommended-models) or documented equivalents. This describes provenance and has no bearing on submission eligibility. `no_ai` cannot accompany completed AI checks.
 - `target_digest`, computed by `screening_target_digest` in [research_records.py](../scripts/research_records.py). It hashes the canonical JSON object containing exactly `problem_id`, `statement_version`, `target`, `assumptions`, `success_criteria`, `outcome_kind`, `outcome`, `model`, `environment` and `candidate_answer_artifacts`, using the SHA-256 serialization convention below. It excludes the screening metadata and therefore does not hash itself.
 - Nonempty `result_artifacts`, containing the examined `reference`, `version` and nonnull `sha256` for every candidate-answer artifact, every `evidence_artifacts` reference and every supporting artifact within screening scope. For a current stage, these must exactly match the current artifact manifest. This also binds the preliminary-screening note itself; do not put that note's own digest inside the note. List relevant proof dependencies explicitly. A bound package manifest is useful evidence, but this feature does not recursively inspect files named inside that manifest.
 
@@ -130,7 +132,7 @@ Changing screening metadata changes the ordinary `attempt_digest`, conservativel
 
 ## Review contract
 
-Editorial literature checks are stored separately in `data/literature-checks.json`. Each records its date, problem ID, statement assessment, before/after status, coverage, actual search queries, inspected source passages, conclusion and limitations. A correction preserves the previous indexed wording in `previous_statement`. Multiple checks accumulate over time; combine evidence from the same date into one record. Successive before/after statuses must agree, and the latest check must match the candidate's status and not postdate its check date. A resolution or disproof requires a later-literature check with inspected evidence. These records do not populate the signed human-review collection.
+Editorial literature checks are stored separately in `data/literature-checks.json`. Each records its date, problem ID, statement assessment, before/after status, coverage, actual search queries, inspected source passages, conclusion and limitations. A correction preserves the previous indexed wording in `previous_statement`. Multiple checks accumulate over time; combine evidence from the same date into one record. Successive before/after statuses must agree, and the latest check must match the candidate's status and not postdate its check date. A resolution or disproof requires a later-literature check with inspected evidence. Keep both literature checks and [agent assessments](review-guide.md#agent-reviews) outside the human review collection.
 
 [review.schema.json](../schemas/review.schema.json) defines reviewer identity and role, date, problem/attempt IDs, `reviewed_version`, target and attempt digests, review type, exact scope, exclusions, verdict, comments, evidence, an `artifact_manifest`, conflicts of interest, revisions and explicitly superseded reviews. Store each review in `data/reviews/<review-id>.json`. Any level B or C candidate can receive a review. A `problem_entry` review has `attempt_id: null` and `attempt_digest: null`. A `planned_method` or `research_record` review links to an attempt, records its `attempt_digest`, and is linked back through the attempt's `review_ids`. A review of a plan may predate execution; a review of research evidence cannot. Completed reviews need evidence references and the corresponding manifest entries.
 
@@ -197,4 +199,3 @@ Use the draft helper described in [research records](maintaining.md#record-machi
 The renderer coordinates index, card, attempt, review, verification and results views; `--check` detects stale files without writing them. Each check can also run separately as defined in [check.py](../scripts/check.py). Use UTF-8 and ISO dates. Preserve null for unverified bibliographic dates. Access dates refer to actual inspection of the relevant source content, not a successful automated link check.
 
 See [Contributing](../CONTRIBUTING.md) for the editing workflow.
-

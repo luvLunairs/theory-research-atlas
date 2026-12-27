@@ -1,0 +1,297 @@
+[
+  {
+    "id": "TASK-CODE-202-01",
+    "problem_id": "Q-CODE-202",
+    "kind": "research",
+    "status": "available",
+    "title": "Cover the ternary space with at most 33 words",
+    "target": "docs/cards/Q-CODE-202.md#problem",
+    "goal": "Find at most 33 distinct length-7 words over {0,1,2} such that every ternary word of length 7 is within Hamming distance 2 of at least one of them.",
+    "evidence": "Supply the words, one per line, and the source of any starting construction. Identify the search method and restrictions.",
+    "methods": [
+      "set cover",
+      "local search",
+      "construction"
+    ],
+    "resources": "Generate all 2,187 words locally. The card proposes a search cap of 4 CPU-hours and 8 GiB.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Check the size and every distance to the nearest center independently. A cover gives an upper bound only. A failed search gives no lower bound."
+  },
+  {
+    "id": "TASK-CODE-202-02",
+    "problem_id": "Q-CODE-202",
+    "kind": "review",
+    "status": "available",
+    "title": "Check the orbit sizes in the covering-code draft",
+    "target": "research/K3-7-2-PROOF-20261020/manuscript.md#53-orbit-sizes",
+    "target_sha256": "9553f74dccf42c5e5ee64eaaea7957db8e02fad8133f16b98844bc224cbf0d9c",
+    "goal": "Audit Lemma 8 and equation (18) for sets of distinct rows. Check the row permutations, repeated column patterns and constant columns.",
+    "evidence": "Give a derivation or a specific objection, identify the exact step and record which cases you checked.",
+    "methods": [
+      "orbit counting",
+      "proof review"
+    ],
+    "resources": "Read Section 5 and the group action in the draft. No solver is needed.",
+    "difficulty": "medium",
+    "parallel": true,
+    "verification": "Compare the general formula with the singleton and pair formulas. Limit the verdict to the orbit count."
+  },
+  {
+    "id": "TASK-CODE-202-03",
+    "problem_id": "Q-CODE-202",
+    "kind": "reproduction",
+    "status": "available",
+    "title": "Replay the candidate lower-bound certificate for ternary covers",
+    "target": "research/K3-7-2-PROOF-20261020/reproduction.md#commands",
+    "target_sha256": "7260f843237b7ab3362b38853a0ed03299c0681dfa7ed47e235c45dba9cd32a2",
+    "goal": "Reproduce the exact rational calculation excluding 29-word covers in the draft, including all four negative controls.",
+    "evidence": "Record the source revision, manifest check, environment, exact fraction and each control outcome. Preserve the first discrepancy if replay fails.",
+    "methods": [
+      "certificate replay",
+      "negative controls"
+    ],
+    "resources": "Use a separate copy with Python, NumPy and SciPy as documented. Keep assertions enabled.",
+    "difficulty": "medium",
+    "parallel": true,
+    "verification": "Match both integers in the stated fraction and verify that each corrupted input is rejected. Record the replay separately from a review of the mathematical reduction."
+  },
+  {
+    "id": "TASK-CODE-202-04",
+    "problem_id": "Q-CODE-202",
+    "kind": "reproduction",
+    "status": "available",
+    "title": "Reproduce the published 34-word cover as a control",
+    "target": "research/K3-7-2-PROOF-20261020/reproduction.md#independent-upper-bound-replay",
+    "target_sha256": "7260f843237b7ab3362b38853a0ed03299c0681dfa7ed47e235c45dba9cd32a2",
+    "goal": "Check the 34 words in proof/known34.txt against every length-7 ternary word. Keep this control separate from the 33-word challenge.",
+    "evidence": "Credit the construction, identify the input by digest and report the nearest-distance histogram and any uncovered words.",
+    "methods": [
+      "enumeration",
+      "exact distances"
+    ],
+    "resources": "The Python standard library suffices for all 2,187 points.",
+    "difficulty": "low",
+    "parallel": true,
+    "verification": "Compare your own distance calculation with the retained checker. The expected counts at distances 0, 1 and 2 are 34, 467 and 1,686."
+  },
+  {
+    "id": "TASK-MATH-430-01",
+    "problem_id": "Q-MATH-430",
+    "kind": "review",
+    "status": "available",
+    "title": "Audit the first-seed-two cases in the greedy sequence proof",
+    "target": "research/ATT-MATH-430-01/contents/greedy-analytic-audit-20261018/manuscript.md#first-seed-two",
+    "target_sha256": "f048f6a4cee0d6356d8330f93496e0ac43bd50aa535fc97c8b1511d65ee1d04a",
+    "goal": "For seeds 2 and g > 2, check the four classes in Section 5, their parameter ranges and the treatment of the remaining values of g.",
+    "evidence": "Identify the table row or exceptional case, its linked argument and any gap or correction. State which proofs you read.",
+    "methods": [
+      "case analysis",
+      "proof review"
+    ],
+    "resources": "Use the manuscript and its linked appendices. Small sequence calculations are optional.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Check the strict rule for distinct actual summands. Separate finite tests from all-index arguments and retain the two-seed scope."
+  },
+  {
+    "id": "TASK-FORMAL-201-01",
+    "problem_id": "Q-FORMAL-201",
+    "kind": "research",
+    "status": "available",
+    "title": "Search for a state that needs more than 2n−2 steps to avoid",
+    "target": "docs/cards/Q-FORMAL-201.md#problem",
+    "goal": "In a complete, strongly connected, synchronizing deterministic automaton on n ≥ 2 states, seek a state that belongs to the full image after every word of length at most 2n−2.",
+    "evidence": "Give the transition table, a reset word, the target state and the reached subsets by depth. Bound any negative report to the tested sample.",
+    "methods": [
+      "subset search",
+      "automata construction"
+    ],
+    "resources": "The card proposes up to 1,000 binary automata on 12–14 states, 512 MiB and four elapsed hours.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Check totality, connectivity and the reset word. Independently reconstruct all reachable images through depth 2n−2 from the full state set."
+  },
+  {
+    "id": "TASK-MATH-203-01",
+    "problem_id": "Q-MATH-203",
+    "kind": "research",
+    "status": "available",
+    "title": "Improve the ten-point minimum triangle area in the unit square",
+    "target": "docs/cards/Q-MATH-203.md#problem",
+    "goal": "Seek ten rational or algebraic points in the closed unit square for which every triangle area strictly exceeds the reference L defined in the card.",
+    "evidence": "Give exact coordinates, the reference construction and a rigorous comparison with L for all 120 triples.",
+    "methods": [
+      "geometric optimization",
+      "exact determinants",
+      "interval arithmetic"
+    ],
+    "resources": "The card proposes up to 100 starts, 4 CPU-hours and 8 GiB. Check the published baseline first.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Check all coordinates and unsigned areas independently. A successful construction gives a lower bound. Optimality requires a global upper bound."
+  },
+  {
+    "id": "TASK-MODEL-204-01",
+    "problem_id": "Q-MODEL-204",
+    "kind": "research",
+    "status": "available",
+    "title": "Test simultaneous EFX and Pareto optimality for personalized values",
+    "target": "docs/cards/Q-MODEL-204.md#problem",
+    "goal": "Seek a finite instance with additive values in {a_i,b_i}, a_i > b_i > 0 for each agent, in which every complete EFX allocation is Pareto dominated by a complete integral allocation.",
+    "evidence": "Provide the exact valuation matrix, all EFX allocations and an integral dominator for each. Document pruning or any restriction on the instances.",
+    "methods": [
+      "allocation enumeration",
+      "exact comparisons"
+    ],
+    "resources": "There are n^m assignments for n agents and m goods. Bound the instance sizes before enumeration.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Recheck exhaustive coverage, every one-good deletion and all Pareto comparisons using exact values. A failed allocation rule alone cannot disprove existence."
+  },
+  {
+    "id": "TASK-MATH-202-01",
+    "problem_id": "Q-MATH-202",
+    "kind": "research",
+    "status": "available",
+    "title": "Search for a triangle-free 40-vertex graph with no independent ten-set",
+    "target": "docs/cards/Q-MATH-202.md#problem",
+    "goal": "Refresh the cited bounds first. If the question remains open, search for a simple undirected graph on 40 vertices with no triangle and no independent set of size ten.",
+    "evidence": "Give the graph, seed provenance and checks of both forbidden configurations. If reporting an exhausted neighborhood, specify every allowed edit.",
+    "methods": [
+      "graph construction",
+      "complement clique search",
+      "SAT"
+    ],
+    "resources": "The card proposes up to 20 seeds, 8 CPU-hours and 16 GiB for a restricted neighborhood search.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Independently check the adjacency matrix, exclude triangles in the graph and exclude ten-cliques in the complement. A restricted negative result covers only that neighborhood."
+  },
+  {
+    "id": "TASK-MODEL-201-01",
+    "problem_id": "Q-MODEL-201",
+    "kind": "reproduction",
+    "status": "available",
+    "title": "Certify a menu of EFX allocations for ten goods",
+    "target": "docs/cards/Q-MODEL-201.md#problem",
+    "goal": "Reproduce a restricted case of the four-agent, ten-good result on a nonempty rational polytope of nonnegative additive values. Cover it with a finite menu of complete allocations.",
+    "evidence": "Give the 40-variable region, justify normalization and supply the menu with a coverage certificate or a specific uncovered point.",
+    "methods": [
+      "linear arithmetic",
+      "polytope subdivision"
+    ],
+    "resources": "The card proposes one region, up to 128 allocations, one CPU-hour and 8 GiB.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Use the comparing agent’s values and test every deletion, including zero-valued goods. A gap in one menu leaves other allocations possible."
+  },
+  {
+    "id": "TASK-FORMAL-002-01",
+    "problem_id": "Q-FORMAL-002",
+    "kind": "reproduction",
+    "status": "available",
+    "title": "Reproduce exact split likelihood-ratio coverage for Bernoulli trials",
+    "target": "docs/cards/Q-FORMAL-002.md#problem",
+    "goal": "Use the fixed 10 + 10 split and q = (K1 + 1)/12. Prove coverage of at least 19/20 for all p in [0,1] and compute rejection probabilities at p = 1/10 through 9/10 in steps of 1/10.",
+    "evidence": "Give the conditioning argument, treatment of both endpoints and the nine exact rational probabilities with a replayable calculation.",
+    "methods": [
+      "conditional expectation",
+      "rational arithmetic"
+    ],
+    "resources": "Enumerate 121 count pairs per grid point. No observed dataset is needed.",
+    "difficulty": "low",
+    "parallel": true,
+    "verification": "Reconstruct the binomial masses independently and check the strict rejection inequality T > 20. Keep grid calculations separate from the all-p proof."
+  },
+  {
+    "id": "TASK-MODEL-010-01",
+    "problem_id": "Q-MODEL-010",
+    "kind": "reproduction",
+    "status": "available",
+    "title": "Locate folds in a deterministic climate model",
+    "target": "docs/cards/Q-MODEL-010.md#problem",
+    "goal": "Use the exact Table 1 decimals and the noise-free model in the card. Derive Gamma(T), isolate all roots of R′ on [260,310] K and classify regular branches and nondegenerate folds.",
+    "evidence": "Report certified intervals of width at most 10^−6 K for the roots, outward bounds on R and Gamma, a coverage argument and any discrepancy with the paper.",
+    "methods": [
+      "symbolic differentiation",
+      "interval arithmetic"
+    ],
+    "resources": "Use the cited parameter table and validated one-dimensional arithmetic. Record precision and subdivision limits.",
+    "difficulty": "high",
+    "parallel": true,
+    "verification": "Differentiate independently, prove root uniqueness and exclude omitted roots. Check R″ at folds and the inverse derivative only at regular points. Limit conclusions to the model."
+  },
+  {
+    "id": "TASK-MODEL-204-02",
+    "problem_id": "Q-MODEL-204",
+    "kind": "source",
+    "status": "available",
+    "title": "Check the dates on the bi-valued goods preprint",
+    "target": "docs/cards/Q-MODEL-204.md#evidence",
+    "goal": "Compare the title page, repository history and HTML header for arXiv:2610.00122v1. Determine which dates refer to the manuscript and which refer to submission or revision.",
+    "evidence": "Cite each version, location, displayed date and access date. Provide a proposed correction only where the evidence supports one.",
+    "methods": [
+      "bibliography",
+      "version comparison"
+    ],
+    "resources": "Read the public preprint and version history linked from the card.",
+    "difficulty": "low",
+    "parallel": false,
+    "verification": "Reopen the cited version and distinguish draft dates from posting dates. Retain unresolved discrepancies and avoid priority claims."
+  },
+  {
+    "id": "TASK-MODEL-494-01",
+    "problem_id": "Q-MODEL-494",
+    "kind": "source",
+    "status": "available",
+    "title": "Match Hubbard pairing claims to the indexed parameters",
+    "target": "docs/cards/Q-MODEL-494.md#evidence",
+    "goal": "Check whether cited or later papers study the zero-temperature square lattice with t′ = 0, hole doping 1/6 and U/t = 10 or 15. Record each coupling separately.",
+    "evidence": "Give a table of source versions, parameter locations, geometry, boundary conditions and the limit each paper studies.",
+    "methods": [
+      "literature search",
+      "parameter comparison"
+    ],
+    "resources": "Use published methods and results. No simulation or GPU is needed for this comparison.",
+    "difficulty": "medium",
+    "parallel": false,
+    "verification": "Check the hopping convention and observable definition. Distinguish finite clusters, fixed-width cylinders and the two-dimensional thermodynamic limit."
+  },
+  {
+    "id": "TASK-FORMAL-104-01",
+    "problem_id": "Q-FORMAL-104",
+    "kind": "source",
+    "status": "available",
+    "title": "Compare the two Kuramoto connectivity claims",
+    "target": "docs/cards/Q-FORMAL-104.md#evidence",
+    "goal": "Compare Huang’s Theorem 1.1 and Table 1 with O’Keeffe’s Theorem 1(b) and Appendix G. Identify the degree normalization, threshold inequality and assumptions in each dynamical statement.",
+    "evidence": "Cite specific versions and locations, including any later revisions. Record which analytic inputs each formalization assumes.",
+    "methods": [
+      "theorem comparison",
+      "literature search"
+    ],
+    "resources": "Use both public manuscripts. A Lean build is outside this reading task.",
+    "difficulty": "medium",
+    "parallel": false,
+    "verification": "Distinguish almost-everywhere convergence from a statement about stable equilibria. Report what the authors assert without assigning a proof verdict."
+  },
+  {
+    "id": "TASK-FORMAL-510-01",
+    "problem_id": "Q-FORMAL-510",
+    "kind": "source",
+    "status": "available",
+    "title": "Compare fixed-horizon and anytime gradient descent rates",
+    "target": "docs/cards/Q-FORMAL-510.md#evidence",
+    "goal": "Check the fixed-horizon result of Jeong and Hong against the anytime rate statements of Ye and Liu. Look for later revisions addressing the remaining factors.",
+    "evidence": "Cite versions and theorem numbers. Tabulate normalization, allowed schedules, exponent, additional factors and stopping-time quantifiers.",
+    "methods": [
+      "theorem comparison",
+      "literature search"
+    ],
+    "resources": "Use the two papers and later references. No optimization run is needed.",
+    "difficulty": "medium",
+    "parallel": false,
+    "verification": "Check positivity, predetermined steps and the last-iterate convention. Distinguish matching exponents from a constant-factor match."
+  }
+]

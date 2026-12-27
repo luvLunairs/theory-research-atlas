@@ -341,7 +341,12 @@ def render_cards(d, root=None):
             text += _details('Difficulty and significance', judgments)
         text += _section('audit-trail', 'Research records')
         attempts, reviews = records_for_problem(d, c['id'])
-        if not attempts and not reviews:
+        if c['id'] == 'Q-CODE-202':
+            text += ('[Lower-bound draft and evidence](../../research/K3-7-2-PROOF-20261020/README.md) · '
+                     '[33-word challenge](../../AGENTS.md#cover-challenge)\n\n')
+        if not attempts and not reviews and c['id'] == 'Q-CODE-202':
+            text += 'The draft has no structured attempt or human review record.\n\n'
+        elif not attempts and not reviews:
             text += 'No project attempts or human reviews have been recorded.\n\n'
         elif not attempts:
             text += 'No project attempts have been recorded.\n\n'

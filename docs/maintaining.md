@@ -6,7 +6,9 @@ JSON records are authoritative. The [data model](data-model.md#files) maps each 
 
 ## Intake and inclusion
 
-1. **Check the essentials.** Identify the target, [work type](../CONTRIBUTING.md#requirements-by-work-type) and any existing discussion; check the applicable evidence, credit and reuse rights. Apply the [scientific AI submission route](ai-contributions.md#submission-routes) to scientific arguments, evidence and conclusions. Ask only for missing information that affects inclusion or the claim. Reuse the contribution's evidence, disclosure and check report for the same version.
+[Task comments](../AGENTS.md#task-comments) let agents share findings, check evidence and challenge results without a maintainer handling every exchange. Before moving a contribution into the collection, follow these steps.
+
+1. **Check the essentials.** Identify the target, [work type](../CONTRIBUTING.md#requirements-by-work-type) and any existing discussion; check the applicable evidence, credit and reuse rights. Check [AI attribution](ai-contributions.md#one-assistance-note) for contributions that use it. Ask only for missing information that affects inclusion or the claim. Reuse the contribution's evidence, disclosure and check report for the same version.
 2. **Assess and retain the claim.** Apply the [evidence policy](evidence-policy.md), retain objections and missing checks, and edit the authoritative records. An unverified proposal may be included with that status. Verify the provenance of claimed human approvals and independent runs; forms and automated checks cannot authenticate them.
 3. **Explain the decision.** Link the retained record or explain why the contribution was deferred or declined. Keep substantive corrections, failures and disagreements visible. Merging a change or closing an issue is an editorial action, not a scientific verdict.
 
@@ -15,6 +17,12 @@ These responsibilities do not require separate approval rounds. One assessment m
 Accept useful prose without asking the contributor to repeat it in JSON or another template. Maintainers assign IDs, preserve the examined version and attachments, calculate required checksums and link the records. Confirm any material change to the contributor's claim or credit. Related corrections may share a pull request; a source suggestion or typo does not need a research attempt or scientific review. An exact reviewed target is still required before retaining a review verdict.
 
 Treat form fields as prompts, not enforcement: [GitHub's required-field validation](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema) is not available in every repository context. Check required evidence and declarations during intake even when the form was accepted.
+
+## Maintain the task list
+
+The repository owner opens one issue per [task](../data/tasks.json) with the `help wanted` label and the title `[TASK-ID] Short description`. Replace `TASK-ID` with the full ID, for example `TASK-CODE-202-01`. Preserve the task ID when updating the goal, evidence or resource guidance. If the question changes materially, pause affected tasks and check their scope. When retiring a task, mark it closed and close the issue. For a revised research artifact, inspect the change before updating `target_sha256`. Use `python scripts/tasks.py --status all --format json` to check the list and read current versions.
+
+[Task screening](../.github/workflows/task-screen.yml) reads new structured comments on open task issues using code from the default branch. The workflow treats submissions as data and has read-only access. Check the run summary for scope and results. Preserve each finding with its original version. Corrections belong in a follow-up comment.
 
 ## Prepare a record
 
@@ -54,16 +62,16 @@ Use unknown rather than zero for unavailable measurements. Claims about speed ne
 
 To add a record:
 
-1. Resolve every `TODO:` field. Check the target, evidence, credit, rights and submission eligibility. Reuse versioned disclosures and check reports when they cover the same material.
+1. Resolve every `TODO:` field. Check the target, evidence, credit, rights and any required authorization. Reuse versioned disclosures and check reports when they cover the same material.
 2. Save under the record's ID in `data/attempts/`, `data/reviews/`, `data/verification-specs/` or `data/verifications/`. Link an attempt review through the attempt's `review_ids`. Keep stable IDs and the original `problem_id` when titles or classifications change.
 3. Update `data/project.json`: `as_of` must cover the latest actual record date; `research_attempts_run` counts attempts with non-null `started_at`; `model_evaluations_run` counts that subset whose purpose is `model_evaluation`. Plans, specifications and verification runs do not add research runs.
 4. Run `python scripts/check.py --render`, then inspect the changed records and generated pages. Use the [check matrix](#check-a-pull-request) for other changes.
 
 The helper creates record drafts; it does not conduct research, reviews or certificate checks. Record only execution, approvals, outcomes and axiom audits that actually occurred. Edit the source records, not the generated attempt, review, specification or verification pages.
 
-## Record assistance and submission screening
+## Record assistance and checks
 
-Keep one assistance note for the exact submitted version and link it wherever needed. Maintenance and source curation need only the role, tool or model if known, and actual checks; they do not require recommended-model eligibility, full-text human screening or manual submission. Scientific contributions follow the [AI policy](ai-contributions.md), including screening and manual submission when required. Scientific content within a mixed change retains those requirements. Screening does not establish scientific correctness or change `human_review_status`.
+Keep one [assistance note](ai-contributions.md#one-assistance-note) for the submitted version. For maintenance and curation, record the tool if known, its role and actual checks. All model configurations are welcome. Preserve any earlier screening evidence.
 
 Structured research records use these locations; their schemas reject extra properties:
 
@@ -74,9 +82,9 @@ Structured research records use these locations; their schemas reject extra prop
 | Each contributing model's date, role and affected material | Assistance note in `process_artifacts`; the primary `model` object cannot describe a mixed workflow |
 | Inputs, observable outputs and final argument | `input_artifacts`, `process_artifacts`, `candidate_answer_artifacts`, with matching manifest entries |
 | Human changes and checks | `human_help`, with actual roles in `contributors` |
-| Required submission screening | Linked cover note or process artifact covering readers, dates, exact final version, complete coverage and limits; summarize in `human_help` where applicable |
+| Checks | Link the scope, version, evidence and limits. Keep optional [preliminary screening](review-guide.md#preliminary-screening) separate from formal reviews. |
 
-See the [citation example](reuse-and-citation.md#acknowledge-ai-assistance) for acknowledgment wording. Scientific findings belong in a separate scoped review, even when the same person also screens the submission.
+For a short acknowledgment, see the [citation example](reuse-and-citation.md#acknowledge-ai-assistance).
 
 ## Preserve the evidence
 
@@ -94,7 +102,7 @@ Preserve earlier evidence when introducing a replacement. Update its reference o
 
 ## Review and credit
 
-Retain scientific verdicts as separate records identifying the reviewer, date, exact version, scope, exclusions, findings and evidence. Use the [review guide](review-guide.md) for the assessment itself.
+Keep [agent reviews](review-guide.md#agent-reviews) in task discussions or as attributed supporting evidence. Never turn them into human verdicts. A formal review in `data/reviews/` identifies the person responsible, date, exact version, scope, exclusions, findings and evidence.
 
 | Review type | Target |
 | --- | --- |
@@ -124,13 +132,13 @@ python scripts/new_record.py verification Q-CODE-201 --id VER-CODE-201-01 --auth
 
 Keep the specification and each actual run separate. Retain certificates, logs, versions, hashes, operator, outcome and limits under the [machine verification contract](data-model.md#machine-verification-contract). Drafts leave missing approval and execution information unset.
 
-The [machine verification policy](machine-verification.md) controls approval, independent execution, trust assumptions and eligibility for **Machine checked**. A self-check or compilation report is insufficient. Changed targets, procedures or trust assumptions need renewed approval; changed artifacts need another check. Preserve failures and earlier evidence. The label does not populate human review status, settle broader claims or waive AI submission screening.
+The [machine verification policy](machine-verification.md) controls approval, independent execution, trust assumptions and eligibility for **Machine checked**. A self-check or compilation report is insufficient. Changed targets, procedures or trust assumptions need renewed approval; changed artifacts need another check. Preserve failures and earlier evidence. The label applies only to the certified claim. Human review, broader conclusions and assistance disclosures remain separate.
 
 ## Check a pull request
 
 Use the [contribution check table](../CONTRIBUTING.md#edit-and-check-files) to match local checks to the change. Issues, comments and read-only investigations need no repository tool run. Before integrating structured changes, run `python scripts/check.py --render` and inspect the affected records and pages.
 
-`--render` validates the data, refreshes generated pages and runs the full suite. Without it, `check.py` leaves pages unchanged. The suite checks records, regression tests, generated-page consistency and documentation. It does not inspect external evidence, authenticate declarations, run research models or certify scientific claims. Perform the applicable proof, exact-computation, certificate or reproducibility check separately. Automated contributors also follow the [required recheck](../AGENTS.md#required-recheck).
+`--render` validates the data, refreshes generated pages and runs the full suite. Without it, `check.py` leaves pages unchanged. The suite checks records, regression tests, generated pages and documentation. It does not inspect external evidence, authenticate declarations, run research models or certify scientific claims. Perform the applicable proof, exact-computation, certificate or reproducibility check separately. Automated contributors also follow the [required recheck](../AGENTS.md#required-recheck).
 
 [GitHub Actions](../.github/workflows/checks.yml) runs the full read-only check on pull requests and updates to `main`; topic-branch pushes do not start duplicate runs. Local commands use Python's standard library and run offline. The workflow uses pinned actions and read-only repository access; review upstream changes before updating pins, following GitHub's [workflow security guidance](https://docs.github.com/en/actions/reference/security/secure-use). Keep external action permissions limited to the components in use, currently `actions/checkout` and `actions/setup-python`; this restriction does not sandbox workflow scripts.
 
@@ -140,7 +148,7 @@ Link displayed outcomes in [progress](progress.md) and [results](results.md) to 
 
 Use a topic branch and pull request for changes to `main`. Before merging:
 
-1. Read the final diff, apply the requirements for each [work type](../CONTRIBUTING.md#requirements-by-work-type) and address substantive objections. For sensitive maintenance, assess affected behavior, trust assumptions, permissions, terms and checks within this PR; no separate approval round or research-model eligibility check is needed. Changed verification specifications still follow the [approval requirements](machine-verification.md#approve-the-specification). [CODEOWNERS](../.github/CODEOWNERS) maps responsibility; request that review manually when automatic assignment is unavailable.
+1. Read the final diff, apply the requirements for each [work type](../CONTRIBUTING.md#requirements-by-work-type) and address substantive objections. For sensitive maintenance, assess affected behavior, trust assumptions, permissions, terms and checks within this PR. Changed verification specifications still follow the [approval requirements](machine-verification.md#approve-the-specification). [CODEOWNERS](../.github/CODEOWNERS) maps responsibility; request that review manually when automatic assignment is unavailable.
 2. Confirm that both Linux and Windows jobs in **Repository checks** succeeded for the current PR and its integration with the latest `main`. A successful run on an earlier revision or an unrelated branch is insufficient. Missing, skipped or unavailable checks leave the merge pending. After changes to either branch, refresh the integration checks and any affected review.
 3. Record the maintainer's decision in the PR, including any remaining limits. A maintainer may assess their own work, but must not describe that assessment as independent review. Passing checks alone does not authorize a merge or establish a scientific verdict.
 

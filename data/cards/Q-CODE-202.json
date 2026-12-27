@@ -140,6 +140,7 @@
     "statement_alignment": "The checker must test covering, not packing, in the full unrestricted Hamming space. Properties of one additive or symmetric code family do not settle the unrestricted minimum."
   },
   "known_attempts": [
+    "A project draft dated 20 October 2026 proposes a lower bound of 30. It includes an exact certificate and a separate check of the published 34-word construction. Independent assessment of the lower bound remains pending.",
     "The inspected papers report computational bounds or constructions. Their reported runs are external research records and have not been repeated or used as AI benchmark results here."
   ],
   "unresolved_checks": [
@@ -174,8 +175,8 @@
       "evidence": "editorial_estimate_not_measured"
     },
     "correctness": {
-      "status": "no_project_answer",
-      "basis": "No new code or proof has been produced by this project."
+      "status": "candidate_under_review",
+      "basis": "The proposed lower bound awaits independent review. The construction challenge checks a different claim, the existence of a cover with at most 33 words."
     },
     "novelty": {
       "status": "requires_future_literature_review",
@@ -186,5 +187,10 @@
       "basis": "A precise incremental bound improvement, with greater significance if a reusable method emerges."
     }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "date": "2026-12-27",
+      "change": "Distinguish the lower-bound draft from the 33-word construction challenge."
+    }
+  ]
 }

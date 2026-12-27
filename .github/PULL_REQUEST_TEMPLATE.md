@@ -1,17 +1,15 @@
 ## Change and evidence
 
-What changed and why? Link affected entries and any related issue. Apply the [requirements for the work involved](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#requirements-by-work-type): ordinary checks for routine maintenance; exact source passages for curation; claims, evidence and limits for scientific contributions; affected safeguards and checks for sensitive maintenance. Link existing notes instead of copying them.
+What changed and why? Link the task or issue and any existing evidence. For [sensitive changes](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#requirements-by-work-type), explain which safeguards, permissions or assumptions are affected.
 
 ## Checks
 
-Report actual checks, results and anything unchecked. Follow [Edit and check files](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#edit-and-check-files); structured changes require `python scripts/check.py --render`.
+Report what you checked, the results and remaining limits. Link exact passages for source changes and reproducible evidence for research. Use the [check table](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#edit-and-check-files). Structured changes require `python scripts/check.py --render`.
 
 ## Credit and AI assistance
 
-Credit sources, contributors and third-party reuse terms. State **No AI assistance**, or briefly identify the tool/model if known, its role and actual checks. This suffices for maintenance, source curation and presentation that preserves meaning. AI assistance with scientific substance needs the [research assistance note](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/ai-contributions.md#one-assistance-note); link an existing note for this version.
+Credit contributors, sources and reuse terms. If you used AI, name the tool if known, its role and checks. For research or scientific assessments, include or link one [assistance note](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/ai-contributions.md#one-assistance-note) covering the final version. Automated submissions require operator authorization and a [final recheck](https://github.com/luvLunairs/theory-research-atlas/blob/main/AGENTS.md#required-recheck).
 
-The model restrictions apply to **scientific content and its supporting code and evidence**, including within a maintenance PR. If these contain a non-recommended or unidentified model's contribution, complete [full-text human review](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/ai-contributions.md#full-text-human-review) and submit the whole contribution manually. Unrelated maintenance can be submitted separately. All automation needs authorization and the [final-version recheck](https://github.com/luvLunairs/theory-research-atlas/blob/main/AGENTS.md#required-recheck). Sensitive maintenance receives targeted assessment in the existing PR review; no research-model qualification is required.
-
-- [ ] I may share this material under the [contribution terms](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#evidence-and-attribution) and [licenses](https://github.com/luvLunairs/theory-research-atlas/blob/main/LICENSE.md). I have supplied required credit and disclosures, identified unchecked claims and followed the review and submission rules.
+- [ ] I may share this material under the [contribution terms](https://github.com/luvLunairs/theory-research-atlas/blob/main/CONTRIBUTING.md#evidence-and-attribution) and [licenses](https://github.com/luvLunairs/theory-research-atlas/blob/main/LICENSE.md). I have credited sources and assistance and identified unchecked claims.
 
 Maintainers: apply the [merge requirements](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/maintaining.md#merge-a-pull-request) to the final revision.

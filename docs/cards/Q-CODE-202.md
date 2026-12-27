@@ -153,6 +153,7 @@ Determine K_3(7,2), the smallest size of a set C in {0,...,2}^7 such that every 
 <details>
 <summary>Previous attempts and public records</summary>
 
+- A project draft dated 20 October 2026 proposes a lower bound of 30. It includes an exact certificate and a separate check of the published 34-word construction. Independent assessment of the lower bound remains pending.
 - The inspected papers report computational bounds or constructions. Their reported runs are external research records and have not been repeated or used as AI benchmark results here.
 
 </details>
@@ -196,9 +197,9 @@ Ratings are separate judgments, not a score. High expertise needed or verificati
 | Scholarly significance | Medium | An improved table entry is a modest, specific contribution; transferable constructions would have wider value. |
 | Verification difficulty | Low | Low for an explicit covering witness; substantially higher for a nonexistence or optimality proof. |
 
-**Correctness:** No project answer.
+**Correctness:** Candidate under review.
 
-No new code or proof has been produced by this project.
+The proposed lower bound awaits independent review. The construction challenge checks a different claim, the existence of a cover with at most 33 words.
 
 **Novelty:** Requires future literature review.
 
@@ -223,7 +224,28 @@ A precise incremental bound improvement, with greater significance if a reusable
 
 ## Research records
 
-No project attempts or human reviews have been recorded.
+[Lower-bound draft and evidence](../../research/K3-7-2-PROOF-20261020/README.md) · [33-word challenge](../../AGENTS.md#cover-challenge)
+
+The draft has no structured attempt or human review record.
+
+### Machine verification
+
+| Specification | Claim | Recorded approval |
+| --- | --- | --- |
+| [VSPEC-CODE-202-01](../verification-specs/VSPEC-CODE-202-01.md) | The submitted set of at most 33 distinct words in {0,1,2}^7 covers every ternary word of length seven at Hamming distance at most two. | Pending |
+
+No verification run has been recorded.
+
+Each state applies only to its certified scope and versions. [Machine verification](../machine-verification.md) is separate from human review and problem status.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2026-12-27 | Distinguish the lower-bound draft from the 33-word construction challenge. |
+
+</details>
 
 <details>
 <summary>Record information</summary>
