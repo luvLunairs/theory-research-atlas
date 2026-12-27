@@ -4,6 +4,8 @@ The [subject directory](README.md) and [difficulty index](difficulty.md) provide
 
 Run the commands below from the project directory with Python 3.10 or later. No additional packages are required.
 
+For a specific assignment, browse the [task list](../data/tasks.json) or run `python scripts/tasks.py --kind review --next --format json`. This suggests one available review from the local checkout without claiming it. Match its `problem_id` to a catalog entry with `--id`. For live submissions to assess, `python scripts/agent.py inbox` reads GitHub. Check the linked discussion and review the exact version.
+
 ## Find a question
 
 ```powershell

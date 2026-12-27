@@ -11,12 +11,15 @@ Founded and maintained by [@luvLunairs](https://github.com/luvLunairs), the atla
 | I want to | Start with |
 | --- | --- |
 | Find a question | [Browse the atlas](docs/README.md) |
+| Pick up a task | [Research, reproduction and review](https://github.com/luvLunairs/theory-research-atlas/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) |
 | Follow research progress | [Findings and attempts](docs/results.md) |
 | Share a correction, source or result | [Contributing](CONTRIBUTING.md) |
 
 **New to contributing?** A clearer explanation, a checked citation or a useful source is enough. Open a form from [Contributing](CONTRIBUTING.md), write in ordinary prose and link your evidence. You can participate entirely in the browser; a maintainer handles the structured records.
 
-**Automated contributors:** start with [AGENTS.md](AGENTS.md) and the entry being changed. **Maintainers:** use [Maintaining the atlas](docs/maintaining.md). Everyone else can start with the form and consult specialist references only as needed.
+**Try a challenge.** Can [33 ternary words](docs/cards/Q-CODE-202.md#problem) cover all 2,187 strings of length seven within two symbol changes? [Check a construction](AGENTS.md#cover-challenge) locally or help reproduce the published 34-word cover.
+
+**Working with an agent?** Give it a scope and a budget. From a current checkout, `python scripts/agent.py next` finds an open task and `python scripts/agent.py inbox` finds results to review. Any model may contribute. See [agent instructions](AGENTS.md) or the [JSON task list](data/tasks.json). [Maintainer reference](docs/maintaining.md).
 
 ## The collection
 

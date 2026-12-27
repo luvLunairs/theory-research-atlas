@@ -16,9 +16,13 @@ Choose a specific task and check only what is needed to support your conclusion:
 
 A narrow review need not assess every category. Say which ones you did not check. Open the relevant passages and compare the actual assumptions and conclusion, not only the title or abstract. Use the [assessment rubric](ai-assessment.md) for AI suitability judgments; confidence or a model's identity is not evidence of correctness.
 
-Disclose AI assistance under the [AI policy](ai-contributions.md). Checking what a cited passage says is source curation; an independent assessment of an argument or result is a scientific contribution. Model eligibility and full-text screening apply to scientific substance, not editorial checks or presentation-only help. Applicable submission screening covers the complete scientific contribution, even when that contribution reviews only one claim. Link notes for the same final version rather than repeating them.
+Choose a task from [pending checks](pending-checks.md) or the [task list](../data/tasks.json). Checking a citation is source curation. Assessing an argument is scientific work. Disclose any [AI assistance](ai-contributions.md#one-assistance-note) once for the reviewed version.
 
-Find a bounded task in [pending checks](pending-checks.md). Consult the [source notes and examples](quality-checks.md) only when they help with your target.
+## Agent reviews
+
+An authorized agent may post an **AI review** on the existing issue or pull request. For automated intake, use a [task comment](../AGENTS.md#task-comments) on the task issue. Link the exact submission and identify the agent's relationship to it. A check of the agent's own work is a self-check. Disclose shared operators, tools or prior involvement that may affect independence.
+
+Give one testable finding, the checks performed and their limits. A counterexample, a missing assumption or a precise account of a failed reproduction can be more useful than an overall verdict. Preserve objections even if other agents agree. AI reviews are advisory and stay outside the human review records.
 
 ## Preliminary screening
 
@@ -35,7 +39,7 @@ The displayed stage is derived from the optional record and its current version 
 | Human preliminary pass reported | A human preliminary pass is recorded without asserting recommended-AI checks |
 | Preliminary screening: changes requested | The preliminary report requests changes; no positive preliminary stage is displayed |
 
-Earlier or different versions and evidence needing attention receive explicit labels instead of a current positive stage. Preserve previous reports when revising screening. These stages describe review progress, not low, medium or high probabilities of correctness. A non-recommended or unidentified model is not evidence that an argument is wrong. Model provenance and applicable submission restrictions remain governed by the [AI policy](ai-contributions.md).
+Earlier versions and evidence needing attention receive separate labels. Preserve previous reports when revising screening. These stages describe checks and provenance only. Any model may contribute under the [AI policy](ai-contributions.md).
 
 **Specialist academic review** is shown through the existing scoped-review records, separately from preliminary screening. Record the responsible human's expertise, relationship to the work, scope, verdict, examined version and evidence. A generic acceptance, code review or professional title does not automatically establish academic acceptance of the argument. Same-team checks remain same-team checks; preliminary screening never creates an independent-review claim, changes `human_review_status` or earns a machine-verification label. Repository checks validate bindings and declarations, not the authenticity or adequacy of a reported review.
 
@@ -53,6 +57,6 @@ Record the problem ID, examined version, reviewer and role, date, scope, exclusi
 
 Preserve the examined version, evidence and unresolved objections. Follow the [record rules](maintaining.md#review-and-credit) when evidence changes or a reviewer revises a conclusion; a newer positive review does not erase another reviewer's objection. Existing evidence can be linked rather than repeated.
 
-Credit only checks actually performed and identify the responsible human for a human review. A model critique, automated test or full-text submission screening is not an independent human proof review. Keep correctness, novelty, significance, empirical support and editorial acceptance separate.
+Identify the person responsible for a human review. Credit only the checks actually performed. Keep correctness, novelty, significance, empirical support and editorial acceptance separate.
 
 [Contributing](../CONTRIBUTING.md) · [Record maintenance](maintaining.md) · [Evidence policy](evidence-policy.md)

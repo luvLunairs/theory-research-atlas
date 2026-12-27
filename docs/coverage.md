@@ -2,7 +2,7 @@
 
 [Browse](README.md) · [Results](results.md) · [Contribute](../CONTRIBUTING.md)
 
-**Collection updated: 2026-12-26.** 16 domains, 113 nodes, 694 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
+**Collection updated: 2026-12-27.** 16 domains, 113 nodes, 694 source records, 552 candidates and 46 full cards. These counts do not estimate the fraction of science covered.
 
 Research sources are directly mapped to the selected node or its descendants; ancestor mappings are not inherited. Cards are included in candidate counts. Cross-linked tasks keep one primary record. Source counts include separately cited versions and cannot be summed across domains. Each source and question retains its own inspection date.
 

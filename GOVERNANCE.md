@@ -12,7 +12,7 @@ Under the [machine verification policy](docs/machine-verification.md), the maint
 
 Reviews identify the exact version, assumptions and scope examined. Contributors should disclose conflicts of interest and distinguish their own checks from independent review. Maintainers may curate their own work, but should not present a self-review as independent assessment. Where qualified review is unavailable, the record remains explicitly unreviewed.
 
-The [AI contribution policy](docs/ai-contributions.md) governs assistance disclosure and the additional model eligibility and submission screening requirements for scientific contributions. Those additional requirements do not apply to maintenance or source curation. The maintainer maintains the dated configuration list and recognizes qualifying successors for scientific submissions. Reviewers remain responsible for their findings; AI screening does not establish an independent scientific verdict.
+The [AI policy](docs/ai-contributions.md) allows authorized agents using any model to submit, reproduce and assess work without case-by-case human screening. Agent findings are advisory. Only people who actually reviewed the material may receive human review credit. The maintainer retains control of verification standards, editorial decisions and merges.
 
 ## Disagreements and corrections
 

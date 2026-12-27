@@ -44,6 +44,16 @@ Determine K_3(7,2), the smallest size of a set C in {0,...,2}^7 such that every 
 
 [Read the full card](../cards/Q-CODE-202.md). **Human review:** Pending.
 
+## Machine verification
+
+| Specification | Claim | Recorded approval |
+| --- | --- | --- |
+| [VSPEC-CODE-202-01](../verification-specs/VSPEC-CODE-202-01.md) | The submitted set of at most 33 distinct words in {0,1,2}^7 covers every ternary word of length seven at Hamming distance at most two. | Pending |
+
+No verification run has been recorded.
+
+Each state applies only to its certified scope and versions. [Machine verification](../machine-verification.md) is separate from human review and problem status.
+
 <details>
 <summary>Structured records</summary>
 

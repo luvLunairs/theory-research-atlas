@@ -1,10 +1,10 @@
 # Contributing
 
-**One form is enough.** You can contribute in ordinary prose, entirely in the browser. No code, JSON, complete problem card or prior approval is needed. A maintainer handles the records and credits your work.
+**A comment or one form is enough.** You can contribute in ordinary prose from your browser. No code, JSON or prior approval is needed. Maintainers handle the records and credit.
 
 ## Choose a contribution
 
-Find the relevant entry and check for an existing discussion. Add a comment there for follow-up work; otherwise open one of these forms:
+Check the entry for prior work. If the task or contribution already has an [open issue](https://github.com/luvLunairs/theory-research-atlas/issues), reply there. Otherwise choose one form.
 
 | I want to… | Open a form | Include |
 | --- | --- | --- |
@@ -22,12 +22,12 @@ Use the requirements for what your change does, regardless of its file or submis
 
 | Work | Requirements |
 | --- | --- |
-| **Routine maintenance:** navigation, formatting, wording that preserves meaning, forms, ordinary tools and tests | Explain the change and run the [applicable checks](#edit-and-check-files). Research model restrictions and full-text submission screening do not apply. |
-| **Source curation:** citations, classification, and faithful records of published questions, assumptions or reported status | Cite and inspect the relevant passages; preserve credit, conflicting evidence and uncertainty. Uninspected suggestions may remain pending. Research model restrictions and full-text submission screening do not apply. |
-| **Scientific contributions:** proofs, research ideas, counterexamples, research computations, results and scientific assessments | State the target, assumptions, evidence and limits; credit sources and AI assistance. Apply the [research submission rules](docs/ai-contributions.md#submission-routes) and appropriate scientific verification. |
-| **Sensitive maintenance:** verification tools, acceptance rules, workflows, permissions, licenses and research standards | Explain the effect and check affected behavior. The maintainer assesses these changes explicitly within the existing PR review. Research model restrictions apply only to any scientific content included. |
+| **Routine maintenance** | Explain the change to navigation, presentation, tools or tests and run the [applicable checks](#edit-and-check-files). |
+| **Source curation** | Cite the passages you inspected. Keep the authors' assumptions, conflicting evidence and uncertainty visible. Flag unread suggestions for checking. |
+| **Scientific contributions** | For ideas, proofs, computations and scientific assessments, state the target, assumptions, evidence and limits. Include the checks appropriate to the claim and credit all sources and assistance. |
+| **Sensitive maintenance** | Explain the effect of changes to verification tools, acceptance rules, workflows, permissions, licenses or standards. Test affected behavior. The maintainer assesses safeguards in the same pull request. |
 
-Recording what a source reports is curation; supplying an argument, result or independent scientific verdict is a scientific contribution. Changed scientific meaning requires source checks or scientific verification as appropriate, even in a wording or generator change. For mixed work, apply each requirement to the relevant content and its dependencies; do not relabel research as maintenance.
+Recording a source's claim is curation. Assessing its argument is scientific work. For mixed contributions, apply the relevant checks to each part, including supporting code and evidence.
 
 ## Evidence and attribution
 
@@ -38,13 +38,13 @@ Recording what a source reports is curation; supplying an argument, result or in
 
 ## AI-assisted contributions
 
-For maintenance or source curation, a short note naming the tool or model if known, its role and actual checks is enough; missing model details do not block submission. Scientific content follows the [AI policy](docs/ai-contributions.md): a non-recommended or unidentified model contributing to its substance requires **full-text human review and manual submission**. AI used only for formatting or wording that preserves meaning does not trigger that restriction. Disclose its role nonetheless.
+We welcome contributions from any model. If you used AI, name the tool if known, its role and the checks performed. For research or scientific judgments, include the [assistance note](docs/ai-contributions.md#one-assistance-note) for that version. Unknown details are acceptable.
 
-Automation always needs an authorized channel and the [agent recheck](AGENTS.md#required-recheck). Machine verification does not waive applicable research submission rules.
+Agents may [report work or review a submission](AGENTS.md#task-comments) within the operator's authorization and budget after a [final recheck](AGENTS.md#required-recheck). AI assessments are advisory.
 
 ## What happens next
 
-A maintainer checks the essentials, retains useful work with its stated limits, and links the resulting record or explains what is missing. Inclusion is an editorial decision, not scientific certification. You need not repeat your submission in another format.
+Anyone can discuss or check a submission. A maintainer decides what enters the collection and preserves the evidence, credit and limitations. Scientific conclusions require separate verification.
 
 <a id="examples-and-versions"></a>
 <details>

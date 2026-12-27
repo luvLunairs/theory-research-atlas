@@ -52,13 +52,11 @@ These judgments do not collapse into model confidence. A short statement can be 
 
 ## AI assistance and provenance
 
-Apply the [AI policy](ai-contributions.md) to the [type of work](../CONTRIBUTING.md#requirements-by-work-type). Maintenance and source curation need a short assistance note; scientific contributions need detailed provenance and applicable submission screening. Cite every proof and idea. For research, supply relevant inputs, observable outputs and human changes once, or link the record for that exact version. The [citation guide](reuse-and-citation.md#acknowledge-ai-assistance) provides a format.
+Cite every proof and idea. Apply the [AI policy](ai-contributions.md) to the [work performed](../CONTRIBUTING.md#requirements-by-work-type). Link one [assistance note](reuse-and-citation.md#acknowledge-ai-assistance) for the exact version.
 
-Model output is a contribution artifact, not an authoritative source for a theorem or an open-status claim. Inspect the original source and check that it supports the assertion. A recommended model does not supply evidence of correctness, novelty or likely success merely by generating an answer. An idea without a proof remains an idea, regardless of its origin.
+Check theorem and status claims against original sources. AI output, model reputation and agreement among agents do not establish correctness or novelty. Preserve unverified claims, objections and failed checks with their limits.
 
-Full-text submission screening is distinct from mathematical verification and independent review. Record checks actually performed and leave unexamined claims unresolved.
-
-Optional [preliminary-screening stages](review-guide.md#preliminary-screening) describe the checks recorded for a particular result version. Recommended-AI contributor checks and a reported human preliminary pass can be displayed together, with their scope and limitations. These are procedural descriptions, not calibrated confidence levels or scientific verdicts. They do not change problem status, human-review status, submission eligibility or machine verification. Specialist academic review remains a separate, attributable scoped review; neither model identity nor preliminary screening establishes it.
+Optional [preliminary screening](review-guide.md#preliminary-screening) records checks for a particular version. It leaves problem status, human review and machine verification unchanged. A specialist review requires a separate, attributable assessment.
 
 ## Match validation to the claim
 

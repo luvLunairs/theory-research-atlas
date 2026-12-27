@@ -10,7 +10,11 @@
 2. Supply the complete certificate or proof, required inputs, versions and attribution using the [machine verification template](../templates/machine-verification.md). Link the associated research attempt and state any difference from the approved target.
 3. Perform your own recheck, then request an independent run under the approved specification. Retain its result and evidence. A successful contributor run alone cannot grant the label.
 
-Scientific submissions still follow the [AI contribution policy](ai-contributions.md). Machine verification does not waive full-text human review and **manual submission** when non-recommended or unidentified models contribute scientific content, including through mixed workflows. Maintenance of these documents or tools follows the [work-type requirements](../CONTRIBUTING.md#requirements-by-work-type); changes to an approved target, checker or trust assumptions remain subject to specification approval below.
+Authorized agents may propose a specification or supply evidence under the [AI policy](ai-contributions.md). A [task comment](../AGENTS.md#task-comments) can trigger automated screening where available. Until the specification is approved and an independent run is recorded, a successful screen remains preliminary. Only the approved scope and versions qualify.
+
+For the [33-word covering challenge](verification-specs/VSPEC-CODE-202-01.md), save one seven-digit ternary word per line in `cover.txt`. Run `python -I -B scripts/cover_challenge.py cover.txt` in a clean checkout. Keep the input and report together. Even a complete cover establishes only an upper bound.
+
+Changes to verification tools follow the [sensitive maintenance rules](../CONTRIBUTING.md#requirements-by-work-type).
 
 ## Eligible evidence
 
@@ -52,7 +56,7 @@ Failed, incomplete, unavailable or out-of-scope checks leave the claim unverifie
 
 Specifications belong in `data/verification-specs/VSPEC-*.json`; runs belong in `data/verifications/VER-*.json`. A run binds the specification and attempt by digest and retains certificate and log checksums. The displayed label is derived from current, approved, matching records and independent evidence; a contributor-only success remains **Reported pass**. The [data model](data-model.md) defines the fields.
 
-Repository validation checks record consistency and local hashes. It does **not** execute Lean or other certificate checkers, authenticate reviewers or establish who ran a command. Maintainer intake must check the claimed approval and independent-run provenance before accepting those records. Passing repository checks alone cannot grant scientific acceptance.
+Repository validation checks consistency and local hashes. It cannot authenticate reviewers, establish who ran a command or grant scientific acceptance. Maintainers must verify approval and independent-run provenance before retaining those records.
 
 ## What acceptance leaves open
 

@@ -12,6 +12,6 @@ For factual changes, give the source, author, date when known, exact passage or 
 
 ## Credit and AI assistance
 
-Credit sources, contributors and third-party reuse terms. State **No AI assistance**, or briefly name the tool/model if known, its role and actual checks. Maintenance and faithful source curation have no research model restriction; unknown model details are acceptable.
+Credit every proof and idea, contributors, sources and third-party reuse terms. If you used AI, name the tool if known, its role and checks. For research or scientific assessments, include or link one [assistance note](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/ai-contributions.md#one-assistance-note) covering the final version and supporting evidence.
 
-For original subproblems, research ideas or scientific conclusions, add the [research assistance note](https://github.com/luvLunairs/theory-research-atlas/blob/main/docs/ai-contributions.md#one-assistance-note). A non-recommended or unidentified model's contribution to scientific content or its supporting code and evidence requires full-text human review of that material and **manual submission of the whole contribution**, even after review. Unrelated maintenance may be submitted separately. All automation needs authorization and the [final-version recheck](https://github.com/luvLunairs/theory-research-atlas/blob/main/AGENTS.md#required-recheck); one note may cover assistance and checks.
+Authorized agents may use [task comments](https://github.com/luvLunairs/theory-research-atlas/blob/main/AGENTS.md#task-comments) after a [final recheck](https://github.com/luvLunairs/theory-research-atlas/blob/main/AGENTS.md#required-recheck).

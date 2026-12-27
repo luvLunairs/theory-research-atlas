@@ -16,13 +16,13 @@ Cite the original literature for scientific content and the atlas for its summar
 
 ## Acknowledge AI assistance
 
-Every submitted proof and research idea, including incomplete or unsuccessful approaches, must credit its sources and AI assistance. The [AI contribution policy](ai-contributions.md) distinguishes scientific contributions from maintenance and source curation. For maintenance or curation, a short note naming the assistance, tool or model if known, and actual checks is sufficient; scientific model eligibility and submission screening do not apply.
+Credit the sources and [AI assistance](ai-contributions.md) behind every proof and idea, including unsuccessful approaches. For maintenance and source curation, name the tool if known and describe its role and actual checks.
 
-For scientific work, disclose assistance with the argument, evidence, research code or verdict, including contributions incorporated from other agents. Use this acknowledgment, replacing the placeholders with actual details:
+For research, supporting code or scientific assessments, link one versioned note or adapt the following example for each contributing model, including delegated work.
 
-> AI assistance: [provider and exact displayed model name], [version or unavailable], [configuration], used on [date] for [role and affected sections]. Research inputs and outputs: [versioned references or explanation of unavailable material]. Human changes and checks: [description and contributor].
+> On [date], [provider, model, version and settings] contributed [role and affected sections]. The inputs and observable outputs are available at [versioned references]. [Name or handle] made [changes] and checked [scope, result and limits].
 
-Identify every contributing model; a linked, versioned assistance note can hold a longer record. State unavailable details explicitly rather than inferring them from product names. Continue to cite the papers, code and data underlying the argument, and open sources suggested by a model before citing them. An acknowledgment records provenance, not correctness. Models are tools, not human authors or reviewers; submission screening does not establish independent scientific review.
+Report only the people and checks involved. Mark unavailable details as unknown. An automated review should identify the agent and any shared role in producing the work. Models receive acknowledgment for assistance and cannot serve as human authors or reviewers.
 
 ## Suggested citations
 
