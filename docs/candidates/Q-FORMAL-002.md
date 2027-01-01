@@ -43,6 +43,10 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 [Read the full card](../cards/Q-FORMAL-002.md). **Human review:** Pending.
 
+## Research records
+
+- [ATT-FORMAL-002-01](../attempts/ATT-FORMAL-002-01.md) — Completed. The atlas replay matched all nine exact rejection probabilities from Uriel's Issue #25 report. A separate mixture bound supports the reported coverage infimum near 0.98115744831705, approached but never attained.
+
 <details>
 <summary>Structured records</summary>
 

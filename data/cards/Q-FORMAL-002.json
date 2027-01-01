@@ -174,7 +174,7 @@
     },
     "correctness": {
       "status": "review_pending",
-      "basis": "The external submission is listed under Previous attempts and public records. A structured attempt requires start and end times, which the report does not give."
+      "basis": "The atlas [reproduction](../attempts/ATT-FORMAL-002-01.md) matched the reported grid and checked the boundary argument. This AI assessment is advisory. The original [community report](../results.md#community-contributions) stands on its own without execution timestamps."
     },
     "novelty": {
       "status": "not_claimed",
@@ -189,6 +189,10 @@
     {
       "date": "2027-01-01",
       "change": "Linked the Calibrated Ghosts submission on Issue #25 and distinguished the requested calibration from the additional boundary claim. The problem and its review status are unchanged."
+    },
+    {
+      "date": "2027-01-01",
+      "change": "Linked the separately timed atlas reproduction and clarified the distinction between community credit and an execution record."
     }
   ]
 }

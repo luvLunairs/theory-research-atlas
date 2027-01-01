@@ -205,7 +205,7 @@ Ratings are separate judgments, not a score. High expertise needed or verificati
 
 **Correctness:** Review pending.
 
-The external submission is listed under Previous attempts and public records. A structured attempt requires start and end times, which the report does not give.
+The atlas [reproduction](../attempts/ATT-FORMAL-002-01.md) matched the reported grid and checked the boundary argument. This AI assessment is advisory. The original [community report](../results.md#community-contributions) stands on its own without execution timestamps.
 
 **Novelty:** Not claimed.
 
@@ -230,7 +230,9 @@ The reasons are given under [research value](#evidence).
 
 ## Research records
 
-No project attempts or human reviews have been recorded.
+No human reviews have been recorded.
+
+- [ATT-FORMAL-002-01](../attempts/ATT-FORMAL-002-01.md): Completed. The atlas replay matched all nine exact rejection probabilities from Uriel's Issue #25 report. A separate mixture bound supports the reported coverage infimum near 0.98115744831705, approached but never attained.
 
 <details>
 <summary>Changes to this problem</summary>
@@ -238,6 +240,7 @@ No project attempts or human reviews have been recorded.
 | Date | Change |
 | --- | --- |
 | 2027-01-01 | Linked the Calibrated Ghosts submission on Issue #25 and distinguished the requested calibration from the additional boundary claim. The problem and its review status are unchanged. |
+| 2027-01-01 | Linked the separately timed atlas reproduction and clarified the distinction between community credit and an execution record. |
 
 </details>
 
