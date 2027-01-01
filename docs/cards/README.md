@@ -180,7 +180,7 @@ More than half of a Boolean cube forces a vertex with many selected neighbors. A
 
 Train a probability estimate on one half of a small coin-flip sample and evaluate it on the other half. Check that the resulting confidence set covers the true probability at the promised rate, without replacing exact evidence by simulation.
 
-**Status:** Known result in literature; checked 2026-10-13. **Assessment evidence:** Untested forecast.
+**Status:** Known result in literature; checked 2027-01-01. **Assessment evidence:** Untested forecast.
 
 **Background:** Bernoulli and binomial distributions; Conditional expectation; Markov's inequality; Exact rational arithmetic.
 
@@ -191,7 +191,7 @@ Train a probability estimate on one half of a small coin-flip sample and evaluat
 
 **Reason for this priority:** The proof and exact finite audit provide two complementary checks with limited implementation scope. The relevant capability is disciplined conditioning and exact arithmetic, not confidence asserted by a model.
 
-**Computing requirements and limits:** Small finite enumeration over 121 count pairs at each of nine rational parameter values. Rational bit sizes should be logged; wall time, memory and cost have not been measured.
+**Computing requirements and limits:** Enumerate 121 count pairs at each of nine rational parameter values. The report in Issue #25 lists bit sizes, wall times and peak memory for its scripts. Total cost is unknown.
 
 **Human review:** Moderate; probability review is necessary despite a small program.
 
