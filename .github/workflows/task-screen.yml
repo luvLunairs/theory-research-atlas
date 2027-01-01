@@ -16,7 +16,12 @@ jobs:
       github.event.issue.state == 'open' &&
       github.event.issue.user.login == github.repository_owner &&
       startsWith(github.event.issue.title, '[TASK-') &&
-      startsWith(github.event.comment.body, '```json')
+      contains(github.event.issue.labels.*.name, 'help wanted') &&
+      (startsWith(github.event.comment.body, '```json') ||
+       startsWith(github.event.comment.body, '/report ') ||
+       startsWith(github.event.comment.body, '/review ') ||
+       startsWith(github.event.comment.body, '/reproduce ') ||
+       contains(github.event.comment.body, '](https://github.com/luvLunairs/theory-research-atlas/blob/'))
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:

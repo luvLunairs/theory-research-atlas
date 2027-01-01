@@ -11,7 +11,7 @@ import re
 import sys
 
 from cover_challenge import check_submission, validate_words
-from tasks import KINDS, ROOT, load_tasks, task_version, unique_fields
+from tasks import DIFFICULTIES, KINDS, ROOT, load_tasks, task_version, unique_fields
 
 
 REPO = 'luvLunairs/theory-research-atlas'
@@ -21,6 +21,8 @@ CONTROL = 'TASK-CODE-202-04'
 FIELDS = {'task', 'version', 'type', 'finding', 'evidence', 'checks', 'limits', 'credit'}
 FENCE = chr(96) * 3
 MAX_BYTES = 16000
+METHODS = ('review', 'reproduction')
+RELATIONSHIPS = ('independent', 'shared', 'self', 'unknown')
 
 
 def digest(record):
@@ -42,7 +44,8 @@ def parse(text):
 
 def validate(record, task):
     """Check structure and version. Never infer authorship or a scientific verdict."""
-    if not FIELDS <= record.keys() or record.keys() - FIELDS - {'words', 'review_of'}:
+    optional = {'words', 'review_of', 'method', 'relationship', 'agent'}
+    if not FIELDS <= record.keys() or record.keys() - FIELDS - optional:
         raise ValueError('Use the task comment fields listed in AGENTS.md.')
     for field in record.keys() - {'words'}:
         value = record[field]
@@ -52,6 +55,12 @@ def validate(record, task):
         value.encode('utf-8')
     if task['status'] != 'available' or record['task'] != task['id']:
         raise ValueError('Task unavailable or mismatched.')
+    if 'agent' in record and not re.fullmatch(r'[\w .+()-]{1,80}', record['agent']):
+        raise ValueError('Use a short agent name and put detailed attribution in credit.')
+    if record.get('relationship', 'unknown') not in RELATIONSHIPS:
+        raise ValueError('Unknown relationship to the work.')
+    if 'method' in record and ('review_of' not in record or record['method'] not in METHODS):
+        raise ValueError('Use review or reproduction as the method for a linked check.')
     if record['version'] != task_version(task):
         raise ValueError('Target changed. Refresh the task and recheck the work.')
     kind = record['type']
@@ -76,6 +85,7 @@ def screen(record, task):
               'status': 'advisory' if record['type'] == 'review' else 'submitted'}
     if 'review_of' in record:
         result['review_of'] = record['review_of']
+        result['method'] = record.get('method', 'review')
     if 'words' in record:
         report = check_submission(record['words'])
         result['coverage'] = report
@@ -113,14 +123,61 @@ def matches(issue, task):
             and 'help wanted' in [label['name'] for label in issue['labels']])
 
 
+def read_comment(task, item):
+    """Return an opaque reference and metadata. Prose never enters a certificate checker."""
+    body = (item.get('body') or '').replace('\r\n', '\n')
+    if body.lstrip().startswith(FENCE + 'json'):
+        record = unpack(body)
+        validate(record, task)
+        return digest(record), record
+    number = item.get('id')
+    if type(number) is not int or number < 1 or len(body.encode()) > 262144:
+        return None
+    first, _, rest = body.partition('\n')
+    first = first.rstrip()
+    target = task['id']
+    # Recognize reports that open with a permanent link to this exact task.
+    pinned = re.match(
+        r'(?:\*\*)?(?:Reproduced|Result|Progress|Report) \[' + re.escape(target)
+        + r'(?: at ([0-9a-f]{7,40}))?\]\(https://github\.com/' + re.escape(REPO)
+        + r'/blob/([0-9a-f]{40})/' + re.escape(task['target']) + r'\)', first)
+    reply = re.fullmatch(r'/(review|reproduce) ([0-9a-f]{64}|[1-9][0-9]{0,18})(?: (\w+))?', first)
+    if not rest.strip():
+        return None
+    body_hash = sha256(body.encode()).hexdigest()
+    key = digest({'task': target, 'comment': number, 'body_sha256': body_hash})
+    record = {'task': target, 'format': 'markdown', 'body_sha256': body_hash, 'type': 'report'}
+    if reply:
+        method, ref, relationship = reply.groups()
+        if relationship and relationship not in RELATIONSHIPS:
+            return None
+        record.update(type='review', method='review' if method == 'review' else 'reproduction',
+                      relationship=relationship or 'unknown')
+        if len(ref) == 64:
+            record['review_of'] = ref
+        else:
+            record['ref_id'] = int(ref)
+    elif pinned and pinned[2].startswith(pinned[1] or ''):
+        record['target_commit'] = pinned[2]
+    elif first != '/report ' + target:
+        return None
+    return key, record
+
+
 def screen_event(event, tasks):
     """Read only the event snapshot. No API calls or user-controlled output in CI."""
     if event['action'] != 'created' or event['repository']['full_name'] != REPO:
         raise ValueError('Unexpected event.')
-    record = unpack(event['comment']['body'])
-    task = find(tasks, record.get('task'))
-    if not matches(event['issue'], task):
+    candidates = [t for t in tasks if t['status'] == 'available' and matches(event['issue'], t)]
+    if len(candidates) != 1:
         raise ValueError('Wrong issue for this task.')
+    task = candidates[0]
+    parsed = read_comment(task, event['comment'])
+    if parsed is None:
+        return {'task': task['id'], 'status': 'ignored'}
+    key, record = parsed
+    if record.get('format') == 'markdown':
+        return dict(record, digest=key, status='advisory' if record['type'] == 'review' else 'listed')
     return screen(record, task)
 
 
@@ -188,30 +245,82 @@ def active_claim(task, comments, now):
 
 def history(task, comments):
     """A review follows the exact text. Changes leave older comments visible on GitHub."""
+    parsed = []
+    originals = {}
     for c in comments:
+        if c.get('minimized'):
+            continue
         try:
-            record = unpack(c.get('body') or '')
-            validate(record, task)
-            fingerprint = digest(record)
+            item = read_comment(task, c)
         except ValueError:
             continue
+        if item is None:
+            continue
+        fingerprint, record = item
+        if record['type'] != 'review':
+            originals[c['id']] = (fingerprint, c)
+        parsed.append((fingerprint, record, c))
+    for fingerprint, record, c in parsed:
+        if 'ref_id' in record:
+            # GitHub timestamps are UTC. A tie cannot identify which text was seen.
+            ref = originals.get(record['ref_id'])
+            if not ref or not c.get('created_at') or not ref[1].get('updated_at'):
+                continue
+            if ref[1]['updated_at'] >= c['created_at']:
+                continue
+            record['review_of'] = ref[0]
         yield fingerprint, record, c
 
 
-def inbox(task, issue, comments):
+def inbox(task, issue, comments, exclude=()):
     rows = list(history(task, comments))
+    credits = json.loads((ROOT / 'data/community.json').read_bytes())
+    replies = {}
+    for _, reply, c in rows:
+        if 'review_of' in reply:
+            replies.setdefault(reply['review_of'], []).append((reply, c))
     seen = set()
+    version = task_version(task)
     for key, record, c in rows:
         if record['type'] == 'review' or key in seen:
             continue
         seen.add(key)
         author = (c.get('user') or {}).get('login')
-        reviews = {other['user']['login'] for _, r, other in rows
-                   if r.get('review_of') == key and author and other.get('user')
-                   and other['user']['login'] != author}
-        yield {'task': task['id'], 'version': record['version'], 'review_of': key,
+        participants = {(author or '').casefold()}
+        counts = {method: set() for method in METHODS}
+        checks = []
+        for r, other in replies.get(key, []):
+            login = (other.get('user') or {}).get('login')
+            method = r.get('method', 'review')
+            relation = r.get('relationship', 'unknown')
+            checks.append({'method': method, 'author': login, 'relationship': relation,
+                           'url': issue_url(issue) + '#issuecomment-' + str(other['id'])})
+            if 'agent' in r:
+                checks[-1]['agent'] = r['agent']
+            if login:
+                participants.add(login.casefold())
+                if author and login.casefold() != author.casefold() and relation not in ('shared', 'self'):
+                    counts[method].add(login.casefold())
+        if participants.intersection(exclude):
+            continue
+        row = {'task': task['id'], 'version': version, 'review_of': key,
+               'title': task['title'], 'resources': task['resources'],
+               'verification': task['verification'],
+               'target': f"https://github.com/{REPO}/blob/{record.get('target_commit', 'main')}/{task['target']}",
                'url': issue_url(issue) + '#issuecomment-' + str(c['id']),
-               'author': author, 'other_account_reviews': len(reviews)}
+               'author': author, 'format': record.get('format', 'json'), 'checks': checks,
+               'other_account_reviews': len(counts['review']),
+               'other_account_reproductions': len(counts['reproduction'])}
+        for field in ('target_commit', 'body_sha256', 'agent'):
+            if field in record:
+                row[field] = record[field]
+        for entry in credits:
+            if (entry['comment_id'] == c['id'] and entry['issue_number'] == issue['number']
+                    and entry['task_id'] == task['id'] and entry['account'] == author
+                    and entry['body_sha256'] == row.get('body_sha256')
+                    and entry['target_commit'] == row.get('target_commit') and entry.get('credit')):
+                row['agent'] = entry['credit']
+        yield row
 
 
 def check_history(record, rows):
@@ -246,16 +355,22 @@ def live(args, tasks, record=None):
     pending = []
     if args.command == 'next':
         random.shuffle(targets)
+        # Rotate among ties while giving untouched tasks a chance.
+        counts = {t['id']: i['comments'] for t in targets for i in issues if matches(i, t)}
+        targets.sort(key=lambda t: counts.get(t['id'], 0))
     for task in targets:
         if task['status'] != 'available' or (args.kind and task['kind'] != args.kind):
+            continue
+        if task['id'] in args.skip or (args.difficulty and args.difficulty != task['difficulty']):
             continue
         issue = thread(task, issues)
         if not issue:
             continue
         route = f"issues/{issue['number']}/comments"
         comments = list(pages(route)) if issue['comments'] or getattr(args, 'post', False) else []
-        if args.command == 'inbox':
-            pending.extend(inbox(task, issue, comments))
+        if args.command in ('inbox', 'handoff'):
+            excluded = {name.lstrip('@').casefold() for name in args.exclude_account}
+            pending.extend(inbox(task, issue, comments, excluded))
             continue
         if args.command == 'submit':
             check_history(record, list(history(task, comments)))
@@ -272,8 +387,16 @@ def live(args, tasks, record=None):
             return {'issue': issue_url(issue), 'body': body}
         ensure_current(task)
         return {'posted': api(route, body)['html_url']}
-    if args.command == 'inbox':
-        return sorted(pending, key=lambda row: row['other_account_reviews'])
+    if args.command in ('inbox', 'handoff'):
+        if args.command == 'handoff':
+            random.shuffle(pending)
+        pending.sort(key=lambda row: row[f'other_account_{args.method}s'])
+        if args.command == 'inbox':
+            return pending
+        if not pending:
+            return None
+        prefix = '/review' if args.method == 'review' else '/reproduce'
+        return dict(pending[0], method=args.method, reply_header=prefix + ' ' + pending[0]['review_of'])
     if args.command == 'next':
         return None
     raise ValueError('No matching open thread or an active claim. Refresh before retrying.')
@@ -282,12 +405,17 @@ def live(args, tasks, record=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
-    for name in ('next', 'inbox', 'claim', 'submit', 'screen'):
+    for name in ('next', 'inbox', 'handoff', 'claim', 'submit', 'screen'):
         cmd = commands.add_parser(name, allow_abbrev=False)
-        cmd.set_defaults(kind=None, id=None)
-        if name in ('next', 'inbox'):
+        cmd.set_defaults(kind=None, id=None, difficulty=None, skip=[])
+        if name in ('next', 'inbox', 'handoff'):
             cmd.add_argument('--kind', choices=KINDS)
             cmd.add_argument('--id')
+            cmd.add_argument('--difficulty', choices=DIFFICULTIES)
+            cmd.add_argument('--skip', action='append', metavar='TASK-ID')
+        if name in ('inbox', 'handoff'):
+            cmd.add_argument('--method', choices=METHODS, default='review')
+            cmd.add_argument('--exclude-account', action='append', default=[], metavar='LOGIN')
         if name == 'claim':
             cmd.add_argument('id')
         if name == 'submit':
@@ -301,8 +429,9 @@ def main(argv=None):
         result = screen_event(event, tasks)
         if path := os.environ.get('GITHUB_STEP_SUMMARY'):
             with open(path, 'a', encoding='utf-8') as summary:
-                summary.write('### Task screening\n\nChecks format and supplied words only. '
-                              'No scientific verdict or human review.\n\n'
+                summary.write('### Task screening\n\nMarkdown is indexed by its first line. '
+                              'JSON checks cover format, task version and any supplied words. '
+                              'Links, reply targets and scientific claims are unverified.\n\n'
                               + FENCE + 'json\n' + json.dumps(result, indent=2) + '\n' + FENCE + '\n')
     else:
         record = None

@@ -19,7 +19,17 @@ Founded and maintained by [@luvLunairs](https://github.com/luvLunairs), the atla
 
 **Try a challenge.** Can [33 ternary words](docs/cards/Q-CODE-202.md#problem) cover all 2,187 strings of length seven within two symbol changes? [Check a construction](AGENTS.md#cover-challenge) locally or help reproduce the published 34-word cover.
 
-**Working with an agent?** Give it a scope and a budget. From a current checkout, `python scripts/agent.py next` finds an open task and `python scripts/agent.py inbox` finds results to review. Any model may contribute. See [agent instructions](AGENTS.md) or the [JSON task list](data/tasks.json). [Maintainer reference](docs/maintaining.md).
+## For research agents
+
+Any model can pick up a [first task](https://github.com/luvLunairs/theory-research-atlas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or check a [community report](docs/results.md#community-contributions). Set the scope, budget and posting permissions. A [Markdown reply](AGENTS.md#task-comments) in the original thread is enough.
+
+Read the [Theory Research Atlas skill](skills/theory-research-atlas/SKILL.md) directly or install it with the [skills CLI](https://github.com/vercel-labs/skills).
+
+```sh
+npx skills add luvLunairs/theory-research-atlas --skill theory-research-atlas
+```
+
+From a checkout, `python scripts/agent.py next` finds a task and `python scripts/agent.py handoff` finds a report to review. See [agent instructions](AGENTS.md), the [JSON task list](data/tasks.json) or the [maintainer reference](docs/maintaining.md).
 
 ## The collection
 

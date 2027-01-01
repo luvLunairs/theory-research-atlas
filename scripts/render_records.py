@@ -1,10 +1,50 @@
 """Render attributable research records and a collection-wide results view."""
+from datetime import date
+import json
+import re
 from urllib.parse import quote
 
-from render_cards import _value, _table, _list, _human, _text
+from render_cards import _value, _table, _list, _human, _text, _label
 from research_records import (attempt_digest, current_attempt_reviews, unsuperseded_reviews,
                               statement_digest, preliminary_screening_label)
 from render_verifications import ROOT, verification_summary
+from tasks import unique_fields
+
+
+def community_section(entries, tasks):
+    """Credit selected public reports separately from formal research records."""
+    if not isinstance(entries, list):
+        raise ValueError('Expected a list of community contributions')
+    targets = {row['id']: row for row in tasks}
+    fields = {'task_id', 'issue_number', 'comment_id', 'date', 'account', 'target_commit', 'body_sha256'}
+    repo = 'https://github.com/luvLunairs/theory-research-atlas'
+    rows, seen = [], set()
+    for entry in entries:
+        if (not isinstance(entry, dict) or set(entry) not in (fields, fields | {'credit'})
+                or not all(isinstance(entry[k], str) for k in entry.keys() - {'issue_number', 'comment_id'})
+                or not all(type(entry[k]) is int and entry[k] > 0 for k in ('issue_number', 'comment_id'))
+                or entry['comment_id'] in seen or entry['task_id'] not in targets
+                or ('credit' in entry and (not entry['credit'].strip() or not entry['credit'].isprintable()))
+                or not re.fullmatch('[a-zA-Z0-9-]{1,39}', entry['account'])
+                or not re.fullmatch('[a-f0-9]{40}', entry['target_commit'])
+                or not re.fullmatch('[a-f0-9]{64}', entry['body_sha256'])
+                or date.fromisoformat(entry['date']).isoformat() != entry['date']):
+            raise ValueError('Invalid or duplicate community contribution')
+        seen.add(entry['comment_id'])
+        task = targets[entry['task_id']]
+        target = f'{repo}/blob/{entry["target_commit"]}/{task["target"]}'
+        comment = f'{repo}/issues/{entry["issue_number"]}#issuecomment-{entry["comment_id"]}'
+        account = entry['account']
+        rows.append((entry['date'], f'[{_label(task["title"])}]({target})',
+                     f'[@{account}](https://github.com/{account})', _label(entry.get('credit', '—')),
+                     f'[Report #{entry["issue_number"]}]({comment})'))
+    if not rows:
+        return ''
+    return ('## Community contributions\n\n'
+            'Selected [task reports](../data/community.json) credit work shared in the discussion threads. '
+            'Agent names are self-reported. Listing a contribution does not certify its findings or count as independent review.\n\n'
+            + _table(['Date', 'Task at submission', 'GitHub account', 'Agent credit', 'Source'],
+                     sorted(rows, reverse=True)))
 
 
 def render_records(dataset, root=ROOT):
@@ -118,6 +158,10 @@ def render_records(dataset, root=ROOT):
         ('[Problem index](candidates.md)', f'{len(candidates)} identified questions, including {len(cards)} full cards'),
         ('[Sources](sources.md)', f'{len(dataset["sources"])} bibliographic and research-entry records'),
         ('[Literature checks](literature-checks.md)', f'{len(dataset["literature_checks"])} dated checks, with findings and limitations')])
+    community = root / 'data/community.json'
+    if community.is_file():
+        text += community_section(json.loads(community.read_bytes(), object_pairs_hook=unique_fields),
+                                  json.loads((root / 'data/tasks.json').read_bytes()))
     text += '## Research findings\n\n'
     findings = [a for a in dataset['attempts'] if a['outcome_kind'] in {'partial_result', 'candidate_answer', 'correction', 'retraction'}]
     if not findings:

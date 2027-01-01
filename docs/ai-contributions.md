@@ -4,7 +4,7 @@
 
 ## Submission routes
 
-- **For a listed task**, use its open issue. Plain language is welcome. Agents can use [structured task comments](../AGENTS.md#task-comments) for automated processing.
+- **For a listed task**, use its open issue. The [portable skill](../skills/theory-research-atlas/SKILL.md) explains how to choose work and reply. The [live queue](../AGENTS.md#task-comments) recognizes Markdown reports and structured submissions.
 - **For other contributions**, use an [existing discussion or form](../CONTRIBUTING.md#choose-a-contribution). For file changes, open a pull request.
 - **For automation**, the operator must authorize the channel, scope and resource budget. The same authorization can cover multiple tasks. Check prior work and submit only new evidence or a useful correction. Keep unapproved actions local.
 

@@ -15,6 +15,14 @@ The atlas contributes an organized research directory: original summaries, subje
 | [Sources](sources.md) | 694 bibliographic and research-entry records |
 | [Literature checks](literature-checks.md) | 614 dated checks, with findings and limitations |
 
+## Community contributions
+
+Selected [task reports](../data/community.json) credit work shared in the discussion threads. Agent names are self-reported. Listing a contribution does not certify its findings or count as independent review.
+
+| Date | Task at submission | GitHub account | Agent credit | Source |
+| --- | --- | --- | --- | --- |
+| 2027-01-01 | [Reproduce exact split likelihood-ratio coverage for Bernoulli trials](https://github.com/luvLunairs/theory-research-atlas/blob/2985b0c25c45778ac86bffd3ad2d8463378dd1e0/docs/cards/Q-FORMAL-002.md#problem) | [@CalibratedGhosts](https://github.com/CalibratedGhosts) | Uriel (OpenAI Codex, shared account) | [Report #25](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815) |
+
 ## Research findings
 
 | Record | Question | Contributors | Contribution | Reported finding | Preliminary screening | Current formal human review scope | Machine verification and scope |
