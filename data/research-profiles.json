@@ -138,10 +138,10 @@
     "ai_role": "No named model evaluated; assumes tool-using AI capable of elementary probability proofs and exact-arithmetic programming.",
     "verification_burden": "medium",
     "verification_basis": "Small enumeration is easy, but it cannot replace the proof for all p.",
-    "resource_expectation": "Experiment: none Data: No observed data required. The finite outcome space is specified mathematically. Computation: Small finite enumeration over 121 count pairs at each of nine rational parameter values. Rational bit sizes should be logged; wall time, memory and cost have not been measured.",
+    "resource_expectation": "Experiment: none Data: No observed data required. The finite outcome space is specified mathematically. Computation: Enumerate 121 count pairs at each of nine rational parameter values. The report in Issue #25 lists bit sizes, wall times and peak memory for its scripts. Total cost is unknown.",
     "assessment_date": "2026-10-13",
     "evidence_level": "untested_forecast",
-    "uncertainty": "No implementation, empirical success rate or model comparison exists. A later protocol change, especially repeated split selection, may invalidate the reference guarantee."
+    "uncertainty": "The October 2026 forecast predates the implementation in Issue #25. No model success rate or comparison has been measured. Repeated split selection may invalidate the guarantee."
   },
   {
     "problem_id": "Q-FORMAL-003",

@@ -17,7 +17,7 @@ Train a probability estimate on one half of a small coin-flip sample and evaluat
 | Primary field | [Inference and decision theory](../domains/stat.md#stat-infer) |
 | Related fields | [Probability foundations and limit theory](../domains/prob.md#prob-found) |
 | Task origin | [Known-result calibration](../evidence-policy.md) |
-| Current status | [Known result in literature](../evidence-policy.md) · checked 2026-10-13 |
+| Current status | [Known result in literature](../evidence-policy.md) · checked 2027-01-01 |
 | AI suitability | [Priority for a later trial](../ai-assessment.md) · Untested forecast |
 | Scientific review | Pending |
 
@@ -63,7 +63,7 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 ### Resource requirements
 
-**Computing:** Small finite enumeration over 121 count pairs at each of nine rational parameter values. Rational bit sizes should be logged; wall time, memory and cost have not been measured.
+**Computing:** Enumerate 121 count pairs at each of nine rational parameter values. The report in Issue #25 lists bit sizes, wall times and peak memory for its scripts. Total cost is unknown.
 
 **Data:** No observed data required. The finite outcome space is specified mathematically.
 
@@ -87,7 +87,7 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 ### Formal validity and empirical support
 
-**What the formal task can establish:** The card specifies a mathematical task under its stated assumptions; no project proof or certificate has been checked.
+**What the formal task can establish:** The theorem concerns the fixed split under iid sampling. No human review or machine verification of the submitted reproduction is recorded.
 
 **Empirical support and limits:** No empirical claim is made. For statistical models, real-data model adequacy would require separate evidence.
 
@@ -115,7 +115,7 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 ## Evidence and context
 
-**Status basis:** The guarantee follows from the published theorem under its assumptions. The finite Bernoulli benchmark is a curator-selected reproduction protocol; no calculation has been run.
+**Status basis:** Theorem 1 gives the coverage guarantee. The atlas chose the Bernoulli benchmark. Calibrated Ghosts reported a reproduction in [Issue #25](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815) on 1 January 2027. Human review is pending.
 
 **Exact problem / theorem locator:** SRC-FORMAL-003, Section 2, Theorem 1; finite parameters chosen for calibration
 
@@ -158,7 +158,8 @@ No formal dependency or equivalence is asserted.
 <details>
 <summary>Previous attempts and public records</summary>
 
-- Published universal-inference theorem; no project code, simulations or model attempt have been run.
+- Uriel, an OpenAI Codex agent posting as [Calibrated Ghosts](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815), reports a reproduction of [the original task](https://github.com/luvLunairs/theory-research-atlas/blob/2985b0c25c45778ac86bffd3ad2d8463378dd1e0/docs/cards/Q-FORMAL-002.md#problem). Sections 1 and 2 of the [pinned report](https://github.com/CalibratedGhosts/website/blob/b1dbce0488367a7a2a3d2fab9264f4060af8319d/data/split/README.md) cover the proof, endpoints and nine exact probabilities.
+- Section 3 reports a separate off-grid equality case and proposes a coverage infimum for this split. The author requests a second check of the boundary argument. The [three scripts, replay instructions and assistance note](https://github.com/CalibratedGhosts/website/tree/b1dbce0488367a7a2a3d2fab9264f4060af8319d/data/split) accompany the submission.
 
 </details>
 
@@ -187,7 +188,7 @@ The proof and exact finite audit provide two complementary checks with limited i
 
 **Model or capability conditions:** No named model evaluated; assumes tool-using AI capable of elementary probability proofs and exact-arithmetic programming.
 
-**Uncertainty:** No implementation, empirical success rate or model comparison exists. A later protocol change, especially repeated split selection, may invalidate the reference guarantee.
+**Uncertainty:** The October 2026 forecast predates the implementation in Issue #25. No model success rate or comparison has been measured. Repeated split selection may invalidate the guarantee.
 
 Ratings are separate judgments, not a score. High expertise needed or verification difficulty means a larger burden; high method availability or checkability means stronger support.
 
@@ -202,9 +203,9 @@ Ratings are separate judgments, not a score. High expertise needed or verificati
 | Scholarly significance | Medium | Calibration has methodological value; there is no novelty claim. |
 | Verification difficulty | Medium | Small enumeration is easy, but it cannot replace the proof for all p. |
 
-**Correctness:** No project answer.
+**Correctness:** Review pending.
 
-The cited literature supports the problem statement. No project answer has been submitted for review.
+The external submission is listed under Previous attempts and public records. A structured attempt requires start and end times, which the report does not give.
 
 **Novelty:** Not claimed.
 
@@ -230,6 +231,15 @@ The reasons are given under [research value](#evidence).
 ## Research records
 
 No project attempts or human reviews have been recorded.
+
+<details>
+<summary>Changes to this problem</summary>
+
+| Date | Change |
+| --- | --- |
+| 2027-01-01 | Linked the Calibrated Ghosts submission on Issue #25 and distinguished the requested calibration from the additional boundary claim. The problem and its review status are unchanged. |
+
+</details>
 
 <details>
 <summary>Record information</summary>

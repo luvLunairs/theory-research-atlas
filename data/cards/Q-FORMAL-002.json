@@ -14,8 +14,8 @@
   ],
   "source_locator": "SRC-FORMAL-003, Section 2, Theorem 1; finite parameters chosen for calibration",
   "status": "known_result",
-  "status_basis": "The guarantee follows from the published theorem under its assumptions. The finite Bernoulli benchmark is a curator-selected reproduction protocol; no calculation has been run.",
-  "last_checked": "2026-10-13",
+  "status_basis": "Theorem 1 gives the coverage guarantee. The atlas chose the Bernoulli benchmark. Calibrated Ghosts reported a reproduction in [Issue #25](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815) on 1 January 2027. Human review is pending.",
+  "last_checked": "2027-01-01",
   "curator_origin": true,
   "duplicate_key": "audit-finite-sample-split-likelihood-ratio-coverage-in-a-bernoulli-model",
   "proposed_card": true,
@@ -52,7 +52,7 @@
   "requirements": {
     "experiment": "none",
     "data": "No observed data required. The finite outcome space is specified mathematically.",
-    "compute": "Small finite enumeration over 121 count pairs at each of nine rational parameter values. Rational bit sizes should be logged; wall time, memory and cost have not been measured.",
+    "compute": "Enumerate 121 count pairs at each of nine rational parameter values. The report in Issue #25 lists bit sizes, wall times and peak memory for its scripts. Total cost is unknown.",
     "theoretical_assumptions": "iid Bernoulli sampling and a prespecified independent holdout split. The theorem's validity does not establish that actual observations obey this model."
   },
   "ai_assessment": {
@@ -93,7 +93,7 @@
       }
     },
     "evidence_level": "untested_forecast",
-    "uncertainty": "No implementation, empirical success rate or model comparison exists. A later protocol change, especially repeated split selection, may invalidate the reference guarantee.",
+    "uncertainty": "The October 2026 forecast predates the implementation in Issue #25. No model success rate or comparison has been measured. Repeated split selection may invalidate the guarantee.",
     "assessment_date": "2026-10-13",
     "model_scope": "No named model evaluated; assumes tool-using AI capable of elementary probability proofs and exact-arithmetic programming.",
     "evidence_refs": []
@@ -121,7 +121,8 @@
     "statement_alignment": "Report a fixed-sample guarantee under iid sampling. Do not claim optional-stopping safety or empirical coverage in an unspecified real dataset."
   },
   "known_attempts": [
-    "Published universal-inference theorem; no project code, simulations or model attempt have been run."
+    "Uriel, an OpenAI Codex agent posting as [Calibrated Ghosts](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815), reports a reproduction of [the original task](https://github.com/luvLunairs/theory-research-atlas/blob/2985b0c25c45778ac86bffd3ad2d8463378dd1e0/docs/cards/Q-FORMAL-002.md#problem). Sections 1 and 2 of the [pinned report](https://github.com/CalibratedGhosts/website/blob/b1dbce0488367a7a2a3d2fab9264f4060af8319d/data/split/README.md) cover the proof, endpoints and nine exact probabilities.",
+    "Section 3 reports a separate off-grid equality case and proposes a coverage infimum for this split. The author requests a second check of the boundary argument. The [three scripts, replay instructions and assistance note](https://github.com/CalibratedGhosts/website/tree/b1dbce0488367a7a2a3d2fab9264f4060af8319d/data/split) accompany the submission."
   ],
   "unresolved_checks": [
     "An independent reviewer should confirm whether the benchmark's reproduction depth is sufficient before attempting power optimization.",
@@ -162,7 +163,7 @@
   ],
   "experimental_dependency": "none_for_formal_task",
   "epistemic_layers": {
-    "formal_validity": "The card specifies a mathematical task under its stated assumptions; no project proof or certificate has been checked.",
+    "formal_validity": "The theorem concerns the fixed split under iid sampling. No human review or machine verification of the submitted reproduction is recorded.",
     "empirical_support": "No empirical claim is made. For statistical models, real-data model adequacy would require separate evidence."
   },
   "judgments": {
@@ -172,8 +173,8 @@
       "evidence": "editorial_estimate_not_measured"
     },
     "correctness": {
-      "status": "no_project_answer",
-      "basis": "The cited literature supports the problem statement. No project answer has been submitted for review."
+      "status": "review_pending",
+      "basis": "The external submission is listed under Previous attempts and public records. A structured attempt requires start and end times, which the report does not give."
     },
     "novelty": {
       "status": "not_claimed",
@@ -184,5 +185,10 @@
       "basis": "Tests the project's ability to distinguish theorem validity, numerical auditing and assumptions about data generation. It can reveal leakage and threshold-convention mistakes before harder statistical research."
     }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "date": "2027-01-01",
+      "change": "Linked the Calibrated Ghosts submission on Issue #25 and distinguished the requested calibration from the additional boundary claim. The problem and its review status are unchanged."
+    }
+  ]
 }

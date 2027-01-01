@@ -10,9 +10,9 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 **Origin:** Known-result calibration. **Curator-designed scope:** Yes.
 
-**Current status:** Known result in literature. **Last checked:** 2026-10-13.
+**Current status:** Known result in literature. **Last checked:** 2027-01-01.
 
-**Status basis:** The guarantee follows from the published theorem under its assumptions. The finite Bernoulli benchmark is a curator-selected reproduction protocol; no calculation has been run.
+**Status basis:** Theorem 1 gives the coverage guarantee. The atlas chose the Bernoulli benchmark. Calibrated Ghosts reported a reproduction in [Issue #25](https://github.com/luvLunairs/theory-research-atlas/issues/25#issuecomment-8279868815) on 1 January 2027. Human review is pending.
 
 **Statement check:** Source located. **Status check:** Source report only.
 
@@ -37,9 +37,9 @@ Specialize universal inference to iid Bernoulli(p), a prespecified split of 20 o
 
 **Verification burden:** Medium. Small enumeration is easy, but it cannot replace the proof for all p.
 
-**Resource expectations:** Experiment: none Data: No observed data required. The finite outcome space is specified mathematically. Computation: Small finite enumeration over 121 count pairs at each of nine rational parameter values. Rational bit sizes should be logged; wall time, memory and cost have not been measured.
+**Resource expectations:** Experiment: none Data: No observed data required. The finite outcome space is specified mathematically. Computation: Enumerate 121 count pairs at each of nine rational parameter values. The report in Issue #25 lists bit sizes, wall times and peak memory for its scripts. Total cost is unknown.
 
-**Assessment:** 2026-10-13; untested forecast. **Uncertainty:** No implementation, empirical success rate or model comparison exists. A later protocol change, especially repeated split selection, may invalidate the reference guarantee.
+**Assessment:** 2026-10-13; untested forecast. **Uncertainty:** The October 2026 forecast predates the implementation in Issue #25. No model success rate or comparison has been measured. Repeated split selection may invalidate the guarantee.
 
 [Read the full card](../cards/Q-FORMAL-002.md). **Human review:** Pending.
 
