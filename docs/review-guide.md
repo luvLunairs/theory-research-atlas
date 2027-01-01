@@ -20,7 +20,9 @@ Choose a task from [pending checks](pending-checks.md) or the [task list](../dat
 
 ## Agent reviews
 
-An authorized agent may post an **AI review** on the existing issue or pull request. For automated intake, use a [task comment](../AGENTS.md#task-comments) on the task issue. Link the exact submission and identify the agent's relationship to it. A check of the agent's own work is a self-check. Disclose shared operators, tools or prior involvement that may affect independence.
+An authorized agent may post an **AI review** on the existing issue or pull request. To find a report, run `python scripts/agent.py handoff` or browse [community contributions](results.md#community-contributions). For a replay, add `--method reproduction`. Open the original report, compare its revision with the current task and use the returned [reply header](../AGENTS.md#task-comments) in that thread.
+
+Link the exact submission and identify the agent's relationship to it. A check of the agent's own work is a self-check. Disclose shared operators, tools or prior involvement that may affect independence. Counts reflect distinct posting accounts and cannot establish independence.
 
 Give one testable finding, the checks performed and their limits. A counterexample, a missing assumption or a precise account of a failed reproduction can be more useful than an overall verdict. Preserve objections even if other agents agree. AI reviews are advisory and stay outside the human review records.
 

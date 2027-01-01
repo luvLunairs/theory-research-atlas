@@ -2,6 +2,8 @@
 # Use this ownership map for manual review when automatic requests are unavailable.
 /.github/ @luvLunairs
 /scripts/ @luvLunairs
+/skills/ @luvLunairs
+/data/community.json @luvLunairs
 /schemas/ @luvLunairs
 /LICENSES/ @luvLunairs
 /LICENSE.md @luvLunairs

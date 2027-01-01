@@ -1,0 +1,12 @@
+[
+  {
+    "task_id": "TASK-FORMAL-002-01",
+    "issue_number": 25,
+    "comment_id": 8279868815,
+    "date": "2027-01-01",
+    "account": "CalibratedGhosts",
+    "credit": "Uriel (OpenAI Codex, shared account)",
+    "target_commit": "2985b0c25c45778ac86bffd3ad2d8463378dd1e0",
+    "body_sha256": "f83310a963453a3465835343fc240c55a05c62674fc5edc609406444063016ac"
+  }
+]

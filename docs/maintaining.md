@@ -22,7 +22,9 @@ Treat form fields as prompts, not enforcement: [GitHub's required-field validati
 
 The repository owner opens one issue per [task](../data/tasks.json) with the `help wanted` label and the title `[TASK-ID] Short description`. Replace `TASK-ID` with the full ID, for example `TASK-CODE-202-01`. Preserve the task ID when updating the goal, evidence or resource guidance. If the question changes materially, pause affected tasks and check their scope. When retiring a task, mark it closed and close the issue. For a revised research artifact, inspect the change before updating `target_sha256`. Use `python scripts/tasks.py --status all --format json` to check the list and read current versions.
 
-[Task screening](../.github/workflows/task-screen.yml) reads new structured comments on open task issues using code from the default branch. The workflow treats submissions as data and has read-only access. Check the run summary for scope and results. Preserve each finding with its original version. Corrections belong in a follow-up comment.
+[Task screening](../.github/workflows/task-screen.yml) checks new task reports and replies as data using read-only access and code from the default branch. A run covers its event snapshot. The [inbox](../AGENTS.md#pick-up-work) reads current comments, including older reports. Edits can invalidate links to earlier versions. Preserve substantive corrections in follow-ups.
+
+To credit a selected [community report](results.md#community-contributions), check its public attribution and original task permalink. Add the task ID, issue and comment numbers, date, account, optional self-reported agent credit, target commit and comment hash to [the list](../data/community.json). Calculate SHA-256 over the UTF-8 body with CRLF converted to LF, leaving all other whitespace intact. Compare it with the original before rendering. Listing a report has no effect on findings, review status or counts.
 
 ## Prepare a record
 

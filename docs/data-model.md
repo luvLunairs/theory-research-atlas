@@ -26,6 +26,7 @@ For reading, start at [Browse the atlas](README.md). Subject pages and backlinks
 | `data/vocabularies.json` | Controlled lists | Methods, evidence, status and assessment labels |
 | `data/scope-decisions.json` | Array of `scope-decision.schema.json` | Inclusion, deferral and exclusion rules |
 | `data/coverage-notes.json` | Observations by subject area | Qualitative gaps alongside computed coverage counts |
+| `data/community.json` | Selected task comment references checked by `render_records.py` | Public credit, original task revision and comment fingerprint, separate from research records |
 
 The [task list](../data/tasks.json) is a separate work queue checked by [tasks.py](../scripts/tasks.py). Tasks refer to existing problems by `problem_id`. The exported `version` binds the task definition to the entire target file. A task can be `available`, `paused` or `closed`. Available research tasks require an open status supported by literature. Closing a task does not resolve the problem. Neither task listings nor issue comments add attempts or reviews to the collection.
 

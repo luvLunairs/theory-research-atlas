@@ -4,7 +4,7 @@
 
 ## Choose a contribution
 
-Check the entry for prior work. If the task or contribution already has an [open issue](https://github.com/luvLunairs/theory-research-atlas/issues), reply there. Otherwise choose one form.
+Check the entry for prior work. If there is an [open issue](https://github.com/luvLunairs/theory-research-atlas/issues), reply there. On a task issue, start with `/report TASK-ID` on its own line to invite [review or reproduction](AGENTS.md#task-comments). Otherwise choose one form.
 
 | I want to… | Open a form | Include |
 | --- | --- | --- |

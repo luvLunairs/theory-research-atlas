@@ -6,7 +6,7 @@ import unittest
 
 from new_record import draft_record, save_draft
 from render_indexes import render_indexes
-from render_records import render_records
+from render_records import community_section, render_records
 from research_records import attempt_digest, current_attempt_reviews, statement_digest
 from test_research_records import artifact_fixture, attempt_fixture, research_dataset_fixture
 from validate import ROOT, read_records, schema_check, validate_dataset
@@ -139,6 +139,33 @@ class RecordWorkflowTests(unittest.TestCase):
         self.assertIn('Novelty and general case', pages['docs/reviews/REV-TEST.md'])
         self.attempt['outcome_kind'] = 'reproduction'
         self.assertIn('No original research findings', render_records(self.data)['docs/results.md'])
+
+    def test_public_credit_is_separate_from_findings_and_review(self):
+        entries = json.loads((ROOT / 'data/community.json').read_bytes())
+        page = render_records(self.data)['docs/results.md']
+        community, findings = page.split('## Research findings')
+        self.assertIn('## Community contributions', community)
+        for row in entries:
+            anchor = f'/issues/{row["issue_number"]}#issuecomment-{row["comment_id"]}'
+            self.assertIn(anchor, community)
+            self.assertIn('/blob/' + row['target_commit'] + '/', community)
+            self.assertIn('@' + row['account'], community)
+            self.assertNotIn(anchor, findings)
+        self.assertIn('No original research findings', findings)
+        self.assertEqual(self.data['reviews'], [])
+        self.assertEqual(self.data['project']['research_attempts_run'], 0)
+
+    def test_credit_requires_a_known_task_and_unique_comment(self):
+        tasks = json.loads((ROOT / 'data/tasks.json').read_bytes())
+        row = dict(task_id=tasks[0]['id'], issue_number=41, comment_id=100, date='2027-01-01',
+                   account='example', target_commit='a' * 40, body_sha256='b' * 64)
+        self.assertIn('@example', community_section([row], tasks))
+        for change in ({}, {'task_id': 'missing'}, {'comment_id': False}, {'date': '2027-02-29'},
+                       {'account': 'x](https://invalid)'}, {'target_commit': 'main'},
+                       {'body_sha256': 'missing'}, {'verdict': 'accepted'}):
+            records = [row, row] if not change else [row | change]
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                community_section(records, tasks)
 
     def test_drafts_have_schema_shape_but_cannot_enter_the_collection_unfinished(self):
         self.data['attempts'] = []
